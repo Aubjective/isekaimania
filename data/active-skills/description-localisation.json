@@ -1,1 +1,2438 @@
-{"Agility":{"en":"Agility","zh-CN":"敏捷","zh-TW":"敏捷"},"AllStatusDebuffs":{"en":"All status debuffs","zh-CN":"所有异常状态","zh-TW":"所有異常狀態"},"Bleed":{"en":"Bleed","zh-CN":"流血","zh-TW":"流血"},"Blind":{"en":"Blind","zh-CN":"致盲","zh-TW":"致盲"},"Buff":{"en":"Buff","zh-CN":"增益","zh-TW":"增益"},"Burden":{"en":"Burden","zh-CN":"沉重","zh-TW":"沉重"},"Burn":{"en":"Burn","zh-CN":"灼烧","zh-TW":"灼燒"},"Charge":{"en":"Charge","zh-CN":"蓄力","zh-TW":"蓄力"},"Chill":{"en":"Chill","zh-CN":"寒冷","zh-TW":"寒冷"},"Constitution":{"en":"Constitution","zh-CN":"体质","zh-TW":"體質"},"CriticalDamage":{"en":"Critical Damage Rate","zh-CN":"暴击伤害率","zh-TW":"暴擊傷害率"},"CriticalRate":{"en":"Critical Rate","zh-CN":"暴击率","zh-TW":"暴擊率"},"DamageAmplification":{"en":"Damage Amplification Rate","zh-CN":"伤害增幅率","zh-TW":"傷害增幅率"},"DamageMitigation":{"en":"Damage Mitigation Rate","zh-CN":"伤害减轻率","zh-TW":"傷害減輕率"},"Dark":{"en":"Dark","zh-CN":"暗","zh-TW":"暗"},"DarkAffinity":{"en":"Dark Affinity","zh-CN":"暗亲和力","zh-TW":"暗親和力"},"DarkResist":{"en":"Dark Resistance","zh-CN":"暗抗性","zh-TW":"暗抗性"},"Disorient":{"en":"Disorient","zh-CN":"混乱","zh-TW":"混亂"},"DispelX":{"en":"Remove {0} from {1}","zh-CN":"去除{1}身上的{0}","zh-TW":"去除{1}身上的{0}"},"Dodge":{"en":"Dodge Rate","zh-CN":"闪避率","zh-TW":"閃避率"},"Earth":{"en":"Earth","zh-CN":"土","zh-TW":"土"},"EarthAffinity":{"en":"Earth Affinity","zh-CN":"土亲和力","zh-TW":"土親和力"},"EarthResist":{"en":"Earth Resistance","zh-CN":"土抗性","zh-TW":"土抗性"},"ElementResist":{"en":"Element Resistance","zh-CN":"元素抗性","zh-TW":"元素抗性"},"Execution":{"en":"Execution","zh-CN":"处决","zh-TW":"處決"},"Fear":{"en":"Fear","zh-CN":"恐惧","zh-TW":"恐懼"},"Fire":{"en":"Fire","zh-CN":"火","zh-TW":"火"},"FireAffinity":{"en":"Fire Affinity","zh-CN":"火亲和力","zh-TW":"火親和力"},"FireResist":{"en":"Fire Resistance","zh-CN":"火抗性","zh-TW":"火抗性"},"FormulaDebuffValue":{"en":"Debuff","zh-CN":"减益值","zh-TW":"減益值"},"Fracture":{"en":"Fracture","zh-CN":"破裂","zh-TW":"破裂"},"Guard":{"en":"Guard","zh-CN":"防守","zh-TW":"防守"},"Haste":{"en":"Haste","zh-CN":"加速","zh-TW":"加速"},"HealAffinity":{"en":"Heal Affinity Rate","zh-CN":"回复率","zh-TW":"回覆率"},"HealingPower":{"en":"Healing Power Rate","zh-CN":"治疗率","zh-TW":"治療率"},"IncreaseDecreaseCapTitle":{"en":"Increase/Decrease","zh-CN":"增加/减少","zh-TW":"增加/減少"},"Intelligence":{"en":"Intelligence","zh-CN":"智力","zh-TW":"智力"},"Lifesteal":{"en":"Lifesteal Rate","zh-CN":"吸血率","zh-TW":"吸血率"},"Light":{"en":"Light","zh-CN":"光","zh-TW":"光"},"LightAffinity":{"en":"Light Affinity","zh-CN":"光亲和力","zh-TW":"光親和力"},"LightResist":{"en":"Light Resistance","zh-CN":"光抗性","zh-TW":"光抗性"},"MagicalAgility":{"en":"Magical Agility","zh-CN":"魔法敏捷","zh-TW":"魔法敏捷"},"MagicalAttack":{"en":"Magical Attack","zh-CN":"魔法攻击力","zh-TW":"魔法攻擊力"},"MagicalConstitution":{"en":"Magical Constitution","zh-CN":"魔法体质","zh-TW":"魔法體質"},"MagicalDefense":{"en":"Magical Defense","zh-CN":"魔法防御力","zh-TW":"魔法防禦力"},"MagicalIntelligence":{"en":"Magical Intelligence","zh-CN":"魔法智力","zh-TW":"魔法智力"},"MagicalMaxHP":{"en":"Magical MaxHP","zh-CN":"魔法最大生命","zh-TW":"魔法最大傷害"},"MagicalPenetration":{"en":"Magical Penetration","zh-CN":"魔法穿透","zh-TW":"魔法穿透"},"MagicalStrength":{"en":"Magical Strength","zh-CN":"魔法力量","zh-TW":"魔法力量"},"MaxHP":{"en":"Max HP","zh-CN":"最大生命值","zh-TW":"最大生命值"},"Nature":{"en":"Nature","zh-CN":"木","zh-TW":"木"},"NatureAffinity":{"en":"Nature Affinity","zh-CN":"木亲和力","zh-TW":"木親和力"},"NatureResist":{"en":"Nature Resistance","zh-CN":"木抗性","zh-TW":"木質抗性"},"None":{"en":"None","zh-CN":"无","zh-TW":"無"},"Paralysis":{"en":"Paralysis","zh-CN":"麻痹","zh-TW":"麻痺"},"PhysicalAgility":{"en":"Physical Agility","zh-CN":"物理敏捷","zh-TW":"物理敏捷"},"PhysicalAttack":{"en":"Physical Attack","zh-CN":"物理攻击力","zh-TW":"物理攻擊力"},"PhysicalConstitution":{"en":"Physical Constitution","zh-CN":"物理体质","zh-TW":"物理體質"},"PhysicalDefense":{"en":"Physical Defense","zh-CN":"物理防御力","zh-TW":"物理防禦力"},"PhysicalMaxHP":{"en":"Physical MaxHP","zh-CN":"物理最大生命","zh-TW":"物理最大生命"},"PhysicalPenetration":{"en":"Physical Penetration","zh-CN":"物理穿透","zh-TW":"物理穿透"},"PhysicalStrength":{"en":"Physical Strength","zh-CN":"物理力量","zh-TW":"物理力量"},"Poison":{"en":"Poison","zh-CN":"中毒","zh-TW":"中毒"},"Purify":{"en":"Purify","zh-CN":"净化","zh-TW":"淨化"},"RecoverX":{"en":"Recover {0}","zh-CN":"恢复{0}","zh-TW":"恢復{0}"},"Root":{"en":"Root","zh-CN":"束缚","zh-TW":"束縛"},"Second":{"en":"second","zh-CN":"秒","zh-TW":"秒"},"SecondChance":{"en":"Second Chance","zh-CN":"二次机会","zh-TW":"二次機會"},"Shell":{"en":"Shell","zh-CN":"坚甲","zh-TW":"堅甲"},"SpellVamp":{"en":"Spell Vamp Rate","zh-CN":"法术吸血率","zh-TW":"法術吸血率"},"StatusResist":{"en":"Status Resistance Rate","zh-CN":"状态抗性率","zh-TW":"狀態抗性"},"Strength":{"en":"Strength","zh-CN":"力量","zh-TW":"力量"},"Stun":{"en":"Stun","zh-CN":"眩晕","zh-TW":"眩暈"},"TargetAllAllies":{"en":"all allies","zh-CN":"全体队友","zh-TW":"全體隊友"},"TargetAllEnemies":{"en":"all enemies","zh-CN":"全体敌人","zh-TW":"全體敵人"},"TargetClosestAlly":{"en":"the closest ally","zh-CN":"最近的队友","zh-TW":"最近的隊友"},"TargetClosestEnemy":{"en":"the closest enemy","zh-CN":"最近的敌人","zh-TW":"最近的敵人"},"TargetLHPAlly":{"en":"the lowest HP ally","zh-CN":"生命值最低的队友","zh-TW":"生命值最低的隊友"},"TargetLHPEnemy":{"en":"the lowest HP enemy","zh-CN":"生命值最低的敌人","zh-TW":"生命值最低的敵人"},"TargetOppositeEnemy":{"en":"the opposing enemy","zh-CN":"正对面的敌人","zh-TW":"正對面的敵人"},"TargetOwn":{"en":"self","zh-CN":"自身","zh-TW":"本身"},"Taunt":{"en":"Taunt","zh-CN":"嘲讽","zh-TW":"嘲諷"},"Thunder":{"en":"Thunder","zh-CN":"雷","zh-TW":"雷"},"ThunderAffinity":{"en":"Thunder Affinity","zh-CN":"雷亲和力","zh-TW":"雷親和力"},"ThunderResist":{"en":"Thunder Resistance","zh-CN":"雷抗性","zh-TW":"雷抗性"},"TrueSight":{"en":"True Sight","zh-CN":"洞察","zh-TW":"洞察"},"Water":{"en":"Water","zh-CN":"水","zh-TW":"水"},"WaterAffinity":{"en":"Water Affinity","zh-CN":"水亲和力","zh-TW":"水親和力"},"WaterResist":{"en":"Water Resistance","zh-CN":"水抗性","zh-TW":"水抗性"},"Wind":{"en":"Wind","zh-CN":"风","zh-TW":"風"},"WindAffinity":{"en":"Wind Affinity","zh-CN":"风亲和力","zh-TW":"風親和力"},"WindResist":{"en":"Wind Resistance","zh-CN":"风抗性","zh-TW":"風抗性"},"ElementalAffinity":{"en":"Elemental Affinity","zh-CN":"元素亲和力","zh-TW":"元素親和力"}}
+{
+  "Agility": {
+    "en": "Agility",
+    "zh-CN": "敏捷",
+    "zh-TW": "敏捷",
+    "ja": "敏捷",
+    "ru": "Ловкость"
+  },
+  "AllStatusDebuffs": {
+    "en": "All status debuffs",
+    "zh-CN": "所有异常状态",
+    "zh-TW": "所有異常狀態",
+    "ja": "すべての状態異常",
+    "ru": "Все отрицательные состояния"
+  },
+  "Bleed": {
+    "en": "Bleed",
+    "zh-CN": "流血",
+    "zh-TW": "流血",
+    "ja": "出血",
+    "ru": "Кровотечение"
+  },
+  "Blind": {
+    "en": "Blind",
+    "zh-CN": "致盲",
+    "zh-TW": "致盲",
+    "ja": "暗闇",
+    "ru": "Ослепление"
+  },
+  "Buff": {
+    "en": "Buff",
+    "zh-CN": "增益",
+    "zh-TW": "增益",
+    "ja": "バフ",
+    "ru": "Бафф"
+  },
+  "Burden": {
+    "en": "Burden",
+    "zh-CN": "沉重",
+    "zh-TW": "沉重",
+    "ja": "重荷",
+    "ru": "Тяжесть"
+  },
+  "Burn": {
+    "en": "Burn",
+    "zh-CN": "灼烧",
+    "zh-TW": "灼燒",
+    "ja": "火傷",
+    "ru": "Горение"
+  },
+  "Charge": {
+    "en": "Charge",
+    "zh-CN": "蓄力",
+    "zh-TW": "蓄力",
+    "ja": "力溜め",
+    "ru": "Заряд"
+  },
+  "Chill": {
+    "en": "Chill",
+    "zh-CN": "寒冷",
+    "zh-TW": "寒冷",
+    "ja": "冷気",
+    "ru": "Озноб"
+  },
+  "Constitution": {
+    "en": "Constitution",
+    "zh-CN": "体质",
+    "zh-TW": "體質",
+    "ja": "体質",
+    "ru": "Телосложение"
+  },
+  "CriticalDamage": {
+    "en": "Critical Damage Rate",
+    "zh-CN": "暴击伤害率",
+    "zh-TW": "暴擊傷害率",
+    "ja": "クリティカルダメージ倍率",
+    "ru": "Множитель критического урона"
+  },
+  "CriticalRate": {
+    "en": "Critical Rate",
+    "zh-CN": "暴击率",
+    "zh-TW": "暴擊率",
+    "ja": "クリティカル率",
+    "ru": "Шанс критического удара"
+  },
+  "DamageAmplification": {
+    "en": "Damage Amplification Rate",
+    "zh-CN": "伤害增幅率",
+    "zh-TW": "傷害增幅率",
+    "ja": "ダメージ増幅率",
+    "ru": "Усиление урона"
+  },
+  "DamageMitigation": {
+    "en": "Damage Mitigation Rate",
+    "zh-CN": "伤害减免率",
+    "zh-TW": "傷害減免率",
+    "ja": "ダメージ軽減率",
+    "ru": "Снижение урона"
+  },
+  "Dark": {
+    "en": "Dark",
+    "zh-CN": "暗",
+    "zh-TW": "暗",
+    "ja": "闇",
+    "ru": "Тьма"
+  },
+  "DarkAffinity": {
+    "en": "Dark Affinity",
+    "zh-CN": "暗亲和力",
+    "zh-TW": "暗親和力",
+    "ja": "闇親和性",
+    "ru": "Сродство с тьмой"
+  },
+  "DarkResist": {
+    "en": "Dark Resistance",
+    "zh-CN": "暗抗性",
+    "zh-TW": "暗抗性",
+    "ja": "闇耐性",
+    "ru": "Сопротивление тьме"
+  },
+  "Disorient": {
+    "en": "Disorient",
+    "zh-CN": "混乱",
+    "zh-TW": "混亂",
+    "ja": "混乱",
+    "ru": "Дезориентация"
+  },
+  "DispelX": {
+    "en": "Remove {0} from {1}",
+    "zh-CN": "去除{1}身上的{0}",
+    "zh-TW": "去除{1}身上的{0}",
+    "ja": "{1}の{0}を解除する",
+    "ru": "Снимает эффект «{0}». Цель: {1}"
+  },
+  "Dodge": {
+    "en": "Dodge Rate",
+    "zh-CN": "闪避率",
+    "zh-TW": "閃避率",
+    "ja": "回避率",
+    "ru": "Шанс уклонения"
+  },
+  "Earth": {
+    "en": "Earth",
+    "zh-CN": "土",
+    "zh-TW": "土",
+    "ja": "土",
+    "ru": "Земля"
+  },
+  "EarthAffinity": {
+    "en": "Earth Affinity",
+    "zh-CN": "土亲和力",
+    "zh-TW": "土親和力",
+    "ja": "土親和性",
+    "ru": "Сродство с землёй"
+  },
+  "EarthResist": {
+    "en": "Earth Resistance",
+    "zh-CN": "土抗性",
+    "zh-TW": "土抗性",
+    "ja": "土耐性",
+    "ru": "Сопротивление земле"
+  },
+  "ElementResist": {
+    "en": "Element Resistance",
+    "zh-CN": "元素抗性",
+    "zh-TW": "元素抗性",
+    "ja": "元素耐性",
+    "ru": "Сопротивление стихиям"
+  },
+  "Execution": {
+    "en": "Execution",
+    "zh-CN": "处决",
+    "zh-TW": "處決",
+    "ja": "処刑",
+    "ru": "Казнь"
+  },
+  "Fear": {
+    "en": "Fear",
+    "zh-CN": "恐惧",
+    "zh-TW": "恐懼",
+    "ja": "恐怖",
+    "ru": "Страх"
+  },
+  "Fire": {
+    "en": "Fire",
+    "zh-CN": "火",
+    "zh-TW": "火",
+    "ja": "火",
+    "ru": "Огонь"
+  },
+  "FireAffinity": {
+    "en": "Fire Affinity",
+    "zh-CN": "火亲和力",
+    "zh-TW": "火親和力",
+    "ja": "火親和性",
+    "ru": "Сродство с огнём"
+  },
+  "FireResist": {
+    "en": "Fire Resistance",
+    "zh-CN": "火抗性",
+    "zh-TW": "火抗性",
+    "ja": "火耐性",
+    "ru": "Сопротивление огню"
+  },
+  "FormulaDebuffValue": {
+    "en": "Debuff",
+    "zh-CN": "减益值",
+    "zh-TW": "減益值",
+    "ja": "デバフ",
+    "ru": "Дебафф"
+  },
+  "Fracture": {
+    "en": "Fracture",
+    "zh-CN": "破裂",
+    "zh-TW": "破裂",
+    "ja": "亀裂",
+    "ru": "Разлом"
+  },
+  "Guard": {
+    "en": "Guard",
+    "zh-CN": "防守",
+    "zh-TW": "防守",
+    "ja": "防御",
+    "ru": "Защита"
+  },
+  "Haste": {
+    "en": "Haste",
+    "zh-CN": "加速",
+    "zh-TW": "加速",
+    "ja": "加速",
+    "ru": "Ускорение"
+  },
+  "HealAffinity": {
+    "en": "Heal Affinity Rate",
+    "zh-CN": "回复率",
+    "zh-TW": "回覆率",
+    "ja": "被回復倍率",
+    "ru": "Эффективность получаемого исцеления"
+  },
+  "HealingPower": {
+    "en": "Healing Power Rate",
+    "zh-CN": "治疗率",
+    "zh-TW": "治療率",
+    "ja": "与回復倍率",
+    "ru": "Сила исцеления"
+  },
+  "IncreaseDecreaseCapTitle": {
+    "en": "Increase/Decrease",
+    "zh-CN": "增加/减少",
+    "zh-TW": "增加/減少",
+    "ja": "増加／減少",
+    "ru": "Повышение/снижение"
+  },
+  "Intelligence": {
+    "en": "Intelligence",
+    "zh-CN": "智力",
+    "zh-TW": "智力",
+    "ja": "知力",
+    "ru": "Интеллект"
+  },
+  "Lifesteal": {
+    "en": "Lifesteal Rate",
+    "zh-CN": "吸血率",
+    "zh-TW": "吸血率",
+    "ja": "物理吸収率",
+    "ru": "Физический вампиризм"
+  },
+  "Light": {
+    "en": "Light",
+    "zh-CN": "光",
+    "zh-TW": "光",
+    "ja": "光",
+    "ru": "Свет"
+  },
+  "LightAffinity": {
+    "en": "Light Affinity",
+    "zh-CN": "光亲和力",
+    "zh-TW": "光親和力",
+    "ja": "光親和性",
+    "ru": "Сродство со светом"
+  },
+  "LightResist": {
+    "en": "Light Resistance",
+    "zh-CN": "光抗性",
+    "zh-TW": "光抗性",
+    "ja": "光耐性",
+    "ru": "Сопротивление свету"
+  },
+  "MagicalAgility": {
+    "en": "Magical Agility",
+    "zh-CN": "魔法敏捷",
+    "zh-TW": "魔法敏捷",
+    "ja": "魔法敏捷",
+    "ru": "Магическая ловкость"
+  },
+  "MagicalAttack": {
+    "en": "Magical Attack",
+    "zh-CN": "魔法攻击力",
+    "zh-TW": "魔法攻擊力",
+    "ja": "魔法攻撃力",
+    "ru": "Магическая атака"
+  },
+  "MagicalConstitution": {
+    "en": "Magical Constitution",
+    "zh-CN": "魔法体质",
+    "zh-TW": "魔法體質",
+    "ja": "魔法体質",
+    "ru": "Магическое телосложение"
+  },
+  "MagicalDefense": {
+    "en": "Magical Defense",
+    "zh-CN": "魔法防御力",
+    "zh-TW": "魔法防禦力",
+    "ja": "魔法防御力",
+    "ru": "Магическая защита"
+  },
+  "MagicalIntelligence": {
+    "en": "Magical Intelligence",
+    "zh-CN": "魔法智力",
+    "zh-TW": "魔法智力",
+    "ja": "魔法知力",
+    "ru": "Магический интеллект"
+  },
+  "MagicalMaxHP": {
+    "en": "Magical MaxHP",
+    "zh-CN": "魔法最大生命",
+    "zh-TW": "魔法最大傷害",
+    "ja": "魔法体力最大値",
+    "ru": "Магический максимум ХП"
+  },
+  "MagicalPenetration": {
+    "en": "Magical Penetration",
+    "zh-CN": "魔法穿透",
+    "zh-TW": "魔法穿透",
+    "ja": "魔法貫通",
+    "ru": "Магическое пробивание"
+  },
+  "MagicalStrength": {
+    "en": "Magical Strength",
+    "zh-CN": "魔法力量",
+    "zh-TW": "魔法力量",
+    "ja": "魔法筋力",
+    "ru": "Магическая сила"
+  },
+  "MaxHP": {
+    "en": "Max HP",
+    "zh-CN": "最大生命值",
+    "zh-TW": "最大生命值",
+    "ja": "体力最大値",
+    "ru": "Максимум ХП"
+  },
+  "Nature": {
+    "en": "Nature",
+    "zh-CN": "木",
+    "zh-TW": "木",
+    "ja": "自然",
+    "ru": "Природа"
+  },
+  "NatureAffinity": {
+    "en": "Nature Affinity",
+    "zh-CN": "木亲和力",
+    "zh-TW": "木親和力",
+    "ja": "自然親和性",
+    "ru": "Сродство с природой"
+  },
+  "NatureResist": {
+    "en": "Nature Resistance",
+    "zh-CN": "木抗性",
+    "zh-TW": "木質抗性",
+    "ja": "自然耐性",
+    "ru": "Сопротивление природе"
+  },
+  "None": {
+    "en": "None",
+    "zh-CN": "无",
+    "zh-TW": "無",
+    "ja": "なし",
+    "ru": "Нет"
+  },
+  "Paralysis": {
+    "en": "Paralysis",
+    "zh-CN": "麻痹",
+    "zh-TW": "麻痺",
+    "ja": "麻痺",
+    "ru": "Паралич"
+  },
+  "PhysicalAgility": {
+    "en": "Physical Agility",
+    "zh-CN": "物理敏捷",
+    "zh-TW": "物理敏捷",
+    "ja": "物理敏捷",
+    "ru": "Физическая ловкость"
+  },
+  "PhysicalAttack": {
+    "en": "Physical Attack",
+    "zh-CN": "物理攻击力",
+    "zh-TW": "物理攻擊力",
+    "ja": "物理攻撃力",
+    "ru": "Физическая атака"
+  },
+  "PhysicalConstitution": {
+    "en": "Physical Constitution",
+    "zh-CN": "物理体质",
+    "zh-TW": "物理體質",
+    "ja": "物理体質",
+    "ru": "Физическое телосложение"
+  },
+  "PhysicalDefense": {
+    "en": "Physical Defense",
+    "zh-CN": "物理防御力",
+    "zh-TW": "物理防禦力",
+    "ja": "物理防御力",
+    "ru": "Физическая защита"
+  },
+  "PhysicalMaxHP": {
+    "en": "Physical MaxHP",
+    "zh-CN": "物理最大生命",
+    "zh-TW": "物理最大生命",
+    "ja": "物理体力最大値",
+    "ru": "Физический максимум ХП"
+  },
+  "PhysicalPenetration": {
+    "en": "Physical Penetration",
+    "zh-CN": "物理穿透",
+    "zh-TW": "物理穿透",
+    "ja": "物理貫通",
+    "ru": "Физическое пробивание"
+  },
+  "PhysicalStrength": {
+    "en": "Physical Strength",
+    "zh-CN": "物理力量",
+    "zh-TW": "物理力量",
+    "ja": "物理筋力",
+    "ru": "Физическая сила"
+  },
+  "Poison": {
+    "en": "Poison",
+    "zh-CN": "中毒",
+    "zh-TW": "中毒",
+    "ja": "毒",
+    "ru": "Отравление"
+  },
+  "Purify": {
+    "en": "Purify",
+    "zh-CN": "净化",
+    "zh-TW": "淨化",
+    "ja": "浄化",
+    "ru": "Очищение"
+  },
+  "RecoverX": {
+    "en": "Recover {0}",
+    "zh-CN": "恢复{0}",
+    "zh-TW": "恢復{0}",
+    "ja": "{0}を回復する",
+    "ru": "Восстанавливает {0}"
+  },
+  "Root": {
+    "en": "Root",
+    "zh-CN": "束缚",
+    "zh-TW": "束縛",
+    "ja": "拘束",
+    "ru": "Опутывание"
+  },
+  "Second": {
+    "en": "second",
+    "zh-CN": "秒",
+    "zh-TW": "秒",
+    "ja": "秒",
+    "ru": "с"
+  },
+  "SecondChance": {
+    "en": "Second Chance",
+    "zh-CN": "二次机会",
+    "zh-TW": "二次機會",
+    "ja": "セカンドチャンス",
+    "ru": "Второй шанс"
+  },
+  "Shell": {
+    "en": "Shell",
+    "zh-CN": "坚甲",
+    "zh-TW": "堅甲",
+    "ja": "障壁",
+    "ru": "Оболочка"
+  },
+  "SpellVamp": {
+    "en": "Spell Vamp Rate",
+    "zh-CN": "法术吸血率",
+    "zh-TW": "法術吸血率",
+    "ja": "魔法吸収率",
+    "ru": "Магический вампиризм"
+  },
+  "StatusResist": {
+    "en": "Status Resistance Rate",
+    "zh-CN": "状态抗性率",
+    "zh-TW": "狀態抗性",
+    "ja": "状態異常耐性",
+    "ru": "Сопротивление состояниям"
+  },
+  "Strength": {
+    "en": "Strength",
+    "zh-CN": "力量",
+    "zh-TW": "力量",
+    "ja": "筋力",
+    "ru": "Сила"
+  },
+  "Stun": {
+    "en": "Stun",
+    "zh-CN": "眩晕",
+    "zh-TW": "眩暈",
+    "ja": "気絶",
+    "ru": "Оглушение"
+  },
+  "TargetAllAllies": {
+    "en": "all allies",
+    "zh-CN": "全体队友",
+    "zh-TW": "全體隊友",
+    "ja": "味方全員",
+    "ru": "все союзники"
+  },
+  "TargetAllEnemies": {
+    "en": "all enemies",
+    "zh-CN": "全体敌人",
+    "zh-TW": "全體敵人",
+    "ja": "敵全員",
+    "ru": "все враги"
+  },
+  "TargetClosestAlly": {
+    "en": "the closest ally",
+    "zh-CN": "最近的队友",
+    "zh-TW": "最近的隊友",
+    "ja": "最も近い味方",
+    "ru": "ближайший союзник"
+  },
+  "TargetClosestEnemy": {
+    "en": "the closest enemy",
+    "zh-CN": "最近的敌人",
+    "zh-TW": "最近的敵人",
+    "ja": "最も近い敵",
+    "ru": "ближайший враг"
+  },
+  "TargetLHPAlly": {
+    "en": "the lowest HP ally",
+    "zh-CN": "生命值最低的队友",
+    "zh-TW": "生命值最低的隊友",
+    "ja": "体力が最も低い味方",
+    "ru": "союзник с наименьшими ХП"
+  },
+  "TargetLHPEnemy": {
+    "en": "the lowest HP enemy",
+    "zh-CN": "生命值最低的敌人",
+    "zh-TW": "生命值最低的敵人",
+    "ja": "体力が最も低い敵",
+    "ru": "враг с наименьшими ХП"
+  },
+  "TargetOppositeEnemy": {
+    "en": "the opposing enemy",
+    "zh-CN": "正对面的敌人",
+    "zh-TW": "正對面的敵人",
+    "ja": "正面の敵",
+    "ru": "враг напротив"
+  },
+  "TargetOwn": {
+    "en": "self",
+    "zh-CN": "自身",
+    "zh-TW": "本身",
+    "ja": "自身",
+    "ru": "пользователь"
+  },
+  "Taunt": {
+    "en": "Taunt",
+    "zh-CN": "嘲讽",
+    "zh-TW": "嘲諷",
+    "ja": "挑発",
+    "ru": "Провокация"
+  },
+  "Thunder": {
+    "en": "Thunder",
+    "zh-CN": "雷",
+    "zh-TW": "雷",
+    "ja": "雷",
+    "ru": "Молния"
+  },
+  "ThunderAffinity": {
+    "en": "Thunder Affinity",
+    "zh-CN": "雷亲和力",
+    "zh-TW": "雷親和力",
+    "ja": "雷親和性",
+    "ru": "Сродство с молнией"
+  },
+  "ThunderResist": {
+    "en": "Thunder Resistance",
+    "zh-CN": "雷抗性",
+    "zh-TW": "雷抗性",
+    "ja": "雷耐性",
+    "ru": "Сопротивление молнии"
+  },
+  "TrueSight": {
+    "en": "True Sight",
+    "zh-CN": "洞察",
+    "zh-TW": "洞察",
+    "ja": "真眼",
+    "ru": "Истинное зрение"
+  },
+  "Water": {
+    "en": "Water",
+    "zh-CN": "水",
+    "zh-TW": "水",
+    "ja": "水",
+    "ru": "Вода"
+  },
+  "WaterAffinity": {
+    "en": "Water Affinity",
+    "zh-CN": "水亲和力",
+    "zh-TW": "水親和力",
+    "ja": "水親和性",
+    "ru": "Сродство с водой"
+  },
+  "WaterResist": {
+    "en": "Water Resistance",
+    "zh-CN": "水抗性",
+    "zh-TW": "水抗性",
+    "ja": "水耐性",
+    "ru": "Сопротивление воде"
+  },
+  "Wind": {
+    "en": "Wind",
+    "zh-CN": "风",
+    "zh-TW": "風",
+    "ja": "風",
+    "ru": "Ветер"
+  },
+  "WindAffinity": {
+    "en": "Wind Affinity",
+    "zh-CN": "风亲和力",
+    "zh-TW": "風親和力",
+    "ja": "風親和性",
+    "ru": "Сродство с ветром"
+  },
+  "WindResist": {
+    "en": "Wind Resistance",
+    "zh-CN": "风抗性",
+    "zh-TW": "風抗性",
+    "ja": "風耐性",
+    "ru": "Сопротивление ветру"
+  },
+  "ElementalAffinity": {
+    "en": "Elemental Affinity",
+    "zh-CN": "元素亲和力",
+    "zh-TW": "元素親和力",
+    "ja": "元素親和性",
+    "ru": "Сродство со стихиями"
+  },
+  "PhysicalDamage": {
+    "en": "Physical Damage",
+    "zh-CN": "物理伤害",
+    "zh-TW": "物理傷害",
+    "ja": "物理ダメージ",
+    "ru": "Физический урон"
+  },
+  "MagicalDamage": {
+    "en": "Magical Damage",
+    "zh-CN": "魔法伤害",
+    "zh-TW": "魔法傷害",
+    "ja": "魔法ダメージ",
+    "ru": "Магический урон"
+  },
+  "XPhysicalDamage": {
+    "en": "{0} Physical Damage",
+    "zh-CN": "{0}物理伤害",
+    "zh-TW": "{0}物理傷害",
+    "ja": "物理ダメージ{0}",
+    "ru": "Физический урон: {0}"
+  },
+  "XMagicalDamage": {
+    "en": "{0} Magical Damage",
+    "zh-CN": "{0}魔法伤害",
+    "zh-TW": "{0}魔法傷害",
+    "ja": "魔法ダメージ{0}",
+    "ru": "Магический урон: {0}"
+  },
+  "XBasedOnStat": {
+    "en": "{0} equal to {1} of own {2}",
+    "zh-CN": "基于自身{1}{2}的{0}",
+    "zh-TW": "基於自身{1}{2}的{0}",
+    "ja": "自身の{2}の{1}に相当する{0}",
+    "ru": "{0} в размере {1} от собственного показателя «{2}»"
+  },
+  "XDamage": {
+    "en": "{0} Damage",
+    "zh-CN": "{0}伤害",
+    "zh-TW": "{0}傷害",
+    "ja": "ダメージ{0}",
+    "ru": "Урон: {0}"
+  },
+  "XHP": {
+    "en": "{0} HP",
+    "zh-CN": "{0}生命值",
+    "zh-TW": "{0}生命值",
+    "ja": "体力{0}",
+    "ru": "ХП: {0}"
+  },
+  "XFixedDamage": {
+    "en": "{0} Fixed Damage",
+    "zh-CN": "{0}固定伤害",
+    "zh-TW": "{0}固定傷害",
+    "ja": "固定ダメージ{0}",
+    "ru": "Фиксированный урон: {0}"
+  },
+  "XFixedHP": {
+    "en": "{0} Fixed HP",
+    "zh-CN": "{0}固定生命值",
+    "zh-TW": "{0}固定生命值",
+    "ja": "固定体力{0}",
+    "ru": "Фиксированные ХП: {0}"
+  },
+  "XGained": {
+    "en": "{0} gained",
+    "zh-CN": "获得的{0}",
+    "zh-TW": "獲得的{0}",
+    "ja": "獲得した{0}",
+    "ru": "Получено: {0}"
+  },
+  "MainCharacterOnly": {
+    "en": "(Possessed Monster Only)",
+    "zh-CN": "（仅限附身怪物）",
+    "zh-TW": "（僅限附身怪物）",
+    "ja": "（憑依中のモンスターのみ）",
+    "ru": "(Только монстр, в которого вы вселились)"
+  },
+  "DealDamageX": {
+    "en": "Deal {0} to {1}",
+    "zh-CN": "对{1}造成{0}",
+    "zh-TW": "對{1}造成{0}",
+    "ja": "{1}に{0}を与える",
+    "ru": "Наносит {0}. Цель: {1}"
+  },
+  "IncreaseX": {
+    "en": "Increase {2} {0} by {1} {3}",
+    "zh-CN": "{2}{0}增加{1}{3}",
+    "zh-TW": "{2}{0}增加{1}{3}",
+    "ja": "{2}の{0}を{1}増加させる{3}",
+    "ru": "Увеличивает показатель «{0}» на {1}. Цель: {2}{3}"
+  },
+  "DecreaseX": {
+    "en": "Decrease {2} {0} by {1} {3}",
+    "zh-CN": "{2}{0}减少{1}{3}",
+    "zh-TW": "{2}{0}減少{1}{3}",
+    "ja": "{2}の{0}を{1}減少させる{3}",
+    "ru": "Снижает показатель «{0}» на {1}. Цель: {2}{3}"
+  },
+  "IncreaseNoTargetX": {
+    "en": "Increase {0} by {1} {2}",
+    "zh-CN": "{0}增加{1}{2}",
+    "zh-TW": "{0}增加{1}{2}",
+    "ja": "{0}を{1}増加させる{2}",
+    "ru": "Увеличивает показатель «{0}» на {1}{2}"
+  },
+  "DecreaseNoTargetX": {
+    "en": "Decrease {0} by {1} {2}",
+    "zh-CN": "{0}减少{1}{2}",
+    "zh-TW": "{0}減少{1}{2}",
+    "ja": "{0}を{1}減少させる{2}",
+    "ru": "Снижает показатель «{0}» на {1}{2}"
+  },
+  "HealX": {
+    "en": "Heal {1} for {0}",
+    "zh-CN": "{1}恢复{0}",
+    "zh-TW": "{1}恢復{0}",
+    "ja": "{1}の体力を{0}回復する",
+    "ru": "Восстанавливает {0} ХП. Цель: {1}"
+  },
+  "HealXPerSecond": {
+    "en": "Heal {1} for {0} per second {2}",
+    "zh-CN": "{1}每秒恢复{0} {2}",
+    "zh-TW": "{1}每秒恢復{0} {2}",
+    "ja": "{1}の体力を毎秒{0}回復する{2}",
+    "ru": "Восстанавливает {0} ХП в секунду. Цель: {1}{2}"
+  },
+  "ImmuneX": {
+    "en": "Grants {1} immunity to {0}",
+    "zh-CN": "使{1}免疫{0}",
+    "zh-TW": "使{1}免疫{0}",
+    "ja": "{1}に{0}への免疫を付与する",
+    "ru": "Даёт иммунитет к «{0}». Цель: {1}"
+  },
+  "GainShieldX": {
+    "en": "Grants a {0} shield to {1} {2}",
+    "zh-CN": "为{1}施加{0}点护盾",
+    "zh-TW": "為{1}施加{0}點護盾",
+    "ja": "{1}に{0}のシールドを付与する{2}",
+    "ru": "Даёт щит прочностью {0}. Цель: {1}{2}"
+  },
+  "GainStatShieldX": {
+    "en": "Grants a shield equal to {0} of {1} to {2} {3}",
+    "zh-CN": "{3}为{2}施加相当于{1}{0}的护盾",
+    "zh-TW": "{3}為{2}施加相當於{1}{0}的護盾",
+    "ja": "{2}に{1}の{0}に相当するシールドを付与する{3}",
+    "ru": "Даёт щит прочностью {0} от показателя «{1}». Цель: {2}{3}"
+  },
+  "DisableX": {
+    "en": "Disable {0} for {1}.",
+    "zh-CN": "在{1}时间内禁止{0}。",
+    "zh-TW": "在{1}時間內禁止{0}。",
+    "ja": "{1}の間、{0}を使用できなくする。",
+    "ru": "Блокирует «{0}» на {1}."
+  },
+  "DisableItem": {
+    "en": "Disable equipping consumable and battle item for {0}.",
+    "zh-CN": "在{0}内禁止装备战斗道具和消耗品。",
+    "zh-TW": "在{0}內禁止裝備戰鬥道具和消耗品。",
+    "ja": "{0}の間、消耗品と戦闘アイテムを装備できなくする。",
+    "ru": "Запрещает экипировать расходные и боевые предметы на {0}."
+  },
+  "ConsumeX": {
+    "en": "Consume {0}",
+    "zh-CN": "消耗{0}",
+    "zh-TW": "消耗{0}",
+    "ja": "{0}を消費する",
+    "ru": "Расходует {0}"
+  },
+  "TravelConsumeExtraXEnergy": {
+    "en": "Traveling consume {0} extra energy {1}",
+    "zh-CN": "移动会额外消耗 {0} 能量{1}",
+    "zh-TW": "移動會額外消耗 {0} 能量{1}",
+    "ja": "移動時のエネルギー消費が{0}増加する{1}",
+    "ru": "Передвижение расходует на {0} больше энергии{1}"
+  },
+  "TravelConsumeLessXEnergy": {
+    "en": "Traveling consume {0} less energy {1}",
+    "zh-CN": "移动会减少消耗 {0} 能量{1}",
+    "zh-TW": "移動會減少消耗 {0} 能量{1}",
+    "ja": "移動時のエネルギー消費が{0}減少する{1}",
+    "ru": "Передвижение расходует на {0} меньше энергии{1}"
+  },
+  "UnlockTileDataX": {
+    "en": "Unlock location {0}",
+    "zh-CN": "解锁地点 {0}",
+    "zh-TW": "解鎖地點 {0}",
+    "ja": "場所「{0}」を解放する",
+    "ru": "Открывает место «{0}»"
+  },
+  "SetTravelLevelX": {
+    "en": "Set {0} to at least {1}.",
+    "zh-CN": "设置{0}不会低于{1}。",
+    "zh-TW": "設定{0}不會低於{1}。",
+    "ja": "{0}の値を最低{1}にする。",
+    "ru": "Устанавливает значение «{0}» не ниже {1}."
+  },
+  "UsedToXWhenEnabled": {
+    "en": "Used to [{0}] items when enabled.",
+    "zh-CN": "用于【{0}】东西 （需启用）。",
+    "zh-TW": "用於【{0}】東西 （需啟用）。",
+    "ja": "有効時に、アイテムを[{0}]するために使う。",
+    "ru": "Позволяет [{0}] предметы, когда функция включена."
+  },
+  "EnableX": {
+    "en": "Enables [{0}] items.",
+    "zh-CN": "启用【{0}】功能。",
+    "zh-TW": "啟用【{0}】功能。",
+    "ja": "アイテムの[{0}]機能を有効にする。",
+    "ru": "Включает функцию [{0}] для предметов."
+  },
+  "ApplyWithStacks": {
+    "en": "Apply {0} ({1}) on {2} {3}.",
+    "zh-CN": "对{2}施加{0}({1}){3}。",
+    "zh-TW": "對{2}施加{0}({1}){3}。",
+    "ja": "{2}に{0}（{1}）を付与する{3}。",
+    "ru": "Накладывает «{0}» ({1}). Цель: {2}{3}."
+  },
+  "ApplyWithoutStacks": {
+    "en": "Apply {0} on {1} {2}.",
+    "zh-CN": "对{1}施加{0}{2}。",
+    "zh-TW": "對{1}施加{0}{2}。",
+    "ja": "{1}に{0}を付与する{2}。",
+    "ru": "Накладывает «{0}». Цель: {1}{2}."
+  },
+  "ReplaceNormalAttackWith": {
+    "en": "Replace {1} normal attack with {0}.",
+    "zh-CN": "将{1}的普通攻击替换为 {0}。",
+    "zh-TW": "將{1}的普通攻擊替換為 {0}。",
+    "ja": "{1}の通常攻撃を{0}に置き換える。",
+    "ru": "Заменяет обычную атаку на «{0}». Цель: {1}."
+  },
+  "ClearAreaFogX": {
+    "en": "Clear the fog in area {0}",
+    "zh-CN": "清除区域 {0} 的迷雾",
+    "zh-TW": "清除區域 {0} 的迷霧",
+    "ja": "エリア{0}の霧を晴らす",
+    "ru": "Рассеивает туман в области {0}"
+  },
+  "AutoBattleSkill": {
+    "en": "Automatically uses {0} at the start of every battle {1}",
+    "zh-CN": "每场战斗开始时自动使用技能[{0}]{1}",
+    "zh-TW": "每場戰鬥開始時自動使用技能[{0}]{1}",
+    "ja": "各戦闘開始時に{0}を自動で使う{1}",
+    "ru": "Автоматически использует «{0}» в начале каждого боя{1}"
+  },
+  "OnBattleStart": {
+    "en": "at the start of combat",
+    "zh-CN": "在战斗开始时",
+    "zh-TW": "在戰鬥開始時",
+    "ja": "戦闘開始時に",
+    "ru": "в начале боя"
+  },
+  "EncounterMerchant": {
+    "en": "Encounter a merchant available in the current area.",
+    "zh-CN": "遇见一位当前区域的商人",
+    "zh-TW": "遇見一位當前區域的商人",
+    "ja": "現在のエリアにいる商人を呼び出す。",
+    "ru": "Вызывает торговца, доступного в текущей области."
+  },
+  "TargetOpposite": {
+    "en": "the opposite target",
+    "zh-CN": "正对面的目标",
+    "zh-TW": "正對面的目標",
+    "ja": "正面の対象",
+    "ru": "цель напротив"
+  },
+  "TargetParty": {
+    "en": "the party",
+    "zh-CN": "我方队伍",
+    "zh-TW": "我方隊伍",
+    "ja": "味方パーティー",
+    "ru": "ваша группа"
+  },
+  "TargetTrigger": {
+    "en": "to trigger target",
+    "zh-CN": "触发目标",
+    "zh-TW": "觸發目標",
+    "ja": "発動対象",
+    "ru": "цель, вызвавшая срабатывание"
+  },
+  "SetDuration": {
+    "en": "for {0} {1}",
+    "zh-CN": "，持续{0}{1}",
+    "zh-TW": "，持續{0}{1}",
+    "ja": "、{0}{1}の間",
+    "ru": " на {0} {1}"
+  },
+  "PerSecond": {
+    "en": "/sec",
+    "zh-CN": "/秒",
+    "zh-TW": "/秒",
+    "ja": "/秒",
+    "ru": "/с"
+  },
+  "Hour": {
+    "en": "hour",
+    "zh-CN": "小时",
+    "zh-TW": "小時",
+    "ja": "時間",
+    "ru": "ч"
+  },
+  "Day": {
+    "en": "day",
+    "zh-CN": "天",
+    "zh-TW": "天",
+    "ja": "日",
+    "ru": "дн."
+  },
+  "RemainingTime": {
+    "en": "remaining time",
+    "zh-CN": "剩余时间",
+    "zh-TW": "剩餘時間",
+    "ja": "残り時間",
+    "ru": "оставшееся время"
+  },
+  "TravelingTime": {
+    "en": "Travel Time",
+    "zh-CN": "移动时间",
+    "zh-TW": "移動時間",
+    "ja": "移動時間",
+    "ru": "Время передвижения"
+  },
+  "AdventureTime": {
+    "en": "Adventure Time",
+    "zh-CN": "探险时间",
+    "zh-TW": "探險時間",
+    "ja": "冒険時間",
+    "ru": "Время приключения"
+  },
+  "Element": {
+    "en": "Element",
+    "zh-CN": "元素",
+    "zh-TW": "元素",
+    "ja": "元素",
+    "ru": "Стихия"
+  },
+  "ElementFire": {
+    "en": "<sprite=\"IconSheet\" name=\"Fire\"/> Fire",
+    "zh-CN": "<sprite=\"IconSheet\" name=\"Fire\"/>火",
+    "zh-TW": "<sprite=\"IconSheet\" name=\"Fire\"/>火",
+    "ja": "<sprite=\"IconSheet\" name=\"Fire\"/> 火",
+    "ru": "<sprite=\"IconSheet\" name=\"Fire\"/> Огонь"
+  },
+  "ElementWind": {
+    "en": "<sprite=\"IconSheet\" name=\"Wind\"/> Wind",
+    "zh-CN": "<sprite=\"IconSheet\" name=\"Wind\"/>风",
+    "zh-TW": "<sprite=\"IconSheet\" name=\"Wind\"/>風",
+    "ja": "<sprite=\"IconSheet\" name=\"Wind\"/> 風",
+    "ru": "<sprite=\"IconSheet\" name=\"Wind\"/> Ветер"
+  },
+  "ElementNature": {
+    "en": "<sprite=\"IconSheet\" name=\"Nature\"/> Nature",
+    "zh-CN": "<sprite=\"IconSheet\" name=\"Nature\"/>木",
+    "zh-TW": "<sprite=\"IconSheet\" name=\"Nature\"/>木",
+    "ja": "<sprite=\"IconSheet\" name=\"Nature\"/> 自然",
+    "ru": "<sprite=\"IconSheet\" name=\"Nature\"/> Природа"
+  },
+  "ElementThunder": {
+    "en": "<sprite=\"IconSheet\" name=\"Thunder\"/> Thunder",
+    "zh-CN": "<sprite=\"IconSheet\" name=\"Thunder\"/>雷",
+    "zh-TW": "<sprite=\"IconSheet\" name=\"Thunder\"/>雷",
+    "ja": "<sprite=\"IconSheet\" name=\"Thunder\"/> 雷",
+    "ru": "<sprite=\"IconSheet\" name=\"Thunder\"/> Молния"
+  },
+  "ElementWater": {
+    "en": "<sprite=\"IconSheet\" name=\"Water\"/> Water",
+    "zh-CN": "<sprite=\"IconSheet\" name=\"Water\"/>水",
+    "zh-TW": "<sprite=\"IconSheet\" name=\"Water\"/>水",
+    "ja": "<sprite=\"IconSheet\" name=\"Water\"/> 水",
+    "ru": "<sprite=\"IconSheet\" name=\"Water\"/> Вода"
+  },
+  "ElementEarth": {
+    "en": "<sprite=\"IconSheet\" name=\"Earth\"/> Earth",
+    "zh-CN": "<sprite=\"IconSheet\" name=\"Earth\"/>土",
+    "zh-TW": "<sprite=\"IconSheet\" name=\"Earth\"/>土",
+    "ja": "<sprite=\"IconSheet\" name=\"Earth\"/> 土",
+    "ru": "<sprite=\"IconSheet\" name=\"Earth\"/> Земля"
+  },
+  "ElementLight": {
+    "en": "<sprite=\"IconSheet\" name=\"Light\"/> Light",
+    "zh-CN": "<sprite=\"IconSheet\" name=\"Light\"/>光",
+    "zh-TW": "<sprite=\"IconSheet\" name=\"Light\"/>光",
+    "ja": "<sprite=\"IconSheet\" name=\"Light\"/> 光",
+    "ru": "<sprite=\"IconSheet\" name=\"Light\"/> Свет"
+  },
+  "ElementDark": {
+    "en": "<sprite=\"IconSheet\" name=\"Dark\"/> Dark",
+    "zh-CN": "<sprite=\"IconSheet\" name=\"Dark\"/>暗",
+    "zh-TW": "<sprite=\"IconSheet\" name=\"Dark\"/>暗",
+    "ja": "<sprite=\"IconSheet\" name=\"Dark\"/> 闇",
+    "ru": "<sprite=\"IconSheet\" name=\"Dark\"/> Тьма"
+  },
+  "FireResistance": {
+    "en": "Fire Resistance",
+    "zh-CN": "火抗性",
+    "zh-TW": "火抗性",
+    "ja": "火耐性",
+    "ru": "Сопротивление огню"
+  },
+  "WaterResistance": {
+    "en": "Water Resistance",
+    "zh-CN": "水抗性",
+    "zh-TW": "水抗性",
+    "ja": "水耐性",
+    "ru": "Сопротивление воде"
+  },
+  "EarthResistance": {
+    "en": "Earth Resistance",
+    "zh-CN": "土抗性",
+    "zh-TW": "土抗性",
+    "ja": "土耐性",
+    "ru": "Сопротивление земле"
+  },
+  "NatureResistance": {
+    "en": "Nature Resistance",
+    "zh-CN": "木抗性",
+    "zh-TW": "木質抗性",
+    "ja": "自然耐性",
+    "ru": "Сопротивление природе"
+  },
+  "ThunderResistance": {
+    "en": "Thunder Resistance",
+    "zh-CN": "雷抗性",
+    "zh-TW": "雷抗性",
+    "ja": "雷耐性",
+    "ru": "Сопротивление молнии"
+  },
+  "WindResistance": {
+    "en": "Wind Resistance",
+    "zh-CN": "风抗性",
+    "zh-TW": "風抗性",
+    "ja": "風耐性",
+    "ru": "Сопротивление ветру"
+  },
+  "LightResistance": {
+    "en": "Light Resistance",
+    "zh-CN": "光抗性",
+    "zh-TW": "光抗性",
+    "ja": "光耐性",
+    "ru": "Сопротивление свету"
+  },
+  "DarkResistance": {
+    "en": "Dark Resistance",
+    "zh-CN": "暗抗性",
+    "zh-TW": "暗抗性",
+    "ja": "闇耐性",
+    "ru": "Сопротивление тьме"
+  },
+  "ElementResistance": {
+    "en": "Element Resistance",
+    "zh-CN": "元素抗性",
+    "zh-TW": "元素抗性",
+    "ja": "元素耐性",
+    "ru": "Сопротивление стихиям"
+  },
+  "ElementAffinity": {
+    "en": "Elemental Affinity",
+    "zh-CN": "元素亲和力",
+    "zh-TW": "元素親和力",
+    "ja": "元素親和性",
+    "ru": "Сродство со стихиями"
+  },
+  "TravelLand": {
+    "en": "Land <sprite=\"IconSheet\" name=\"Land\"/>",
+    "zh-CN": "陆地<sprite=\"IconSheet\" name=\"Land\"/>",
+    "zh-TW": "陸地<sprite=\"IconSheet\" name=\"Land\"/>",
+    "ja": "陸地 <sprite=\"IconSheet\" name=\"Land\"/>",
+    "ru": "Суша <sprite=\"IconSheet\" name=\"Land\"/>"
+  },
+  "TravelForest": {
+    "en": "Forest <sprite=\"IconSheet\" name=\"Forest\"/>",
+    "zh-CN": "森林<sprite=\"IconSheet\" name=\"Forest\"/>",
+    "zh-TW": "森林<sprite=\"IconSheet\" name=\"Forest\"/>",
+    "ja": "森林 <sprite=\"IconSheet\" name=\"Forest\"/>",
+    "ru": "Лес <sprite=\"IconSheet\" name=\"Forest\"/>"
+  },
+  "TravelMountain": {
+    "en": "Mountain <sprite=\"IconSheet\" name=\"Mountain\"/>",
+    "zh-CN": "山脉<sprite=\"IconSheet\" name=\"Mountain\"/>",
+    "zh-TW": "山脈<sprite=\"IconSheet\" name=\"Mountain\"/>",
+    "ja": "山岳 <sprite=\"IconSheet\" name=\"Mountain\"/>",
+    "ru": "Горы <sprite=\"IconSheet\" name=\"Mountain\"/>"
+  },
+  "TravelSea": {
+    "en": "Sea <sprite=\"IconSheet\" name=\"Sea\"/>",
+    "zh-CN": "海洋<sprite=\"IconSheet\" name=\"Sea\"/>",
+    "zh-TW": "海洋<sprite=\"IconSheet\" name=\"Sea\"/>",
+    "ja": "海 <sprite=\"IconSheet\" name=\"Sea\"/>",
+    "ru": "Море <sprite=\"IconSheet\" name=\"Sea\"/>"
+  },
+  "TravelHot": {
+    "en": "Hot <sprite=\"IconSheet\" name=\"Hot\"/>",
+    "zh-CN": "热带<sprite=\"IconSheet\" name=\"Hot\"/>",
+    "zh-TW": "熱帶<sprite=\"IconSheet\" name=\"Hot\"/>",
+    "ja": "高温 <sprite=\"IconSheet\" name=\"Hot\"/>",
+    "ru": "Жара <sprite=\"IconSheet\" name=\"Hot\"/>"
+  },
+  "TravelCold": {
+    "en": "Cold <sprite=\"IconSheet\" name=\"Cold\"/>",
+    "zh-CN": "寒带<sprite=\"IconSheet\" name=\"Cold\"/>",
+    "zh-TW": "寒帶<sprite=\"IconSheet\" name=\"Cold\"/>",
+    "ja": "低温 <sprite=\"IconSheet\" name=\"Cold\"/>",
+    "ru": "Холод <sprite=\"IconSheet\" name=\"Cold\"/>"
+  },
+  "TravelWindy": {
+    "en": "Windy <sprite=\"IconSheet\" name=\"Windy\"/>",
+    "zh-CN": "风带<sprite=\"IconSheet\" name=\"Windy\"/>",
+    "zh-TW": "風帶<sprite=\"IconSheet\" name=\"Windy\"/>",
+    "ja": "強風 <sprite=\"IconSheet\" name=\"Windy\"/>",
+    "ru": "Ветер <sprite=\"IconSheet\" name=\"Windy\"/>"
+  },
+  "Land": {
+    "en": "Land",
+    "zh-CN": "陆地",
+    "zh-TW": "陸地",
+    "ja": "陸地",
+    "ru": "Суша"
+  },
+  "Forest": {
+    "en": "Forest",
+    "zh-CN": "森林",
+    "zh-TW": "森林",
+    "ja": "森林",
+    "ru": "Лес"
+  },
+  "Mountain": {
+    "en": "Mountain",
+    "zh-CN": "山脉",
+    "zh-TW": "山脈",
+    "ja": "山岳",
+    "ru": "Горы"
+  },
+  "Sea": {
+    "en": "Sea",
+    "zh-CN": "海洋",
+    "zh-TW": "海洋",
+    "ja": "海",
+    "ru": "Море"
+  },
+  "Hot": {
+    "en": "Hot",
+    "zh-CN": "热带",
+    "zh-TW": "熱帶",
+    "ja": "高温",
+    "ru": "Жара"
+  },
+  "Cold": {
+    "en": "Cold",
+    "zh-CN": "寒带",
+    "zh-TW": "寒帶",
+    "ja": "低温",
+    "ru": "Холод"
+  },
+  "Windy": {
+    "en": "Windy",
+    "zh-CN": "风带",
+    "zh-TW": "風帶",
+    "ja": "強風",
+    "ru": "Ветер"
+  },
+  "BattleLogUseSkillDescr": {
+    "en": "{0} uses {1} on {2}.",
+    "zh-CN": "{0}对{2}使用了{1}。",
+    "zh-TW": "{0}對{2}使用了{1}。",
+    "ja": "{0}が{2}に{1}を使った。",
+    "ru": "{0} использует «{1}». Цель: {2}."
+  },
+  "Center": {
+    "en": "Center",
+    "zh-CN": "中间",
+    "zh-TW": "中間",
+    "ja": "中央",
+    "ru": "Центр"
+  },
+  "Left": {
+    "en": "Left",
+    "zh-CN": "左侧",
+    "zh-TW": "左側",
+    "ja": "左",
+    "ru": "Слева"
+  },
+  "Right": {
+    "en": "Right",
+    "zh-CN": "右侧",
+    "zh-TW": "右側",
+    "ja": "右",
+    "ru": "Справа"
+  },
+  "HP": {
+    "en": "HP",
+    "zh-CN": "生命值",
+    "zh-TW": "生命值",
+    "ja": "体力",
+    "ru": "ХП"
+  },
+  "PhysicPenetration": {
+    "en": "Physical Penetration",
+    "zh-CN": "物理穿透",
+    "zh-TW": "物理穿透",
+    "ja": "物理貫通",
+    "ru": "Физическое пробивание"
+  },
+  "Mana": {
+    "en": "Mana",
+    "zh-CN": "马纳值",
+    "zh-TW": "馬納值",
+    "ja": "マナ",
+    "ru": "Мана"
+  },
+  "ManaGeneration": {
+    "en": "Mana Generation",
+    "zh-CN": "马纳恢复",
+    "zh-TW": "馬納恢復",
+    "ja": "マナ回復量",
+    "ru": "Восстановление маны"
+  },
+  "ManaGenerationSpeed": {
+    "en": "Mana Generation Speed",
+    "zh-CN": "马纳恢复速度",
+    "zh-TW": "馬納恢復速度",
+    "ja": "マナ回復速度",
+    "ru": "Скорость восстановления маны"
+  },
+  "SkillTimer": {
+    "en": "Skill Timer",
+    "zh-CN": "技能计时",
+    "zh-TW": "技能計時",
+    "ja": "スキルタイマー",
+    "ru": "Таймер навыка"
+  },
+  "SkillTimerCountdownSpeed": {
+    "en": "Skill Timer Countdown Speed",
+    "zh-CN": "技能冷却计时速度",
+    "zh-TW": "技能冷卻計時速度",
+    "ja": "スキルタイマー進行速度",
+    "ru": "Скорость отсчёта таймера навыка"
+  },
+  "Immune": {
+    "en": "Immune",
+    "zh-CN": "免疫",
+    "zh-TW": "免疫",
+    "ja": "免疫",
+    "ru": "Иммунитет"
+  },
+  "PhysicalIntelligence": {
+    "en": "Physical Intelligence",
+    "zh-CN": "物理智力",
+    "zh-TW": "物理智力",
+    "ja": "物理知力",
+    "ru": "Физический интеллект"
+  },
+  "AllBuffs": {
+    "en": "All buffs",
+    "zh-CN": "所有增益效果",
+    "zh-TW": "所有增益效果",
+    "ja": "すべてのバフ",
+    "ru": "Все баффы"
+  },
+  "PhysicalReflect": {
+    "en": "Physical Reflect",
+    "zh-CN": "物理反射",
+    "zh-TW": "物理反射",
+    "ja": "物理反射",
+    "ru": "Отражение физического урона"
+  },
+  "MagicalReflect": {
+    "en": "Magical Reflect",
+    "zh-CN": "魔法反射",
+    "zh-TW": "魔法反射",
+    "ja": "魔法反射",
+    "ru": "Отражение магического урона"
+  },
+  "RecruitTriggerChance": {
+    "en": "Recruit Trigger Chance",
+    "zh-CN": "招募触发率",
+    "zh-TW": "招募觸發率",
+    "ja": "勧誘発生率",
+    "ru": "Шанс появления возможности вербовки"
+  },
+  "RecruitSuccessChance": {
+    "en": "Recruit Success Chance",
+    "zh-CN": "招募成功率",
+    "zh-TW": "招募成功率",
+    "ja": "勧誘成功率",
+    "ru": "Шанс успешной вербовки"
+  },
+  "MovementSpeed": {
+    "en": "Movement Speed",
+    "zh-CN": "移动速度",
+    "zh-TW": "移動速度",
+    "ja": "移動速度",
+    "ru": "Скорость передвижения"
+  },
+  "EnergyCapacity": {
+    "en": "Energy Capacity",
+    "zh-CN": "能量上限",
+    "zh-TW": "能量上限",
+    "ja": "エネルギー上限",
+    "ru": "Запас энергии"
+  },
+  "XConsumption": {
+    "en": "{0} Consumption",
+    "zh-CN": "{0}消耗",
+    "zh-TW": "{0}消耗",
+    "ja": "{0}消費量",
+    "ru": "Расход: {0}"
+  },
+  "XEnergy": {
+    "en": "{0} Energy",
+    "zh-CN": "{0}能量",
+    "zh-TW": "{0}能量",
+    "ja": "{0}エネルギー",
+    "ru": "Энергия: {0}"
+  },
+  "Experience": {
+    "en": "Experience",
+    "zh-CN": "经验值",
+    "zh-TW": "經驗值",
+    "ja": "経験値",
+    "ru": "Опыт"
+  },
+  "ExperienceBoost": {
+    "en": "Experience Boost",
+    "zh-CN": "经验加成",
+    "zh-TW": "經驗加成",
+    "ja": "経験値ボーナス",
+    "ru": "Бонус опыта"
+  },
+  "XEncounterRate": {
+    "en": "{0} Encounter Rate",
+    "zh-CN": "{0}遭遇率",
+    "zh-TW": "{0}遭遇率",
+    "ja": "{0}遭遇率",
+    "ru": "Частота встреч: {0}"
+  },
+  "MonsterDropRate": {
+    "en": "Enemy Drop Rate",
+    "zh-CN": "怪物掉落率",
+    "zh-TW": "怪物掉落率",
+    "ja": "敵のドロップ率",
+    "ru": "Шанс добычи с врагов"
+  },
+  "LootDropRate": {
+    "en": "Treasure Find Rate",
+    "zh-CN": "物品寻获率",
+    "zh-TW": "物品尋獲率",
+    "ja": "お宝発見率",
+    "ru": "Шанс найти сокровища"
+  },
+  "EnergyEfficiencyBuff": {
+    "en": "Energy Efficiency Buff",
+    "zh-CN": "能量效率增益",
+    "zh-TW": "能量效率增益",
+    "ja": "エネルギー効率バフ",
+    "ru": "Бафф экономии энергии"
+  },
+  "Energy": {
+    "en": "Energy",
+    "zh-CN": "体力值",
+    "zh-TW": "體力值",
+    "ja": "エネルギー",
+    "ru": "Энергия"
+  },
+  "MonsterExperience": {
+    "en": "Monster Experience",
+    "zh-CN": "怪物经验值",
+    "zh-TW": "怪物經驗值",
+    "ja": "モンスター経験値",
+    "ru": "Опыт монстров"
+  },
+  "AllAdventureBuffsAndDebuffs": {
+    "en": "All Adventure Buff and Debuff",
+    "zh-CN": "所有冒险增益与减益",
+    "zh-TW": "所有冒險增益與減益",
+    "ja": "すべての冒険バフ・デバフ",
+    "ru": "Все баффы и дебаффы приключения"
+  },
+  "FindRate": {
+    "en": "Find Rate",
+    "zh-CN": "发现率",
+    "zh-TW": "發現率",
+    "ja": "発見率",
+    "ru": "Шанс находки"
+  },
+  "ConstitutionDescr": {
+    "en": "Increases maximum health points and status resist rate. ",
+    "zh-CN": "提高最大生命值和异常状态抗性。",
+    "zh-TW": "提高最大生命值和異常狀態抗性。",
+    "ja": "体力最大値と状態異常耐性を高める。",
+    "ru": "Увеличивает максимум ХП и сопротивление отрицательным состояниям."
+  },
+  "StrengthDescr": {
+    "en": "Increases physical damage output and physical defense. ",
+    "zh-CN": "提升物理伤害输出与物理防御力。",
+    "zh-TW": "提升物理傷害輸出與物理防禦力。",
+    "ja": "物理ダメージと物理防御力を高める。",
+    "ru": "Увеличивает физический урон и физическую защиту."
+  },
+  "AgilityDescr": {
+    "en": "Increases a unit’s critical rate, critical damage and dodge rate.",
+    "zh-CN": "提升单位的暴击率，暴击伤害与闪避率。",
+    "zh-TW": "提升單位的爆擊率，暴擊傷害與閃避率。",
+    "ja": "クリティカル率、クリティカルダメージ、回避率を高める。",
+    "ru": "Увеличивает шанс критического удара, критический урон и шанс уклонения."
+  },
+  "IntelligenceDescr": {
+    "en": "Increases magical damage output and magical defense.",
+    "zh-CN": "提升魔法伤害输出与魔法防御力。",
+    "zh-TW": "提升魔法傷害輸出與魔法防禦力。",
+    "ja": "魔法ダメージと魔法防御力を高める。",
+    "ru": "Увеличивает магический урон и магическую защиту."
+  },
+  "PhysicalAttackDescr": {
+    "en": "Damage dealt using physical attack, reduced by physical defense.",
+    "zh-CN": "由物理攻击造成，受物理防御影响。",
+    "zh-TW": "由物理攻擊造成，受物理防禦影響。",
+    "ja": "物理攻撃によるダメージ。物理防御力によって軽減される。",
+    "ru": "Урон от физической атаки. Снижается физической защитой."
+  },
+  "MagicalAttackDescr": {
+    "en": "Damage dealt using magical power, reduced by magical defense.",
+    "zh-CN": "由法术强度造成，受法术防御影响。",
+    "zh-TW": "由法術強度造成，受法術防禦影響。",
+    "ja": "魔力によるダメージ。魔法防御力によって軽減される。",
+    "ru": "Урон от магической силы. Снижается магической защитой."
+  },
+  "MaxHPDescr": {
+    "en": "The total amount of health this unit can have.",
+    "zh-CN": "该单位可拥有的生命值上限。",
+    "zh-TW": "該單位可擁有的生命值上限。",
+    "ja": "このユニットが持てる体力の上限。",
+    "ru": "Максимальное количество ХП этого юнита."
+  },
+  "PhysicalDefenseDescr": {
+    "en": "Reduces incoming physical damage.",
+    "zh-CN": "减少受到的物理伤害。",
+    "zh-TW": "減少受到的物理傷害。",
+    "ja": "受ける物理ダメージを軽減する。",
+    "ru": "Снижает получаемый физический урон."
+  },
+  "MagicalDefenseDescr": {
+    "en": "Reduces incoming magical damage.",
+    "zh-CN": "减少受到的魔法伤害。",
+    "zh-TW": "減少受到的魔法傷害。",
+    "ja": "受ける魔法ダメージを軽減する。",
+    "ru": "Снижает получаемый магический урон."
+  },
+  "CriticalRateDescr": {
+    "en": "Increases the chance to deal critical hits that deal additional damage. ",
+    "zh-CN": "提高造成暴击的几率，暴击会造成额外伤害。",
+    "zh-TW": "提高造成暴擊的幾率，暴擊會造成額外傷害。",
+    "ja": "追加ダメージを与えるクリティカルの発生率を高める。",
+    "ru": "Увеличивает шанс критического удара, наносящего дополнительный урон."
+  },
+  "CriticalDamageDescr": {
+    "en": "Increases the damage multiplier when critical hits occur. ",
+    "zh-CN": "提高暴击时的伤害倍率。",
+    "zh-TW": "提高暴擊時的傷害倍率。",
+    "ja": "クリティカル発生時のダメージ倍率を高める。",
+    "ru": "Увеличивает множитель урона при критическом ударе."
+  },
+  "LifeStealDescr": {
+    "en": "Converts a percentage of physical damage dealt into health restoration. ",
+    "zh-CN": "将造成的物理伤害的一部分转化为生命回复。",
+    "zh-TW": "將造成的物理傷害的一部分轉化為生命回應。",
+    "ja": "与えた物理ダメージの一部を体力回復に変換する。",
+    "ru": "Превращает долю нанесённого физического урона в восстановление ХП."
+  },
+  "SpellVampDescr": {
+    "en": "Converts a percentage of magical damage dealt into health restoration. ",
+    "zh-CN": "将造成的魔法伤害的一部分转化为生命回复。",
+    "zh-TW": "將造成的魔法傷害的一部分轉化為生命回應。",
+    "ja": "与えた魔法ダメージの一部を体力回復に変換する。",
+    "ru": "Превращает долю нанесённого магического урона в восстановление ХП."
+  },
+  "HealingPowerDescr": {
+    "en": "Determines how much healing this unit can produce.",
+    "zh-CN": "决定该单位施加的治疗效果强度。",
+    "zh-TW": "決定該單位施加的治療效果強度。",
+    "ja": "このユニットが与える回復量を決める。",
+    "ru": "Определяет силу исцеления, которое применяет этот юнит."
+  },
+  "HealAffinityDescr": {
+    "en": "Determines how much healing this unit receives from all sources.",
+    "zh-CN": "决定该单位受到的治疗效果强度。",
+    "zh-TW": "決定該單位所受到的治療效果強度。",
+    "ja": "このユニットが受ける、あらゆる回復効果の強さを決める。",
+    "ru": "Определяет эффективность любого исцеления, получаемого этим юнитом."
+  },
+  "StatusResistDescr": {
+    "en": "Reduces the duration of status debuffs such as {0}, {1}, and {2}.",
+    "zh-CN": "缩短异常状态持续时间 (如{0}, {1} & {2})。",
+    "zh-TW": "縮短異常狀態持續時間 (如{0}, {1} & {2})。",
+    "ja": "{0}、{1}、{2}などの状態異常の持続時間を短くする。",
+    "ru": "Сокращает длительность отрицательных состояний, например «{0}», «{1}» и «{2}»."
+  },
+  "DamageAmplificationDescr": {
+    "en": "Increases all damage output by a percentage. Affects both physical and magical damage.",
+    "zh-CN": "提升所有伤害输出百分比，影响物理与魔法伤害。",
+    "zh-TW": "提升所有傷害輸出百分比，影響物理與魔法傷害。",
+    "ja": "与えるすべてのダメージを割合で増加させる。物理・魔法の両方に適用される。",
+    "ru": "Увеличивает весь наносимый урон на определённый процент. Действует на физический и магический урон."
+  },
+  "DamageMitigationDescr": {
+    "en": "Reduces all incoming damage by a percentage. Universal damage reduction.",
+    "zh-CN": "减少所有受到的伤害百分比，提供全方位减伤。",
+    "zh-TW": "減少所有受到的傷害百分比，提供全方位減傷。",
+    "ja": "受けるすべてのダメージを割合で軽減する。",
+    "ru": "Снижает весь получаемый урон на определённый процент."
+  },
+  "PhysicalPenetrationDescr": {
+    "en": "Ignores a portion of enemy physical defense. ",
+    "zh-CN": "无视部分敌人的物理防御。",
+    "zh-TW": "無視部分敵人的物理防禦。",
+    "ja": "敵の物理防御力の一部を無視する。",
+    "ru": "Игнорирует часть физической защиты врага."
+  },
+  "MagicalPenetrationDescr": {
+    "en": "Ignores a portion of enemy magical defense. ",
+    "zh-CN": "无视部分敌人的魔法防御。",
+    "zh-TW": "無視部分敵人的魔法防禦。",
+    "ja": "敵の魔法防御力の一部を無視する。",
+    "ru": "Игнорирует часть магической защиты врага."
+  },
+  "PhysicalCSAIDescr": {
+    "en": "Physical attacks and abilities that scale with {0}.",
+    "zh-CN": "依照{0}数值提升的物理攻击与技能。",
+    "zh-TW": "依照{0}數值提升的物理攻擊與技能。",
+    "ja": "{0}に応じて威力が増す物理攻撃とスキル。",
+    "ru": "Физические атаки и навыки, сила которых зависит от показателя «{0}»."
+  },
+  "MagicalCSAIDescr": {
+    "en": "Magical attacks and abilities that scale with {0}.",
+    "zh-CN": "依照{0}数值提升的魔法攻击与技能。",
+    "zh-TW": "依照{0}數值提升的魔法攻擊與技能。",
+    "ja": "{0}に応じて威力が増す魔法攻撃とスキル。",
+    "ru": "Магические атаки и навыки, сила которых зависит от показателя «{0}»."
+  },
+  "DodgeRateDescr": {
+    "en": "The chance to evade incoming attacks.",
+    "zh-CN": "闪避敌方攻击的概率。",
+    "zh-TW": "閃避敵方攻擊的機率。",
+    "ja": "受ける攻撃を回避する確率。",
+    "ru": "Шанс уклониться от входящей атаки."
+  },
+  "ElementAffinityDescr": {
+    "en": "Affects damage dealt and healing produced by the {0} element.",
+    "zh-CN": "影响{0}元素造成的伤害和产生的治疗量。",
+    "zh-TW": "影響{0}元素造成的傷害和產生的治療量。",
+    "ja": "{0}元素で与えるダメージと回復量に影響する。",
+    "ru": "Влияет на урон и исцеление стихии «{0}»."
+  },
+  "ElementResistDescr": {
+    "en": "Reduces damage taken from {0} elemental attacks.",
+    "zh-CN": "减少来自{0}元素的攻击伤害。",
+    "zh-TW": "減少來自{0}元素的攻擊傷害。",
+    "ja": "{0}元素の攻撃から受けるダメージを軽減する。",
+    "ru": "Снижает урон от атак стихии «{0}»."
+  },
+  "DamageReflectDescr": {
+    "en": "Reflect incoming {0} as True Damage based on X% of your {1}, capped at X% of the damage received.",
+    "zh-CN": "根据自身{1}的X%，将受到的{0}转化为真实伤害进行反弹，且反弹伤害不超过所受伤害的X%。",
+    "zh-TW": "根據自身{1}的X%，將受到的{0}轉化為真實傷害反彈，且反彈傷害不超過所受傷害的X%。",
+    "ja": "自身の{1}のX%に基づき、受けた{0}を確定ダメージとして反射する。反射量の上限は、受けたダメージのX%。",
+    "ru": "Отражает получаемый урон типа «{0}» как чистый урон в размере X% от собственного показателя «{1}», но не более X% от полученного урона."
+  },
+  "MovementSpeedDescr": {
+    "en": "Affects the time consumed when moving during an adventure.",
+    "zh-CN": "影响冒险中移动时消耗的时间。",
+    "zh-TW": "影響冒險中移動時消耗的時間。",
+    "ja": "冒険中の移動にかかる時間に影響する。",
+    "ru": "Влияет на время, затрачиваемое на передвижение в приключении."
+  },
+  "CoinDescr": {
+    "en": "Affects the amount of coins gained from various activities and rewards. ",
+    "zh-CN": "影响从各种活动与奖励中获得的金币数量。",
+    "zh-TW": "影響從各種活動與獎勵中獲得的金幣數量。",
+    "ja": "活動や報酬から得られるコインの量に影響する。",
+    "ru": "Влияет на количество монет, получаемых за действия и в наградах."
+  },
+  "ExperienceDescr": {
+    "en": "Increases experience points gained from battles and exploration. ",
+    "zh-CN": "提高战斗与探索获得的经验值。",
+    "zh-TW": "提高戰鬥與探索所獲得的經驗值。",
+    "ja": "戦闘と探索で得られる経験値を増加させる。",
+    "ru": "Увеличивает опыт, получаемый за бои и исследование."
+  },
+  "DropRateDescr": {
+    "en": "Increases the chance of enemies dropping items and materials. ",
+    "zh-CN": "提高敌人掉落物品与素材的几率。",
+    "zh-TW": "提高敵人掉落物品與素材的幾率。",
+    "ja": "敵がアイテムや素材を落とす確率を高める。",
+    "ru": "Увеличивает шанс выпадения предметов и материалов с врагов."
+  },
+  "FindRateDescr": {
+    "en": "Increases the chance of finding rare items and hidden treasures during exploration.",
+    "zh-CN": "提高探索时发现稀有物品与隐藏宝藏的几率。",
+    "zh-TW": "提高探索時發現稀有物品與隱藏寶藏的幾率。",
+    "ja": "探索中にレアアイテムや隠されたお宝を発見する確率を高める。",
+    "ru": "Увеличивает шанс найти редкие предметы и скрытые сокровища во время исследования."
+  },
+  "MonsterDescr": {
+    "en": "Affects the encounter rates of normal monsters and rare monsters encounters.",
+    "zh-CN": "影响普通怪物与稀有怪物的触发率。",
+    "zh-TW": "影響普通怪物與稀有怪物的觸發率。",
+    "ja": "通常モンスターとレアモンスターの遭遇率に影響する。",
+    "ru": "Влияет на частоту встреч с обычными и редкими монстрами."
+  },
+  "EnergyCapDescr": {
+    "en": "Affects your maximum Energy.",
+    "zh-CN": "影响你的能量上限。",
+    "zh-TW": "影響探索與活動時的能量總量和消耗。",
+    "ja": "エネルギー上限に影響する。",
+    "ru": "Влияет на максимальный запас энергии."
+  },
+  "EnergyEfficiencyDescr": {
+    "en": "Affects the energy consumed when taking actions during an adventure.",
+    "zh-CN": "影响冒险中行动时消耗的能量。",
+    "zh-TW": "影響冒險中行動時消耗的能量。",
+    "ja": "冒険中の行動に必要なエネルギー量に影響する。",
+    "ru": "Влияет на расход энергии при действиях в приключении."
+  },
+  "RecruitTriggerDescr": {
+    "en": "Affects the chance of triggering recruitment after battle.",
+    "zh-CN": "影响战斗后触发招募的几率。",
+    "zh-TW": "影響戰鬥後觸發招募的機率。",
+    "ja": "戦闘後に勧誘が発生する確率に影響する。",
+    "ru": "Влияет на шанс появления возможности вербовки после боя."
+  },
+  "RecruitTSuccessDescr": {
+    "en": "Affects the chance of recruiting a specific monster.",
+    "zh-CN": "影响招募指定怪物的成功几率。",
+    "zh-TW": "影響招募指定怪物的成功機率。",
+    "ja": "特定のモンスターの勧誘に成功する確率に影響する。",
+    "ru": "Влияет на шанс успешно завербовать определённого монстра."
+  },
+  "TrapDescr": {
+    "en": "Affects trap encounter rates and trap detection abilities during exploration.",
+    "zh-CN": "影响探索过程中陷阱的遭遇率与侦测能力。",
+    "zh-TW": "影響探索過程中陷阱的遭遇率與偵測能力。",
+    "ja": "探索中の罠の遭遇率と発見能力に影響する。",
+    "ru": "Влияет на частоту встреч с ловушками и способность обнаруживать их при исследовании."
+  },
+  "TimeDescr": {
+    "en": "Provides time-related bonuses that may affect activity durations and cooldowns.",
+    "zh-CN": "提供与时间相关的加成，可能影响活动持续时间或冷却时间。",
+    "zh-TW": "提供與時間相關的加成，可能影響活動持續時間或冷卻時間。",
+    "ja": "行動の持続時間やクールダウンに影響する時間関連のボーナスを与える。",
+    "ru": "Даёт бонусы, связанные со временем, которые могут влиять на длительность действий и время восстановления."
+  },
+  "ItemDescr": {
+    "en": "Affects item-related bonuses including usage effectiveness and acquisition rates.",
+    "zh-CN": "影响与道具相关的加成，包括使用效果与获得几率。",
+    "zh-TW": "影響與道具相關的加成，包括使用效果與獲得幾率。",
+    "ja": "アイテムの使用効果や入手率など、アイテム関連のボーナスに影響する。",
+    "ru": "Влияет на бонусы предметов, включая эффективность использования и шанс получения."
+  },
+  "TeleportDescr": {
+    "en": "Provides bonuses related to teleportation abilities and fast travel options.",
+    "zh-CN": "提供与传送与快速移动相关的加成效果。",
+    "zh-TW": "提供與傳送與快速移動相關的加成效果。",
+    "ja": "転移や高速移動に関するボーナスを与える。",
+    "ru": "Даёт бонусы к телепортации и быстрому перемещению."
+  },
+  "PartyBuff": {
+    "en": "Party Buff",
+    "zh-CN": "队伍增益",
+    "zh-TW": "隊伍增益",
+    "ja": "パーティーバフ",
+    "ru": "Бафф группы"
+  },
+  "PartyDebuff": {
+    "en": "Party Debuff",
+    "zh-CN": "队伍减益",
+    "zh-TW": "隊伍減益",
+    "ja": "パーティーデバフ",
+    "ru": "Дебафф группы"
+  },
+  "LandDescr": {
+    "en": "Enhances movement speed and reduces energy consumption when traveling across land terrain.",
+    "zh-CN": "提升在陆地移动时的速度并减少能量消耗。",
+    "zh-TW": "提昇在陸地移動時的速度並減少能量消耗。",
+    "ja": "陸地の移動速度を高め、エネルギー消費を減らす。",
+    "ru": "Увеличивает скорость передвижения по суше и снижает расход энергии."
+  },
+  "SeaDescr": {
+    "en": "Improves navigation and reduces travel time when crossing seas and water bodies.",
+    "zh-CN": "提升在海洋与水域的航行效率并减少旅行时间。",
+    "zh-TW": "提昇在海洋與水域的航行效率並減少旅行時間。",
+    "ja": "海や水域での航行を改善し、移動時間を短くする。",
+    "ru": "Улучшает навигацию и сокращает время пересечения морей и других водоёмов."
+  },
+  "MountainDescr": {
+    "en": "Increases climbing efficiency and reduces fatigue when traversing mountainous regions.",
+    "zh-CN": "提升攀登效率并减少穿越山地时的疲劳。",
+    "zh-TW": "提升攀登效率並減少穿越山區時的疲勞。",
+    "ja": "山岳での登りやすさを高め、移動時の疲労を減らす。",
+    "ru": "Повышает эффективность подъёма и снижает усталость при передвижении в горах."
+  },
+  "ForestDescr": {
+    "en": "Enhances pathfinding and stealth when moving through dense forest areas.",
+    "zh-CN": "提升穿越森林时的寻路与潜行能力。",
+    "zh-TW": "提升穿越森林時的尋路與潛行能力。",
+    "ja": "深い森での道探しや隠密行動を助ける。",
+    "ru": "Улучшает поиск пути и скрытность в густых лесах."
+  },
+  "HotDescr": {
+    "en": "Provides endurance in desert and volcanic regions.",
+    "zh-CN": "提供在沙漠与火山地区的耐力。",
+    "zh-TW": "提供在沙漠與火山地區的耐力。",
+    "ja": "砂漠や火山での耐久力を高める。",
+    "ru": "Повышает выносливость в пустынях и вулканических областях."
+  },
+  "ColdDescr": {
+    "en": "Provides endurance in arctic and frozen regions.",
+    "zh-CN": "提供在极地与冰原地区的耐力。",
+    "zh-TW": "提供在極地與冰原地區的耐力。",
+    "ja": "極地や凍結地帯での耐久力を高める。",
+    "ru": "Повышает выносливость в полярных и замёрзших областях."
+  },
+  "FireDescr": {
+    "en": "Harnesses the power of flames to deal burning damage and ignite enemies over time.",
+    "zh-CN": "运用火焰之力造成燃烧伤害，并在一段时间内点燃敌人。",
+    "zh-TW": "運用火焰之力造成燃燒傷害，並在一段時間內點燃敵人。",
+    "ja": "炎の力で燃焼ダメージを与え、敵を継続的に燃やす。",
+    "ru": "Использует силу пламени, чтобы наносить огненный урон и поджигать врагов."
+  },
+  "WaterDescr": {
+    "en": "Controls water currents to deal fluid damage and apply slowing or freezing effects.",
+    "zh-CN": "操控水流造成水属性伤害，并施加减速或冰冻效果。",
+    "zh-TW": "操控水流造成水屬性傷害，並施加減速或冰凍效果。",
+    "ja": "水流を操ってダメージを与え、減速や凍結の効果を付与する。",
+    "ru": "Управляет потоками воды, нанося урон и замедляя или замораживая врагов."
+  },
+  "EarthDescr": {
+    "en": "Manipulates stone and soil to deal crushing damage and create defensive barriers.",
+    "zh-CN": "操控岩石与土壤造成碾压伤害，并生成防御屏障。",
+    "zh-TW": "操控岩石與土壤造成碾壓傷害，並產生防禦屏障。",
+    "ja": "石や土を操って打撃ダメージを与え、防御用の障壁を作る。",
+    "ru": "Управляет камнем и почвой, нанося сокрушительный урон и создавая защитные барьеры."
+  },
+  "NatureDescr": {
+    "en": "Channels natural forces to deal poison damage and entangle enemies with vines.",
+    "zh-CN": "引导自然之力造成毒素伤害，并以藤蔓束缚敌人。",
+    "zh-TW": "引導自然力量造成毒素傷害，並以藤蔓束縛敵人。",
+    "ja": "自然の力で毒ダメージを与え、つるで敵を絡め取る。",
+    "ru": "Использует силы природы, нанося урон ядом и опутывая врагов лозами."
+  },
+  "ThunderDescr": {
+    "en": "Commands lightning and storms to deal shock damage and stun enemies with electricity.",
+    "zh-CN": "操控雷电风暴造成雷击伤害，并使敌人陷入麻痹。",
+    "zh-TW": "操控雷電風暴造成雷擊傷害，並使敵人陷入麻痺。",
+    "ja": "雷や嵐を操って感電ダメージを与え、電撃で敵を気絶させる。",
+    "ru": "Повелевает молниями и бурями, нанося электрический урон и оглушая врагов."
+  },
+  "WindDescr": {
+    "en": "Controls air currents to deal cutting damage and enhance movement with gusts.",
+    "zh-CN": "操控气流造成风切伤害，并以疾风提升移动力。",
+    "zh-TW": "操控氣流造成風切傷害，並以疾風提升移動力。",
+    "ja": "気流を操って斬撃ダメージを与え、突風で移動を助ける。",
+    "ru": "Управляет воздушными потоками, нанося режущий урон и ускоряя движение порывами ветра."
+  },
+  "LightDescr": {
+    "en": "Wields holy radiance to deal purifying damage and heal allies with divine energy.",
+    "zh-CN": "操控神圣光辉造成净化伤害，并以神力治愈盟友。",
+    "zh-TW": "操控神聖光輝造成淨化傷害，並以神力治癒盟友。",
+    "ja": "聖なる光で浄化のダメージを与え、神聖な力で味方を回復する。",
+    "ru": "Использует священный свет, нанося очищающий урон и исцеляя союзников божественной энергией."
+  },
+  "DarkDescr": {
+    "en": "Embraces shadow magic to deal necrotic damage and drain life from enemies.",
+    "zh-CN": "操控黑暗魔法造成死灵伤害，并吸取敌人生命。",
+    "zh-TW": "操控黑暗魔法造成死靈傷害，並吸取敵人生命。",
+    "ja": "影の魔法で壊死ダメージを与え、敵から生命力を吸い取る。",
+    "ru": "Использует магию теней, нанося некротический урон и вытягивая жизненную силу врагов."
+  },
+  "GoldDescr": {
+    "en": "Increases the amount of gold coins obtained from battles, quests, and treasure chests.",
+    "zh-CN": "提高从战斗、任务与宝箱中获得的金币数量。",
+    "zh-TW": "提高從戰鬥、任務與寶箱中獲得的金幣數量。",
+    "ja": "戦闘、クエスト、宝箱から獲得する金貨の量を増やす。",
+    "ru": "Увеличивает количество золотых монет, получаемых в боях, заданиях и сундуках."
+  },
+  "ManaDescr": {
+    "en": "Represents the magical energy pool used for casting spells and activating special abilities.",
+    "zh-CN": "代表用于施放法术与发动特殊技能的魔力值。",
+    "zh-TW": "代表用於施放法術與發動特殊技能的魔法值。",
+    "ja": "魔法や特殊能力を使うための魔力の蓄え。",
+    "ru": "Запас магической энергии для заклинаний и особых способностей."
+  },
+  "BattleSkillDescr": {
+    "en": "Grants access to special battle abilities and combat techniques. Unlocks unique tactical options.",
+    "zh-CN": "赋予使用特殊战斗技能与战术技巧的能力，解锁独特的战斗选项。",
+    "zh-TW": "賦予使用特殊戰鬥技能與戰術技巧的能力，解鎖獨特的戰鬥選項。",
+    "ja": "特殊な戦闘能力や戦闘技術を使えるようになり、独自の戦術が可能になる。",
+    "ru": "Открывает особые боевые способности и приёмы, предоставляя новые тактические возможности."
+  },
+  "BleedDescr": {
+    "en": "A bleeding wound that continuously drains vitality.",
+    "zh-CN": "持续流血的伤口，不断流失生命力。",
+    "zh-TW": "持續流血的傷口，不斷流失生命力。",
+    "ja": "出血する傷により、生命力が持続的に失われる。",
+    "ru": "Кровоточащая рана непрерывно отнимает жизненные силы."
+  },
+  "PoisonDescr": {
+    "en": "A toxic affliction that corrupts the body from within.",
+    "zh-CN": "侵蚀身体的有毒状态。",
+    "zh-TW": "侵蝕身體的有毒狀態。",
+    "ja": "毒が体を内側からむしばむ。",
+    "ru": "Яд разрушает тело изнутри."
+  },
+  "StunDescr": {
+    "en": "A state of disorientation that prevents all actions.",
+    "zh-CN": "失去方向感，无法进行任何行动。",
+    "zh-TW": "失去方向感，無法進行任何行動。",
+    "ja": "意識が混濁し、一切の行動ができなくなる。",
+    "ru": "Помрачение сознания не позволяет совершать какие-либо действия."
+  },
+  "BurnDescr": {
+    "en": "Searing flames that inflict constant pain and damage.",
+    "zh-CN": "灼热的火焰造成持续的痛苦和伤害。",
+    "zh-TW": "灼熱的火焰造成持續的痛苦和傷害。",
+    "ja": "焼けつく炎が持続的に苦痛とダメージを与える。",
+    "ru": "Обжигающее пламя причиняет постоянную боль и урон."
+  },
+  "ChillDescr": {
+    "en": "A chilling effect that slows down all bodily functions.",
+    "zh-CN": "寒冷效果减缓所有身体机能。",
+    "zh-TW": "寒冷效果減緩所有身體機能。",
+    "ja": "冷気によって体のあらゆる機能が鈍くなる。",
+    "ru": "Холод замедляет все функции организма."
+  },
+  "ParalysisDescr": {
+    "en": "Muscle spasms that intermittently freeze movement and thought.",
+    "zh-CN": "肌肉痉挛，间歇性地冻结移动和思考。",
+    "zh-TW": "肌肉痙攣，間歇性地凍結移動和思考。",
+    "ja": "筋肉のけいれんにより、動きと思考が断続的に止まる。",
+    "ru": "Мышечные спазмы периодически останавливают движение и мысль."
+  },
+  "RootDescr": {
+    "en": "Restricted movement that makes executing skills difficult.",
+    "zh-CN": "限制移动，使施放技能变得困难。",
+    "zh-TW": "限制移動，使施放技能變得困難。",
+    "ja": "動きが制限され、スキルを使いにくくなる。",
+    "ru": "Ограничение движений затрудняет применение навыков."
+  },
+  "BurdenDescr": {
+    "en": "Heavy weight that hampers action speed.",
+    "zh-CN": "沉重的负担阻碍行动速度。",
+    "zh-TW": "沉重的負擔阻礙行動速度。",
+    "ja": "重さにより行動速度が低下する。",
+    "ru": "Тяжёлый груз снижает скорость действий."
+  },
+  "DisorientDescr": {
+    "en": "Confusion that causes loss of direction and focus.",
+    "zh-CN": "混乱导致失去方向和专注力。",
+    "zh-TW": "混亂導致失去方向和專注力。",
+    "ja": "混乱により方向感覚と集中力を失う。",
+    "ru": "Замешательство лишает ориентации и сосредоточенности."
+  },
+  "BlindDescr": {
+    "en": "Impaired vision that makes physical attacks unreliable.",
+    "zh-CN": "视力受损，使物理攻击变得不可靠。",
+    "zh-TW": "視力受損，使物理攻擊變得不可靠。",
+    "ja": "視界が悪くなり、物理攻撃が当たりにくくなる。",
+    "ru": "Ухудшение зрения снижает надёжность физических атак."
+  },
+  "FearDescr": {
+    "en": "Great terror that disrupts magical concentration.",
+    "zh-CN": "深刻的恐惧干扰魔法专注力。",
+    "zh-TW": "深刻的恐懼幹擾魔法專注力。",
+    "ja": "強い恐怖により、魔法への集中が乱れる。",
+    "ru": "Сильный страх нарушает концентрацию при использовании магии."
+  },
+  "TauntDescr": {
+    "en": "Forces this unit to focus attacks on the taunter with increased aggression.",
+    "zh-CN": "强制该单位强力的集中攻击嘲讽者。",
+    "zh-TW": "強制該單位強力的集中攻擊嘲諷者。",
+    "ja": "挑発した相手を攻撃するよう強制され、攻撃性が増す。",
+    "ru": "Заставляет бойца сосредоточить атаки на провокаторе, усиливая агрессию."
+  },
+  "FractureDescr": {
+    "en": "Weakens the target's shield and improves attackers' penetration.",
+    "zh-CN": "削弱目标的护盾，并提高攻击者的穿透能力。",
+    "zh-TW": "削弱目標的護盾，並提高攻擊者的穿透能力。",
+    "ja": "対象のシールドを弱め、攻撃側の貫通効率を高める。",
+    "ru": "Ослабляет щит цели и повышает эффективность пробивания у атакующих."
+  },
+  "BleedEffectDescr": {
+    "en": "Deals damage equal to ({0} x (X))% of the target's Strength every {1} seconds.",
+    "zh-CN": "每 {1} 秒造成相当于目标力量的（{0} x (X)）% 的伤害。",
+    "zh-TW": "每 {1} 秒造成相當於目標力量的（{0} x (X)）% 的傷害。",
+    "ja": "{1}秒ごとに、対象の筋力の({0} x (X))%に相当するダメージを与える。",
+    "ru": "Каждые {1} с наносит урон в размере ({0} x (X))% от Силы цели."
+  },
+  "PoisonEffectDescr": {
+    "en": "Deals damage equal to ({0} x (X))% of the target's remaining HP every {1} seconds.",
+    "zh-CN": "每 {1} 秒造成相当于目标当前剩余生命值的（{0} x (X)）% 的伤害。",
+    "zh-TW": "每 {1} 秒造成相當於目標目前剩餘生命值的（{0} x (X)）% 的傷害。",
+    "ja": "{1}秒ごとに、対象の残り体力の({0} x (X))%に相当するダメージを与える。",
+    "ru": "Каждые {1} с наносит урон в размере ({0} x (X))% от оставшихся ХП цели."
+  },
+  "StunEffectDescr": {
+    "en": "Cannot use skills. Duration scales with stacks.",
+    "zh-CN": "无法使用技能。持续时间随层数增加。",
+    "zh-TW": "無法使用技能。持續時間隨層數增加。",
+    "ja": "スキルを使えなくなる。持続時間はスタック数に応じて増加する。",
+    "ru": "Не позволяет использовать навыки. Длительность зависит от числа стеков."
+  },
+  "BurnEffectDescr": {
+    "en": "Deals damage equal to ({0} x (X))% of the target's Constitution every {1} second.",
+    "zh-CN": "每 {1} 秒造成相当于目标体质的（{0} x (X)）% 的伤害。",
+    "zh-TW": "每 {1} 秒造成相當於目標體質的（{0} x (X)）% 的傷害。",
+    "ja": "{1}秒ごとに、対象の体質の({0} x (X))%に相当するダメージを与える。",
+    "ru": "Каждые {1} с наносит урон в размере ({0} x (X))% от Телосложения цели."
+  },
+  "ChillEffectDescr": {
+    "en": "Reduces the target's mana regeneration speed if the target is a player, or reduces skill timer progression speed if the target is an enemy, by ({0} x (X))%.",
+    "zh-CN": "若目标为玩家，降低其马纳恢复速度；若目标为敌人，降低其技能计时进度速度，降低数值为（{0} x (X)）%。",
+    "zh-TW": "若目標為玩家，降低其馬納恢復速度；若目標為敵人，降低其技能計時進度速度，降低數值為（{0} x (X)）%。",
+    "ja": "対象がプレイヤーならマナ回復速度、敵ならスキルタイマー進行速度を({0} x (X))%低下させる。",
+    "ru": "Снижает скорость восстановления маны у игрока или скорость отсчёта таймера навыка у врага на ({0} x (X))%."
+  },
+  "ParalysisEffectDescr": {
+    "en": "Every second, there is a {0}% chance to pause mana regeneration if the target is a player, or pause skill timer progression if the target is an enemy. Duration: ({1} x (X)) seconds.",
+    "zh-CN": "每秒有 {0}% 概率触发效果。若目标为玩家，则暂停马纳恢复；若目标为敌人，则暂停技能计时进度。持续时间为（{1} x (X)）秒。",
+    "zh-TW": "每秒有 {0}% 機率觸發效果。若目標為玩家，則暫停馬納恢復；若目標為敵人，則暫停技能計時進度。持續時間為（{1} x (X)）秒。",
+    "ja": "毎秒{0}%の確率で、対象がプレイヤーならマナ回復、敵ならスキルタイマーの進行を停止する。停止時間：({1} x (X))秒。",
+    "ru": "Каждую секунду с вероятностью {0}% останавливает восстановление маны у игрока или отсчёт таймера навыка у врага. Длительность: ({1} x (X)) с."
+  },
+  "RootEffectDescr": {
+    "en": "Skill use has a ({0} x (X))% chance per point of Agility to fail.",
+    "zh-CN": "每点敏捷使技能使用失败的概率增加（{0} x (X)）%。",
+    "zh-TW": "每點敏捷使技能使用失敗的機率增加（{0} x (X)）%。",
+    "ja": "敏捷1につき({0} x (X))%の確率で、スキルの使用が失敗する。",
+    "ru": "За каждую единицу Ловкости вероятность неудачного применения навыка увеличивается на ({0} x (X))%."
+  },
+  "BurdenEffectDescr": {
+    "en": "Skill animation speed is reduced by ({0} x (X))%.",
+    "zh-CN": "技能施放动画速度降低（{0} x (X)）%。",
+    "zh-TW": "技能施放動畫速度降低（{0} x (X)）%。",
+    "ja": "スキルのアニメーション速度が({0} x (X))%低下する。",
+    "ru": "Скорость анимации навыков снижается на ({0} x (X))%."
+  },
+  "DisorientEffectDescr": {
+    "en": "Skills have a ({0} × X)% chance per point of Intelligence to hit a random target instead.",
+    "zh-CN": "每点智力使技能有（{0} x (X)）% 概率改为随机目标。",
+    "zh-TW": "每點智力使技能有（{0} x (X)）% 機率改為隨機目標。",
+    "ja": "知力1につき({0} × X)%の確率で、スキルが本来の対象ではなくランダムな対象に命中する。",
+    "ru": "За каждую единицу Интеллекта вероятность попадания навыка по случайной цели увеличивается на ({0} × X)%."
+  },
+  "BlindEffectDescr": {
+    "en": "Physical attack skills have a ({0} × X)% chance to miss.",
+    "zh-CN": "物理攻击技能有（{0} × X）% 概率未命中。",
+    "zh-TW": "物理攻擊技能有（{0} × X）% 機率未命中。",
+    "ja": "物理攻撃スキルが({0} × X)%の確率で外れる。",
+    "ru": "Физические атакующие навыки промахиваются с вероятностью ({0} × X)%."
+  },
+  "FearEffectDescr": {
+    "en": "Magical attack skills have a ({0} × X)% chance to miss.",
+    "zh-CN": "魔法攻击技能有（{0} × X）% 概率未命中。",
+    "zh-TW": "魔法攻擊技能有（{0} × X）% 機率未命中。",
+    "ja": "魔法攻撃スキルが({0} × X)%の確率で外れる。",
+    "ru": "Магические атакующие навыки промахиваются с вероятностью ({0} × X)%."
+  },
+  "TauntEffectDescr": {
+    "en": "Single-target attack skills must target the taunter, dealing {0}% increased damage.",
+    "zh-CN": "单体攻击技能必须指向嘲讽者，造成{0}%额外伤害。",
+    "zh-TW": "單體攻擊技能必須指向嘲諷者，造成{0}%額外傷害。",
+    "ja": "単体攻撃スキルの対象が挑発した相手に固定され、与えるダメージが{0}%増加する。",
+    "ru": "Атакующие навыки по одной цели направляются на провокатора и наносят на {0}% больше урона."
+  },
+  "FractureEffectDescr": {
+    "en": "Shield takes double damage. Attackers gain increased penetration efficiency by {0}.",
+    "zh-CN": "护盾承受双倍伤害，攻击者获得{0}的穿透效率。",
+    "zh-TW": "護盾承受雙倍傷害，攻擊者獲得{0}的穿透效率。",
+    "ja": "シールドが受けるダメージが2倍になる。攻撃側の貫通効率が{0}増加する。",
+    "ru": "Щит получает двойной урон. Эффективность пробивания у атакующих повышается на {0}."
+  },
+  "BleedBurnPoisonTooltipDescr": {
+    "en": "Lose {0} HP every {1}s for {2}s.",
+    "zh-CN": "每{1}秒损失{0}点生命，持续{2}秒。",
+    "zh-TW": "每{1}秒損失{0}點生命，持續{2}秒。",
+    "ja": "{2}秒間、{1}秒ごとに体力を{0}失う。",
+    "ru": "Теряет {0} ХП каждые {1} с в течение {2} с."
+  },
+  "StunTooltipDescr": {
+    "en": "Unable to use skills for {0}s.",
+    "zh-CN": "无法使用技能，持续{0}秒。",
+    "zh-TW": "無法使用技能，持續{0}秒。",
+    "ja": "{0}秒間、スキルを使えなくなる。",
+    "ru": "Не может использовать навыки в течение {0} с."
+  },
+  "ChillTooltipDescr": {
+    "en": "Reduce {0} by {1}% for {2}s.",
+    "zh-CN": "{0}降低{1}%，持续{2}秒。",
+    "zh-TW": "{0}降低{1}%，持續{2}秒。",
+    "ja": "{2}秒間、{0}を{1}%低下させる。",
+    "ru": "Снижает показатель «{0}» на {1}% на {2} с."
+  },
+  "ParalysisTooltipDescr": {
+    "en": "For {0}s, {1} has a {2}% chance each second to pause for {3}s.",
+    "zh-CN": "在 {0} 秒内，{1} 每秒有 {2}% 概率暂停 {3} 秒。",
+    "zh-TW": "在 {0} 秒內，{1} 每秒有 {2}% 機率暫停 {3} 秒。",
+    "ja": "{0}秒間、毎秒{2}%の確率で{1}が{3}秒間停止する。",
+    "ru": "В течение {0} с показатель «{1}» каждую секунду с вероятностью {2}% приостанавливается на {3} с."
+  },
+  "RootTooltipDescr": {
+    "en": "Skills have {0}% chance to fail for {1}s.",
+    "zh-CN": "技能有{0}%概率释放失败，持续{1}秒。",
+    "zh-TW": "技能有{0}%機率釋放失敗，持續{1}秒。",
+    "ja": "{1}秒間、スキルの使用が{0}%の確率で失敗する。",
+    "ru": "В течение {1} с применение навыка завершается неудачей с вероятностью {0}%."
+  },
+  "BurdenTooltipDescr": {
+    "en": "Reduce skill animation speed by {0} for {1}s.",
+    "zh-CN": "技能动画速度降低{0}，持续{1}秒。",
+    "zh-TW": "技能動畫速度降低{0}，持續{1}秒。",
+    "ja": "{1}秒間、スキルのアニメーション速度を{0}低下させる。",
+    "ru": "Снижает скорость анимации навыков на {0} на {1} с."
+  },
+  "DisorientTooltipDescr": {
+    "en": "Skills have {0}% chance to target the wrong faction for {1}s.",
+    "zh-CN": "技能有{0}%概率误击错误阵营目标，持续{1}秒。",
+    "zh-TW": "技能有{0}%機率誤擊錯誤陣營目標，持續{1}秒。",
+    "ja": "{1}秒間、スキルが{0}%の確率で本来とは異なる陣営を対象にする。",
+    "ru": "В течение {1} с навыки с вероятностью {0}% выбирают цель из неверной стороны."
+  },
+  "BlindFearTooltipDescr": {
+    "en": "{0} have {1}% chance to miss for {2}s.",
+    "zh-CN": "{0}有{1}%概率未命中，持续{2}秒。",
+    "zh-TW": "{0}有{1}%機率未命中，持續{2}秒。",
+    "ja": "{2}秒間、{0}が{1}%の確率で外れる。",
+    "ru": "В течение {2} с вероятность промаха для «{0}» составляет {1}%."
+  },
+  "TauntTooltipDescr": {
+    "en": "{0} is taunted by {1}, dealing {2}% increased damage for {3}s.",
+    "zh-CN": "{0}被{1}嘲讽，造成{2}%额外伤害，持续{3}秒。",
+    "zh-TW": "{0}被{1}嘲諷，造成{2}%額外傷害，持續{3}秒。",
+    "ja": "{0}が{1}に挑発され、{3}秒間、与えるダメージが{2}%増加する。",
+    "ru": "{0}: под действием провокации от {1}; наносимый урон повышен на {2}% на {3} с."
+  },
+  "FractureTooltipDescr": {
+    "en": "Shield takes double damage. Attackers gain {0}% increased penetration efficiency.",
+    "zh-CN": "护盾承受双倍伤害，攻击者获得{0}%额外穿透效率。",
+    "zh-TW": "護盾承受雙倍傷害，攻擊者獲得{0}%額外穿透效率。",
+    "ja": "シールドが受けるダメージが2倍になる。攻撃側の貫通効率が{0}%増加する。",
+    "ru": "Щит получает двойной урон. Эффективность пробивания у атакующих повышается на {0}%."
+  },
+  "ChargeDescr": {
+    "en": "A surge of power that enhances the next attack.",
+    "zh-CN": "积蓄力量，下一次攻击将更加强大。",
+    "zh-TW": "積蓄力量，下一次攻擊將更加強大。",
+    "ja": "力を高め、次の攻撃を強化する。",
+    "ru": "Прилив силы усиливает следующую атаку."
+  },
+  "GuardDescr": {
+    "en": "A defensive stance that reduces incoming damage.",
+    "zh-CN": "坚固的防御姿态，减少受到的伤害。",
+    "zh-TW": "堅固的防禦姿態，減少受到的傷害。",
+    "ja": "守りの構えを取り、受けるダメージを軽減する。",
+    "ru": "Защитная стойка снижает получаемый урон."
+  },
+  "ShellDescr": {
+    "en": "A magical barrier that protects from harm.",
+    "zh-CN": "魔法屏障保护免受伤害。",
+    "zh-TW": "魔法屏障保護免受傷害。",
+    "ja": "魔法の障壁がダメージから身を守る。",
+    "ru": "Магический барьер защищает от урона."
+  },
+  "ExecutionDescr": {
+    "en": "Deals bonus damage to weakened targets.",
+    "zh-CN": "对低血量目标造成额外伤害。",
+    "zh-TW": "對低血量目標造成額外傷害。",
+    "ja": "弱った対象に追加ダメージを与える。",
+    "ru": "Наносит дополнительный урон ослабленным целям."
+  },
+  "TrueSightDescr": {
+    "en": "Reveals enemy weaknesses, ensuring attacks never miss.        ",
+    "zh-CN": "洞察敌人弱点，攻击必定命中。",
+    "zh-TW": "洞察敵人弱點，攻擊必定命中。",
+    "ja": "敵の弱点を見抜き、攻撃を必ず命中させる。",
+    "ru": "Раскрывает слабости врагов, обеспечивая попадание атак."
+  },
+  "HasteDescr": {
+    "en": "Increases action speed for faster skill execution.",
+    "zh-CN": "加快行动速度，更快施放技能。",
+    "zh-TW": "加快行動速度，更快施放技能。",
+    "ja": "行動速度を高め、スキルを素早く使えるようにする。",
+    "ru": "Повышает скорость действий, ускоряя применение навыков."
+  },
+  "PurifyDescr": {
+    "en": "Cleanses negative effects, maintaining purity.",
+    "zh-CN": "净化负面效果，保持纯净状态。",
+    "zh-TW": "淨化負面效果，保持純淨狀態。",
+    "ja": "悪影響を取り除き、清浄な状態を保つ。",
+    "ru": "Снимает отрицательные эффекты и поддерживает чистоту."
+  },
+  "SecondChanceDescr": {
+    "en": "Grants one chance to survive a fatal blow.",
+    "zh-CN": "致命伤害时提供一次重生机会。",
+    "zh-TW": "致命傷害時提供一次重生機會。",
+    "ja": "致命的な一撃を一度だけ耐える。",
+    "ru": "Позволяет один раз пережить смертельный удар."
+  },
+  "ChargeEffectDescr": {
+    "en": "Next attack deals ({0} x (X))% increased damage.",
+    "zh-CN": "下次攻击伤害增加（{0} x (X)）%。\n",
+    "zh-TW": "下次攻擊傷害增加（{0} x (X)）%。",
+    "ja": "次の攻撃のダメージが({0} x (X))%増加する。",
+    "ru": "Урон следующей атаки повышается на ({0} x (X))%."
+  },
+  "GuardEffectDescr": {
+    "en": "Damage taken is reduced by ({0} x (X))%.",
+    "zh-CN": "受到的伤害减少（{0} x (X)）%。\n",
+    "zh-TW": "受到的傷害減少（{0} x (X)）%。",
+    "ja": "受けるダメージが({0} x (X))%減少する。",
+    "ru": "Получаемый урон снижается на ({0} x (X))%."
+  },
+  "ShellEffectDescr": {
+    "en": "Damage taken cannot reduce HP by more than {0}% of Max HP per hit.",
+    "zh-CN": "每次受到的伤害最多不超过最大生命值的 {0}%。",
+    "zh-TW": "每次受到的傷害最多不超過最大生命值的 {0}%。",
+    "ja": "一撃で失う体力が、体力最大値の{0}%を超えなくなる。",
+    "ru": "Потеря ХП от одного удара не может превышать {0}% от максимума ХП."
+  },
+  "ExecutionEffectDescr": {
+    "en": "Deals ({1} x (X))% bonus damage to targets below {0}% HP.",
+    "zh-CN": "对生命值低于{0}%的目标造成（{1} x (X)）%额外伤害。\n",
+    "zh-TW": "對生命值低於{0}%的目標造成（{1} x (X)）%額外傷害。",
+    "ja": "体力が{0}%未満の対象に、({1} x (X))%の追加ダメージを与える。",
+    "ru": "Наносит на ({1} x (X))% больше урона целям с ХП ниже {0}%."
+  },
+  "TrueSightEffectDescr": {
+    "en": "Attack accuracy becomes 100%, ignoring evasion and blind effects.",
+    "zh-CN": "攻击命中率提升至100%，无视闪避和失明效果。\n",
+    "zh-TW": "攻擊命中率提升至100%，無視閃避和失明效果。",
+    "ja": "攻撃の命中率が100%になり、回避や暗闇の効果を無視する。",
+    "ru": "Точность атак становится равной 100%, игнорируя уклонение и ослепление."
+  },
+  "HasteEffectDescr": {
+    "en": "If target is a player, increases mana regeneration speed; if target is an enemy, increases skill timer progression speed by ({0} x (X))%.",
+    "zh-CN": "若目标为玩家，提升马纳恢复速度；若目标为敌人，加快技能计时进度速度，提升数值为（{0} x (X)）%。\n",
+    "zh-TW": "若目標為玩家，提升馬納恢復速度；若目標為敵人，加快技能計時進度速度，提升數值為（{0} x (X)）%。",
+    "ja": "対象がプレイヤーならマナ回復速度、敵ならスキルタイマー進行速度を({0} x (X))%増加させる。",
+    "ru": "Повышает скорость восстановления маны у игрока или скорость отсчёта таймера навыка у врага на ({0} x (X))%."
+  },
+  "PurifyEffectDescr": {
+    "en": "Removes all status debuffs and ({0} x (X)) debuff stacks.",
+    "zh-CN": "移除所有状态异常和（{0} x (X)）层减益效果。\n",
+    "zh-TW": "移除所有狀態異常和（{0} x (X)）層減益效果。",
+    "ja": "すべての状態異常と、({0} x (X))スタックのデバフを解除する。",
+    "ru": "Снимает все отрицательные состояния и ({0} x (X)) стеков дебаффов."
+  },
+  "SecondChanceEffectDescr": {
+    "en": "Survive one fatal hit with {0} HP. Mana is reduced to {1}. Removed after triggering.",
+    "zh-CN": "受到致命伤害时保留{0}点生命，马纳值降为{1}。触发后消耗。",
+    "zh-TW": "受到致命傷害時保留{0}點生命，馬納值降為{1}。觸發後消耗。",
+    "ja": "致命的な一撃を体力{0}で耐える。マナが{1}に減少し、発動後に解除される。",
+    "ru": "Позволяет пережить один смертельный удар с {0} ХП. Мана снижается до {1}. Снимается после срабатывания."
+  },
+  "ChargeTooltipDescr": {
+    "en": "The next instance of direct damage dealt is increased by {0}%. Removed after triggering.",
+    "zh-CN": "下一次直接伤害提升{0}%。触发后移除。",
+    "zh-TW": "下一次直接傷害提升{0}%。觸發後移除。",
+    "ja": "次に与える直接ダメージが{0}%増加する。発動後に解除される。",
+    "ru": "Следующий прямой урон повышается на {0}%. Снимается после срабатывания."
+  },
+  "GuardTooltipDescr": {
+    "en": "The next instance of direct damage taken is reduced by {0}%. Removed after triggering.",
+    "zh-CN": "下一次受到的直接伤害降低{0}%。触发后移除。",
+    "zh-TW": "下一次受到的直接傷害降低{0}%。觸發後移除。",
+    "ja": "次に受ける直接ダメージが{0}%減少する。発動後に解除される。",
+    "ru": "Следующий получаемый прямой урон снижается на {0}%. Снимается после срабатывания."
+  },
+  "ShellTooltipDescr": {
+    "en": "Damage taken cannot reduce HP by more than {0}% of Max HP per hit.",
+    "zh-CN": "单次受到的伤害最多只能减少最大生命值的{0}%。",
+    "zh-TW": "單次受到的傷害最多只能減少最大生命值的{0}%。",
+    "ja": "一撃で失う体力が、体力最大値の{0}%を超えなくなる。",
+    "ru": "Потеря ХП от одного удара не может превышать {0}% от максимума ХП."
+  },
+  "ExecutionTooltipDescr": {
+    "en": "Direct damage dealt is increased by {0}% when the target's HP is below {1}% of its Max HP.",
+    "zh-CN": "当目标生命值低于其最大生命值的{1}%时，造成的直接伤害提升{0}%。",
+    "zh-TW": "當目標生命值低於其最大生命值的{1}%時，造成的直接傷害提升{0}%。",
+    "ja": "対象の体力が体力最大値の{1}%未満のとき、与える直接ダメージが{0}%増加する。",
+    "ru": "Прямой урон повышается на {0}%, если ХП цели ниже {1}% от её максимума ХП."
+  },
+  "TrueSightTooltipDescr": {
+    "en": "Ignore target Dodge and immune to Blind and Fear effects.",
+    "zh-CN": "无视目标闪避并免疫失明和恐惧效果。",
+    "zh-TW": "無視目標閃避並免疫失明和恐懼效果。",
+    "ja": "対象の回避率を無視し、暗闇と恐怖の効果を受けなくなる。",
+    "ru": "Игнорирует уклонение цели и даёт иммунитет к ослеплению и страху."
+  },
+  "HasteTooltipDescr": {
+    "en": "Mana regeneration speed is increased by {0}%.",
+    "zh-CN": "马纳恢复速度提升{0}%。",
+    "zh-TW": "馬納恢復速度提升{0}%。",
+    "ja": "マナ回復速度が{0}%増加する。",
+    "ru": "Скорость восстановления маны повышается на {0}%."
+  },
+  "PurifyTooltipDescr": {
+    "en": "The duration of newly applied debuffs is reduced by {0} seconds. (Does not include status debuffs)",
+    "zh-CN": "新施加的减益持续时间减少{0}秒。（不包括状态异常）",
+    "zh-TW": "新施加的減益持續時間減少{0}秒。 （不包括狀態異常）",
+    "ja": "新たに付与されるデバフの持続時間が{0}秒短くなる。（状態異常は対象外）",
+    "ru": "Длительность новых дебаффов сокращается на {0} с. (Не распространяется на отрицательные состояния.)"
+  },
+  "SecondChanceTooltipDescr": {
+    "en": "Survive one fatal hit with {0} HP. Mana is reduced to 0. Removed after triggering.",
+    "zh-CN": "承受一次致命伤害后以{0}点生命值存活。马纳值降至0。触发后移除。",
+    "zh-TW": "承受一次致命傷害後以{0}點生命值存活。馬納值降至0。觸發後移除。",
+    "ja": "致命的な一撃を体力{0}で耐える。マナが0に減少し、発動後に解除される。",
+    "ru": "Позволяет пережить один смертельный удар с {0} ХП. Мана снижается до 0. Снимается после срабатывания."
+  },
+  "TravelTypeCannotEnter": {
+    "en": "Cannot enter {0} areas.",
+    "zh-CN": "无法进入{0}地形。",
+    "zh-TW": "無法進入{0}地形。",
+    "ja": "{0}エリアには入れない。",
+    "ru": "Нельзя входить в области типа «{0}»."
+  },
+  "TravelTypeAllowEnter": {
+    "en": "Allows travel in Level {0} {1} areas.",
+    "zh-CN": "允许在{0}级{1}地形中移动。",
+    "zh-TW": "允許在{0}級{1}地形中移動。",
+    "ja": "レベル{0}の{1}エリアを移動できる。",
+    "ru": "Позволяет перемещаться по областям типа «{1}» уровня {0}."
+  },
+  "FinalValue": {
+    "en": "Final Value",
+    "zh-CN": "最终值",
+    "zh-TW": "最終值",
+    "ja": "最終値",
+    "ru": "Итоговое значение"
+  },
+  "FormulaFinalValue": {
+    "en": "Final",
+    "zh-CN": "最终值",
+    "zh-TW": "最終值",
+    "ja": "最終",
+    "ru": "Итог"
+  },
+  "FormulaBaseValue": {
+    "en": "Base",
+    "zh-CN": "初始值",
+    "zh-TW": "初始值",
+    "ja": "基本",
+    "ru": "База"
+  },
+  "FormulaBoostBuffValue": {
+    "en": "Boost/Buff",
+    "zh-CN": "加成/增益值",
+    "zh-TW": "加成/增益值",
+    "ja": "強化／バフ",
+    "ru": "Усиление/бафф"
+  },
+  "FormulaBoostValue": {
+    "en": "Boost",
+    "zh-CN": "加成值",
+    "zh-TW": "加成值",
+    "ja": "強化",
+    "ru": "Усиление"
+  },
+  "FormulaFlatValue": {
+    "en": "Flat",
+    "zh-CN": "固定值",
+    "zh-TW": "固定值",
+    "ja": "固定値",
+    "ru": "Фиксированная прибавка"
+  },
+  "FormulaPassiveValue": {
+    "en": "Passive",
+    "zh-CN": "被动值",
+    "zh-TW": "被動值",
+    "ja": "パッシブ",
+    "ru": "Пассивный эффект"
+  },
+  "FormulaBuffValue": {
+    "en": "Buff",
+    "zh-CN": "增益值",
+    "zh-TW": "增益值",
+    "ja": "バフ",
+    "ru": "Бафф"
+  },
+  "CapInfo": {
+    "en": "Cap Info",
+    "zh-CN": "上限信息",
+    "zh-TW": "上限資訊",
+    "ja": "上限・下限情報",
+    "ru": "Пределы"
+  },
+  "FormulaTitle": {
+    "en": "Formula",
+    "zh-CN": "计算公式",
+    "zh-TW": "計算公式",
+    "ja": "計算式",
+    "ru": "Формула"
+  },
+  "MinValue": {
+    "en": "Min: {0}",
+    "zh-CN": "最小值: {0}",
+    "zh-TW": "最小值: {0}",
+    "ja": "最小：{0}",
+    "ru": "Минимум: {0}"
+  },
+  "MaxValue": {
+    "en": "Max: {0}",
+    "zh-CN": "最大值: {0}",
+    "zh-TW": "最大值: {0}",
+    "ja": "最大：{0}",
+    "ru": "Максимум: {0}"
+  },
+  "MinAndMaxValue": {
+    "en": "Min: {0} Max: {1}",
+    "zh-CN": "最小值: {0} 最大值: {1}",
+    "zh-TW": "最小值: {0} 最大值: {1}",
+    "ja": "最小：{0}　最大：{1}",
+    "ru": "Минимум: {0} Максимум: {1}"
+  },
+  "NoCapDescr": {
+    "en": "There is no cap for this stat.",
+    "zh-CN": "此属性没有上限限制。",
+    "zh-TW": "此屬性沒有上限限制。",
+    "ja": "この能力値に上限・下限はない。",
+    "ru": "У этого показателя нет ограничений."
+  },
+  "BoostNerfCapTitle": {
+    "en": "Boost/Nerf",
+    "zh-CN": "加成/削弱",
+    "zh-TW": "加成/削弱",
+    "ja": "強化／弱体化",
+    "ru": "Усиление/ослабление"
+  },
+  "FinalCapTitle": {
+    "en": "Final Cap Info",
+    "zh-CN": "最终上限信息",
+    "zh-TW": "最終上限訊息",
+    "ja": "最終値の上限・下限",
+    "ru": "Пределы итогового значения"
+  },
+  "MaxLevelValue": {
+    "en": "Max Level: {0}",
+    "zh-CN": "最大等级：{0}",
+    "zh-TW": "最大等級：{0}",
+    "ja": "最大レベル：{0}",
+    "ru": "Максимальный уровень: {0}"
+  },
+  "MaxLevelAndCapValue": {
+    "en": "Max Level: {0}, Effect Cap Value: {1}",
+    "zh-CN": "最大等级：{0}，效果上限：{1}",
+    "zh-TW": "最大等級：{0}，效果上限：{1}",
+    "ja": "最大レベル：{0}、効果の上限値：{1}",
+    "ru": "Максимальный уровень: {0}, предел эффекта: {1}"
+  },
+  "StackCapTitle": {
+    "en": "Stack Cap",
+    "zh-CN": "层数堆叠上限",
+    "zh-TW": "層數堆疊上限",
+    "ja": "スタック上限",
+    "ru": "Предел стеков"
+  },
+  "XEqualCurrentStack": {
+    "en": "(X) = buff level",
+    "zh-CN": "(X) = 效果等级",
+    "zh-TW": "(X) = 效果等級",
+    "ja": "(X) = バフレベル",
+    "ru": "(X) = уровень баффа"
+  },
+  "ReflectCapDescr": {
+    "en": "Maximum {0} reflect from all sources combined.",
+    "zh-CN": "所有来源的反射总和最多为{0}。",
+    "zh-TW": "所有來源的反射總和最多為{0}。",
+    "ja": "すべての発生源を合わせた反射の最大値は{0}。",
+    "ru": "Максимальное отражение от всех источников вместе: {0}."
+  },
+  "WontBelow": {
+    "en": "Final value won't go below {0}",
+    "zh-CN": "最终值不会少于{0}",
+    "zh-TW": "最終值不會少於{0}",
+    "ja": "最終値は{0}を下回らない。",
+    "ru": "Итоговое значение не опустится ниже {0}."
+  }
+}
