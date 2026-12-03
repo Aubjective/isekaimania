@@ -225,6 +225,7 @@ const passiveSkillDataPromise = (async () => {
 
     const localisationParts = await Promise.all((manifest.localisationParts || []).map(path => loadJson(path, {})));
     localisationParts.forEach(part => Object.entries(part).forEach(([key, value]) => wiki.passiveSkillLocalisation.set(key, value)));
+    await activeSkillDataPromise;
     wiki.passiveSkillsReady = true;
 
     if (wiki.ready && passiveSkillRouteInfo().section === 'passive-skills') handleHashRoute();
