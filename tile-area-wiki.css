@@ -1,16 +1,16 @@
 .tile-area-map-wrap {
     width: 100%;
-    overflow-x: auto;
+    min-width: 0;
     padding-bottom: 0.35rem;
 }
 
 .tile-area-map {
-    --tile-area-cell-size: min(32px, calc((100vw - 48px) / 12));
     display: grid;
-    grid-template-columns: repeat(12, var(--tile-area-cell-size));
-    grid-template-rows: repeat(12, var(--tile-area-cell-size));
-    width: max-content;
-    min-width: calc(var(--tile-area-cell-size) * 12);
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    grid-template-rows: repeat(12, minmax(0, 1fr));
+    width: min(100%, 336px);
+    aspect-ratio: 1 / 1;
+    min-width: 0;
     margin: 0 auto;
     background: rgba(0, 0, 0, 0.12);
     border-radius: 10px;
