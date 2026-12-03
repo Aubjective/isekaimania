@@ -114,16 +114,49 @@ function skillTokenText(value) {
     return skillDescriptionText(alias, readableSkillValue(raw));
 }
 
-function renderSkillUnit(unit, index) {
+function skillStatementFormat(key, ...args) {
+    return skillDescriptionText(key).replace(/\{(\d+)\}/g, (_, i) => String(args[Number(i)] ?? '')).trim().replace(/ +([.,])/g, '$1');
+}
+
+function activeSkillStatement(unit) {
+    const { Action: action, Value: value, Multiplier: amount, Duration: seconds } = unit;
+    const target = skillTargetText(unit);
+    const stat = skillTokenText(value);
+    const percent = `${amount}%`;
+    const time = seconds == null || seconds === '' ? '' : skillStatementFormat('SetDuration', seconds, wiki.locale === 'en' && Number(seconds) !== 1 ? 'seconds' : skillDescriptionText('Second'));
+    const scaled = (label, key = value) => skillStatementFormat('XBasedOnStat', label, percent, skillTokenText(key));
+    const hp = value === 'Fixed' ? skillStatementFormat('XFixedHP', amount) : value === 'Normal' ? skillStatementFormat('XHP', amount) : scaled(skillDescriptionText('HP'));
+    switch (action) {
+        case 'Damage': {
+            const prefix = /^(Physical|Magical)/.exec(value)?.[1];
+            const base = prefix && !/^(Physical|Magical)(Attack|Defense)$/.test(value) ? value.slice(prefix.length) : value;
+            const damage = prefix ? scaled(skillDescriptionText(`${prefix}Damage`), base) : skillStatementFormat(value === 'Fixed' ? 'XFixedDamage' : 'XDamage', amount);
+            return skillStatementFormat('DealDamageX', damage, target);
+        }
+        case 'Heal': return skillStatementFormat('HealX', hp, target);
+        case 'Recover': return skillStatementFormat('HealXPerSecond', hp, target, time);
+        case 'Shield': return value === 'Normal' ? skillStatementFormat('GainShieldX', amount, target, '') : skillStatementFormat('GainStatShieldX', percent, stat, target, '');
+        case 'Buff':
+        case 'Debuff':
+        case 'Increase':
+        case 'Decrease': {
+            const flat = /^(PhysicalAttack|MagicalAttack|PhysicalDefense|MagicalDefense|MaxHP|Constitution|Strength|Agility|Intelligence)$/.test(value);
+            const magnitude = (action === 'Increase' || action === 'Decrease') && flat ? amount : percent;
+            return skillStatementFormat(action === 'Buff' || action === 'Increase' ? 'IncreaseX' : 'DecreaseX', stat, magnitude, target, time);
+        }
+        case 'StatusBuff':
+        case 'StatusDebuff':
+            return /^(Shell|TrueSight|SecondChance|Stun|Fracture|Taunt)$/.test(value)
+                ? skillStatementFormat('ApplyWithoutStacks', stat, target, time)
+                : skillStatementFormat('ApplyWithStacks', stat, amount, target, time);
+        case 'Dispel': return skillStatementFormat('DispelX', stat, target);
+        default: return [skillUnitActionText(action), stat, amount, time, target].filter(v => v !== '' && v != null).join(' · ');
+    }
+}
+
+function renderSkillUnit(unit) {
     if (!unit || !unit.Action) return '';
-    const values = [
-        skillUnitActionText(unit.Action),
-        skillTokenText(unit.Value),
-        unit.Multiplier !== null && unit.Multiplier !== undefined && unit.Multiplier !== '' ? String(unit.Multiplier) : '',
-        unit.Duration !== null && unit.Duration !== undefined && unit.Duration !== '' ? `${unit.Duration} ${skillDescriptionText('Second', 'sec')}` : '',
-        skillTargetText(unit)
-    ].filter(Boolean);
-    return `<div class="active-skill-unit"><div class="active-skill-unit-label">${escapeHtml(ui('skillUnit', 'Skill Unit'))} ${index + 1}</div><div class="active-skill-unit-line">${values.map(value => escapeHtml(value)).join('<span class="active-skill-unit-separator"> · </span>')}</div></div>`;
+    return `<div class="active-skill-unit"><div class="active-skill-unit-line">${escapeHtml(activeSkillStatement(unit))}</div></div>`;
 }
 
 function renderActiveSkillDescription(skill) {
