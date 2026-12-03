@@ -54,15 +54,46 @@ function renderPassiveSkillImage(skill, name, detail = false) {
     return `<div class="entity-image-slot ${sizeClass}"><img src="passiveskillsprite/${encodeURIComponent(sprite)}.png" alt="${escapeHtml(name)}" loading="${loading}" decoding="async" onerror="this.style.display='none'"></div>`;
 }
 
-function renderPassiveSkillUnit(unit, index) {
+function passiveSkillStatement(unit) {
+    const {Action: action, Value: value, Multiplier: amount} = unit;
+    const target = unit.Target ? skillTargetText(unit) : '';
+    const percent = `${amount}%`;
+    const stat = skillTokenText(value);
+    const format = skillStatementFormat;
+    const skill = (action === 'AdventureSkill' || action === 'Set') ? wiki.activeSkills.find(s => Number(s.ID) === Number(amount)) : null;
+    if (action === 'AdventureSkill' || action === 'Set') {
+        const name = skill ? activeSkillText(skill.ActiveSkillKey) : `#${amount}`;
+        return action === 'AdventureSkill' ? format('AutoBattleSkill', name, '') : format('ReplaceNormalAttackWith', name, target || skillDescriptionText('TargetOwn'));
+    }
+    if (action === 'Immune') return format('ImmuneX', stat, target);
+    if (action === 'Unlock') return format('EnableX', skillDescriptionText(value));
+    if (action === 'Shield') return value === 'Normal' ? `${format('GainShieldX', amount, target, '')} (${skillDescriptionText('OnBattleStart')})` : format('GainStatShieldX', percent, stat, target, skillDescriptionText('OnBattleStart'));
+    if (value === 'PhysicalReflect' || value === 'MagicalReflect') {
+        const kind = value === 'PhysicalReflect' ? 'Physical' : 'Magical';
+        return format('DamageReflectDescr', skillDescriptionText(`${kind}Damage`), skillTokenText(`${kind}Defense`)).replace(/X%/g, percent);
+    }
+    let label = stat;
+    let increase = action === 'Buff' || action === 'Increase';
+    let magnitude = percent;
+    const levels = ['FindRate','Drop','Monster','Trap'];
+    const flat = ['PhysicalAttack','MagicalAttack','PhysicalDefense','MagicalDefense','MaxHP','Constitution','Strength','Agility','Intelligence'];
+    if (levels.includes(value)) {
+        label = value === 'FindRate' ? skillDescriptionText('LootDropRate') : value === 'Drop' ? skillDescriptionText('MonsterDropRate') : format('XEncounterRate', stat);
+        magnitude = `${amount} ${skillDescriptionText('Level')}`;
+    } else if (value === 'Recruit') {
+        label = skillDescriptionText(action === 'Increase' || action === 'Decrease' ? 'RecruitTriggerChance' : 'RecruitSuccessChance');
+    } else if (value === 'MovementSpeed') {
+        label = skillDescriptionText('TravelingTime');
+        increase = !increase;
+    } else if (value === 'Coin' || value === 'Experience') {
+        label = format('XGained', value === 'Experience' ? skillDescriptionText('MonsterExperience') : stat);
+    } else if (flat.includes(value) && (action === 'Increase' || action === 'Decrease')) magnitude = amount;
+    return target ? format(increase ? 'IncreaseX' : 'DecreaseX', label, magnitude, target, '') : format(increase ? 'IncreaseNoTargetX' : 'DecreaseNoTargetX', label, magnitude, '');
+}
+
+function renderPassiveSkillUnit(unit) {
     if (!unit || !unit.Action) return '';
-    const values = [
-        typeof skillUnitActionText === 'function' ? skillUnitActionText(unit.Action) : readableSkillValue(unit.Action),
-        typeof skillTokenText === 'function' ? skillTokenText(unit.Value) : readableSkillValue(unit.Value),
-        unit.Multiplier !== null && unit.Multiplier !== undefined && unit.Multiplier !== '' ? String(unit.Multiplier) : '',
-        typeof skillTargetText === 'function' ? skillTargetText(unit) : [unit.Target, unit.AreaOfEffect].filter(Boolean).join(' · ')
-    ].filter(Boolean);
-    return `<div class="passive-skill-unit"><div class="passive-skill-unit-label">${escapeHtml(ui('skillUnit', 'Skill Unit'))} ${index + 1}</div><div class="passive-skill-unit-line">${values.map(value => escapeHtml(value)).join('<span class="passive-skill-unit-separator"> · </span>')}</div></div>`;
+    return `<div class="passive-skill-unit"><div class="passive-skill-unit-line">${escapeHtml(passiveSkillStatement(unit))}</div></div>`;
 }
 
 function renderPassiveSkillDescription(skill) {
