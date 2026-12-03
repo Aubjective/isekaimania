@@ -1,1 +1,902 @@
-{"Volt Weakness":{"Name":{"en":"Volt Weakness","zh-CN":"电压弱点","zh-TW":"電壓弱點"}},"Tide Weakness":{"Name":{"en":"Tide Weakness","zh-CN":"潮汐弱点","zh-TW":"潮汐弱點"}},"Frost Weakness":{"Name":{"en":"Frost Weakness","zh-CN":"霜冻弱点","zh-TW":"霜凍弱點"}},"Quake Weakness":{"Name":{"en":"Quake Weakness","zh-CN":"震地弱点","zh-TW":"震地弱點"}},"Radiant Weakness":{"Name":{"en":"Radiant Weakness","zh-CN":"璀璨弱点","zh-TW":"璀璨弱點"}},"Umbral Weakness":{"Name":{"en":"Umbral Weakness","zh-CN":"幽影弱点","zh-TW":"幽影弱點"}},"Kindled Grace":{"Name":{"en":"Kindled Grace","zh-CN":"圣火恩泽","zh-TW":"聖火恩澤"}},"Gentle Breeze":{"Name":{"en":"Gentle Breeze","zh-CN":"微疾","zh-TW":"微疾"}},"Nature Bloom":{"Name":{"en":"Nature Bloom","zh-CN":"万物生长","zh-TW":"萬物生長"}},"Water Flow":{"Name":{"en":"Water Flow","zh-CN":"行云流水","zh-TW":"行雲流水"}},"Earth Shelter":{"Name":{"en":"Earth Shelter","zh-CN":"地之庇护","zh-TW":"地之庇護"}},"Faith Prayer":{"Name":{"en":"Faith Prayer","zh-CN":"祷愿","zh-TW":"禱告"}},"Positive Charges":{"Name":{"en":"Anode","zh-CN":"正极","zh-TW":"正極"}},"Negative Charges":{"Name":{"en":"Cathode","zh-CN":"负极","zh-TW":"負極"}},"Static Field":{"Name":{"en":"Static Field","zh-CN":"静电场","zh-TW":"靜電場"}},"Healing Herb":{"Name":{"en":"Healing Herb","zh-CN":"药草","zh-TW":"藥草"}},"Poison Spit":{"Name":{"en":"Poison Spit","zh-CN":"毒喷","zh-TW":"毒噴"}},"Paralysis Sting":{"Name":{"en":"Paralyzing Sting","zh-CN":"麻痹尖刺","zh-TW":"麻痺尖刺"}},"Poison Sting":{"Name":{"en":"Poison Sting","zh-CN":"毒液尖刺","zh-TW":"毒液尖刺"}},"Screech":{"Name":{"en":"Screech","zh-CN":"刺耳声","zh-TW":"刺耳聲"}},"Paralyzing Gaze":{"Name":{"en":"Paralyzing Gaze","zh-CN":"麻痹凝视","zh-TW":"麻痺凝視"}},"Immobilize Trap":{"Name":{"en":"Immobilizing Trap","zh-CN":"麻痹陷阱","zh-TW":"麻痺陷阱"}},"Blind Dust":{"Name":{"en":"Blind Dust","zh-CN":"盲尘","zh-TW":"盲塵"}},"Snare Spell":{"Name":{"en":"Snare Spell","zh-CN":"缚咒","zh-TW":"縛咒"}},"Confusion Spell":{"Name":{"en":"Confusion Spell","zh-CN":"迷咒","zh-TW":"迷咒"}},"Web Spit":{"Name":{"en":"Web Spit","zh-CN":"吐丝","zh-TW":"吐絲"}},"Blitz Blade":{"Name":{"en":"Blitz Blade","zh-CN":"闪刃","zh-TW":"快閃刃"}},"Cutlass Play":{"Name":{"en":"Cutlass Play","zh-CN":"快刀戏","zh-TW":"快刀戲"}},"Vorpal Thrust":{"Name":{"en":"Vorpal Thrust","zh-CN":"贯通穿刺","zh-TW":"貫通穿刺"}},"Execution Strike":{"Name":{"en":"Execution Strike","zh-CN":"裁决重罚","zh-TW":"裁決重罰"}},"Dragon Claw":{"Name":{"en":"Dragon Claw","zh-CN":"龙爪","zh-TW":"龍爪"}},"Chain Assault":{"Name":{"en":"Chain Assault","zh-CN":"连贯突袭","zh-TW":"連貫突襲"}},"Arcane Burst":{"Name":{"en":"Arcane Burst","zh-CN":"奥术爆击","zh-TW":"奧術爆擊"}},"Gravity Crush":{"Name":{"en":"Gravity Crush","zh-CN":"重力压制","zh-TW":"重力壓制"}},"Wild Peck":{"Name":{"en":"Wild Peck","zh-CN":"狂喙","zh-TW":"狂喙"}},"Frenzy Punches":{"Name":{"en":"Frenzied Punches","zh-CN":"暴走拳击","zh-TW":"暴走拳擊"}},"Azure Assault":{"Name":{"en":"Azure Assault","zh-CN":"苍蓝突袭","zh-TW":"蒼藍突襲"}},"Crimson Assault":{"Name":{"en":"Crimson Assault","zh-CN":"绯红突袭","zh-TW":"緋紅突襲"}},"Heavy Axe Smash":{"Name":{"en":"Heavy Axe Smash","zh-CN":"蛮力斧劈","zh-TW":"蠻力斧劈"}},"Headshot":{"Name":{"en":"Headshot","zh-CN":"爆头","zh-TW":"爆頭"}},"Assassinate":{"Name":{"en":"Assassinate","zh-CN":"暗杀","zh-TW":"暗殺"}},"Precise Stab":{"Name":{"en":"Precision Stab","zh-CN":"精准连刺","zh-TW":"精準連刺"}},"Cannon Blast":{"Name":{"en":"Cannon Blast","zh-CN":"大炮击","zh-TW":"大砲擊"}},"Bombing Raids":{"Name":{"en":"Bombing Raid","zh-CN":"轰炸","zh-TW":"轟炸"}},"Triple Cannon":{"Name":{"en":"Triple Cannon","zh-CN":"三重炮击","zh-TW":"三重砲擊"}},"Buster Shot":{"Name":{"en":"Buster Shot","zh-CN":"冲击弹","zh-TW":"衝擊彈"}},"Blood Feast":{"Name":{"en":"Bloody Feast","zh-CN":"血腥盛宴","zh-TW":"血腥盛宴"}},"Soul Drain":{"Name":{"en":"Soul Drain","zh-CN":"摄魂","zh-TW":"攝魂"}},"Hyper Voice":{"Name":{"en":"Hyper Voice","zh-CN":"巨声","zh-TW":"大麥克"}},"Fish Bone Cleave":{"Name":{"en":"Fish Bone Cleave","zh-CN":"鱼骨劈击","zh-TW":"魚骨劈擊"}},"Fork Thrust":{"Name":{"en":"Fork Thrust","zh-CN":"叉子衝击","zh-TW":"叉子衝擊"}},"Headline Smash":{"Name":{"en":"Headline Smash","zh-CN":"报纸碎击","zh-TW":"報紙碎擊"}},"Brutal Devour":{"Name":{"en":"Brutal Devour","zh-CN":"残酷吞噬","zh-TW":"殘酷吞噬"}},"Grand Hammerfall":{"Name":{"en":"Grand Hammerfall","zh-CN":"重锤落下","zh-TW":"重錘落下"}},"King Kong Fist":{"Name":{"en":"King Kong Fist","zh-CN":"金刚拳","zh-TW":"金剛拳"}},"Burning Cleave":{"Name":{"en":"Burning Cleave","zh-CN":"烈焰斩劈","zh-TW":"烈焰斬劈"}},"Lava Plume":{"Name":{"en":"Lava Plume","zh-CN":"喷烟","zh-TW":"噴煙"}},"Flamethrower":{"Name":{"en":"Flamethrower","zh-CN":"喷射火焰","zh-TW":"噴射火焰"}},"Gale Rush":{"Name":{"en":"Gale Rush","zh-CN":"疾风冲锋","zh-TW":"疾風衝鋒"}},"Tornado":{"Name":{"en":"Tornado","zh-CN":"龙卷风","zh-TW":"龍捲風"}},"Nanjo Rage":{"Name":{"en":"Nanjo Rage","zh-CN":"南条发怒","zh-TW":"南條發怒"}},"Greatroot Crush":{"Name":{"en":"Greatroot Crush","zh-CN":"巨根碾压","zh-TW":"巨根碾壓"}},"Vine Storm":{"Name":{"en":"Vine Storm","zh-CN":"藤蔓风暴","zh-TW":"藤蔓風暴"}},"Electro Slash":{"Name":{"en":"Electro Slash","zh-CN":"雷电斩","zh-TW":"雷電斬"}},"Cyber Slash":{"Name":{"en":"Cyber Slash","zh-CN":"电子斩击","zh-TW":"電子斬擊"}},"Cyber Laser":{"Name":{"en":"Cyber Laser","zh-CN":"电子镭射","zh-TW":"電子鐳射"}},"Lightning Blitz":{"Name":{"en":"Lightning Blitz","zh-CN":"闪电突破","zh-TW":"閃電突破"}},"Thunderstorm":{"Name":{"en":"Thunderstorm","zh-CN":"雷暴","zh-TW":"雷暴"}},"Voltage Overload":{"Name":{"en":"Voltage Overload","zh-CN":"电压过载","zh-TW":"電壓過載"}},"Giant Snowball":{"Name":{"en":"Giant Snowball","zh-CN":"巨大的雪球","zh-TW":"巨大的雪球"}},"Tidal Crush":{"Name":{"en":"Tidal Crush","zh-CN":"潮汐粉碎","zh-TW":"潮汐粉碎"}},"Hydro Pump":{"Name":{"en":"Hydro Pump","zh-CN":"水炮","zh-TW":"水砲"}},"Frozen Slam":{"Name":{"en":"Glacial Slam","zh-CN":"冰河撞击","zh-TW":"冰河撞擊"}},"Boulder Crash":{"Name":{"en":"Boulder Crash","zh-CN":"岩石崩坠","zh-TW":"岩石崩墜"}},"Stone Edge":{"Name":{"en":"Stone Edge","zh-CN":"石刃","zh-TW":"石刃"}},"Sand Barrage":{"Name":{"en":"Sand Barrage","zh-CN":"沙砾弹幕","zh-TW":"沙礫彈幕"}},"Sandstorm":{"Name":{"en":"Sandstorm","zh-CN":"沙尘暴","zh-TW":"沙塵暴"}},"Sacred Cleave":{"Name":{"en":"Sacred Cleave","zh-CN":"圣洁斩劈","zh-TW":"聖潔斬劈"}},"Hallowed Blow":{"Name":{"en":"Hallowed Blow","zh-CN":"圣击","zh-TW":"聖擊"}},"Divine Ray":{"Name":{"en":"Divine Ray","zh-CN":"神圣光束","zh-TW":"神聖光束"}},"Night Decapitate":{"Name":{"en":"Night Decapitate","zh-CN":"斩首之夜","zh-TW":"斬首之夜"}},"Acid Boneyard":{"Name":{"en":"Acid Boneyard","zh-CN":"强酸骨场","zh-TW":"強酸骨場"}},"Void Sphere":{"Name":{"en":"Void Sphere","zh-CN":"虚空之玉","zh-TW":"虛空之玉"}},"Shadow Plunder":{"Name":{"en":"Shadow Plunder","zh-CN":"影之掠夺","zh-TW":"影之掠奪"}},"Fire Breath":{"Name":{"en":"Fire Breath","zh-CN":"烈焰吐息","zh-TW":"烈焰吐息"}},"Gale Breath":{"Name":{"en":"Gale Breath","zh-CN":"疾风吐息","zh-TW":"疾風吐息"}},"Lightning Breath":{"Name":{"en":"Lightning Breath","zh-CN":"雷鸣吐息","zh-TW":"雷鳴吐息"}},"Frozen Breath":{"Name":{"en":"Frozen Breath","zh-CN":"寒冰吐息","zh-TW":"寒冰吐息"}},"Acid Breath":{"Name":{"en":"Acid Breath","zh-CN":"酸液吐息","zh-TW":"酸液吐息"}},"Curaga":{"Name":{"en":"Curaga","zh-CN":"大疗伤","zh-TW":"大療傷"}},"Curaja":{"Name":{"en":"Curaja","zh-CN":"群疗伤","zh-TW":"群療傷"}},"Dragon Roar":{"Name":{"en":"Dragon's Roar","zh-CN":"龙之咆哮","zh-TW":"龍之咆哮"}},"Deadly Howl":{"Name":{"en":"Deadly Howl","zh-CN":"致命之嚎","zh-TW":"致命之嚎"}},"Crystal Mend":{"Name":{"en":"Crystal Mend","zh-CN":"晶棱愈合","zh-TW":"晶棱癒合"}},"Royal Command":{"Name":{"en":"Royal Command","zh-CN":"王室敕令","zh-TW":"王室敕令"}},"War Rhythm":{"Name":{"en":"War Drums","zh-CN":"战鼓","zh-TW":"戰鼓"}},"Reboot":{"Name":{"en":"Reboot","zh-CN":"重启","zh-TW":"重啟"}},"Rally Banner":{"Name":{"en":"Rally Banner","zh-CN":"集结战旗","zh-TW":"集結戰旗"}},"Fortress":{"Name":{"en":"Fortress","zh-CN":"堡垒","zh-TW":"堡壘"}},"Barrier Module":{"Name":{"en":"Barrier Module","zh-CN":"防御模块","zh-TW":"防禦模組"}}}
+{
+  "Volt Weakness": {
+    "Name": {
+      "en": "Volt Weakness",
+      "zh-CN": "电压弱点",
+      "zh-TW": "電壓弱點",
+      "ja": "電圧の弱点",
+      "ru": "Уязвимость к электричеству"
+    }
+  },
+  "Tide Weakness": {
+    "Name": {
+      "en": "Tide Weakness",
+      "zh-CN": "潮汐弱点",
+      "zh-TW": "潮汐弱點",
+      "ja": "潮の弱点",
+      "ru": "Уязвимость к приливу"
+    }
+  },
+  "Frost Weakness": {
+    "Name": {
+      "en": "Frost Weakness",
+      "zh-CN": "霜冻弱点",
+      "zh-TW": "霜凍弱點",
+      "ja": "霜の弱点",
+      "ru": "Уязвимость к морозу"
+    }
+  },
+  "Quake Weakness": {
+    "Name": {
+      "en": "Quake Weakness",
+      "zh-CN": "震地弱点",
+      "zh-TW": "震地弱點",
+      "ja": "地震の弱点",
+      "ru": "Уязвимость к землетрясению"
+    }
+  },
+  "Radiant Weakness": {
+    "Name": {
+      "en": "Radiant Weakness",
+      "zh-CN": "璀璨弱点",
+      "zh-TW": "璀璨弱點",
+      "ja": "光の弱点",
+      "ru": "Уязвимость к сиянию"
+    }
+  },
+  "Umbral Weakness": {
+    "Name": {
+      "en": "Umbral Weakness",
+      "zh-CN": "幽影弱点",
+      "zh-TW": "幽影弱點",
+      "ja": "影の弱点",
+      "ru": "Уязвимость к тени"
+    }
+  },
+  "Kindled Grace": {
+    "Name": {
+      "en": "Kindled Grace",
+      "zh-CN": "圣火恩泽",
+      "zh-TW": "聖火恩澤",
+      "ja": "灯火の恩恵",
+      "ru": "Благодать пламени"
+    }
+  },
+  "Gentle Breeze": {
+    "Name": {
+      "en": "Gentle Breeze",
+      "zh-CN": "微疾",
+      "zh-TW": "微疾",
+      "ja": "そよ風",
+      "ru": "Лёгкий ветерок"
+    }
+  },
+  "Nature Bloom": {
+    "Name": {
+      "en": "Nature Bloom",
+      "zh-CN": "万物生长",
+      "zh-TW": "萬物生長",
+      "ja": "自然の開花",
+      "ru": "Цветение природы"
+    }
+  },
+  "Water Flow": {
+    "Name": {
+      "en": "Water Flow",
+      "zh-CN": "行云流水",
+      "zh-TW": "行雲流水",
+      "ja": "水の流れ",
+      "ru": "Поток воды"
+    }
+  },
+  "Earth Shelter": {
+    "Name": {
+      "en": "Earth Shelter",
+      "zh-CN": "地之庇护",
+      "zh-TW": "地之庇護",
+      "ja": "大地の庇護",
+      "ru": "Укрытие земли"
+    }
+  },
+  "Faith Prayer": {
+    "Name": {
+      "en": "Prayer of Faith",
+      "zh-CN": "祷愿",
+      "zh-TW": "禱告",
+      "ja": "信仰の祈り",
+      "ru": "Молитва веры"
+    }
+  },
+  "Positive Charges": {
+    "Name": {
+      "en": "Anode",
+      "zh-CN": "正极",
+      "zh-TW": "正極",
+      "ja": "陽極",
+      "ru": "Анод"
+    }
+  },
+  "Negative Charges": {
+    "Name": {
+      "en": "Cathode",
+      "zh-CN": "负极",
+      "zh-TW": "負極",
+      "ja": "陰極",
+      "ru": "Катод"
+    }
+  },
+  "Static Field": {
+    "Name": {
+      "en": "Static Field",
+      "zh-CN": "静电场",
+      "zh-TW": "靜電場",
+      "ja": "静電場",
+      "ru": "Статическое поле"
+    }
+  },
+  "Healing Herb": {
+    "Name": {
+      "en": "Healing Herb",
+      "zh-CN": "药草",
+      "zh-TW": "藥草",
+      "ja": "回復の薬草",
+      "ru": "Лечебная трава"
+    }
+  },
+  "Poison Spit": {
+    "Name": {
+      "en": "Poison Spit",
+      "zh-CN": "毒喷",
+      "zh-TW": "毒噴",
+      "ja": "毒吐き",
+      "ru": "Ядовитый плевок"
+    }
+  },
+  "Paralysis Sting": {
+    "Name": {
+      "en": "Paralyzing Sting",
+      "zh-CN": "麻痹尖刺",
+      "zh-TW": "麻痺尖刺",
+      "ja": "麻痺の針",
+      "ru": "Парализующее жало"
+    }
+  },
+  "Poison Sting": {
+    "Name": {
+      "en": "Poison Sting",
+      "zh-CN": "毒液尖刺",
+      "zh-TW": "毒液尖刺",
+      "ja": "どくばり",
+      "ru": "Ядовитое жало"
+    }
+  },
+  "Screech": {
+    "Name": {
+      "en": "Screech",
+      "zh-CN": "刺耳声",
+      "zh-TW": "刺耳聲",
+      "ja": "いやなおと",
+      "ru": "Визг"
+    }
+  },
+  "Paralyzing Gaze": {
+    "Name": {
+      "en": "Paralyzing Gaze",
+      "zh-CN": "麻痹凝视",
+      "zh-TW": "麻痺凝視",
+      "ja": "麻痺の眼差し",
+      "ru": "Парализующий взгляд"
+    }
+  },
+  "Immobilize Trap": {
+    "Name": {
+      "en": "Immobilizing Trap",
+      "zh-CN": "麻痹陷阱",
+      "zh-TW": "麻痺陷阱",
+      "ja": "足止めの罠",
+      "ru": "Обездвиживающая ловушка"
+    }
+  },
+  "Blind Dust": {
+    "Name": {
+      "en": "Blind Dust",
+      "zh-CN": "盲尘",
+      "zh-TW": "盲塵",
+      "ja": "暗闇の粉",
+      "ru": "Ослепляющая пыль"
+    }
+  },
+  "Snare Spell": {
+    "Name": {
+      "en": "Snare Spell",
+      "zh-CN": "缚咒",
+      "zh-TW": "縛咒",
+      "ja": "束縛の呪文",
+      "ru": "Опутывающее заклинание"
+    }
+  },
+  "Confusion Spell": {
+    "Name": {
+      "en": "Confusion Spell",
+      "zh-CN": "迷咒",
+      "zh-TW": "迷咒",
+      "ja": "混乱の呪文",
+      "ru": "Заклинание замешательства"
+    }
+  },
+  "Web Spit": {
+    "Name": {
+      "en": "Web Spit",
+      "zh-CN": "吐丝",
+      "zh-TW": "吐絲",
+      "ja": "糸吐き",
+      "ru": "Плевок паутиной"
+    }
+  },
+  "Blitz Blade": {
+    "Name": {
+      "en": "Blitz Blade",
+      "zh-CN": "闪刃",
+      "zh-TW": "快閃刃",
+      "ja": "閃光の刃",
+      "ru": "Молниеносный клинок"
+    }
+  },
+  "Cutlass Play": {
+    "Name": {
+      "en": "Cutlass Play",
+      "zh-CN": "快刀戏",
+      "zh-TW": "快刀戲",
+      "ja": "カトラスの舞",
+      "ru": "Игра абордажной саблей"
+    }
+  },
+  "Vorpal Thrust": {
+    "Name": {
+      "en": "Vorpal Thrust",
+      "zh-CN": "贯通穿刺",
+      "zh-TW": "貫通穿刺",
+      "ja": "ヴォーパルスラスト",
+      "ru": "Смертоносный выпад"
+    }
+  },
+  "Execution Strike": {
+    "Name": {
+      "en": "Execution Strike",
+      "zh-CN": "裁决重罚",
+      "zh-TW": "裁決重罰",
+      "ja": "処刑の一撃",
+      "ru": "Казнящий удар"
+    }
+  },
+  "Dragon Claw": {
+    "Name": {
+      "en": "Dragon Claw",
+      "zh-CN": "龙爪",
+      "zh-TW": "龍爪",
+      "ja": "ドラゴンクロー",
+      "ru": "Коготь дракона"
+    }
+  },
+  "Chain Assault": {
+    "Name": {
+      "en": "Chain Assault",
+      "zh-CN": "连贯突袭",
+      "zh-TW": "連貫突襲",
+      "ja": "連鎖強襲",
+      "ru": "Цепной штурм"
+    }
+  },
+  "Arcane Burst": {
+    "Name": {
+      "en": "Arcane Burst",
+      "zh-CN": "奥术爆击",
+      "zh-TW": "奧術爆擊",
+      "ja": "秘術の爆発",
+      "ru": "Магический взрыв"
+    }
+  },
+  "Gravity Crush": {
+    "Name": {
+      "en": "Gravity Crush",
+      "zh-CN": "重力压制",
+      "zh-TW": "重力壓制",
+      "ja": "重力圧壊",
+      "ru": "Гравитационное сжатие"
+    }
+  },
+  "Wild Peck": {
+    "Name": {
+      "en": "Wild Peck",
+      "zh-CN": "狂喙",
+      "zh-TW": "狂喙",
+      "ja": "荒ぶるくちばし",
+      "ru": "Дикий клевок"
+    }
+  },
+  "Frenzy Punches": {
+    "Name": {
+      "en": "Frenzied Punches",
+      "zh-CN": "暴走拳击",
+      "zh-TW": "暴走拳擊",
+      "ja": "狂乱の連打",
+      "ru": "Неистовые удары"
+    }
+  },
+  "Azure Assault": {
+    "Name": {
+      "en": "Azure Assault",
+      "zh-CN": "苍蓝突袭",
+      "zh-TW": "蒼藍突襲",
+      "ja": "蒼の強襲",
+      "ru": "Лазурный штурм"
+    }
+  },
+  "Crimson Assault": {
+    "Name": {
+      "en": "Crimson Assault",
+      "zh-CN": "绯红突袭",
+      "zh-TW": "緋紅突襲",
+      "ja": "紅の強襲",
+      "ru": "Багровый штурм"
+    }
+  },
+  "Heavy Axe Smash": {
+    "Name": {
+      "en": "Heavy Axe Smash",
+      "zh-CN": "蛮力斧劈",
+      "zh-TW": "蠻力斧劈",
+      "ja": "重斧の強打",
+      "ru": "Удар тяжёлым топором"
+    }
+  },
+  "Headshot": {
+    "Name": {
+      "en": "Headshot",
+      "zh-CN": "爆头",
+      "zh-TW": "爆頭",
+      "ja": "ヘッドショット",
+      "ru": "Выстрел в голову"
+    }
+  },
+  "Assassinate": {
+    "Name": {
+      "en": "Assassinate",
+      "zh-CN": "暗杀",
+      "zh-TW": "暗殺",
+      "ja": "暗殺",
+      "ru": "Убийство"
+    }
+  },
+  "Precise Stab": {
+    "Name": {
+      "en": "Precision Stab",
+      "zh-CN": "精准连刺",
+      "zh-TW": "精準連刺",
+      "ja": "精密刺突",
+      "ru": "Точный укол"
+    }
+  },
+  "Cannon Blast": {
+    "Name": {
+      "en": "Cannon Blast",
+      "zh-CN": "大炮击",
+      "zh-TW": "大砲擊",
+      "ja": "砲撃",
+      "ru": "Пушечный выстрел"
+    }
+  },
+  "Bombing Raids": {
+    "Name": {
+      "en": "Bombing Raid",
+      "zh-CN": "轰炸",
+      "zh-TW": "轟炸",
+      "ja": "爆撃",
+      "ru": "Бомбардировка"
+    }
+  },
+  "Triple Cannon": {
+    "Name": {
+      "en": "Triple Cannon",
+      "zh-CN": "三重炮击",
+      "zh-TW": "三重砲擊",
+      "ja": "三連砲撃",
+      "ru": "Тройная канонада"
+    }
+  },
+  "Buster Shot": {
+    "Name": {
+      "en": "Buster Shot",
+      "zh-CN": "冲击弹",
+      "zh-TW": "衝擊彈",
+      "ja": "バスターショット",
+      "ru": "Сокрушающий выстрел"
+    }
+  },
+  "Blood Feast": {
+    "Name": {
+      "en": "Bloody Feast",
+      "zh-CN": "血腥盛宴",
+      "zh-TW": "血腥盛宴",
+      "ja": "血の饗宴",
+      "ru": "Кровавый пир"
+    }
+  },
+  "Soul Drain": {
+    "Name": {
+      "en": "Soul Drain",
+      "zh-CN": "摄魂",
+      "zh-TW": "攝魂",
+      "ja": "魂の吸収",
+      "ru": "Поглощение души"
+    }
+  },
+  "Hyper Voice": {
+    "Name": {
+      "en": "Hyper Voice",
+      "zh-CN": "巨声",
+      "zh-TW": "大麥克",
+      "ja": "ハイパーボイス",
+      "ru": "Гиперголос"
+    }
+  },
+  "Fish Bone Cleave": {
+    "Name": {
+      "en": "Fish Bone Cleave",
+      "zh-CN": "鱼骨劈击",
+      "zh-TW": "魚骨劈擊",
+      "ja": "魚骨の斬撃",
+      "ru": "Разрез рыбьей костью"
+    }
+  },
+  "Fork Thrust": {
+    "Name": {
+      "en": "Fork Thrust",
+      "zh-CN": "叉子衝击",
+      "zh-TW": "叉子衝擊",
+      "ja": "フォークの突き",
+      "ru": "Выпад вилкой"
+    }
+  },
+  "Headline Smash": {
+    "Name": {
+      "en": "Headline Smash",
+      "zh-CN": "报纸碎击",
+      "zh-TW": "報紙碎擊",
+      "ja": "見出しの強打",
+      "ru": "Удар заголовком"
+    }
+  },
+  "Brutal Devour": {
+    "Name": {
+      "en": "Brutal Devour",
+      "zh-CN": "残酷吞噬",
+      "zh-TW": "殘酷吞噬",
+      "ja": "残虐な捕食",
+      "ru": "Жестокое пожирание"
+    }
+  },
+  "Grand Hammerfall": {
+    "Name": {
+      "en": "Grand Hammerfall",
+      "zh-CN": "重锤落下",
+      "zh-TW": "重錘落下",
+      "ja": "大槌落とし",
+      "ru": "Падение великого молота"
+    }
+  },
+  "King Kong Fist": {
+    "Name": {
+      "en": "King Kong Fist",
+      "zh-CN": "金刚拳",
+      "zh-TW": "金剛拳",
+      "ja": "キングコングの拳",
+      "ru": "Кулак Кинг-Конга"
+    }
+  },
+  "Burning Cleave": {
+    "Name": {
+      "en": "Burning Cleave",
+      "zh-CN": "烈焰斩劈",
+      "zh-TW": "烈焰斬劈",
+      "ja": "燃える薙ぎ払い",
+      "ru": "Пылающий разрез"
+    }
+  },
+  "Lava Plume": {
+    "Name": {
+      "en": "Lava Plume",
+      "zh-CN": "喷烟",
+      "zh-TW": "噴煙",
+      "ja": "ふんえん",
+      "ru": "Лавовый шлейф"
+    }
+  },
+  "Flamethrower": {
+    "Name": {
+      "en": "Flamethrower",
+      "zh-CN": "喷射火焰",
+      "zh-TW": "噴射火焰",
+      "ja": "かえんほうしゃ",
+      "ru": "Огнемёт"
+    }
+  },
+  "Gale Rush": {
+    "Name": {
+      "en": "Gale Rush",
+      "zh-CN": "疾风冲锋",
+      "zh-TW": "疾風衝鋒",
+      "ja": "疾風突進",
+      "ru": "Шквальный натиск"
+    }
+  },
+  "Tornado": {
+    "Name": {
+      "en": "Tornado",
+      "zh-CN": "龙卷风",
+      "zh-TW": "龍捲風",
+      "ja": "竜巻",
+      "ru": "Торнадо"
+    }
+  },
+  "Nanjo Rage": {
+    "Name": {
+      "en": "Nanjo Rage",
+      "zh-CN": "南条发怒",
+      "zh-TW": "南條發怒",
+      "ja": "南条の怒り",
+      "ru": "Ярость Нандзё"
+    }
+  },
+  "Greatroot Crush": {
+    "Name": {
+      "en": "Greatroot Crush",
+      "zh-CN": "巨根碾压",
+      "zh-TW": "巨根碾壓",
+      "ja": "巨根の圧砕",
+      "ru": "Удар великого корня"
+    }
+  },
+  "Vine Storm": {
+    "Name": {
+      "en": "Vine Storm",
+      "zh-CN": "藤蔓风暴",
+      "zh-TW": "藤蔓風暴",
+      "ja": "つるの嵐",
+      "ru": "Буря лоз"
+    }
+  },
+  "Electro Slash": {
+    "Name": {
+      "en": "Electro Slash",
+      "zh-CN": "雷电斩",
+      "zh-TW": "雷電斬",
+      "ja": "電光の斬撃",
+      "ru": "Электрический разрез"
+    }
+  },
+  "Cyber Slash": {
+    "Name": {
+      "en": "Cyber Slash",
+      "zh-CN": "电子斩击",
+      "zh-TW": "電子斬擊",
+      "ja": "サイバースラッシュ",
+      "ru": "Киберразрез"
+    }
+  },
+  "Cyber Laser": {
+    "Name": {
+      "en": "Cyber Laser",
+      "zh-CN": "电子镭射",
+      "zh-TW": "電子鐳射",
+      "ja": "サイバーレーザー",
+      "ru": "Киберлазер"
+    }
+  },
+  "Lightning Blitz": {
+    "Name": {
+      "en": "Lightning Blitz",
+      "zh-CN": "闪电突破",
+      "zh-TW": "閃電突破",
+      "ja": "稲妻の突撃",
+      "ru": "Молниеносный натиск"
+    }
+  },
+  "Thunderstorm": {
+    "Name": {
+      "en": "Thunderstorm",
+      "zh-CN": "雷暴",
+      "zh-TW": "雷暴",
+      "ja": "雷雨",
+      "ru": "Гроза"
+    }
+  },
+  "Voltage Overload": {
+    "Name": {
+      "en": "Voltage Overload",
+      "zh-CN": "电压过载",
+      "zh-TW": "電壓過載",
+      "ja": "電圧過負荷",
+      "ru": "Перегрузка напряжения"
+    }
+  },
+  "Giant Snowball": {
+    "Name": {
+      "en": "Giant Snowball",
+      "zh-CN": "巨大的雪球",
+      "zh-TW": "巨大的雪球",
+      "ja": "巨大な雪玉",
+      "ru": "Гигантский снежок"
+    }
+  },
+  "Tidal Crush": {
+    "Name": {
+      "en": "Tidal Crush",
+      "zh-CN": "潮汐粉碎",
+      "zh-TW": "潮汐粉碎",
+      "ja": "潮流の圧砕",
+      "ru": "Приливное сокрушение"
+    }
+  },
+  "Hydro Pump": {
+    "Name": {
+      "en": "Hydro Pump",
+      "zh-CN": "水炮",
+      "zh-TW": "水砲",
+      "ja": "ハイドロポンプ",
+      "ru": "Гидропомпа"
+    }
+  },
+  "Frozen Slam": {
+    "Name": {
+      "en": "Glacial Slam",
+      "zh-CN": "冰河撞击",
+      "zh-TW": "冰河撞擊",
+      "ja": "氷河の強打",
+      "ru": "Ледниковый удар"
+    }
+  },
+  "Boulder Crash": {
+    "Name": {
+      "en": "Boulder Crash",
+      "zh-CN": "岩石崩坠",
+      "zh-TW": "岩石崩墜",
+      "ja": "大岩崩し",
+      "ru": "Обвал валунов"
+    }
+  },
+  "Stone Edge": {
+    "Name": {
+      "en": "Stone Edge",
+      "zh-CN": "石刃",
+      "zh-TW": "石刃",
+      "ja": "ストーンエッジ",
+      "ru": "Каменное остриё"
+    }
+  },
+  "Sand Barrage": {
+    "Name": {
+      "en": "Sand Barrage",
+      "zh-CN": "沙砾弹幕",
+      "zh-TW": "沙礫彈幕",
+      "ja": "砂の弾幕",
+      "ru": "Песчаный залп"
+    }
+  },
+  "Sandstorm": {
+    "Name": {
+      "en": "Sandstorm",
+      "zh-CN": "沙尘暴",
+      "zh-TW": "沙塵暴",
+      "ja": "すなあらし",
+      "ru": "Песчаная буря"
+    }
+  },
+  "Sacred Cleave": {
+    "Name": {
+      "en": "Sacred Cleave",
+      "zh-CN": "圣洁斩劈",
+      "zh-TW": "聖潔斬劈",
+      "ja": "聖なる斬撃",
+      "ru": "Священный разрез"
+    }
+  },
+  "Hallowed Blow": {
+    "Name": {
+      "en": "Hallowed Blow",
+      "zh-CN": "圣击",
+      "zh-TW": "聖擊",
+      "ja": "聖なる一撃",
+      "ru": "Освящённый удар"
+    }
+  },
+  "Divine Ray": {
+    "Name": {
+      "en": "Divine Ray",
+      "zh-CN": "神圣光束",
+      "zh-TW": "神聖光束",
+      "ja": "神聖光線",
+      "ru": "Божественный луч"
+    }
+  },
+  "Night Decapitate": {
+    "Name": {
+      "en": "Night Decapitate",
+      "zh-CN": "斩首之夜",
+      "zh-TW": "斬首之夜",
+      "ja": "夜の首刈り",
+      "ru": "Ночное обезглавливание"
+    }
+  },
+  "Acid Boneyard": {
+    "Name": {
+      "en": "Acid Boneyard",
+      "zh-CN": "强酸骨场",
+      "zh-TW": "強酸骨場",
+      "ja": "酸の骨塚",
+      "ru": "Кислотное кладбище"
+    }
+  },
+  "Void Sphere": {
+    "Name": {
+      "en": "Void Sphere",
+      "zh-CN": "虚空之玉",
+      "zh-TW": "虛空之玉",
+      "ja": "虚空の球",
+      "ru": "Сфера пустоты"
+    }
+  },
+  "Shadow Plunder": {
+    "Name": {
+      "en": "Shadow Plunder",
+      "zh-CN": "影之掠夺",
+      "zh-TW": "影之掠奪",
+      "ja": "影の略奪",
+      "ru": "Теневой грабёж"
+    }
+  },
+  "Fire Breath": {
+    "Name": {
+      "en": "Fire Breath",
+      "zh-CN": "烈焰吐息",
+      "zh-TW": "烈焰吐息",
+      "ja": "炎の息",
+      "ru": "Огненное дыхание"
+    }
+  },
+  "Gale Breath": {
+    "Name": {
+      "en": "Gale Breath",
+      "zh-CN": "疾风吐息",
+      "zh-TW": "疾風吐息",
+      "ja": "疾風の息",
+      "ru": "Шквальное дыхание"
+    }
+  },
+  "Lightning Breath": {
+    "Name": {
+      "en": "Lightning Breath",
+      "zh-CN": "雷鸣吐息",
+      "zh-TW": "雷鳴吐息",
+      "ja": "稲妻の息",
+      "ru": "Дыхание молнии"
+    }
+  },
+  "Frozen Breath": {
+    "Name": {
+      "en": "Frozen Breath",
+      "zh-CN": "寒冰吐息",
+      "zh-TW": "寒冰吐息",
+      "ja": "氷結の息",
+      "ru": "Леденящее дыхание"
+    }
+  },
+  "Acid Breath": {
+    "Name": {
+      "en": "Acid Breath",
+      "zh-CN": "酸液吐息",
+      "zh-TW": "酸液吐息",
+      "ja": "酸の息",
+      "ru": "Кислотное дыхание"
+    }
+  },
+  "Curaga": {
+    "Name": {
+      "en": "Curaga",
+      "zh-CN": "大疗伤",
+      "zh-TW": "大療傷",
+      "ja": "ケアルガ",
+      "ru": "Курага"
+    }
+  },
+  "Curaja": {
+    "Name": {
+      "en": "Curaja",
+      "zh-CN": "群疗伤",
+      "zh-TW": "群療傷",
+      "ja": "ケアルジャ",
+      "ru": "Кураджа"
+    }
+  },
+  "Dragon Roar": {
+    "Name": {
+      "en": "Dragon's Roar",
+      "zh-CN": "龙之咆哮",
+      "zh-TW": "龍之咆哮",
+      "ja": "竜の咆哮",
+      "ru": "Рёв дракона"
+    }
+  },
+  "Deadly Howl": {
+    "Name": {
+      "en": "Deadly Howl",
+      "zh-CN": "致命之嚎",
+      "zh-TW": "致命之嚎",
+      "ja": "死の遠吠え",
+      "ru": "Смертоносный вой"
+    }
+  },
+  "Crystal Mend": {
+    "Name": {
+      "en": "Crystal Mend",
+      "zh-CN": "晶棱愈合",
+      "zh-TW": "晶棱癒合",
+      "ja": "結晶の癒し",
+      "ru": "Кристальное исцеление"
+    }
+  },
+  "Royal Command": {
+    "Name": {
+      "en": "Royal Command",
+      "zh-CN": "王室敕令",
+      "zh-TW": "王室敕令",
+      "ja": "王の命令",
+      "ru": "Королевский приказ"
+    }
+  },
+  "War Rhythm": {
+    "Name": {
+      "en": "War Drums",
+      "zh-CN": "战鼓",
+      "zh-TW": "戰鼓",
+      "ja": "戦鼓",
+      "ru": "Боевые барабаны"
+    }
+  },
+  "Reboot": {
+    "Name": {
+      "en": "Reboot",
+      "zh-CN": "重启",
+      "zh-TW": "重啟",
+      "ja": "再起動",
+      "ru": "Перезапуск"
+    }
+  },
+  "Rally Banner": {
+    "Name": {
+      "en": "Rally Banner",
+      "zh-CN": "集结战旗",
+      "zh-TW": "集結戰旗",
+      "ja": "集結の旗",
+      "ru": "Знамя сбора"
+    }
+  },
+  "Fortress": {
+    "Name": {
+      "en": "Fortress",
+      "zh-CN": "堡垒",
+      "zh-TW": "堡壘",
+      "ja": "要塞",
+      "ru": "Крепость"
+    }
+  },
+  "Barrier Module": {
+    "Name": {
+      "en": "Barrier Module",
+      "zh-CN": "防御模块",
+      "zh-TW": "防禦模組",
+      "ja": "障壁モジュール",
+      "ru": "Модуль барьера"
+    }
+  }
+}

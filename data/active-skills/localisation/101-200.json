@@ -1,1 +1,902 @@
-{"Dull":{"Name":{"en":"Dull","zh-CN":"愚钝","zh-TW":"愚鈍"}},"Provoke":{"Name":{"en":"Provoke","zh-CN":"挑衅","zh-TW":"挑釁"}},"Quick Step":{"Name":{"en":"Quick Step","zh-CN":"快步","zh-TW":"快步"}},"Heavy Smash":{"Name":{"en":"Heavy Smash","zh-CN":"重袭","zh-TW":"重襲"}},"Wide Slash":{"Name":{"en":"Wide Slash","zh-CN":"横斩","zh-TW":"橫斬"}},"Body Slam":{"Name":{"en":"Body Slam","zh-CN":"泰山压顶","zh-TW":"泰山壓頂"}},"Double Slash":{"Name":{"en":"Doubleslash","zh-CN":"双重斩击","zh-TW":"雙重斬擊"}},"Cross Slash":{"Name":{"en":"Cross Slash","zh-CN":"交叉斩","zh-TW":"交叉斬"}},"Cross Axe Strike":{"Name":{"en":"Cross Axe Strike","zh-CN":"交叉斧劈","zh-TW":"交叉斧劈"}},"Piercing Strike":{"Name":{"en":"Piercing Strike","zh-CN":"贯穿刺","zh-TW":"貫穿刺"}},"Engulf":{"Name":{"en":"Engulf","zh-CN":"吞噬","zh-TW":"吞噬"}},"Backstab":{"Name":{"en":"Backstab","zh-CN":"背刺","zh-TW":"背刺"}},"Leap Strike":{"Name":{"en":"Leap Strike","zh-CN":"凌空破","zh-TW":"凌空破"}},"Fierce Claw":{"Name":{"en":"Feral Claws","zh-CN":"凶爪","zh-TW":"兇爪"}},"Fury Cutter":{"Name":{"en":"Fury Cutter","zh-CN":"持续切割","zh-TW":"持續切割"}},"Golem Punch":{"Name":{"en":"Golem Punch","zh-CN":"魔像拳","zh-TW":"魔像拳"}},"Shield Break":{"Name":{"en":"Shield Break","zh-CN":"破防","zh-TW":"破防"}},"Headbutt":{"Name":{"en":"Headbutt","zh-CN":"头槌","zh-TW":"頭槌"}},"Charging Horn":{"Name":{"en":"Charging Horn","zh-CN":"角冲击","zh-TW":"角衝擊"}},"Drive Over":{"Name":{"en":"Steamroller","zh-CN":"碾路","zh-TW":"輾路"}},"Rapid Spin":{"Name":{"en":"Rapid Spin","zh-CN":"快速旋转","zh-TW":"快速旋轉"}},"Arcane Bolt":{"Name":{"en":"Arcane Bolt","zh-CN":"奥术箭","zh-TW":"奧術箭"}},"Mana Wave":{"Name":{"en":"Mana Wave","zh-CN":"法力波动","zh-TW":"法力波動"}},"Tome Swarm":{"Name":{"en":"Tome Swarm","zh-CN":"书卷群","zh-TW":"書卷群"}},"Fire Ring":{"Name":{"en":"Ring of Fire","zh-CN":"火环","zh-TW":"火環"}},"Flame Slash":{"Name":{"en":"Flame Slash","zh-CN":"火焰斩","zh-TW":"火焰斬"}},"Fireballs":{"Name":{"en":"Fireballs","zh-CN":"火球","zh-TW":"火球"}},"Kitsunebi":{"Name":{"en":"Kitsunebi","zh-CN":"狐火","zh-TW":"狐狸火"}},"Sky Assault":{"Name":{"en":"Sky Assault","zh-CN":"天空突击","zh-TW":"天空突擊"}},"Aero Cutter":{"Name":{"en":"Aero Cutter","zh-CN":"真空刃","zh-TW":"真空刃"}},"Wind Blade":{"Name":{"en":"Wind Blade","zh-CN":"风刃","zh-TW":"風刃"}},"Thorn Vines":{"Name":{"en":"Entangling Thorns","zh-CN":"纠缠的荆棘","zh-TW":"糾纏的荊棘"}},"Nature Grasp":{"Name":{"en":"Nature Grasp","zh-CN":"木之缠","zh-TW":"木之纏"}},"Voltage Strike":{"Name":{"en":"Voltage Strike","zh-CN":"伏特击","zh-TW":"伏特擊"}},"Leech Current":{"Name":{"en":"Leech Current","zh-CN":"吸取电能","zh-TW":"吸取電能"}},"Shock Wave":{"Name":{"en":"Shock Wave","zh-CN":"冲击波","zh-TW":"衝擊波"}},"Sea Assault":{"Name":{"en":"Sea Assault","zh-CN":"海面突击","zh-TW":"海面突擊"}},"Water Surge":{"Name":{"en":"Water Surge","zh-CN":"水涌","zh-TW":"水湧"}},"Icicles Crash":{"Name":{"en":"Icicle Crash","zh-CN":"冰柱崩溃","zh-TW":"冰柱崩潰"}},"Frost Spear":{"Name":{"en":"Icicle Spear","zh-CN":"冰锥","zh-TW":"冰錐"}},"Ground Assault":{"Name":{"en":"Ground Assault","zh-CN":"陆地突击","zh-TW":"陸地突擊"}},"Rock Tomb":{"Name":{"en":"Rock Tomb","zh-CN":"岩石封锁","zh-TW":"岩石封鎖"}},"Mud Shot":{"Name":{"en":"Mud Shot","zh-CN":"泥巴射击","zh-TW":"泥巴射擊"}},"Sand Fall":{"Name":{"en":"Sand Fall","zh-CN":"沙崩","zh-TW":"沙崩"}},"Dust Wave":{"Name":{"en":"Dust Wave","zh-CN":"尘波","zh-TW":"塵波"}},"Halo Strike":{"Name":{"en":"Halo Strike","zh-CN":"光环冲击","zh-TW":"光環衝擊"}},"Purify Light":{"Name":{"en":"Purify Light","zh-CN":"净化之光","zh-TW":"淨化之光"}},"Silent Edge":{"Name":{"en":"Silent Edge","zh-CN":"暗夜斩","zh-TW":"暗夜斬"}},"Zombie Bite":{"Name":{"en":"Zombie Bite","zh-CN":"僵尸咬","zh-TW":"殭屍咬"}},"Dark Pulse":{"Name":{"en":"Dark Pulse","zh-CN":"暗之脉冲","zh-TW":"暗之脈衝"}},"Fire Fang":{"Name":{"en":"Fire Fang","zh-CN":"火牙","zh-TW":"火牙"}},"Aero Fang":{"Name":{"en":"Aero Fang","zh-CN":"空牙","zh-TW":"空牙"}},"Wood Fang":{"Name":{"en":"Wood Fang","zh-CN":"木牙","zh-TW":"木牙"}},"Thunder Fang":{"Name":{"en":"Thunder Fang","zh-CN":"雷牙","zh-TW":"雷牙"}},"Ice Fang":{"Name":{"en":"Ice Fang","zh-CN":"冰牙","zh-TW":"冰牙"}},"Stone Fang":{"Name":{"en":"Stone Fang","zh-CN":"石牙","zh-TW":"石牙"}},"Radiant Fang":{"Name":{"en":"Radiant Fang","zh-CN":"光牙","zh-TW":"光牙"}},"Night Fang":{"Name":{"en":"Night Fang","zh-CN":"夜牙","zh-TW":"夜牙"}},"Venom Fang":{"Name":{"en":"Venom Fang","zh-CN":"毒牙","zh-TW":"毒牙"}},"Repair":{"Name":{"en":"Repair","zh-CN":"修理","zh-TW":"修理"}},"Meditate":{"Name":{"en":"Meditate","zh-CN":"冥思","zh-TW":"冥思"}},"Temper":{"Name":{"en":"Temper","zh-CN":"锻炼","zh-TW":"鍛鍊"}},"Elemental Flow":{"Name":{"en":"Elemental Flow","zh-CN":"元素调和","zh-TW":"元素調和"}},"Cura":{"Name":{"en":"Cura","zh-CN":"中疗伤","zh-TW":"中療傷"}},"Self Regen":{"Name":{"en":"Self Regen","zh-CN":"自我再生","zh-TW":"自我再生"}},"Regen":{"Name":{"en":"Regen","zh-CN":"再生","zh-TW":"再生"}},"Cover Guard":{"Name":{"en":"Cover Guard","zh-CN":"覆盖防守","zh-TW":"覆蓋防守"}},"Taunting Guard":{"Name":{"en":"Taunting Guard","zh-CN":"喧嚣防守","zh-TW":"喧囂防守"}},"Magic Barrier":{"Name":{"en":"Magical Barrier","zh-CN":"魔法屏障","zh-TW":"魔法屏障"}},"Might Buff":{"Name":{"en":"Might Buff","zh-CN":"蛮力辅助","zh-TW":"蠻力輔助"}},"Focus Buff":{"Name":{"en":"Focus Buff","zh-CN":"专注辅助","zh-TW":"專注輔助"}},"Battle Cry":{"Name":{"en":"Battle Cry","zh-CN":"战斗呐喊","zh-TW":"戰鬥吶喊"}},"Channel Magic":{"Name":{"en":"Channel Magic","zh-CN":"魔力引导","zh-TW":"魔力引導"}},"Slime Split":{"Name":{"en":"Slime Split","zh-CN":"史莱姆分裂","zh-TW":"史萊姆分裂"}},"Mark Target":{"Name":{"en":"Mark Target","zh-CN":"狩猎印","zh-TW":"狩獵印"}},"Stealth":{"Name":{"en":"Stealth","zh-CN":"隐身","zh-TW":"隱身"}},"Peace Rhythm":{"Name":{"en":"Peaceful Rhythm","zh-CN":"和平伴奏","zh-TW":"和平伴奏"}},"Shell Defend":{"Name":{"en":"Shell Defend","zh-CN":"护壳守护","zh-TW":"護殼守護"}},"Monkey Business":{"Name":{"en":"Monkey Business","zh-CN":"恶作剧","zh-TW":"惡作劇"}},"Fire Guard":{"Name":{"en":"Fire Guard","zh-CN":"火防御","zh-TW":"火防禦"}},"Wind Guard":{"Name":{"en":"Wind Guard","zh-CN":"风防御","zh-TW":"風防禦"}},"Nature Guard":{"Name":{"en":"Nature Guard","zh-CN":"木防御","zh-TW":"木防禦"}},"Thunder Guard":{"Name":{"en":"Thunder Guard","zh-CN":"雷防御","zh-TW":"雷防禦"}},"Water Guard":{"Name":{"en":"Water Guard","zh-CN":"水防御","zh-TW":"水防禦"}},"Ice Guard":{"Name":{"en":"Ice Guard","zh-CN":"冰防御","zh-TW":"冰防禦"}},"Earth Guard":{"Name":{"en":"Earth Guard","zh-CN":"土防御","zh-TW":"土防禦"}},"Light Guard":{"Name":{"en":"Light Guard","zh-CN":"光防御","zh-TW":"光防禦"}},"Dark Guard":{"Name":{"en":"Dark Guard","zh-CN":"暗防御","zh-TW":"暗防禦"}},"Fire Charge":{"Name":{"en":"Fire Charge","zh-CN":"火蓄力","zh-TW":"火蓄力"}},"Wind Charge":{"Name":{"en":"Wind Charge","zh-CN":"风蓄力","zh-TW":"風蓄力"}},"Nature Charge":{"Name":{"en":"Nature Charge","zh-CN":"木蓄力","zh-TW":"木質蓄力"}},"Thunder Charge":{"Name":{"en":"Thunder Charge","zh-CN":"雷蓄力","zh-TW":"雷蓄力"}},"Water Charge":{"Name":{"en":"Water Charge","zh-CN":"水蓄力","zh-TW":"水蓄力"}},"Ice Charge":{"Name":{"en":"Ice Charge","zh-CN":"冰蓄力","zh-TW":"冰蓄力"}},"Earth Charge":{"Name":{"en":"Earth Charge","zh-CN":"土蓄力","zh-TW":"土蓄力"}},"Light Charge":{"Name":{"en":"Light Charge","zh-CN":"光蓄力","zh-TW":"光蓄力"}},"Dark Charge":{"Name":{"en":"Dark Charge","zh-CN":"暗蓄力","zh-TW":"暗蓄力"}},"Sear Weakness":{"Name":{"en":"Sear Weakness","zh-CN":"灼烧弱点","zh-TW":"灼熱弱點"}},"Gale Weakness":{"Name":{"en":"Gale Weakness","zh-CN":"烈风弱点","zh-TW":"烈風弱點"}},"Verdant Weakness":{"Name":{"en":"Verdant Weakness","zh-CN":"翠绿弱点","zh-TW":"翠綠弱點"}}}
+{
+  "Dull": {
+    "Name": {
+      "en": "Dull",
+      "zh-CN": "愚钝",
+      "zh-TW": "愚鈍",
+      "ja": "鈍化",
+      "ru": "Притупление"
+    }
+  },
+  "Provoke": {
+    "Name": {
+      "en": "Provoke",
+      "zh-CN": "挑衅",
+      "zh-TW": "挑釁",
+      "ja": "挑発",
+      "ru": "Провокация"
+    }
+  },
+  "Quick Step": {
+    "Name": {
+      "en": "Quick Step",
+      "zh-CN": "快步",
+      "zh-TW": "快步",
+      "ja": "クイックステップ",
+      "ru": "Быстрый шаг"
+    }
+  },
+  "Heavy Smash": {
+    "Name": {
+      "en": "Heavy Smash",
+      "zh-CN": "重袭",
+      "zh-TW": "重襲",
+      "ja": "重撃",
+      "ru": "Тяжёлый удар"
+    }
+  },
+  "Wide Slash": {
+    "Name": {
+      "en": "Wide Slash",
+      "zh-CN": "横斩",
+      "zh-TW": "橫斬",
+      "ja": "横薙ぎ",
+      "ru": "Широкий разрез"
+    }
+  },
+  "Body Slam": {
+    "Name": {
+      "en": "Body Slam",
+      "zh-CN": "泰山压顶",
+      "zh-TW": "泰山壓頂",
+      "ja": "のしかかり",
+      "ru": "Удар телом"
+    }
+  },
+  "Double Slash": {
+    "Name": {
+      "en": "Doubleslash",
+      "zh-CN": "双重斩击",
+      "zh-TW": "雙重斬擊",
+      "ja": "二連斬り",
+      "ru": "Двойной разрез"
+    }
+  },
+  "Cross Slash": {
+    "Name": {
+      "en": "Cross Slash",
+      "zh-CN": "交叉斩",
+      "zh-TW": "交叉斬",
+      "ja": "クロススラッシュ",
+      "ru": "Перекрёстный разрез"
+    }
+  },
+  "Cross Axe Strike": {
+    "Name": {
+      "en": "Cross Axe Strike",
+      "zh-CN": "交叉斧劈",
+      "zh-TW": "交叉斧劈",
+      "ja": "斧の交差撃",
+      "ru": "Перекрёстный удар топорами"
+    }
+  },
+  "Piercing Strike": {
+    "Name": {
+      "en": "Piercing Strike",
+      "zh-CN": "贯穿刺",
+      "zh-TW": "貫穿刺",
+      "ja": "貫通の一撃",
+      "ru": "Пробивающий удар"
+    }
+  },
+  "Engulf": {
+    "Name": {
+      "en": "Engulf",
+      "zh-CN": "吞噬",
+      "zh-TW": "吞噬",
+      "ja": "呑み込み",
+      "ru": "Поглощение"
+    }
+  },
+  "Backstab": {
+    "Name": {
+      "en": "Backstab",
+      "zh-CN": "背刺",
+      "zh-TW": "背刺",
+      "ja": "背後からの一撃",
+      "ru": "Удар в спину"
+    }
+  },
+  "Leap Strike": {
+    "Name": {
+      "en": "Leap Strike",
+      "zh-CN": "凌空破",
+      "zh-TW": "凌空破",
+      "ja": "跳躍の一撃",
+      "ru": "Удар в прыжке"
+    }
+  },
+  "Fierce Claw": {
+    "Name": {
+      "en": "Feral Claws",
+      "zh-CN": "凶爪",
+      "zh-TW": "兇爪",
+      "ja": "獰猛な爪",
+      "ru": "Дикие когти"
+    }
+  },
+  "Fury Cutter": {
+    "Name": {
+      "en": "Fury Cutter",
+      "zh-CN": "持续切割",
+      "zh-TW": "持續切割",
+      "ja": "れんぞくぎり",
+      "ru": "Яростная резка"
+    }
+  },
+  "Golem Punch": {
+    "Name": {
+      "en": "Golem Punch",
+      "zh-CN": "魔像拳",
+      "zh-TW": "魔像拳",
+      "ja": "ゴーレムパンチ",
+      "ru": "Удар голема"
+    }
+  },
+  "Shield Break": {
+    "Name": {
+      "en": "Shield Break",
+      "zh-CN": "破防",
+      "zh-TW": "破防",
+      "ja": "シールドブレイク",
+      "ru": "Разрушение щита"
+    }
+  },
+  "Headbutt": {
+    "Name": {
+      "en": "Headbutt",
+      "zh-CN": "头槌",
+      "zh-TW": "頭槌",
+      "ja": "ずつき",
+      "ru": "Удар головой"
+    }
+  },
+  "Charging Horn": {
+    "Name": {
+      "en": "Charging Horn",
+      "zh-CN": "角冲击",
+      "zh-TW": "角衝擊",
+      "ja": "角突進",
+      "ru": "Таран рогом"
+    }
+  },
+  "Drive Over": {
+    "Name": {
+      "en": "Steamroller",
+      "zh-CN": "碾路",
+      "zh-TW": "輾路",
+      "ja": "ハードローラー",
+      "ru": "Каток"
+    }
+  },
+  "Rapid Spin": {
+    "Name": {
+      "en": "Rapid Spin",
+      "zh-CN": "快速旋转",
+      "zh-TW": "快速旋轉",
+      "ja": "こうそくスピン",
+      "ru": "Быстрое вращение"
+    }
+  },
+  "Arcane Bolt": {
+    "Name": {
+      "en": "Arcane Bolt",
+      "zh-CN": "奥术箭",
+      "zh-TW": "奧術箭",
+      "ja": "秘術の矢",
+      "ru": "Магический снаряд"
+    }
+  },
+  "Mana Wave": {
+    "Name": {
+      "en": "Mana Wave",
+      "zh-CN": "法力波动",
+      "zh-TW": "法力波動",
+      "ja": "マナウェーブ",
+      "ru": "Волна маны"
+    }
+  },
+  "Tome Swarm": {
+    "Name": {
+      "en": "Tome Swarm",
+      "zh-CN": "书卷群",
+      "zh-TW": "書卷群",
+      "ja": "書物の群れ",
+      "ru": "Рой фолиантов"
+    }
+  },
+  "Fire Ring": {
+    "Name": {
+      "en": "Ring of Fire",
+      "zh-CN": "火环",
+      "zh-TW": "火環",
+      "ja": "炎の輪",
+      "ru": "Кольцо огня"
+    }
+  },
+  "Flame Slash": {
+    "Name": {
+      "en": "Flame Slash",
+      "zh-CN": "火焰斩",
+      "zh-TW": "火焰斬",
+      "ja": "炎の斬撃",
+      "ru": "Пламенный разрез"
+    }
+  },
+  "Fireballs": {
+    "Name": {
+      "en": "Fireballs",
+      "zh-CN": "火球",
+      "zh-TW": "火球",
+      "ja": "ファイアボール",
+      "ru": "Огненные шары"
+    }
+  },
+  "Kitsunebi": {
+    "Name": {
+      "en": "Kitsunebi",
+      "zh-CN": "狐火",
+      "zh-TW": "狐狸火",
+      "ja": "狐火",
+      "ru": "Лисий огонь"
+    }
+  },
+  "Sky Assault": {
+    "Name": {
+      "en": "Sky Assault",
+      "zh-CN": "天空突击",
+      "zh-TW": "天空突擊",
+      "ja": "空中強襲",
+      "ru": "Воздушный штурм"
+    }
+  },
+  "Aero Cutter": {
+    "Name": {
+      "en": "Aero Cutter",
+      "zh-CN": "真空刃",
+      "zh-TW": "真空刃",
+      "ja": "エアカッター",
+      "ru": "Воздушный резак"
+    }
+  },
+  "Wind Blade": {
+    "Name": {
+      "en": "Wind Blade",
+      "zh-CN": "风刃",
+      "zh-TW": "風刃",
+      "ja": "風の刃",
+      "ru": "Клинок ветра"
+    }
+  },
+  "Thorn Vines": {
+    "Name": {
+      "en": "Entangling Thorns",
+      "zh-CN": "纠缠的荆棘",
+      "zh-TW": "糾纏的荊棘",
+      "ja": "絡みつく茨",
+      "ru": "Опутывающие шипы"
+    }
+  },
+  "Nature Grasp": {
+    "Name": {
+      "en": "Nature Grasp",
+      "zh-CN": "木之缠",
+      "zh-TW": "木之纏",
+      "ja": "自然の束縛",
+      "ru": "Хватка природы"
+    }
+  },
+  "Voltage Strike": {
+    "Name": {
+      "en": "Voltage Strike",
+      "zh-CN": "伏特击",
+      "zh-TW": "伏特擊",
+      "ja": "ボルトストライク",
+      "ru": "Вольтовый удар"
+    }
+  },
+  "Leech Current": {
+    "Name": {
+      "en": "Leech Current",
+      "zh-CN": "吸取电能",
+      "zh-TW": "吸取電能",
+      "ja": "電流吸収",
+      "ru": "Поглощение тока"
+    }
+  },
+  "Shock Wave": {
+    "Name": {
+      "en": "Shock Wave",
+      "zh-CN": "冲击波",
+      "zh-TW": "衝擊波",
+      "ja": "でんげきは",
+      "ru": "Ударная волна"
+    }
+  },
+  "Sea Assault": {
+    "Name": {
+      "en": "Sea Assault",
+      "zh-CN": "海面突击",
+      "zh-TW": "海面突擊",
+      "ja": "海上強襲",
+      "ru": "Морской штурм"
+    }
+  },
+  "Water Surge": {
+    "Name": {
+      "en": "Water Surge",
+      "zh-CN": "水涌",
+      "zh-TW": "水湧",
+      "ja": "水の奔流",
+      "ru": "Всплеск воды"
+    }
+  },
+  "Icicles Crash": {
+    "Name": {
+      "en": "Icicle Crash",
+      "zh-CN": "冰柱崩溃",
+      "zh-TW": "冰柱崩潰",
+      "ja": "つららおとし",
+      "ru": "Ледяной обвал"
+    }
+  },
+  "Frost Spear": {
+    "Name": {
+      "en": "Icicle Spear",
+      "zh-CN": "冰锥",
+      "zh-TW": "冰錐",
+      "ja": "つららばり",
+      "ru": "Ледяное копьё"
+    }
+  },
+  "Ground Assault": {
+    "Name": {
+      "en": "Ground Assault",
+      "zh-CN": "陆地突击",
+      "zh-TW": "陸地突擊",
+      "ja": "地上強襲",
+      "ru": "Наземный штурм"
+    }
+  },
+  "Rock Tomb": {
+    "Name": {
+      "en": "Rock Tomb",
+      "zh-CN": "岩石封锁",
+      "zh-TW": "岩石封鎖",
+      "ja": "がんせきふうじ",
+      "ru": "Каменная гробница"
+    }
+  },
+  "Mud Shot": {
+    "Name": {
+      "en": "Mud Shot",
+      "zh-CN": "泥巴射击",
+      "zh-TW": "泥巴射擊",
+      "ja": "マッドショット",
+      "ru": "Грязевой выстрел"
+    }
+  },
+  "Sand Fall": {
+    "Name": {
+      "en": "Sand Fall",
+      "zh-CN": "沙崩",
+      "zh-TW": "沙崩",
+      "ja": "砂崩れ",
+      "ru": "Песчаный обвал"
+    }
+  },
+  "Dust Wave": {
+    "Name": {
+      "en": "Dust Wave",
+      "zh-CN": "尘波",
+      "zh-TW": "塵波",
+      "ja": "砂塵の波",
+      "ru": "Пылевая волна"
+    }
+  },
+  "Halo Strike": {
+    "Name": {
+      "en": "Halo Strike",
+      "zh-CN": "光环冲击",
+      "zh-TW": "光環衝擊",
+      "ja": "光輪の一撃",
+      "ru": "Удар ореола"
+    }
+  },
+  "Purify Light": {
+    "Name": {
+      "en": "Purify Light",
+      "zh-CN": "净化之光",
+      "zh-TW": "淨化之光",
+      "ja": "浄化の光",
+      "ru": "Очищающий свет"
+    }
+  },
+  "Silent Edge": {
+    "Name": {
+      "en": "Silent Edge",
+      "zh-CN": "暗夜斩",
+      "zh-TW": "暗夜斬",
+      "ja": "静寂の刃",
+      "ru": "Безмолвный клинок"
+    }
+  },
+  "Zombie Bite": {
+    "Name": {
+      "en": "Zombie Bite",
+      "zh-CN": "僵尸咬",
+      "zh-TW": "殭屍咬",
+      "ja": "ゾンビの噛みつき",
+      "ru": "Укус зомби"
+    }
+  },
+  "Dark Pulse": {
+    "Name": {
+      "en": "Dark Pulse",
+      "zh-CN": "暗之脉冲",
+      "zh-TW": "暗之脈衝",
+      "ja": "あくのはどう",
+      "ru": "Тёмный пульс"
+    }
+  },
+  "Fire Fang": {
+    "Name": {
+      "en": "Fire Fang",
+      "zh-CN": "火牙",
+      "zh-TW": "火牙",
+      "ja": "ほのおのキバ",
+      "ru": "Огненный клык"
+    }
+  },
+  "Aero Fang": {
+    "Name": {
+      "en": "Aero Fang",
+      "zh-CN": "空牙",
+      "zh-TW": "空牙",
+      "ja": "風の牙",
+      "ru": "Воздушный клык"
+    }
+  },
+  "Wood Fang": {
+    "Name": {
+      "en": "Wood Fang",
+      "zh-CN": "木牙",
+      "zh-TW": "木牙",
+      "ja": "木の牙",
+      "ru": "Древесный клык"
+    }
+  },
+  "Thunder Fang": {
+    "Name": {
+      "en": "Thunder Fang",
+      "zh-CN": "雷牙",
+      "zh-TW": "雷牙",
+      "ja": "かみなりのキバ",
+      "ru": "Громовой клык"
+    }
+  },
+  "Ice Fang": {
+    "Name": {
+      "en": "Ice Fang",
+      "zh-CN": "冰牙",
+      "zh-TW": "冰牙",
+      "ja": "こおりのキバ",
+      "ru": "Ледяной клык"
+    }
+  },
+  "Stone Fang": {
+    "Name": {
+      "en": "Stone Fang",
+      "zh-CN": "石牙",
+      "zh-TW": "石牙",
+      "ja": "石の牙",
+      "ru": "Каменный клык"
+    }
+  },
+  "Radiant Fang": {
+    "Name": {
+      "en": "Radiant Fang",
+      "zh-CN": "光牙",
+      "zh-TW": "光牙",
+      "ja": "光の牙",
+      "ru": "Сияющий клык"
+    }
+  },
+  "Night Fang": {
+    "Name": {
+      "en": "Night Fang",
+      "zh-CN": "夜牙",
+      "zh-TW": "夜牙",
+      "ja": "夜の牙",
+      "ru": "Ночной клык"
+    }
+  },
+  "Venom Fang": {
+    "Name": {
+      "en": "Venom Fang",
+      "zh-CN": "毒牙",
+      "zh-TW": "毒牙",
+      "ja": "毒の牙",
+      "ru": "Ядовитый клык"
+    }
+  },
+  "Repair": {
+    "Name": {
+      "en": "Repair",
+      "zh-CN": "修理",
+      "zh-TW": "修理",
+      "ja": "修理",
+      "ru": "Ремонт"
+    }
+  },
+  "Meditate": {
+    "Name": {
+      "en": "Meditate",
+      "zh-CN": "冥思",
+      "zh-TW": "冥思",
+      "ja": "瞑想",
+      "ru": "Медитация"
+    }
+  },
+  "Temper": {
+    "Name": {
+      "en": "Temper",
+      "zh-CN": "锻炼",
+      "zh-TW": "鍛鍊",
+      "ja": "鍛錬",
+      "ru": "Закалка"
+    }
+  },
+  "Elemental Flow": {
+    "Name": {
+      "en": "Elemental Flow",
+      "zh-CN": "元素调和",
+      "zh-TW": "元素調和",
+      "ja": "元素の流れ",
+      "ru": "Стихийный поток"
+    }
+  },
+  "Cura": {
+    "Name": {
+      "en": "Cura",
+      "zh-CN": "中疗伤",
+      "zh-TW": "中療傷",
+      "ja": "ケアルラ",
+      "ru": "Кура"
+    }
+  },
+  "Self Regen": {
+    "Name": {
+      "en": "Self Regen",
+      "zh-CN": "自我再生",
+      "zh-TW": "自我再生",
+      "ja": "自己再生",
+      "ru": "Саморегенерация"
+    }
+  },
+  "Regen": {
+    "Name": {
+      "en": "Regen",
+      "zh-CN": "再生",
+      "zh-TW": "再生",
+      "ja": "リジェネ",
+      "ru": "Регенерация"
+    }
+  },
+  "Cover Guard": {
+    "Name": {
+      "en": "Cover Guard",
+      "zh-CN": "覆盖防守",
+      "zh-TW": "覆蓋防守",
+      "ja": "かばう",
+      "ru": "Прикрытие"
+    }
+  },
+  "Taunting Guard": {
+    "Name": {
+      "en": "Taunting Guard",
+      "zh-CN": "喧嚣防守",
+      "zh-TW": "喧囂防守",
+      "ja": "挑発の構え",
+      "ru": "Провоцирующая защита"
+    }
+  },
+  "Magic Barrier": {
+    "Name": {
+      "en": "Magical Barrier",
+      "zh-CN": "魔法屏障",
+      "zh-TW": "魔法屏障",
+      "ja": "魔法障壁",
+      "ru": "Магический барьер"
+    }
+  },
+  "Might Buff": {
+    "Name": {
+      "en": "Might Buff",
+      "zh-CN": "蛮力辅助",
+      "zh-TW": "蠻力輔助",
+      "ja": "怪力のバフ",
+      "ru": "Бафф мощи"
+    }
+  },
+  "Focus Buff": {
+    "Name": {
+      "en": "Focus Buff",
+      "zh-CN": "专注辅助",
+      "zh-TW": "專注輔助",
+      "ja": "集中のバフ",
+      "ru": "Бафф сосредоточенности"
+    }
+  },
+  "Battle Cry": {
+    "Name": {
+      "en": "Battle Cry",
+      "zh-CN": "战斗呐喊",
+      "zh-TW": "戰鬥吶喊",
+      "ja": "雄叫び",
+      "ru": "Боевой клич"
+    }
+  },
+  "Channel Magic": {
+    "Name": {
+      "en": "Channel Magic",
+      "zh-CN": "魔力引导",
+      "zh-TW": "魔力引導",
+      "ja": "魔力収束",
+      "ru": "Направление магии"
+    }
+  },
+  "Slime Split": {
+    "Name": {
+      "en": "Slime Split",
+      "zh-CN": "史莱姆分裂",
+      "zh-TW": "史萊姆分裂",
+      "ja": "スライム分裂",
+      "ru": "Разделение слайма"
+    }
+  },
+  "Mark Target": {
+    "Name": {
+      "en": "Mark Target",
+      "zh-CN": "狩猎印",
+      "zh-TW": "狩獵印",
+      "ja": "標的の印",
+      "ru": "Метка цели"
+    }
+  },
+  "Stealth": {
+    "Name": {
+      "en": "Stealth",
+      "zh-CN": "隐身",
+      "zh-TW": "隱身",
+      "ja": "隠密",
+      "ru": "Скрытность"
+    }
+  },
+  "Peace Rhythm": {
+    "Name": {
+      "en": "Peaceful Rhythm",
+      "zh-CN": "和平伴奏",
+      "zh-TW": "和平伴奏",
+      "ja": "安らぎのリズム",
+      "ru": "Мирный ритм"
+    }
+  },
+  "Shell Defend": {
+    "Name": {
+      "en": "Shell Defend",
+      "zh-CN": "护壳守护",
+      "zh-TW": "護殼守護",
+      "ja": "甲羅の守り",
+      "ru": "Защита панцирем"
+    }
+  },
+  "Monkey Business": {
+    "Name": {
+      "en": "Monkey Business",
+      "zh-CN": "恶作剧",
+      "zh-TW": "惡作劇",
+      "ja": "サルのいたずら",
+      "ru": "Обезьяньи проделки"
+    }
+  },
+  "Fire Guard": {
+    "Name": {
+      "en": "Fire Guard",
+      "zh-CN": "火防御",
+      "zh-TW": "火防禦",
+      "ja": "火の守り",
+      "ru": "Защита огня"
+    }
+  },
+  "Wind Guard": {
+    "Name": {
+      "en": "Wind Guard",
+      "zh-CN": "风防御",
+      "zh-TW": "風防禦",
+      "ja": "風の守り",
+      "ru": "Защита ветра"
+    }
+  },
+  "Nature Guard": {
+    "Name": {
+      "en": "Nature Guard",
+      "zh-CN": "木防御",
+      "zh-TW": "木防禦",
+      "ja": "自然の守り",
+      "ru": "Защита природы"
+    }
+  },
+  "Thunder Guard": {
+    "Name": {
+      "en": "Thunder Guard",
+      "zh-CN": "雷防御",
+      "zh-TW": "雷防禦",
+      "ja": "雷の守り",
+      "ru": "Защита молнии"
+    }
+  },
+  "Water Guard": {
+    "Name": {
+      "en": "Water Guard",
+      "zh-CN": "水防御",
+      "zh-TW": "水防禦",
+      "ja": "水の守り",
+      "ru": "Защита воды"
+    }
+  },
+  "Ice Guard": {
+    "Name": {
+      "en": "Ice Guard",
+      "zh-CN": "冰防御",
+      "zh-TW": "冰防禦",
+      "ja": "氷の守り",
+      "ru": "Защита льда"
+    }
+  },
+  "Earth Guard": {
+    "Name": {
+      "en": "Earth Guard",
+      "zh-CN": "土防御",
+      "zh-TW": "土防禦",
+      "ja": "土の守り",
+      "ru": "Защита земли"
+    }
+  },
+  "Light Guard": {
+    "Name": {
+      "en": "Light Guard",
+      "zh-CN": "光防御",
+      "zh-TW": "光防禦",
+      "ja": "光の守り",
+      "ru": "Защита света"
+    }
+  },
+  "Dark Guard": {
+    "Name": {
+      "en": "Dark Guard",
+      "zh-CN": "暗防御",
+      "zh-TW": "暗防禦",
+      "ja": "闇の守り",
+      "ru": "Защита тьмы"
+    }
+  },
+  "Fire Charge": {
+    "Name": {
+      "en": "Fire Charge",
+      "zh-CN": "火蓄力",
+      "zh-TW": "火蓄力",
+      "ja": "火の力溜め",
+      "ru": "Заряд огня"
+    }
+  },
+  "Wind Charge": {
+    "Name": {
+      "en": "Wind Charge",
+      "zh-CN": "风蓄力",
+      "zh-TW": "風蓄力",
+      "ja": "風の力溜め",
+      "ru": "Заряд ветра"
+    }
+  },
+  "Nature Charge": {
+    "Name": {
+      "en": "Nature Charge",
+      "zh-CN": "木蓄力",
+      "zh-TW": "木質蓄力",
+      "ja": "自然の力溜め",
+      "ru": "Заряд природы"
+    }
+  },
+  "Thunder Charge": {
+    "Name": {
+      "en": "Thunder Charge",
+      "zh-CN": "雷蓄力",
+      "zh-TW": "雷蓄力",
+      "ja": "雷の力溜め",
+      "ru": "Заряд молнии"
+    }
+  },
+  "Water Charge": {
+    "Name": {
+      "en": "Water Charge",
+      "zh-CN": "水蓄力",
+      "zh-TW": "水蓄力",
+      "ja": "水の力溜め",
+      "ru": "Заряд воды"
+    }
+  },
+  "Ice Charge": {
+    "Name": {
+      "en": "Ice Charge",
+      "zh-CN": "冰蓄力",
+      "zh-TW": "冰蓄力",
+      "ja": "氷の力溜め",
+      "ru": "Заряд льда"
+    }
+  },
+  "Earth Charge": {
+    "Name": {
+      "en": "Earth Charge",
+      "zh-CN": "土蓄力",
+      "zh-TW": "土蓄力",
+      "ja": "土の力溜め",
+      "ru": "Заряд земли"
+    }
+  },
+  "Light Charge": {
+    "Name": {
+      "en": "Light Charge",
+      "zh-CN": "光蓄力",
+      "zh-TW": "光蓄力",
+      "ja": "光の力溜め",
+      "ru": "Заряд света"
+    }
+  },
+  "Dark Charge": {
+    "Name": {
+      "en": "Dark Charge",
+      "zh-CN": "暗蓄力",
+      "zh-TW": "暗蓄力",
+      "ja": "闇の力溜め",
+      "ru": "Заряд тьмы"
+    }
+  },
+  "Sear Weakness": {
+    "Name": {
+      "en": "Sear Weakness",
+      "zh-CN": "灼烧弱点",
+      "zh-TW": "灼熱弱點",
+      "ja": "灼熱の弱点",
+      "ru": "Уязвимость к жару"
+    }
+  },
+  "Gale Weakness": {
+    "Name": {
+      "en": "Gale Weakness",
+      "zh-CN": "烈风弱点",
+      "zh-TW": "烈風弱點",
+      "ja": "疾風の弱点",
+      "ru": "Уязвимость к шквалу"
+    }
+  },
+  "Verdant Weakness": {
+    "Name": {
+      "en": "Verdant Weakness",
+      "zh-CN": "翠绿弱点",
+      "zh-TW": "翠綠弱點",
+      "ja": "緑の弱点",
+      "ru": "Уязвимость к природе"
+    }
+  }
+}

@@ -1,0 +1,423 @@
+[
+  {
+    "ID": 369,
+    "ActiveSkillKey": "Veteran's Cut",
+    "Tier": "High",
+    "Element": "None",
+    "Cooldown": 4,
+    "Units": [
+      {
+        "Action": "Damage",
+        "Value": "PhysicalAttack",
+        "Multiplier": 110,
+        "Duration": null,
+        "Target": "Enemy",
+        "AreaOfEffect": "C"
+      }
+    ],
+    "Sprite": "Veteran'sCut",
+    "NegativeSkill": false
+  },
+  {
+    "ID": 370,
+    "ActiveSkillKey": "Life Binding",
+    "Tier": "High",
+    "Element": "Dark",
+    "Cooldown": 8,
+    "Units": [
+      {
+        "Action": "StatusBuff",
+        "Value": "SecondChance",
+        "Multiplier": 1,
+        "Duration": 5,
+        "Target": "Ally",
+        "AreaOfEffect": "All"
+      },
+      {
+        "Action": "Increase",
+        "Value": "HealAffinity",
+        "Multiplier": 20,
+        "Duration": 5,
+        "Target": "Ally",
+        "AreaOfEffect": "All"
+      }
+    ],
+    "Sprite": "Endure",
+    "NegativeSkill": false
+  },
+  {
+    "ID": 371,
+    "ActiveSkillKey": "Rallying Command",
+    "Tier": "High",
+    "Element": "None",
+    "Cooldown": 8,
+    "Units": [
+      {
+        "Action": "StatusBuff",
+        "Value": "Guard",
+        "Multiplier": 2,
+        "Duration": 5,
+        "Target": "Ally",
+        "AreaOfEffect": "All"
+      },
+      {
+        "Action": "StatusBuff",
+        "Value": "Charge",
+        "Multiplier": 2,
+        "Duration": 5,
+        "Target": "Ally",
+        "AreaOfEffect": "All"
+      },
+      {
+        "Action": "Heal",
+        "Value": "Constitution",
+        "Multiplier": 120,
+        "Duration": null,
+        "Target": "Ally",
+        "AreaOfEffect": "All"
+      }
+    ],
+    "Sprite": "Flag",
+    "NegativeSkill": false
+  },
+  {
+    "ID": 372,
+    "ActiveSkillKey": "Tidal Cannon",
+    "Tier": "High",
+    "Element": "Water",
+    "Cooldown": 7,
+    "Units": [
+      {
+        "Action": "Decrease",
+        "Value": "WaterResistance",
+        "Multiplier": 15,
+        "Duration": 4,
+        "Target": "Enemy",
+        "AreaOfEffect": "O"
+      },
+      {
+        "Action": "Damage",
+        "Value": "PhysicalAgility",
+        "Multiplier": 200,
+        "Duration": null,
+        "Target": "Enemy",
+        "AreaOfEffect": "O"
+      },
+      {
+        "Action": "Damage",
+        "Value": "PhysicalAttack",
+        "Multiplier": 60,
+        "Duration": null,
+        "Target": "Enemy",
+        "AreaOfEffect": "All"
+      }
+    ],
+    "Sprite": "CannonShoot",
+    "NegativeSkill": false
+  },
+  {
+    "ID": 373,
+    "ActiveSkillKey": "Gale Dive",
+    "Tier": "High",
+    "Element": "Wind",
+    "Cooldown": 7,
+    "Units": [
+      {
+        "Action": "Increase",
+        "Value": "Dodge",
+        "Multiplier": 5,
+        "Duration": 2,
+        "Target": "Ally",
+        "AreaOfEffect": "All"
+      },
+      {
+        "Action": "Decrease",
+        "Value": "WindResistance",
+        "Multiplier": 15,
+        "Duration": 4,
+        "Target": "Enemy",
+        "AreaOfEffect": "C"
+      },
+      {
+        "Action": "Damage",
+        "Value": "PhysicalAgility",
+        "Multiplier": 325,
+        "Duration": null,
+        "Target": "Enemy",
+        "AreaOfEffect": "C"
+      }
+    ],
+    "Sprite": "Divert",
+    "NegativeSkill": false
+  },
+  {
+    "ID": 374,
+    "ActiveSkillKey": "Earthshaker Raid",
+    "Tier": "High",
+    "Element": "Earth",
+    "Cooldown": 7,
+    "Units": [
+      {
+        "Action": "Decrease",
+        "Value": "EarthResistance",
+        "Multiplier": 15,
+        "Duration": 4,
+        "Target": "Enemy",
+        "AreaOfEffect": "All"
+      },
+      {
+        "Action": "Damage",
+        "Value": "PhysicalAgility",
+        "Multiplier": 275,
+        "Duration": null,
+        "Target": "Enemy",
+        "AreaOfEffect": "All"
+      }
+    ],
+    "Sprite": "TurnAttack",
+    "NegativeSkill": false
+  },
+  {
+    "ID": 375,
+    "ActiveSkillKey": "Gentle Restraint",
+    "Tier": "Medium",
+    "Element": "None",
+    "Cooldown": 6,
+    "Units": [
+      {
+        "Action": "Damage",
+        "Value": "MagicalIntelligence",
+        "Multiplier": 110,
+        "Duration": null,
+        "Target": "Enemy",
+        "AreaOfEffect": "C"
+      },
+      {
+        "Action": "Debuff",
+        "Value": "Agility",
+        "Multiplier": 20,
+        "Duration": 3,
+        "Target": "Enemy",
+        "AreaOfEffect": "C"
+      }
+    ],
+    "Sprite": "Restrain",
+    "NegativeSkill": false
+  },
+  {
+    "ID": 376,
+    "ActiveSkillKey": "Sheltering Care",
+    "Tier": "Medium",
+    "Element": "None",
+    "Cooldown": 8,
+    "Units": [
+      {
+        "Action": "Heal",
+        "Value": "MagicalAttack",
+        "Multiplier": 60,
+        "Duration": null,
+        "Target": "Ally",
+        "AreaOfEffect": "All"
+      },
+      {
+        "Action": "Shield",
+        "Value": "MagicalAttack",
+        "Multiplier": 30,
+        "Duration": null,
+        "Target": "Ally",
+        "AreaOfEffect": "All"
+      }
+    ],
+    "Sprite": "CaveEntrance",
+    "NegativeSkill": false
+  },
+  {
+    "ID": 377,
+    "ActiveSkillKey": "Disarming Cut",
+    "Tier": "Medium",
+    "Element": "None",
+    "Cooldown": 5,
+    "Units": [
+      {
+        "Action": "Damage",
+        "Value": "PhysicalAgility",
+        "Multiplier": 160,
+        "Duration": null,
+        "Target": "Enemy",
+        "AreaOfEffect": "C"
+      },
+      {
+        "Action": "Debuff",
+        "Value": "PhysicalAttack",
+        "Multiplier": 15,
+        "Duration": 3,
+        "Target": "Enemy",
+        "AreaOfEffect": "C"
+      }
+    ],
+    "Sprite": "Dagger",
+    "NegativeSkill": false
+  },
+  {
+    "ID": 378,
+    "ActiveSkillKey": "Escape Dressing",
+    "Tier": "Medium",
+    "Element": "None",
+    "Cooldown": 7,
+    "Units": [
+      {
+        "Action": "Dispel",
+        "Value": "Burden",
+        "Multiplier": null,
+        "Duration": null,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      },
+      {
+        "Action": "Dispel",
+        "Value": "Root",
+        "Multiplier": null,
+        "Duration": null,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      },
+      {
+        "Action": "Increase",
+        "Value": "Dodge",
+        "Multiplier": 10,
+        "Duration": 4,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      }
+    ],
+    "Sprite": "Run",
+    "NegativeSkill": false
+  },
+  {
+    "ID": 379,
+    "ActiveSkillKey": "Shield Ally",
+    "Tier": "Medium",
+    "Element": "None",
+    "Cooldown": 6,
+    "Units": [
+      {
+        "Action": "Shield",
+        "Value": "Constitution",
+        "Multiplier": 150,
+        "Duration": null,
+        "Target": "Ally",
+        "AreaOfEffect": "C"
+      },
+      {
+        "Action": "StatusBuff",
+        "Value": "Guard",
+        "Multiplier": 2,
+        "Duration": 4,
+        "Target": "Ally",
+        "AreaOfEffect": "C"
+      }
+    ],
+    "Sprite": "Shield",
+    "NegativeSkill": false
+  },
+  {
+    "ID": 380,
+    "ActiveSkillKey": "Staff Attack",
+    "Tier": "Low",
+    "Element": "None",
+    "Cooldown": 4,
+    "Units": [
+      {
+        "Action": "Damage",
+        "Value": "PhysicalIntelligence",
+        "Multiplier": 70,
+        "Duration": null,
+        "Target": "Enemy",
+        "AreaOfEffect": "O"
+      },
+      {
+        "Action": "Damage",
+        "Value": "PhysicalIntelligence",
+        "Multiplier": 70,
+        "Duration": null,
+        "Target": "Enemy",
+        "AreaOfEffect": "O"
+      }
+    ],
+    "Sprite": "Staff",
+    "NegativeSkill": false
+  },
+  {
+    "ID": 381,
+    "ActiveSkillKey": "Hook Strike",
+    "Tier": "Medium",
+    "Element": "None",
+    "Cooldown": 6,
+    "Units": [
+      {
+        "Action": "Damage",
+        "Value": "PhysicalStrength",
+        "Multiplier": 165,
+        "Duration": null,
+        "Target": "Enemy",
+        "AreaOfEffect": "C"
+      },
+      {
+        "Action": "StatusDebuff",
+        "Value": "Root",
+        "Multiplier": 1,
+        "Duration": 3,
+        "Target": "Enemy",
+        "AreaOfEffect": "C"
+      }
+    ],
+    "Sprite": "SpearFishing",
+    "NegativeSkill": false
+  },
+  {
+    "ID": 382,
+    "ActiveSkillKey": "Mend",
+    "Tier": "Low",
+    "Element": "None",
+    "Cooldown": 5,
+    "Units": [
+      {
+        "Action": "Shield",
+        "Value": "Agility",
+        "Multiplier": 135,
+        "Duration": null,
+        "Target": "Ally",
+        "AreaOfEffect": "C"
+      }
+    ],
+    "Sprite": "Repair",
+    "NegativeSkill": false
+  },
+  {
+    "ID": 383,
+    "ActiveSkillKey": "Steady Step",
+    "Tier": "Medium",
+    "Element": "None",
+    "Cooldown": 5,
+    "Units": [
+      {
+        "Action": "Dispel",
+        "Value": "Burden",
+        "Multiplier": null,
+        "Duration": null,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      },
+      {
+        "Action": "Buff",
+        "Value": "Constitution",
+        "Multiplier": 10,
+        "Duration": 5,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      }
+    ],
+    "Sprite": "TabiBoot",
+    "NegativeSkill": false
+  }
+]

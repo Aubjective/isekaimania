@@ -1,0 +1,137 @@
+{
+  "Veteran's Cut": {
+    "Name": {
+      "en": "Veteran's Cut",
+      "zh-CN": "老兵斩",
+      "zh-TW": "老兵斬",
+      "ja": "古参兵の斬撃",
+      "ru": "Удар ветерана"
+    }
+  },
+  "Life Binding": {
+    "Name": {
+      "en": "Life Binding",
+      "zh-CN": "生命绑定巫术",
+      "zh-TW": "生命綁定巫術",
+      "ja": "生命束縛の術",
+      "ru": "Привязка жизни"
+    }
+  },
+  "Rallying Command": {
+    "Name": {
+      "en": "Rallying Command",
+      "zh-CN": "振奋号令",
+      "zh-TW": "振奮號令",
+      "ja": "士気高揚の号令",
+      "ru": "Вдохновляющий приказ"
+    }
+  },
+  "Tidal Cannon": {
+    "Name": {
+      "en": "Tidal Cannon",
+      "zh-CN": "潮汐炮击",
+      "zh-TW": "潮汐砲擊",
+      "ja": "潮流砲撃",
+      "ru": "Приливный залп"
+    }
+  },
+  "Gale Dive": {
+    "Name": {
+      "en": "Gale Dive",
+      "zh-CN": "狂风俯冲",
+      "zh-TW": "狂風俯衝",
+      "ja": "疾風の急降下",
+      "ru": "Пикирование бури"
+    }
+  },
+  "Earthshaker Raid": {
+    "Name": {
+      "en": "Earthshaker Raid",
+      "zh-CN": "震地突袭",
+      "zh-TW": "震地突襲",
+      "ja": "大地を揺るがす襲撃",
+      "ru": "Землетрясущий налёт"
+    }
+  },
+  "Gentle Restraint": {
+    "Name": {
+      "en": "Gentle Restraint",
+      "zh-CN": "温柔束缚",
+      "zh-TW": "溫柔束縛",
+      "ja": "優しき束縛",
+      "ru": "Мягкие путы"
+    }
+  },
+  "Sheltering Care": {
+    "Name": {
+      "en": "Sheltering Care",
+      "zh-CN": "庇护照料",
+      "zh-TW": "庇護照料",
+      "ja": "守りの手当て",
+      "ru": "Заботливая защита"
+    }
+  },
+  "Disarming Cut": {
+    "Name": {
+      "en": "Disarming Cut",
+      "zh-CN": "卸力斩",
+      "zh-TW": "卸力斬",
+      "ja": "武装崩し",
+      "ru": "Обезоруживающий удар"
+    }
+  },
+  "Escape Dressing": {
+    "Name": {
+      "en": "Escape Dressing",
+      "zh-CN": "脱身包扎",
+      "zh-TW": "脫身包紮",
+      "ja": "離脱の手当て",
+      "ru": "Перевязка для отхода"
+    }
+  },
+  "Shield Ally": {
+    "Name": {
+      "en": "Shield Ally",
+      "zh-CN": "盾护盟友",
+      "zh-TW": "盾護盟友",
+      "ja": "仲間を守る盾",
+      "ru": "Защитить союзника"
+    }
+  },
+  "Staff Attack": {
+    "Name": {
+      "en": "Staff Attack",
+      "zh-CN": "杖击",
+      "zh-TW": "杖擊",
+      "ja": "杖の一撃",
+      "ru": "Удар посохом"
+    }
+  },
+  "Hook Strike": {
+    "Name": {
+      "en": "Hook Strike",
+      "zh-CN": "钩击",
+      "zh-TW": "鉤擊",
+      "ja": "鉤撃",
+      "ru": "Удар крюком"
+    }
+  },
+  "Mend": {
+    "Name": {
+      "en": "Mend",
+      "zh-CN": "修补",
+      "zh-TW": "修補",
+      "ja": "繕い",
+      "ru": "Починка"
+    }
+  },
+  "Steady Step": {
+    "Name": {
+      "en": "Steady Step",
+      "zh-CN": "稳步",
+      "zh-TW": "穩步",
+      "ja": "確かな足取り",
+      "ru": "Твёрдый шаг"
+    }
+  }
+}

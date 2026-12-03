@@ -1,1 +1,614 @@
-{"Barrier Field":{"Name":{"en":"Barrier Field","zh-CN":"防御场","zh-TW":"防禦場"}},"Berserk":{"Name":{"en":"Berserk","zh-CN":"发狂","zh-TW":"發狂"}},"Bulwark Cry":{"Name":{"en":"Bulwark Cry","zh-CN":"坚壁怒吼","zh-TW":"堅壁怒吼"}},"Fire Infusion":{"Name":{"en":"Fire Infusion","zh-CN":"火之灌注","zh-TW":"火之灌注"}},"Wind Infusion":{"Name":{"en":"Wind Infusion","zh-CN":"风之灌注","zh-TW":"風之灌注"}},"Nature Infusion":{"Name":{"en":"Nature Infusion","zh-CN":"木之灌注","zh-TW":"木之灌注"}},"Thunder Infusion":{"Name":{"en":"Thunder Infusion","zh-CN":"雷之灌注","zh-TW":"雷之灌注"}},"Water Infusion":{"Name":{"en":"Water Infusion","zh-CN":"水之灌注","zh-TW":"水之灌注"}},"Earth Infusion":{"Name":{"en":"Earth Infusion","zh-CN":"地之灌注","zh-TW":"地之灌注"}},"Light Infusion":{"Name":{"en":"Light Infusion","zh-CN":"光之灌注","zh-TW":"光之灌注"}},"Dark Infusion":{"Name":{"en":"Dark Infusion","zh-CN":"暗之灌注","zh-TW":"暗之灌注"}},"Blazing Dance":{"Name":{"en":"Blazing Dance","zh-CN":"炽焰舞","zh-TW":"熾焰舞"}},"Aerial Dance":{"Name":{"en":"Aerial Dance","zh-CN":"凌空舞","zh-TW":"凌空舞"}},"Dryad Dance":{"Name":{"en":"Dryad Dance","zh-CN":"森灵舞","zh-TW":"森靈舞"}},"Aqua Dance":{"Name":{"en":"Aqua Dance","zh-CN":"碧波舞","zh-TW":"碧波舞"}},"Icicles Dance":{"Name":{"en":"Icicles Dance","zh-CN":"凝霜舞","zh-TW":"凝血霜舞"}},"Terra Dance":{"Name":{"en":"Terra Dance","zh-CN":"磐石舞","zh-TW":"磐石舞"}},"Lunar Dance":{"Name":{"en":"Lunar Dance","zh-CN":"望月舞","zh-TW":"望月舞"}},"Umbral Dance":{"Name":{"en":"Umbral Dance","zh-CN":"幽影舞","zh-TW":"幽影舞"}},"Moonveil Pulse":{"Name":{"en":"Moonveil Pulse","zh-CN":"月幕脉冲","zh-TW":"月幕脈衝"}},"Revival Herb":{"Name":{"en":"Revival Herb","zh-CN":"复苏草","zh-TW":"復甦草"}},"Petrify Gaze":{"Name":{"en":"Petrify Gaze","zh-CN":"石化凝视","zh-TW":"石化凝視"}},"Dark Ritual":{"Name":{"en":"Dark Ritual","zh-CN":"黑暗仪式","zh-TW":"黑暗儀式"}},"Expose Weakness":{"Name":{"en":"Expose Weakness","zh-CN":"暴露弱点","zh-TW":"暴露弱點"}},"Novablast":{"Name":{"en":"Novablast","zh-CN":"新星爆裂","zh-TW":"新星爆裂"}},"Grand Inferno":{"Name":{"en":"Grand Inferno","zh-CN":"大地狱火","zh-TW":"大地獄火"}},"Volcanic Eruption":{"Name":{"en":"Volcanic Eruption","zh-CN":"火山喷发","zh-TW":"火山爆發"}},"Solar Flare":{"Name":{"en":"Solar Flare","zh-CN":"太阳核爆","zh-TW":"太陽核爆"}},"Meteor Storm":{"Name":{"en":"Meteor Storm","zh-CN":"流星风暴","zh-TW":"流星風暴"}},"Sky Tempest":{"Name":{"en":"Sky Tempest","zh-CN":"苍穹风暴","zh-TW":"天空風暴"}},"Hurricane":{"Name":{"en":"Hurricane","zh-CN":"飓风","zh-TW":"颶風"}},"Verdant Wrath":{"Name":{"en":"Verdant Wrath","zh-CN":"翠域之怒","zh-TW":"翠域之怒"}},"Bloom Cataclysm":{"Name":{"en":"Bloom Cataclysm","zh-CN":"森罗浩劫","zh-TW":"森羅浩劫"}},"Smite Thunder":{"Name":{"en":"Smite Thunder","zh-CN":"惩戒雷霆","zh-TW":"懲戒雷霆"}},"Lightning Cataclysm":{"Name":{"en":"Lightning Cataclysm","zh-CN":"闪电浩劫","zh-TW":"閃電浩劫"}},"Nine Tail Thunder":{"Name":{"en":"Nine-tailed Thunder","zh-CN":"九尾雷","zh-TW":"九尾雷"}},"Cyber Plasma Cannon":{"Name":{"en":"Cyber Plasma Cannon","zh-CN":"电子等离子炮","zh-TW":"電子等離子炮"}},"Tidal Jet":{"Name":{"en":"Tidal Jet","zh-CN":"潮汐喷射","zh-TW":"潮汐噴射"}},"Grand Tsunami":{"Name":{"en":"Grand Tsunami","zh-CN":"巨浪海啸","zh-TW":"巨浪海嘯"}},"Abyssal Whirlpool":{"Name":{"en":"Abyssal Whirlpool","zh-CN":"深渊漩涡","zh-TW":"深淵漩渦"}},"Blizzard":{"Name":{"en":"Blizzard","zh-CN":"暴风雪","zh-TW":"暴風雪"}},"Burrow Break":{"Name":{"en":"Burrow Break","zh-CN":"地底突袭","zh-TW":"地底突襲"}},"Earthquake":{"Name":{"en":"Earthquake","zh-CN":"地震","zh-TW":"地震"}},"Geo Collapse":{"Name":{"en":"Geo Collapse","zh-CN":"地壳坍塌","zh-TW":"地殼坍塌"}},"Radiant Judgment":{"Name":{"en":"Radiant Judgment","zh-CN":"极光审判","zh-TW":"極光審判"}},"Divine Finale":{"Name":{"en":"Divine Finale","zh-CN":"神圣的终曲","zh-TW":"神聖的終曲"}},"Sacred Blessing":{"Name":{"en":"Sacred Blessing","zh-CN":"神圣祝福","zh-TW":"神聖祝福"}},"Oblivion Fall":{"Name":{"en":"Oblivion Fall","zh-CN":"虚空崩陨","zh-TW":"虛空崩隕"}},"Dark Flare":{"Name":{"en":"Dark Flare","zh-CN":"暗影耀斑","zh-TW":"暗影耀斑"}},"Call Of The Void":{"Name":{"en":"Call Of The Void","zh-CN":"虚空召唤","zh-TW":"虛空召喚"}},"Overmind Link":{"Name":{"en":"Overmind Link","zh-CN":"主宰链接","zh-TW":"主宰連結"}},"Fountain Of Life":{"Name":{"en":"Fountain Of Life","zh-CN":"生命之泉","zh-TW":"生命之泉"}},"Inferno Dominion":{"Name":{"en":"Inferno Dominion","zh-CN":"烈焰领域","zh-TW":"烈焰領域"}},"Tempest Dominion":{"Name":{"en":"Tempest Dominion","zh-CN":"暴风领域","zh-TW":"暴風領域"}},"Verdant Dominion":{"Name":{"en":"Verdant Dominion","zh-CN":"森罗领域","zh-TW":"森羅領域"}},"Storm Dominion":{"Name":{"en":"Storm Dominion","zh-CN":"雷霆领域","zh-TW":"雷霆領域"}},"Tidal Dominion":{"Name":{"en":"Tidal Dominion","zh-CN":"潮汐领域","zh-TW":"潮汐領域"}},"Terra Dominion":{"Name":{"en":"Terra Dominion","zh-CN":"大地领域","zh-TW":"大地領域"}},"Radiant Dominion":{"Name":{"en":"Radiant Dominion","zh-CN":"炽光领域","zh-TW":"熾光領域"}},"Void Dominion":{"Name":{"en":"Void Dominion","zh-CN":"虚空领域","zh-TW":"虛空領域"}},"Rain of Lances":{"Name":{"en":"Rain of Lances","zh-CN":"长矛雨","zh-TW":"長矛雨"}},"Huntmothers Cry":{"Name":{"en":"Huntmother's Cry","zh-CN":"猎母的哀嚎","zh-TW":"獵母的哀嚎"}},"Shell Charge":{"Name":{"en":"Shell Charge","zh-CN":"硬壳冲锋","zh-TW":"硬殼衝鋒"}},"Wing Buffet":{"Name":{"en":"Wing Buffet","zh-CN":"振翼横扫","zh-TW":"振翼橫掃"}},"Venom Fog":{"Name":{"en":"Venom Fog","zh-CN":"毒雾","zh-TW":"毒霧"}},"Predatory Pounce":{"Name":{"en":"Predatory Pounce","zh-CN":"猛兽扑袭","zh-TW":"猛獸撲襲"}},"Tail Sweep":{"Name":{"en":"Tail Sweep","zh-CN":"摆尾横扫","zh-TW":"擺尾橫掃"}},"Slime Wave":{"Name":{"en":"Slime Wave","zh-CN":"史莱姆浪潮","zh-TW":"史萊姆浪潮"}}}
+{
+  "Barrier Field": {
+    "Name": {
+      "en": "Barrier Field",
+      "zh-CN": "防御场",
+      "zh-TW": "防禦場",
+      "ja": "障壁領域",
+      "ru": "Барьерное поле"
+    }
+  },
+  "Berserk": {
+    "Name": {
+      "en": "Berserk",
+      "zh-CN": "发狂",
+      "zh-TW": "發狂",
+      "ja": "狂暴化",
+      "ru": "Неистовство"
+    }
+  },
+  "Bulwark Cry": {
+    "Name": {
+      "en": "Bulwark Cry",
+      "zh-CN": "坚壁怒吼",
+      "zh-TW": "堅壁怒吼",
+      "ja": "堅守の叫び",
+      "ru": "Клич бастиона"
+    }
+  },
+  "Fire Infusion": {
+    "Name": {
+      "en": "Fire Infusion",
+      "zh-CN": "火之灌注",
+      "zh-TW": "火之灌注",
+      "ja": "火の付与",
+      "ru": "Насыщение огнём"
+    }
+  },
+  "Wind Infusion": {
+    "Name": {
+      "en": "Wind Infusion",
+      "zh-CN": "风之灌注",
+      "zh-TW": "風之灌注",
+      "ja": "風の付与",
+      "ru": "Насыщение ветром"
+    }
+  },
+  "Nature Infusion": {
+    "Name": {
+      "en": "Nature Infusion",
+      "zh-CN": "木之灌注",
+      "zh-TW": "木之灌注",
+      "ja": "自然の付与",
+      "ru": "Насыщение природой"
+    }
+  },
+  "Thunder Infusion": {
+    "Name": {
+      "en": "Thunder Infusion",
+      "zh-CN": "雷之灌注",
+      "zh-TW": "雷之灌注",
+      "ja": "雷の付与",
+      "ru": "Насыщение молнией"
+    }
+  },
+  "Water Infusion": {
+    "Name": {
+      "en": "Water Infusion",
+      "zh-CN": "水之灌注",
+      "zh-TW": "水之灌注",
+      "ja": "水の付与",
+      "ru": "Насыщение водой"
+    }
+  },
+  "Earth Infusion": {
+    "Name": {
+      "en": "Earth Infusion",
+      "zh-CN": "地之灌注",
+      "zh-TW": "地之灌注",
+      "ja": "土の付与",
+      "ru": "Насыщение землёй"
+    }
+  },
+  "Light Infusion": {
+    "Name": {
+      "en": "Light Infusion",
+      "zh-CN": "光之灌注",
+      "zh-TW": "光之灌注",
+      "ja": "光の付与",
+      "ru": "Насыщение светом"
+    }
+  },
+  "Dark Infusion": {
+    "Name": {
+      "en": "Dark Infusion",
+      "zh-CN": "暗之灌注",
+      "zh-TW": "暗之灌注",
+      "ja": "闇の付与",
+      "ru": "Насыщение тьмой"
+    }
+  },
+  "Blazing Dance": {
+    "Name": {
+      "en": "Blazing Dance",
+      "zh-CN": "炽焰舞",
+      "zh-TW": "熾焰舞",
+      "ja": "灼熱の舞",
+      "ru": "Пылающий танец"
+    }
+  },
+  "Aerial Dance": {
+    "Name": {
+      "en": "Aerial Dance",
+      "zh-CN": "凌空舞",
+      "zh-TW": "凌空舞",
+      "ja": "天空の舞",
+      "ru": "Воздушный танец"
+    }
+  },
+  "Dryad Dance": {
+    "Name": {
+      "en": "Dryad Dance",
+      "zh-CN": "森灵舞",
+      "zh-TW": "森靈舞",
+      "ja": "ドライアドの舞",
+      "ru": "Танец дриады"
+    }
+  },
+  "Aqua Dance": {
+    "Name": {
+      "en": "Aqua Dance",
+      "zh-CN": "碧波舞",
+      "zh-TW": "碧波舞",
+      "ja": "水の舞",
+      "ru": "Водный танец"
+    }
+  },
+  "Icicles Dance": {
+    "Name": {
+      "en": "Icicles Dance",
+      "zh-CN": "凝霜舞",
+      "zh-TW": "凝血霜舞",
+      "ja": "氷柱の舞",
+      "ru": "Танец сосулек"
+    }
+  },
+  "Terra Dance": {
+    "Name": {
+      "en": "Terra Dance",
+      "zh-CN": "磐石舞",
+      "zh-TW": "磐石舞",
+      "ja": "大地の舞",
+      "ru": "Танец земли"
+    }
+  },
+  "Lunar Dance": {
+    "Name": {
+      "en": "Lunar Dance",
+      "zh-CN": "望月舞",
+      "zh-TW": "望月舞",
+      "ja": "みかづきのまい",
+      "ru": "Лунный танец"
+    }
+  },
+  "Umbral Dance": {
+    "Name": {
+      "en": "Umbral Dance",
+      "zh-CN": "幽影舞",
+      "zh-TW": "幽影舞",
+      "ja": "影の舞",
+      "ru": "Теневой танец"
+    }
+  },
+  "Moonveil Pulse": {
+    "Name": {
+      "en": "Moonveil Pulse",
+      "zh-CN": "月幕脉冲",
+      "zh-TW": "月幕脈衝",
+      "ja": "月幕の波動",
+      "ru": "Пульс лунной завесы"
+    }
+  },
+  "Revival Herb": {
+    "Name": {
+      "en": "Revival Herb",
+      "zh-CN": "复苏草",
+      "zh-TW": "復甦草",
+      "ja": "復活の薬草",
+      "ru": "Трава возрождения"
+    }
+  },
+  "Petrify Gaze": {
+    "Name": {
+      "en": "Petrify Gaze",
+      "zh-CN": "石化凝视",
+      "zh-TW": "石化凝視",
+      "ja": "石化の眼差し",
+      "ru": "Окаменяющий взгляд"
+    }
+  },
+  "Dark Ritual": {
+    "Name": {
+      "en": "Dark Ritual",
+      "zh-CN": "黑暗仪式",
+      "zh-TW": "黑暗儀式",
+      "ja": "闇の儀式",
+      "ru": "Тёмный ритуал"
+    }
+  },
+  "Expose Weakness": {
+    "Name": {
+      "en": "Expose Weakness",
+      "zh-CN": "暴露弱点",
+      "zh-TW": "暴露弱點",
+      "ja": "弱点暴き",
+      "ru": "Раскрытие слабости"
+    }
+  },
+  "Novablast": {
+    "Name": {
+      "en": "Novablast",
+      "zh-CN": "新星爆裂",
+      "zh-TW": "新星爆裂",
+      "ja": "ノヴァブラスト",
+      "ru": "Взрыв новой звезды"
+    }
+  },
+  "Grand Inferno": {
+    "Name": {
+      "en": "Grand Inferno",
+      "zh-CN": "大地狱火",
+      "zh-TW": "大地獄火",
+      "ja": "大いなる業火",
+      "ru": "Великое пекло"
+    }
+  },
+  "Volcanic Eruption": {
+    "Name": {
+      "en": "Volcanic Eruption",
+      "zh-CN": "火山喷发",
+      "zh-TW": "火山爆發",
+      "ja": "火山噴火",
+      "ru": "Извержение вулкана"
+    }
+  },
+  "Solar Flare": {
+    "Name": {
+      "en": "Solar Flare",
+      "zh-CN": "太阳核爆",
+      "zh-TW": "太陽核爆",
+      "ja": "ソーラーフレア",
+      "ru": "Солнечная вспышка"
+    }
+  },
+  "Meteor Storm": {
+    "Name": {
+      "en": "Meteor Storm",
+      "zh-CN": "流星风暴",
+      "zh-TW": "流星風暴",
+      "ja": "流星の嵐",
+      "ru": "Метеоритная буря"
+    }
+  },
+  "Sky Tempest": {
+    "Name": {
+      "en": "Sky Tempest",
+      "zh-CN": "苍穹风暴",
+      "zh-TW": "天空風暴",
+      "ja": "天空の嵐",
+      "ru": "Небесная буря"
+    }
+  },
+  "Hurricane": {
+    "Name": {
+      "en": "Hurricane",
+      "zh-CN": "飓风",
+      "zh-TW": "颶風",
+      "ja": "ぼうふう",
+      "ru": "Ураган"
+    }
+  },
+  "Verdant Wrath": {
+    "Name": {
+      "en": "Verdant Wrath",
+      "zh-CN": "翠域之怒",
+      "zh-TW": "翠域之怒",
+      "ja": "緑の怒り",
+      "ru": "Гнев природы"
+    }
+  },
+  "Bloom Cataclysm": {
+    "Name": {
+      "en": "Bloom Cataclysm",
+      "zh-CN": "森罗浩劫",
+      "zh-TW": "森羅浩劫",
+      "ja": "花の大災厄",
+      "ru": "Цветущий катаклизм"
+    }
+  },
+  "Smite Thunder": {
+    "Name": {
+      "en": "Smite Thunder",
+      "zh-CN": "惩戒雷霆",
+      "zh-TW": "懲戒雷霆",
+      "ja": "天罰の雷",
+      "ru": "Карающий гром"
+    }
+  },
+  "Lightning Cataclysm": {
+    "Name": {
+      "en": "Lightning Cataclysm",
+      "zh-CN": "闪电浩劫",
+      "zh-TW": "閃電浩劫",
+      "ja": "稲妻の大災厄",
+      "ru": "Молниевый катаклизм"
+    }
+  },
+  "Nine Tail Thunder": {
+    "Name": {
+      "en": "Nine-tailed Thunder",
+      "zh-CN": "九尾雷",
+      "zh-TW": "九尾雷",
+      "ja": "九尾の雷",
+      "ru": "Девятихвостый гром"
+    }
+  },
+  "Cyber Plasma Cannon": {
+    "Name": {
+      "en": "Cyber Plasma Cannon",
+      "zh-CN": "电子等离子炮",
+      "zh-TW": "電子等離子炮",
+      "ja": "サイバープラズマ砲",
+      "ru": "Киберплазменная пушка"
+    }
+  },
+  "Tidal Jet": {
+    "Name": {
+      "en": "Tidal Jet",
+      "zh-CN": "潮汐喷射",
+      "zh-TW": "潮汐噴射",
+      "ja": "潮流噴射",
+      "ru": "Приливная струя"
+    }
+  },
+  "Grand Tsunami": {
+    "Name": {
+      "en": "Grand Tsunami",
+      "zh-CN": "巨浪海啸",
+      "zh-TW": "巨浪海嘯",
+      "ja": "大津波",
+      "ru": "Великое цунами"
+    }
+  },
+  "Abyssal Whirlpool": {
+    "Name": {
+      "en": "Abyssal Whirlpool",
+      "zh-CN": "深渊漩涡",
+      "zh-TW": "深淵漩渦",
+      "ja": "深淵の渦",
+      "ru": "Водоворот бездны"
+    }
+  },
+  "Blizzard": {
+    "Name": {
+      "en": "Blizzard",
+      "zh-CN": "暴风雪",
+      "zh-TW": "暴風雪",
+      "ja": "ふぶき",
+      "ru": "Метель"
+    }
+  },
+  "Burrow Break": {
+    "Name": {
+      "en": "Burrow Break",
+      "zh-CN": "地底突袭",
+      "zh-TW": "地底突襲",
+      "ja": "地底からの突撃",
+      "ru": "Подземный прорыв"
+    }
+  },
+  "Earthquake": {
+    "Name": {
+      "en": "Earthquake",
+      "zh-CN": "地震",
+      "zh-TW": "地震",
+      "ja": "じしん",
+      "ru": "Землетрясение"
+    }
+  },
+  "Geo Collapse": {
+    "Name": {
+      "en": "Geo Collapse",
+      "zh-CN": "地壳坍塌",
+      "zh-TW": "地殼坍塌",
+      "ja": "大地崩壊",
+      "ru": "Обрушение земли"
+    }
+  },
+  "Radiant Judgment": {
+    "Name": {
+      "en": "Radiant Judgment",
+      "zh-CN": "极光审判",
+      "zh-TW": "極光審判",
+      "ja": "輝きの審判",
+      "ru": "Сияющий приговор"
+    }
+  },
+  "Divine Finale": {
+    "Name": {
+      "en": "Divine Finale",
+      "zh-CN": "神圣的终曲",
+      "zh-TW": "神聖的終曲",
+      "ja": "神聖なる終曲",
+      "ru": "Божественный финал"
+    }
+  },
+  "Sacred Blessing": {
+    "Name": {
+      "en": "Sacred Blessing",
+      "zh-CN": "神圣祝福",
+      "zh-TW": "神聖祝福",
+      "ja": "聖なる祝福",
+      "ru": "Священное благословение"
+    }
+  },
+  "Oblivion Fall": {
+    "Name": {
+      "en": "Oblivion Fall",
+      "zh-CN": "虚空崩陨",
+      "zh-TW": "虛空崩隕",
+      "ja": "忘却の崩落",
+      "ru": "Падение в забвение"
+    }
+  },
+  "Dark Flare": {
+    "Name": {
+      "en": "Dark Flare",
+      "zh-CN": "暗影耀斑",
+      "zh-TW": "暗影耀斑",
+      "ja": "ダークフレア",
+      "ru": "Тёмная вспышка"
+    }
+  },
+  "Call Of The Void": {
+    "Name": {
+      "en": "Call Of The Void",
+      "zh-CN": "虚空召唤",
+      "zh-TW": "虛空召喚",
+      "ja": "虚空の呼び声",
+      "ru": "Зов пустоты"
+    }
+  },
+  "Overmind Link": {
+    "Name": {
+      "en": "Overmind Link",
+      "zh-CN": "主宰链接",
+      "zh-TW": "主宰連結",
+      "ja": "統合意識のリンク",
+      "ru": "Связь сверхразума"
+    }
+  },
+  "Fountain Of Life": {
+    "Name": {
+      "en": "Fountain Of Life",
+      "zh-CN": "生命之泉",
+      "zh-TW": "生命之泉",
+      "ja": "生命の泉",
+      "ru": "Источник жизни"
+    }
+  },
+  "Inferno Dominion": {
+    "Name": {
+      "en": "Inferno Dominion",
+      "zh-CN": "烈焰领域",
+      "zh-TW": "烈焰領域",
+      "ja": "業火の支配域",
+      "ru": "Владение пекла"
+    }
+  },
+  "Tempest Dominion": {
+    "Name": {
+      "en": "Tempest Dominion",
+      "zh-CN": "暴风领域",
+      "zh-TW": "暴風領域",
+      "ja": "暴風の支配域",
+      "ru": "Владение бури"
+    }
+  },
+  "Verdant Dominion": {
+    "Name": {
+      "en": "Verdant Dominion",
+      "zh-CN": "森罗领域",
+      "zh-TW": "森羅領域",
+      "ja": "自然の支配域",
+      "ru": "Владение природы"
+    }
+  },
+  "Storm Dominion": {
+    "Name": {
+      "en": "Storm Dominion",
+      "zh-CN": "雷霆领域",
+      "zh-TW": "雷霆領域",
+      "ja": "雷霆の支配域",
+      "ru": "Владение грозы"
+    }
+  },
+  "Tidal Dominion": {
+    "Name": {
+      "en": "Tidal Dominion",
+      "zh-CN": "潮汐领域",
+      "zh-TW": "潮汐領域",
+      "ja": "潮流の支配域",
+      "ru": "Владение прилива"
+    }
+  },
+  "Terra Dominion": {
+    "Name": {
+      "en": "Terra Dominion",
+      "zh-CN": "大地领域",
+      "zh-TW": "大地領域",
+      "ja": "大地の支配域",
+      "ru": "Владение земли"
+    }
+  },
+  "Radiant Dominion": {
+    "Name": {
+      "en": "Radiant Dominion",
+      "zh-CN": "炽光领域",
+      "zh-TW": "熾光領域",
+      "ja": "光の支配域",
+      "ru": "Владение сияния"
+    }
+  },
+  "Void Dominion": {
+    "Name": {
+      "en": "Void Dominion",
+      "zh-CN": "虚空领域",
+      "zh-TW": "虛空領域",
+      "ja": "虚空の支配域",
+      "ru": "Владение пустоты"
+    }
+  },
+  "Rain of Lances": {
+    "Name": {
+      "en": "Rain of Lances",
+      "zh-CN": "长矛雨",
+      "zh-TW": "長矛雨",
+      "ja": "槍の雨",
+      "ru": "Дождь копий"
+    }
+  },
+  "Huntmothers Cry": {
+    "Name": {
+      "en": "Huntmother's Cry",
+      "zh-CN": "猎母的哀嚎",
+      "zh-TW": "獵母的哀嚎",
+      "ja": "狩猟の母の叫び",
+      "ru": "Клич матери охоты"
+    }
+  },
+  "Shell Charge": {
+    "Name": {
+      "en": "Shell Charge",
+      "zh-CN": "硬壳冲锋",
+      "zh-TW": "硬殼衝鋒",
+      "ja": "甲羅の突進",
+      "ru": "Панцирный таран"
+    }
+  },
+  "Wing Buffet": {
+    "Name": {
+      "en": "Wing Buffet",
+      "zh-CN": "振翼横扫",
+      "zh-TW": "振翼橫掃",
+      "ja": "翼の薙ぎ払い",
+      "ru": "Удар крыльями"
+    }
+  },
+  "Venom Fog": {
+    "Name": {
+      "en": "Venom Fog",
+      "zh-CN": "毒雾",
+      "zh-TW": "毒霧",
+      "ja": "毒霧",
+      "ru": "Ядовитый туман"
+    }
+  },
+  "Predatory Pounce": {
+    "Name": {
+      "en": "Predatory Pounce",
+      "zh-CN": "猛兽扑袭",
+      "zh-TW": "猛獸撲襲",
+      "ja": "捕食者の飛びかかり",
+      "ru": "Хищный прыжок"
+    }
+  },
+  "Tail Sweep": {
+    "Name": {
+      "en": "Tail Sweep",
+      "zh-CN": "摆尾横扫",
+      "zh-TW": "擺尾橫掃",
+      "ja": "尾の薙ぎ払い",
+      "ru": "Взмах хвостом"
+    }
+  },
+  "Slime Wave": {
+    "Name": {
+      "en": "Slime Wave",
+      "zh-CN": "史莱姆浪潮",
+      "zh-TW": "史萊姆浪潮",
+      "ja": "スライムウェーブ",
+      "ru": "Волна слаймов"
+    }
+  }
+}
