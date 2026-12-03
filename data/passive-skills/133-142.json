@@ -1,0 +1,271 @@
+[
+  {
+    "ID": 133,
+    "PassiveSkillKey": "Haunted",
+    "Type": "Trait",
+    "Element": "None",
+    "Units": [
+      {
+        "Action": "Buff",
+        "Value": "Experience",
+        "Multiplier": 10,
+        "Target": "Ally",
+        "AreaOfEffect": "All"
+      },
+      {
+        "Action": "Increase",
+        "Value": "Monster",
+        "Multiplier": 1,
+        "Target": "",
+        "AreaOfEffect": ""
+      },
+      {
+        "Action": "Increase",
+        "Value": "Dodge",
+        "Multiplier": 5,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      }
+    ]
+  },
+  {
+    "ID": 134,
+    "PassiveSkillKey": "Commander's Resolve",
+    "Type": "Passive",
+    "Element": "None",
+    "Units": [
+      {
+        "Action": "Buff",
+        "Value": "Constitution",
+        "Multiplier": 7,
+        "Target": "Ally",
+        "AreaOfEffect": "All"
+      },
+      {
+        "Action": "Increase",
+        "Value": "DamageMitigation",
+        "Multiplier": 10,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      },
+      {
+        "Action": "AdventureSkill",
+        "Value": "BattleSkill",
+        "Multiplier": 371,
+        "Target": "",
+        "AreaOfEffect": ""
+      }
+    ]
+  },
+  {
+    "ID": 135,
+    "PassiveSkillKey": "Ground Snatcher",
+    "Type": "Passive",
+    "Element": "Earth",
+    "Units": [
+      {
+        "Action": "Increase",
+        "Value": "PhysicalPenetration",
+        "Multiplier": 5,
+        "Target": "Ally",
+        "AreaOfEffect": "All"
+      },
+      {
+        "Action": "Increase",
+        "Value": "EarthAffinity",
+        "Multiplier": 10,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      },
+      {
+        "Action": "Buff",
+        "Value": "Agility",
+        "Multiplier": 10,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      }
+    ]
+  },
+  {
+    "ID": 136,
+    "PassiveSkillKey": "Sky Ranger",
+    "Type": "Passive",
+    "Element": "Wind",
+    "Units": [
+      {
+        "Action": "Increase",
+        "Value": "PhysicalPenetration",
+        "Multiplier": 10,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      },
+      {
+        "Action": "Increase",
+        "Value": "WindAffinity",
+        "Multiplier": 10,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      },
+      {
+        "Action": "Buff",
+        "Value": "Agility",
+        "Multiplier": 10,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      }
+    ]
+  },
+  {
+    "ID": 137,
+    "PassiveSkillKey": "Escape Artist",
+    "Type": "Passive",
+    "Element": "None",
+    "Units": [
+      {
+        "Action": "Buff",
+        "Value": "Agility",
+        "Multiplier": 10,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      },
+      {
+        "Action": "Increase",
+        "Value": "Dodge",
+        "Multiplier": 6,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      },
+      {
+        "Action": "Immune",
+        "Value": "Root",
+        "Multiplier": null,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      }
+    ]
+  },
+  {
+    "ID": 138,
+    "PassiveSkillKey": "Unwavering Faith",
+    "Type": "Passive",
+    "Element": "None",
+    "Units": [
+      {
+        "Action": "Increase",
+        "Value": "HealingPower",
+        "Multiplier": 25,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      },
+      {
+        "Action": "Immune",
+        "Value": "Fear",
+        "Multiplier": null,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      },
+      {
+        "Action": "AdventureSkill",
+        "Value": "BattleSkill",
+        "Multiplier": 212,
+        "Target": "",
+        "AreaOfEffect": ""
+      }
+    ]
+  },
+  {
+    "ID": 139,
+    "PassiveSkillKey": "Merciful Heart",
+    "Type": "Passive",
+    "Element": "None",
+    "Units": [
+      {
+        "Action": "Increase",
+        "Value": "HealAffinity",
+        "Multiplier": 5,
+        "Target": "Ally",
+        "AreaOfEffect": "All"
+      },
+      {
+        "Action": "Increase",
+        "Value": "StatusResist",
+        "Multiplier": 5,
+        "Target": "Ally",
+        "AreaOfEffect": "All"
+      }
+    ]
+  },
+  {
+    "ID": 140,
+    "PassiveSkillKey": "Elderly",
+    "Type": "Passive",
+    "Element": "None",
+    "Units": [
+      {
+        "Action": "Decrease",
+        "Value": "Trap",
+        "Multiplier": 1,
+        "Target": "",
+        "AreaOfEffect": ""
+      },
+      {
+        "Action": "Buff",
+        "Value": "Coin",
+        "Multiplier": 5,
+        "Target": "",
+        "AreaOfEffect": ""
+      },
+      {
+        "Action": "Debuff",
+        "Value": "Experience",
+        "Multiplier": 10,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      }
+    ]
+  },
+  {
+    "ID": 141,
+    "PassiveSkillKey": "Hardy",
+    "Type": "Passive",
+    "Element": "None",
+    "Units": [
+      {
+        "Action": "Buff",
+        "Value": "Constitution",
+        "Multiplier": 5,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      },
+      {
+        "Action": "Immune",
+        "Value": "Burden",
+        "Multiplier": null,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      }
+    ]
+  },
+  {
+    "ID": 142,
+    "PassiveSkillKey": "Roadwise",
+    "Type": "Passive",
+    "Element": "None",
+    "Units": [
+      {
+        "Action": "Increase",
+        "Value": "Dodge",
+        "Multiplier": 3,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      },
+      {
+        "Action": "Increase",
+        "Value": "StatusResist",
+        "Multiplier": 10,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      }
+    ]
+  }
+]

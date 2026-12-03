@@ -1,0 +1,92 @@
+{
+  "Haunted": {
+    "Name": {
+      "en": "Haunted Soul",
+      "zh-CN": "阴魂缠身",
+      "zh-TW": "陰魂纏身",
+      "ja": "悪夢に囚われた心",
+      "ru": "Во власти кошмаров"
+    }
+  },
+  "Commander's Resolve": {
+    "Name": {
+      "en": "Commander's Resolve",
+      "zh-CN": "指挥官的决心",
+      "zh-TW": "指揮官的決心",
+      "ja": "指揮官の決意",
+      "ru": "Решимость командира"
+    }
+  },
+  "Ground Snatcher": {
+    "Name": {
+      "en": "Ground Snatcher",
+      "zh-CN": "大地掠夺",
+      "zh-TW": "大地掠奪",
+      "ja": "大地の略奪",
+      "ru": "Земной налёт"
+    }
+  },
+  "Sky Ranger": {
+    "Name": {
+      "en": "Sky Ranger",
+      "zh-CN": "天空游侠",
+      "zh-TW": "天空遊俠",
+      "ja": "天空の遊撃手",
+      "ru": "Небесный следопыт"
+    }
+  },
+  "Escape Artist": {
+    "Name": {
+      "en": "Escape Artist",
+      "zh-CN": "脱身高手",
+      "zh-TW": "脫身高手",
+      "ja": "脱出の達人",
+      "ru": "Мастер побега"
+    }
+  },
+  "Unwavering Faith": {
+    "Name": {
+      "en": "Unwavering Faith",
+      "zh-CN": "坚定信仰",
+      "zh-TW": "堅定信仰",
+      "ja": "揺るがぬ信仰",
+      "ru": "Непоколебимая вера"
+    }
+  },
+  "Merciful Heart": {
+    "Name": {
+      "en": "Merciful Heart",
+      "zh-CN": "慈悲之心",
+      "zh-TW": "慈悲之心",
+      "ja": "慈悲の心",
+      "ru": "Милосердное сердце"
+    }
+  },
+  "Elderly": {
+    "Name": {
+      "en": "Elderly",
+      "zh-CN": "年迈",
+      "zh-TW": "年邁",
+      "ja": "高齢",
+      "ru": "Пожилой возраст"
+    }
+  },
+  "Hardy": {
+    "Name": {
+      "en": "Hardy",
+      "zh-CN": "强健",
+      "zh-TW": "強健",
+      "ja": "頑健",
+      "ru": "Выносливость"
+    }
+  },
+  "Roadwise": {
+    "Name": {
+      "en": "Roadwise",
+      "zh-CN": "旅途老手",
+      "zh-TW": "旅途老手",
+      "ja": "旅慣れ",
+      "ru": "Опыт странствий"
+    }
+  }
+}

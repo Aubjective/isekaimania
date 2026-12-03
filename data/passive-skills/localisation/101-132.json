@@ -1,1 +1,290 @@
-{"Sea Captain":{"Name":{"en":"Sea Captain","zh-CN":"船长","zh-TW":"船長"}},"Gunblin Spirit":{"Name":{"en":"Gunblin Spirit","zh-CN":"枪布林之魂","zh-TW":"槍布林之魂"}},"Noble Lineage":{"Name":{"en":"Noble Lineage","zh-CN":"贵族世系","zh-TW":"貴族世系"}},"Forged Giant":{"Name":{"en":"Forged Giant","zh-CN":"锻造巨人","zh-TW":"鍛造巨人"}},"Enforcers Pride":{"Name":{"en":"Enforcers Pride","zh-CN":"执法者的骄傲","zh-TW":"執法者的驕傲"}},"Apex Predator":{"Name":{"en":"Apex Predator","zh-CN":"顶尖捕食者","zh-TW":"頂尖掠食者"}},"Evolution Revolt":{"Name":{"en":"Revolution Evolution","zh-CN":"革命进化","zh-TW":"革命進化"}},"Fusion Beast":{"Name":{"en":"Fusion Beast","zh-CN":"合成兽","zh-TW":"合成獸"}},"Doombound":{"Name":{"en":"Doombound","zh-CN":"末日契约","zh-TW":"末日契約"}},"Volcanic Maiden":{"Name":{"en":"Volcanic Maiden","zh-CN":"火山圣女","zh-TW":"火山聖女"}},"Frozen Maiden":{"Name":{"en":"Frozen Maiden","zh-CN":"寒冰圣女","zh-TW":"寒冰聖女"}},"Voidborn":{"Name":{"en":"Voidborn","zh-CN":"虚空之子","zh-TW":"虛空之子"}},"Kingdom Secret Weapon":{"Name":{"en":"Kingdom's Secret Weapon","zh-CN":"王国秘密武器","zh-TW":"王國秘密武器"}},"Divine Herald":{"Name":{"en":"Divine Herald","zh-CN":"神圣使者","zh-TW":"神聖使者"}},"Bloodlust":{"Name":{"en":"Bloodlust","zh-CN":"嗜血欲望","zh-TW":"嗜血慾望"}},"Lightning Reflex":{"Name":{"en":"Lightning Reflex","zh-CN":"闪电反射","zh-TW":"閃電反射"}},"Resident of Hell":{"Name":{"en":"Resident of Hell","zh-CN":"地狱居民","zh-TW":"地獄居民"}},"Snow Sculpture":{"Name":{"en":"Snow Sculpture","zh-CN":"雪雕","zh-TW":"雪雕"}},"Overmind":{"Name":{"en":"Overmind","zh-CN":"超意识","zh-TW":"超意識"}},"Dragon Scales":{"Name":{"en":"Dragon Scales","zh-CN":"龙鳞","zh-TW":"龍鱗"}},"Battojutsu":{"Name":{"en":"Battojutsu","zh-CN":"拔刀术","zh-TW":"拔刀術"}},"Swift Shadow":{"Name":{"en":"Swift Shadow","zh-CN":"迅影","zh-TW":"迅影"}},"Herb Expert":{"Name":{"en":"Herb Expert","zh-CN":"本草纲目","zh-TW":"本草綱目"}},"Purging Will":{"Name":{"en":"Purging Will","zh-CN":"驱邪意志","zh-TW":"驅邪意志"}},"Ki Control":{"Name":{"en":"Ki Control","zh-CN":"气脉掌控","zh-TW":"氣脈掌控"}},"Dragonbane":{"Name":{"en":"Dragonbane","zh-CN":"屠龙者","zh-TW":"屠龍者"}},"Battle Forgemaster":{"Name":{"en":"Battle Forgemaster","zh-CN":"战斗锻造大师","zh-TW":"戰鬥鍛造大師"}},"Carapace Barrier":{"Name":{"en":"Carapace Barrier","zh-CN":"硬壳屏障","zh-TW":"硬殼屏障"}},"Aerial Formation":{"Name":{"en":"Aerial Formation","zh-CN":"空中编队","zh-TW":"空中編隊"}},"Regenerative Ooze":{"Name":{"en":"Regenerative Ooze","zh-CN":"再生黏液","zh-TW":"再生黏液"}},"Hive Mind":{"Name":{"en":"Hive Mind","zh-CN":"群体意识","zh-TW":"群體意識"}},"Immovable":{"Name":{"en":"Immovable","zh-CN":"坚如磐石","zh-TW":"堅如磐石"}}}
+{
+  "Sea Captain": {
+    "Name": {
+      "en": "Sea Captain",
+      "zh-CN": "船长",
+      "zh-TW": "船長",
+      "ja": "船長",
+      "ru": "Морской капитан"
+    }
+  },
+  "Gunblin Spirit": {
+    "Name": {
+      "en": "Gunblin Spirit",
+      "zh-CN": "枪布林之魂",
+      "zh-TW": "槍布林之魂",
+      "ja": "ガンブリンの魂",
+      "ru": "Дух ганблина"
+    }
+  },
+  "Noble Lineage": {
+    "Name": {
+      "en": "Noble Lineage",
+      "zh-CN": "贵族世系",
+      "zh-TW": "貴族世系",
+      "ja": "高貴な血統",
+      "ru": "Благородное происхождение"
+    }
+  },
+  "Forged Giant": {
+    "Name": {
+      "en": "Forged Giant",
+      "zh-CN": "锻造巨人",
+      "zh-TW": "鍛造巨人",
+      "ja": "鍛造の巨人",
+      "ru": "Кованый великан"
+    }
+  },
+  "Enforcers Pride": {
+    "Name": {
+      "en": "Enforcers Pride",
+      "zh-CN": "执法者的骄傲",
+      "zh-TW": "執法者的驕傲",
+      "ja": "執行者の誇り",
+      "ru": "Гордость исполнителя"
+    }
+  },
+  "Apex Predator": {
+    "Name": {
+      "en": "Apex Predator",
+      "zh-CN": "顶尖捕食者",
+      "zh-TW": "頂尖掠食者",
+      "ja": "頂点の捕食者",
+      "ru": "Высший хищник"
+    }
+  },
+  "Evolution Revolt": {
+    "Name": {
+      "en": "Revolution Evolution",
+      "zh-CN": "革命进化",
+      "zh-TW": "革命進化",
+      "ja": "革命的進化",
+      "ru": "Революционная эволюция"
+    }
+  },
+  "Fusion Beast": {
+    "Name": {
+      "en": "Fusion Beast",
+      "zh-CN": "合成兽",
+      "zh-TW": "合成獸",
+      "ja": "合成獣",
+      "ru": "Составной зверь"
+    }
+  },
+  "Doombound": {
+    "Name": {
+      "en": "Doombound",
+      "zh-CN": "末日契约",
+      "zh-TW": "末日契約",
+      "ja": "破滅の契約",
+      "ru": "Связанный роком"
+    }
+  },
+  "Volcanic Maiden": {
+    "Name": {
+      "en": "Volcanic Maiden",
+      "zh-CN": "火山圣女",
+      "zh-TW": "火山聖女",
+      "ja": "火山の乙女",
+      "ru": "Вулканическая дева"
+    }
+  },
+  "Frozen Maiden": {
+    "Name": {
+      "en": "Frozen Maiden",
+      "zh-CN": "寒冰圣女",
+      "zh-TW": "寒冰聖女",
+      "ja": "氷の乙女",
+      "ru": "Ледяная дева"
+    }
+  },
+  "Voidborn": {
+    "Name": {
+      "en": "Voidborn",
+      "zh-CN": "虚空之子",
+      "zh-TW": "虛空之子",
+      "ja": "虚空の生まれ",
+      "ru": "Рождённый пустотой"
+    }
+  },
+  "Kingdom Secret Weapon": {
+    "Name": {
+      "en": "Kingdom's Secret Weapon",
+      "zh-CN": "王国秘密武器",
+      "zh-TW": "王國秘密武器",
+      "ja": "王国の秘密兵器",
+      "ru": "Королевское секретное оружие"
+    }
+  },
+  "Divine Herald": {
+    "Name": {
+      "en": "Divine Herald",
+      "zh-CN": "神圣使者",
+      "zh-TW": "神聖使者",
+      "ja": "神聖な使者",
+      "ru": "Божественный вестник"
+    }
+  },
+  "Bloodlust": {
+    "Name": {
+      "en": "Bloodlust",
+      "zh-CN": "嗜血欲望",
+      "zh-TW": "嗜血慾望",
+      "ja": "血への渇望",
+      "ru": "Жажда крови"
+    }
+  },
+  "Lightning Reflex": {
+    "Name": {
+      "en": "Lightning Reflex",
+      "zh-CN": "闪电反射",
+      "zh-TW": "閃電反射",
+      "ja": "電光の反射神経",
+      "ru": "Молниеносная реакция"
+    }
+  },
+  "Resident of Hell": {
+    "Name": {
+      "en": "Resident of Hell",
+      "zh-CN": "地狱居民",
+      "zh-TW": "地獄居民",
+      "ja": "地獄の住人",
+      "ru": "Обитатель ада"
+    }
+  },
+  "Snow Sculpture": {
+    "Name": {
+      "en": "Snow Sculpture",
+      "zh-CN": "雪雕",
+      "zh-TW": "雪雕",
+      "ja": "雪の彫刻",
+      "ru": "Снежная скульптура"
+    }
+  },
+  "Overmind": {
+    "Name": {
+      "en": "Overmind",
+      "zh-CN": "超意识",
+      "zh-TW": "超意識",
+      "ja": "統合意識",
+      "ru": "Сверхразум"
+    }
+  },
+  "Dragon Scales": {
+    "Name": {
+      "en": "Dragon Scales",
+      "zh-CN": "龙鳞",
+      "zh-TW": "龍鱗",
+      "ja": "竜の鱗",
+      "ru": "Драконья чешуя"
+    }
+  },
+  "Battojutsu": {
+    "Name": {
+      "en": "Battojutsu",
+      "zh-CN": "拔刀术",
+      "zh-TW": "拔刀術",
+      "ja": "抜刀術",
+      "ru": "Баттодзюцу"
+    }
+  },
+  "Swift Shadow": {
+    "Name": {
+      "en": "Swift Shadow",
+      "zh-CN": "迅影",
+      "zh-TW": "迅影",
+      "ja": "迅き影",
+      "ru": "Стремительная тень"
+    }
+  },
+  "Herb Expert": {
+    "Name": {
+      "en": "Herb Expert",
+      "zh-CN": "本草纲目",
+      "zh-TW": "本草綱目",
+      "ja": "薬草の達人",
+      "ru": "Знаток трав"
+    }
+  },
+  "Purging Will": {
+    "Name": {
+      "en": "Purging Will",
+      "zh-CN": "驱邪意志",
+      "zh-TW": "驅邪意志",
+      "ja": "祓魔の意志",
+      "ru": "Очищающая воля"
+    }
+  },
+  "Ki Control": {
+    "Name": {
+      "en": "Ki Control",
+      "zh-CN": "气脉掌控",
+      "zh-TW": "氣脈掌控",
+      "ja": "気の制御",
+      "ru": "Управление ки"
+    }
+  },
+  "Dragonbane": {
+    "Name": {
+      "en": "Dragonbane",
+      "zh-CN": "屠龙者",
+      "zh-TW": "屠龍者",
+      "ja": "竜殺し",
+      "ru": "Гроза драконов"
+    }
+  },
+  "Battle Forgemaster": {
+    "Name": {
+      "en": "Battle Forgemaster",
+      "zh-CN": "战斗锻造大师",
+      "zh-TW": "戰鬥鍛造大師",
+      "ja": "戦鍛冶の達人",
+      "ru": "Мастер боевой ковки"
+    }
+  },
+  "Carapace Barrier": {
+    "Name": {
+      "en": "Carapace Barrier",
+      "zh-CN": "硬壳屏障",
+      "zh-TW": "硬殼屏障",
+      "ja": "甲殻の障壁",
+      "ru": "Панцирный барьер"
+    }
+  },
+  "Aerial Formation": {
+    "Name": {
+      "en": "Aerial Formation",
+      "zh-CN": "空中编队",
+      "zh-TW": "空中編隊",
+      "ja": "空中編隊",
+      "ru": "Воздушный строй"
+    }
+  },
+  "Regenerative Ooze": {
+    "Name": {
+      "en": "Regenerative Ooze",
+      "zh-CN": "再生黏液",
+      "zh-TW": "再生黏液",
+      "ja": "再生の粘液",
+      "ru": "Регенерирующая слизь"
+    }
+  },
+  "Hive Mind": {
+    "Name": {
+      "en": "Hive Mind",
+      "zh-CN": "群体意识",
+      "zh-TW": "群體意識",
+      "ja": "群体意識",
+      "ru": "Разум улья"
+    }
+  },
+  "Immovable": {
+    "Name": {
+      "en": "Immovable",
+      "zh-CN": "坚如磐石",
+      "zh-TW": "堅如磐石",
+      "ja": "不動",
+      "ru": "Неподвижность"
+    }
+  }
+}

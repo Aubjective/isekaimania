@@ -453,13 +453,6 @@
         "Multiplier": 3,
         "Target": "Ally",
         "AreaOfEffect": "O"
-      },
-      {
-        "Action": "",
-        "Value": "",
-        "Multiplier": null,
-        "Target": "",
-        "AreaOfEffect": "O"
       }
     ]
   },
@@ -482,13 +475,6 @@
         "Multiplier": 3,
         "Target": "Ally",
         "AreaOfEffect": "O"
-      },
-      {
-        "Action": "",
-        "Value": "",
-        "Multiplier": null,
-        "Target": "",
-        "AreaOfEffect": "O"
       }
     ]
   },
@@ -510,13 +496,6 @@
         "Value": "DamageMitigation",
         "Multiplier": 3,
         "Target": "Ally",
-        "AreaOfEffect": "O"
-      },
-      {
-        "Action": "",
-        "Value": "",
-        "Multiplier": null,
-        "Target": "",
         "AreaOfEffect": "O"
       }
     ]
@@ -655,13 +634,6 @@
         "Value": "Dodge",
         "Multiplier": 3,
         "Target": "Ally",
-        "AreaOfEffect": "O"
-      },
-      {
-        "Action": "",
-        "Value": "",
-        "Multiplier": null,
-        "Target": "",
         "AreaOfEffect": "O"
       }
     ]

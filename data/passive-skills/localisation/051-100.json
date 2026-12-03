@@ -1,1 +1,452 @@
-{"Wound Mender":{"Name":{"en":"Wound Mender","zh-CN":"愈伤灵手","zh-TW":"癒傷靈手"}},"Heavy Armor":{"Name":{"en":"Heavy Armor","zh-CN":"重甲","zh-TW":"重甲"}},"Learned Mind":{"Name":{"en":"Learned Mind","zh-CN":"博学之心","zh-TW":"博學之心"}},"Steelborn":{"Name":{"en":"Steelborn","zh-CN":"钢铸之躯","zh-TW":"鋼鑄之軀"}},"Trained Soldier":{"Name":{"en":"Trained Soldier","zh-CN":"训练有素","zh-TW":"訓練有素"}},"Metal Body":{"Name":{"en":"Metal Body","zh-CN":"金属体","zh-TW":"金屬體"}},"Venomous Body":{"Name":{"en":"Venomous Body","zh-CN":"剧毒之躯","zh-TW":"劇毒之軀"}},"Rough Hide":{"Name":{"en":"Rough Hide","zh-CN":"粗砺皮层","zh-TW":"粗礪皮層"}},"Thorned Hide":{"Name":{"en":"Thorned Hide","zh-CN":"荆棘皮层","zh-TW":"荊棘皮層"}},"Frosty Hide":{"Name":{"en":"Frosty Hide","zh-CN":"霜寒皮层","zh-TW":"霜寒皮層"}},"Fire Blessing":{"Name":{"en":"Blessing Of Fire","zh-CN":"火的祝福","zh-TW":"火的祝福"}},"Wind Blessing":{"Name":{"en":"Blessing Of Wind","zh-CN":"风的祝福","zh-TW":"風的祝福"}},"Nature Blessing":{"Name":{"en":"Nature Blessing","zh-CN":"木的祝福","zh-TW":"木的祝福"}},"Thunder Blessing":{"Name":{"en":"Blessing Of Thunder","zh-CN":"雷的祝福","zh-TW":"雷的祝福"}},"Water Blessing":{"Name":{"en":"Blessing Of Water","zh-CN":"水的祝福","zh-TW":"水的祝福"}},"Earth Blessing":{"Name":{"en":"Blessing Of Earth","zh-CN":"土的祝福","zh-TW":"土的祝福"}},"Light Blessing":{"Name":{"en":"Blessing Of Light","zh-CN":"光的祝福","zh-TW":"光的祝福"}},"Dark Blessing":{"Name":{"en":"Blessing Of Darkness","zh-CN":"暗的祝福","zh-TW":"暗的祝福"}},"Arcane Core":{"Name":{"en":"Arcane Core","zh-CN":"奥术之核","zh-TW":"奧術之核"}},"Undead":{"Name":{"en":"Undead","zh-CN":"不死之身","zh-TW":"不死之身"}},"Pack Hunter":{"Name":{"en":"Pack Hunter","zh-CN":"群猎本能","zh-TW":"群獵本能"}},"Keen Senses":{"Name":{"en":"Keen Senses","zh-CN":"锐敏知觉","zh-TW":"銳敏知覺"}},"Forest Spirit":{"Name":{"en":"Forest Spirit","zh-CN":"森林之魂","zh-TW":"森林之魂"}},"Summoner":{"Name":{"en":"Summoner","zh-CN":"召唤师","zh-TW":"召喚師"}},"Automaton Tech":{"Name":{"en":"Automaton Tech","zh-CN":"自动机械技术","zh-TW":"自動機械技術"}},"Beast Rider":{"Name":{"en":"Beast Rider","zh-CN":"兽骑士","zh-TW":"獸騎士"}},"Outlaw":{"Name":{"en":"Outlaw","zh-CN":"不法之徒","zh-TW":"不法之徒"}},"Enchanted Looting":{"Name":{"en":"Enchanted Looting","zh-CN":"加成掉落","zh-TW":"加成掉落"}},"Arcane Vanguard":{"Name":{"en":"Arcane Vanguard","zh-CN":"魔导先锋","zh-TW":"魔導先鋒"}},"Mimic":{"Name":{"en":"Mimic","zh-CN":"伪兽","zh-TW":"偽獸"}},"Regal Presence":{"Name":{"en":"Regal Presence","zh-CN":"王者风范","zh-TW":"王者風範"}},"Boon of Fortitude":{"Name":{"en":"Boon of Fortitude","zh-CN":"坚毅加护","zh-TW":"堅毅加護"}},"Boon of War":{"Name":{"en":"Boon of War","zh-CN":"战意加护","zh-TW":"戰意加護"}},"Boon of Veil":{"Name":{"en":"Boon of Veil","zh-CN":"幻影加护","zh-TW":"幻影加護"}},"Boon of Arcane":{"Name":{"en":"Boon of Arcane","zh-CN":"秘法加护","zh-TW":"秘法加護"}},"Boon of Grace":{"Name":{"en":"Boon of Grace","zh-CN":"恩雅加护","zh-TW":"恩雅加護"}},"Boon of Growth":{"Name":{"en":"Boon of Growth","zh-CN":"成长加护","zh-TW":"成長加護"}},"Boon of Gold":{"Name":{"en":"Boon of Gold","zh-CN":"金币加护","zh-TW":"金幣加護"}},"Boon of Fortune":{"Name":{"en":"Boon of Fortune","zh-CN":"幸运加护","zh-TW":"幸運加護"}},"Spirit Of Fire":{"Name":{"en":"Spirit Of Fire","zh-CN":"火之魂","zh-TW":"火之魂"}},"Spirit Of Wind":{"Name":{"en":"Spirit Of Wind","zh-CN":"风之魂","zh-TW":"風之魂"}},"Spirit Of Nature":{"Name":{"en":"Spirit Of Nature","zh-CN":"木之魂","zh-TW":"木之魂"}},"Spirit Of Thunder":{"Name":{"en":"Spirit Of Thunder","zh-CN":"雷之魂","zh-TW":"雷之魂"}},"Spirit Of Water":{"Name":{"en":"Spirit Of Water","zh-CN":"水之魂","zh-TW":"水之魂"}},"Spirit Of Ice":{"Name":{"en":"Spirit Of Ice","zh-CN":"冰之魂","zh-TW":"冰之魂"}},"Spirit Of Earth":{"Name":{"en":"Spirit Of Earth","zh-CN":"土之魂","zh-TW":"土之魂"}},"Spirit Of Light":{"Name":{"en":"Spirit Of Light","zh-CN":"光之魂","zh-TW":"光之魂"}},"Spirit Of Dark":{"Name":{"en":"Spirit Of Dark","zh-CN":"暗之魂","zh-TW":"暗之魂"}},"Elemental Resonance":{"Name":{"en":"Elemental Resonance","zh-CN":"元素共鸣","zh-TW":"元素共鳴"}},"Orc Leader":{"Name":{"en":"Orc Leader","zh-CN":"兽人领导者","zh-TW":"獸人領導者"}}}
+{
+  "Wound Mender": {
+    "Name": {
+      "en": "Wound Mender",
+      "zh-CN": "愈伤灵手",
+      "zh-TW": "癒傷靈手",
+      "ja": "傷の癒し手",
+      "ru": "Лекарь ран"
+    }
+  },
+  "Heavy Armor": {
+    "Name": {
+      "en": "Heavy Armor",
+      "zh-CN": "重甲",
+      "zh-TW": "重甲",
+      "ja": "重装甲",
+      "ru": "Тяжёлая броня"
+    }
+  },
+  "Learned Mind": {
+    "Name": {
+      "en": "Learned Mind",
+      "zh-CN": "博学之心",
+      "zh-TW": "博學之心",
+      "ja": "博学の心",
+      "ru": "Учёный ум"
+    }
+  },
+  "Steelborn": {
+    "Name": {
+      "en": "Steelborn",
+      "zh-CN": "钢铸之躯",
+      "zh-TW": "鋼鑄之軀",
+      "ja": "鋼の生まれ",
+      "ru": "Рождённый сталью"
+    }
+  },
+  "Trained Soldier": {
+    "Name": {
+      "en": "Trained Soldier",
+      "zh-CN": "训练有素",
+      "zh-TW": "訓練有素",
+      "ja": "鍛えられた兵士",
+      "ru": "Обученный солдат"
+    }
+  },
+  "Metal Body": {
+    "Name": {
+      "en": "Metal Body",
+      "zh-CN": "金属体",
+      "zh-TW": "金屬體",
+      "ja": "金属の体",
+      "ru": "Металлическое тело"
+    }
+  },
+  "Venomous Body": {
+    "Name": {
+      "en": "Venomous Body",
+      "zh-CN": "剧毒之躯",
+      "zh-TW": "劇毒之軀",
+      "ja": "猛毒の体",
+      "ru": "Ядовитое тело"
+    }
+  },
+  "Rough Hide": {
+    "Name": {
+      "en": "Rough Hide",
+      "zh-CN": "粗砺皮层",
+      "zh-TW": "粗礪皮層",
+      "ja": "ざらつく皮膚",
+      "ru": "Шершавая шкура"
+    }
+  },
+  "Thorned Hide": {
+    "Name": {
+      "en": "Thorned Hide",
+      "zh-CN": "荆棘皮层",
+      "zh-TW": "荊棘皮層",
+      "ja": "棘の皮膚",
+      "ru": "Колючая шкура"
+    }
+  },
+  "Frosty Hide": {
+    "Name": {
+      "en": "Frosty Hide",
+      "zh-CN": "霜寒皮层",
+      "zh-TW": "霜寒皮層",
+      "ja": "霜の皮膚",
+      "ru": "Морозная шкура"
+    }
+  },
+  "Fire Blessing": {
+    "Name": {
+      "en": "Blessing Of Fire",
+      "zh-CN": "火的祝福",
+      "zh-TW": "火的祝福",
+      "ja": "火の祝福",
+      "ru": "Благословение огня"
+    }
+  },
+  "Wind Blessing": {
+    "Name": {
+      "en": "Blessing Of Wind",
+      "zh-CN": "风的祝福",
+      "zh-TW": "風的祝福",
+      "ja": "風の祝福",
+      "ru": "Благословение ветра"
+    }
+  },
+  "Nature Blessing": {
+    "Name": {
+      "en": "Nature Blessing",
+      "zh-CN": "木的祝福",
+      "zh-TW": "木的祝福",
+      "ja": "自然の祝福",
+      "ru": "Благословение природы"
+    }
+  },
+  "Thunder Blessing": {
+    "Name": {
+      "en": "Blessing Of Thunder",
+      "zh-CN": "雷的祝福",
+      "zh-TW": "雷的祝福",
+      "ja": "雷の祝福",
+      "ru": "Благословение молнии"
+    }
+  },
+  "Water Blessing": {
+    "Name": {
+      "en": "Blessing Of Water",
+      "zh-CN": "水的祝福",
+      "zh-TW": "水的祝福",
+      "ja": "水の祝福",
+      "ru": "Благословение воды"
+    }
+  },
+  "Earth Blessing": {
+    "Name": {
+      "en": "Blessing Of Earth",
+      "zh-CN": "土的祝福",
+      "zh-TW": "土的祝福",
+      "ja": "土の祝福",
+      "ru": "Благословение земли"
+    }
+  },
+  "Light Blessing": {
+    "Name": {
+      "en": "Blessing Of Light",
+      "zh-CN": "光的祝福",
+      "zh-TW": "光的祝福",
+      "ja": "光の祝福",
+      "ru": "Благословение света"
+    }
+  },
+  "Dark Blessing": {
+    "Name": {
+      "en": "Blessing Of Darkness",
+      "zh-CN": "暗的祝福",
+      "zh-TW": "暗的祝福",
+      "ja": "闇の祝福",
+      "ru": "Благословение тьмы"
+    }
+  },
+  "Arcane Core": {
+    "Name": {
+      "en": "Arcane Core",
+      "zh-CN": "奥术之核",
+      "zh-TW": "奧術之核",
+      "ja": "秘術の核",
+      "ru": "Магическое ядро"
+    }
+  },
+  "Undead": {
+    "Name": {
+      "en": "Undead",
+      "zh-CN": "不死之身",
+      "zh-TW": "不死之身",
+      "ja": "不死",
+      "ru": "Нежить"
+    }
+  },
+  "Pack Hunter": {
+    "Name": {
+      "en": "Pack Hunter",
+      "zh-CN": "群猎本能",
+      "zh-TW": "群獵本能",
+      "ja": "群れの狩人",
+      "ru": "Стайный охотник"
+    }
+  },
+  "Keen Senses": {
+    "Name": {
+      "en": "Keen Senses",
+      "zh-CN": "锐敏知觉",
+      "zh-TW": "銳敏知覺",
+      "ja": "鋭い感覚",
+      "ru": "Острые чувства"
+    }
+  },
+  "Forest Spirit": {
+    "Name": {
+      "en": "Forest Spirit",
+      "zh-CN": "森林之魂",
+      "zh-TW": "森林之魂",
+      "ja": "森の精霊",
+      "ru": "Лесной дух"
+    }
+  },
+  "Summoner": {
+    "Name": {
+      "en": "Summoner",
+      "zh-CN": "召唤师",
+      "zh-TW": "召喚師",
+      "ja": "召喚師",
+      "ru": "Призыватель"
+    }
+  },
+  "Automaton Tech": {
+    "Name": {
+      "en": "Automaton Tech",
+      "zh-CN": "自动机械技术",
+      "zh-TW": "自動機械技術",
+      "ja": "自動機械技術",
+      "ru": "Технология автоматонов"
+    }
+  },
+  "Beast Rider": {
+    "Name": {
+      "en": "Beast Rider",
+      "zh-CN": "兽骑士",
+      "zh-TW": "獸騎士",
+      "ja": "獣騎手",
+      "ru": "Всадник на звере"
+    }
+  },
+  "Outlaw": {
+    "Name": {
+      "en": "Outlaw",
+      "zh-CN": "不法之徒",
+      "zh-TW": "不法之徒",
+      "ja": "無法者",
+      "ru": "Преступник"
+    }
+  },
+  "Enchanted Looting": {
+    "Name": {
+      "en": "Enchanted Looting",
+      "zh-CN": "加成掉落",
+      "zh-TW": "加成掉落",
+      "ja": "魔法の略奪",
+      "ru": "Зачарованная добыча"
+    }
+  },
+  "Arcane Vanguard": {
+    "Name": {
+      "en": "Arcane Vanguard",
+      "zh-CN": "魔导先锋",
+      "zh-TW": "魔導先鋒",
+      "ja": "秘術の前衛",
+      "ru": "Магический авангард"
+    }
+  },
+  "Mimic": {
+    "Name": {
+      "en": "Mimic",
+      "zh-CN": "伪兽",
+      "zh-TW": "偽獸",
+      "ja": "ミミック",
+      "ru": "Мимик"
+    }
+  },
+  "Regal Presence": {
+    "Name": {
+      "en": "Regal Presence",
+      "zh-CN": "王者风范",
+      "zh-TW": "王者風範",
+      "ja": "王者の風格",
+      "ru": "Королевское величие"
+    }
+  },
+  "Boon of Fortitude": {
+    "Name": {
+      "en": "Boon of Fortitude",
+      "zh-CN": "坚毅加护",
+      "zh-TW": "堅毅加護",
+      "ja": "忍耐の加護",
+      "ru": "Дар стойкости"
+    }
+  },
+  "Boon of War": {
+    "Name": {
+      "en": "Boon of War",
+      "zh-CN": "战意加护",
+      "zh-TW": "戰意加護",
+      "ja": "戦の加護",
+      "ru": "Дар войны"
+    }
+  },
+  "Boon of Veil": {
+    "Name": {
+      "en": "Boon of Veil",
+      "zh-CN": "幻影加护",
+      "zh-TW": "幻影加護",
+      "ja": "幻影の加護",
+      "ru": "Дар завесы"
+    }
+  },
+  "Boon of Arcane": {
+    "Name": {
+      "en": "Boon of Arcane",
+      "zh-CN": "秘法加护",
+      "zh-TW": "秘法加護",
+      "ja": "秘術の加護",
+      "ru": "Дар магии"
+    }
+  },
+  "Boon of Grace": {
+    "Name": {
+      "en": "Boon of Grace",
+      "zh-CN": "恩雅加护",
+      "zh-TW": "恩雅加護",
+      "ja": "優雅の加護",
+      "ru": "Дар грации"
+    }
+  },
+  "Boon of Growth": {
+    "Name": {
+      "en": "Boon of Growth",
+      "zh-CN": "成长加护",
+      "zh-TW": "成長加護",
+      "ja": "成長の加護",
+      "ru": "Дар роста"
+    }
+  },
+  "Boon of Gold": {
+    "Name": {
+      "en": "Boon of Gold",
+      "zh-CN": "金币加护",
+      "zh-TW": "金幣加護",
+      "ja": "黄金の加護",
+      "ru": "Дар золота"
+    }
+  },
+  "Boon of Fortune": {
+    "Name": {
+      "en": "Boon of Fortune",
+      "zh-CN": "幸运加护",
+      "zh-TW": "幸運加護",
+      "ja": "幸運の加護",
+      "ru": "Дар удачи"
+    }
+  },
+  "Spirit Of Fire": {
+    "Name": {
+      "en": "Spirit Of Fire",
+      "zh-CN": "火之魂",
+      "zh-TW": "火之魂",
+      "ja": "火の魂",
+      "ru": "Дух огня"
+    }
+  },
+  "Spirit Of Wind": {
+    "Name": {
+      "en": "Spirit Of Wind",
+      "zh-CN": "风之魂",
+      "zh-TW": "風之魂",
+      "ja": "風の魂",
+      "ru": "Дух ветра"
+    }
+  },
+  "Spirit Of Nature": {
+    "Name": {
+      "en": "Spirit Of Nature",
+      "zh-CN": "木之魂",
+      "zh-TW": "木之魂",
+      "ja": "自然の魂",
+      "ru": "Дух природы"
+    }
+  },
+  "Spirit Of Thunder": {
+    "Name": {
+      "en": "Spirit Of Thunder",
+      "zh-CN": "雷之魂",
+      "zh-TW": "雷之魂",
+      "ja": "雷の魂",
+      "ru": "Дух молнии"
+    }
+  },
+  "Spirit Of Water": {
+    "Name": {
+      "en": "Spirit Of Water",
+      "zh-CN": "水之魂",
+      "zh-TW": "水之魂",
+      "ja": "水の魂",
+      "ru": "Дух воды"
+    }
+  },
+  "Spirit Of Ice": {
+    "Name": {
+      "en": "Spirit Of Ice",
+      "zh-CN": "冰之魂",
+      "zh-TW": "冰之魂",
+      "ja": "氷の魂",
+      "ru": "Дух льда"
+    }
+  },
+  "Spirit Of Earth": {
+    "Name": {
+      "en": "Spirit Of Earth",
+      "zh-CN": "土之魂",
+      "zh-TW": "土之魂",
+      "ja": "土の魂",
+      "ru": "Дух земли"
+    }
+  },
+  "Spirit Of Light": {
+    "Name": {
+      "en": "Spirit Of Light",
+      "zh-CN": "光之魂",
+      "zh-TW": "光之魂",
+      "ja": "光の魂",
+      "ru": "Дух света"
+    }
+  },
+  "Spirit Of Dark": {
+    "Name": {
+      "en": "Spirit Of Dark",
+      "zh-CN": "暗之魂",
+      "zh-TW": "暗之魂",
+      "ja": "闇の魂",
+      "ru": "Дух тьмы"
+    }
+  },
+  "Elemental Resonance": {
+    "Name": {
+      "en": "Elemental Resonance",
+      "zh-CN": "元素共鸣",
+      "zh-TW": "元素共鳴",
+      "ja": "元素共鳴",
+      "ru": "Стихийный резонанс"
+    }
+  },
+  "Orc Leader": {
+    "Name": {
+      "en": "Orc Leader",
+      "zh-CN": "兽人领导者",
+      "zh-TW": "獸人領導者",
+      "ja": "オークの指導者",
+      "ru": "Вожак орков"
+    }
+  }
+}
