@@ -8,7 +8,14 @@
     "TraitKey1": "Strategic",
     "TraitKey2": "Self Discipline",
     "TraitKey3": "Patience",
-    "TravelLevel": { "Land": 1, "Forest": 1, "Mountain": 1, "Sea": 0, "Hot": 0, "Cold": 0 },
+    "TravelLevel": {
+      "Land": 1,
+      "Forest": 1,
+      "Mountain": 1,
+      "Sea": 0,
+      "Hot": 0,
+      "Cold": 0
+    },
     "SpriteKey": "Ishida Ren"
   },
   {
@@ -20,7 +27,14 @@
     "TraitKey1": "Agile",
     "TraitKey2": "Upright",
     "TraitKey3": "Stalwart",
-    "TravelLevel": { "Land": 1, "Forest": 1, "Mountain": 1, "Sea": 0, "Hot": 1, "Cold": 0 },
+    "TravelLevel": {
+      "Land": 1,
+      "Forest": 1,
+      "Mountain": 1,
+      "Sea": 0,
+      "Hot": 1,
+      "Cold": 0
+    },
     "SpriteKey": "Chun Li"
   },
   {
@@ -32,7 +46,14 @@
     "TraitKey1": "Self Discipline",
     "TraitKey2": "Stalwart",
     "TraitKey3": "Loyal",
-    "TravelLevel": { "Land": 2, "Forest": 1, "Mountain": 0, "Sea": 0, "Hot": 0, "Cold": 0 },
+    "TravelLevel": {
+      "Land": 2,
+      "Forest": 1,
+      "Mountain": 0,
+      "Sea": 0,
+      "Hot": 0,
+      "Cold": 0
+    },
     "SpriteKey": "Serena Valen"
   },
   {
@@ -44,7 +65,14 @@
     "TraitKey1": "Impulsive",
     "TraitKey2": "Passionate",
     "TraitKey3": "Swift",
-    "TravelLevel": { "Land": 1, "Forest": 1, "Mountain": 1, "Sea": 0, "Hot": 0, "Cold": 0 },
+    "TravelLevel": {
+      "Land": 1,
+      "Forest": 1,
+      "Mountain": 1,
+      "Sea": 0,
+      "Hot": 0,
+      "Cold": 0
+    },
     "SpriteKey": "Selina Valen"
   },
   {
@@ -56,7 +84,14 @@
     "TraitKey1": "Curious",
     "TraitKey2": "Scholarly",
     "TraitKey3": "Patience",
-    "TravelLevel": { "Land": 1, "Forest": 1, "Mountain": 0, "Sea": 1, "Hot": 1, "Cold": 0 },
+    "TravelLevel": {
+      "Land": 1,
+      "Forest": 1,
+      "Mountain": 0,
+      "Sea": 1,
+      "Hot": 1,
+      "Cold": 0
+    },
     "SpriteKey": "Leilani Mahelona"
   },
   {
@@ -68,7 +103,14 @@
     "TraitKey1": "Lucky",
     "TraitKey2": "Intuitive",
     "TraitKey3": "Impulsive",
-    "TravelLevel": { "Land": 1, "Forest": 0, "Mountain": 1, "Sea": 0, "Hot": 1, "Cold": 1 },
+    "TravelLevel": {
+      "Land": 1,
+      "Forest": 0,
+      "Mountain": 1,
+      "Sea": 0,
+      "Hot": 1,
+      "Cold": 1
+    },
     "SpriteKey": "Robert Weston"
   },
   {
@@ -80,7 +122,14 @@
     "TraitKey1": "Resilient",
     "TraitKey2": "Self Discipline",
     "TraitKey3": "Stalwart",
-    "TravelLevel": { "Land": 1, "Forest": 1, "Mountain": 1, "Sea": 0, "Hot": 0, "Cold": 1 },
+    "TravelLevel": {
+      "Land": 1,
+      "Forest": 1,
+      "Mountain": 1,
+      "Sea": 0,
+      "Hot": 0,
+      "Cold": 1
+    },
     "SpriteKey": "Patricia Vaughn"
   },
   {
@@ -92,7 +141,14 @@
     "TraitKey1": "Sharp Witted",
     "TraitKey2": "Nimble",
     "TraitKey3": "Vicious",
-    "TravelLevel": { "Land": 1, "Forest": 1, "Mountain": 0, "Sea": 1, "Hot": 0, "Cold": 0 },
+    "TravelLevel": {
+      "Land": 1,
+      "Forest": 1,
+      "Mountain": 0,
+      "Sea": 1,
+      "Hot": 0,
+      "Cold": 0
+    },
     "SpriteKey": "Jennifer Vale"
   },
   {
@@ -104,7 +160,14 @@
     "TraitKey1": "Passionate",
     "TraitKey2": "Impulsive",
     "TraitKey3": "Dominant",
-    "TravelLevel": { "Land": 1, "Forest": 0, "Mountain": 0, "Sea": 1, "Hot": 0, "Cold": 1 },
+    "TravelLevel": {
+      "Land": 1,
+      "Forest": 0,
+      "Mountain": 0,
+      "Sea": 1,
+      "Hot": 0,
+      "Cold": 1
+    },
     "SpriteKey": "Linda Maren"
   },
   {
@@ -116,7 +179,33 @@
     "TraitKey1": "Upright",
     "TraitKey2": "Compassion",
     "TraitKey3": "Resilient",
-    "TravelLevel": { "Land": 1, "Forest": 1, "Mountain": 1, "Sea": 0, "Hot": 0, "Cold": 0 },
+    "TravelLevel": {
+      "Land": 1,
+      "Forest": 1,
+      "Mountain": 1,
+      "Sea": 0,
+      "Hot": 0,
+      "Cold": 0
+    },
     "SpriteKey": "Nolan Ardent"
+  },
+  {
+    "ID": 11,
+    "CharacterKey": "Cindy Becker",
+    "Gender": "Female",
+    "Faction": "Hero",
+    "Role": "Guardian",
+    "TraitKey1": "Haunted",
+    "TraitKey2": "Swift",
+    "TraitKey3": "Resilient",
+    "TravelLevel": {
+      "Land": 1,
+      "Forest": 1,
+      "Mountain": 1,
+      "Sea": 0,
+      "Hot": 0,
+      "Cold": 0
+    },
+    "SpriteKey": "Cindy Becker"
   }
 ]

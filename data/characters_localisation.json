@@ -3,70 +3,342 @@
     "en": {
       "Name": "Ishida Ren",
       "Time": "Japan - 2019 (Reiwa 1)",
-      "Background": "Ishida Ren was a disciplined high school student in Tokyo, known for diligence and analytical thinking rather than natural brilliance. He relied on preparation to manage uncertainty, often trusting established assumptions even in unfamiliar situations. On September 9, 2019, after Typhoon Faxai, he sheltered beneath roadside metal roofing during a sudden storm, believing it to be safe. A lightning strike hit nearby infrastructure, electrocuting him instantly."
+      "Background": "Ishida Ren was a disciplined high school student in Tokyo, known for diligence and analytical thinking rather than natural brilliance. He relied on preparation to manage uncertainty, often trusting established assumptions even in unfamiliar situations. On September 9, 2019, after Typhoon Faxai, he sheltered beneath roadside metal roofing during a sudden storm, believing it to be safe. A lightning strike hit nearby infrastructure, electrocuting him instantly.",
+      "Reincarnation": "After being struck by lightning while protecting a classmate, Ishida awakens in a mystical world of ancient magic and forgotten civilizations. Reborn with his intellect intact, he becomes a wandering scholar who uncovers secrets, deciphers relics, and faces dangers with unwavering logic and courage."
+    },
+    "zh-CN": {
+      "Name": "石田蓮",
+      "Time": "日本 - 2019 年（令和元年）",
+      "Background": "石田莲是东京的一名高中生，以勤奋、自律与理性思维著称。他并非天赋型学生，而是依靠持续学习与周密准备取得成绩，习惯以既有判断应对不确定环境。2019 年 9 月 9 日，台风法克斯过境后突降雷雨，他在回家途中躲避在路边金属棚下，认为其安全。附近设施遭雷击引发电流，他当场身亡。",
+      "Reincarnation": "在为保护同学而被雷电击中后，石田在一个充满古老魔法与被遗忘文明的神秘世界醒来。带着清晰头脑重生的他成为一名四处行走的学者，凭借智慧揭开秘密、解读遗迹，并以坚定的理智与勇气面对危险。"
+    },
+    "zh-TW": {
+      "Name": "石田蓮",
+      "Time": "日本 - 2019 年（令和元年）",
+      "Background": "石田蓮是東京的高中生，以勤奮、自律與理性思維著稱。他並非天賦型學生，而是依靠持續學習與周密準備取得成績，習慣以既有判斷應對不確定環境。 2019 年 9 月 9 日，颱風法克斯過境後突降雷雨，他在回家途中躲避在路邊金屬棚下，認為其安全。附近設施遭雷擊引發電流，他當場死亡。"
+    },
+    "ja": {
+      "Name": "石田 蓮",
+      "Time": "日本：2019年（令和元年）",
+      "Background": "石田蓮は東京の高校生で、生まれつきの才気よりも、勤勉さと分析的な思考で知られていた。自律心が強く、不確かな状況には準備を重ねて対処し、慣れない場面でも既存の思い込みを頼りにすることが多かった。2019年9月9日、台風ファクサイの後に突然の嵐に遭い、安全だと信じて道端の金属屋根の下に避難した。近くの設備に落雷があり、流れた電流によって即死した。",
+      "Reincarnation": "同級生を守ろうとして落雷に遭った石田は、古い魔法と忘れ去られた文明の神秘的な世界に目覚める。知性を保ったまま生まれ変わり、放浪の学者となった。秘密を明かし、遺物を読み解き、揺るがぬ論理と勇気で危険に立ち向かう。"
+    },
+    "ru": {
+      "Name": "Исида Рэн",
+      "Time": "Япония: 2019 год (1-й год Рэйва)",
+      "Background": "Исида Рэн был дисциплинированным старшеклассником из Токио. Его знали за усердие и аналитическое мышление, а не врождённую гениальность. Он справлялся с неопределённостью благодаря подготовке и часто полагался на привычные предположения даже в незнакомых обстоятельствах. 9 сентября 2019 года, после тайфуна Факсай, внезапно началась гроза. Считая место безопасным, он укрылся под металлической крышей у дороги. Молния ударила в расположенные рядом сооружения, и электрический разряд мгновенно убил его.",
+      "Reincarnation": "После удара молнии при защите одноклассника Исида пробуждается в мистическом мире древней магии и забытых цивилизаций. Переродившись с сохранённым умом, он становится странствующим учёным, раскрывающим тайны и расшифровывающим реликвии. Опасности он встречает с неколебимой логикой и мужеством."
     }
   },
   "Chun Li": {
     "en": {
       "Name": "Chun Li",
       "Time": "China - 1853 CE (Qing Dynasty, Xianfeng 3)",
-      "Background": "Chun Li was born into a martial family in Foshan, Guangdong, training in southern kung fu from childhood. She valued restraint and moral conduct. In 1853, during a Taiping Rebellion raid on nearby villages, she was ordered to delay rebel forces to allow civilian evacuation. Knowing support was uncertain, she chose to hold her ground alone until overwhelmed."
+      "Background": "Chun Li was born into a martial family in Foshan, Guangdong, training in southern kung fu from childhood. She valued restraint and moral conduct. In 1853, during a Taiping Rebellion raid on nearby villages, she was ordered to delay rebel forces to allow civilian evacuation. Knowing support was uncertain, she chose to hold her ground alone until overwhelmed.",
+      "Reincarnation": "After sacrificing herself to defend her master from invading soldiers, Chun Li awakens in a realm where martial chi flows like living light. Reborn as a guardian monk-warrior, she refines her combat spirit through meditation and movement, channeling her strength not just to fight, but to heal and protect."
+    },
+    "zh-CN": {
+      "Name": "李春",
+      "Time": "中国 - 1853 年（清咸丰三年）",
+      "Background": "李春出生于广东佛山武学世家，自幼修习南派拳法，强调克制、武德与守护之责。1853 年太平天国起义军南下波及佛山周边乡村，她奉命在村口阻截敌军以掩护百姓撤离。明知支援未必及时，她仍选择独自坚守阵地，最终因寡不敌众而战死。",
+      "Reincarnation": "在为保护师父免受侵军之害而牺牲后，李春在一个武道真气如光流动的领域中复活。作为重生的守护武僧，她透过冥想与动作进一步磨练战斗精神，将力量用于战斗，也用于治愈与保护。"
+    },
+    "zh-TW": {
+      "Name": "李春",
+      "Time": "中國 - 1853 年（清鹹豐三年）",
+      "Background": "李春出生於廣東佛山武學世家，自幼修習南派拳法，強調克制、武德與守護之責。 1853 年太平天國起義軍南下波及佛山週邊鄉村，她奉命在村口阻截敵軍以掩護百姓撤離。明知支援未必及時，她仍選擇獨自堅守陣地，最後因寡不敵眾而戰死。"
+    },
+    "ja": {
+      "Name": "李 春",
+      "Time": "中国：1853年（清朝、咸豊3年）",
+      "Background": "李春は広東省仏山の武術家の家に生まれ、幼い頃から南派の拳法を学んだ。自制と武徳を重んじていた。1853年、太平天国の反乱軍が近隣の村を襲った際、住民の避難を助けるため、敵の足止めを命じられた。援軍が来るかどうかもわからない中、一人でその場を守り、やがて数の力に押し切られた。",
+      "Reincarnation": "侵入してきた兵から師を守り、命を捧げた李春は、武の気が生きた光のように流れる世界に目覚める。守護の武僧として生まれ変わり、瞑想と動作で戦う心を磨く。力は戦いだけでなく、癒しと守りにも向けられる。"
+    },
+    "ru": {
+      "Name": "Ли Чунь",
+      "Time": "Китай: 1853 год н. э. (династия Цин, 3-й год Сяньфэн)",
+      "Background": "Ли Чунь родилась в семье мастеров боевых искусств в Фошане, провинция Гуандун. С детства она изучала южное кунг-фу и ценила сдержанность и нравственность. В 1853 году, когда тайпинские повстанцы напали на соседние деревни, ей приказали задержать их, чтобы мирные жители успели эвакуироваться. Зная, что помощь может не прийти, она решила держать позицию одна, пока превосходящие силы не одолели её.",
+      "Reincarnation": "Пожертвовав собой ради защиты учителя от вторгшихся солдат, Ли Чунь пробуждается в мире, где боевая ци течёт словно живой свет. Переродившись воином-монахом и стражем, она совершенствует боевой дух медитацией и движением, направляя силу на бой, исцеление и защиту."
     }
   },
   "Serena Valen": {
     "en": {
       "Name": "Serena Valen",
       "Time": "England - 1388 CE (Late Plantagenet Period)",
-      "Background": "Serena Valen was a knight serving northern England during Anglo-Scottish border wars. Trained in command and fortification defense, she valued order and responsibility. In 1388, following the Battle of Otterburn, Scottish forces raided border fortresses. Serena organized a structured evacuation and remained behind, ensuring all units withdrew before coordinating the final retreat when the gate collapsed."
+      "Background": "Serena Valen was a knight serving northern England during Anglo-Scottish border wars. Trained in command and fortification defense, she valued order and responsibility. In 1388, following the Battle of Otterburn, Scottish forces raided border fortresses. Serena organized a structured evacuation and remained behind, ensuring all units withdrew before coordinating the final retreat when the gate collapsed.",
+      "Reincarnation": "After falling in battle while defending her kingdom’s final fortress, Serena awakens in a divine realm reborn as a celestial knight, her armor now imbued with radiant light. In this new world, she leads others not only with her blade but with her heart, upholding justice and protecting those who cannot defend themselves."
+    },
+    "zh-CN": {
+      "Name": "瑟琳娜·瓦倫",
+      "Time": "英格兰 - 1388 年（金雀花王朝晚期）",
+      "Background": "瑟琳娜·瓦伦是英格兰北部的骑士，活跃于英苏边境冲突时期，擅长防御工事与部队指挥。1388 年奥特本战役后，苏格兰军队南侵边境要塞。她冷静组织守军与平民撤离，确保所有人撤出后仍留守负责最后调度。要塞外门在混乱中倒塌，她于指挥途中阵亡。",
+      "Reincarnation": "在为守护王国最后的堡垒而战死后，瑟琳娜·瓦倫在神圣领域重生为一名天界骑士，盔甲沐浴着圣光。于新世界中，她以剑也以心领导他人，维护正义，保护无辜。"
+    },
+    "zh-TW": {
+      "Name": "瑟琳娜·瓦倫",
+      "Time": "英格蘭 - 1388 年（金雀花王朝晚期）",
+      "Background": "瑟琳娜·瓦倫是英格蘭北部的騎士，活躍於英蘇邊境衝突時期，擅長防禦工事與部隊指揮。 1388 年奧特本戰役後，蘇格蘭軍隊南侵邊境要塞。她冷靜組織守軍與平民撤離，確保所有人撤離後仍留守負責最後調度。要塞外門在混亂中倒塌，她於指揮途中陣亡。"
+    },
+    "ja": {
+      "Name": "セリーナ・ヴァレン",
+      "Time": "イングランド：1388年（プランタジネット朝末期）",
+      "Background": "セリーナ・ヴァレンは、英蘇国境の戦争でイングランド北部に仕えた騎士だった。指揮と要塞防衛の訓練を受け、秩序と責任を重んじた。1388年、オッターバーンの戦いの後、スコットランド軍が国境の要塞を襲撃した。セリーナは整然とした避難を指揮して現地に残り、全部隊の撤退を確認した。最後の退却を取りまとめていたとき、門が崩れ落ちた。",
+      "Reincarnation": "王国最後の要塞を守って戦死したセリーナは、神聖な世界で天界の騎士として生まれ変わる。鎧は今、輝く光を宿している。新世界では、刃だけでなく心でも人を導き、正義を貫き、自分を守れない者を守る。"
+    },
+    "ru": {
+      "Name": "Серена Вален",
+      "Time": "Англия: 1388 год н. э. (поздняя эпоха Плантагенетов)",
+      "Background": "Серена Вален была рыцарем на севере Англии во время англо-шотландских пограничных войн. Обученная командованию и обороне укреплений, она ценила порядок и ответственность. В 1388 году, после битвы при Оттерберне, шотландские войска напали на пограничные крепости. Серена организовала упорядоченную эвакуацию и осталась, чтобы убедиться в отходе всех подразделений. Когда она координировала заключительное отступление, ворота обрушились.",
+      "Reincarnation": "Пав при защите последней крепости своего королевства, Серена пробуждается в божественном мире небесным рыцарем. Теперь её броня наполнена сияющим светом. Здесь она ведёт людей клинком и сердцем, поддерживая справедливость и защищая тех, кто не может защитить себя."
     }
   },
   "Selina Valen": {
     "en": {
       "Name": "Selina Valen",
       "Time": "England - 1388 CE (Late Plantagenet Period)",
-      "Background": "Selina Valen fought alongside her sister during the same border campaigns. Passionate and impulsive, she favored rapid strikes over formation discipline. During the post-Otterburn retreat, she pursued a withdrawing enemy unit without orders. The force turned out to be a decoy. She was killed in the ambush before aid arrived."
+      "Background": "Selina Valen fought alongside her sister during the same border campaigns. Passionate and impulsive, she favored rapid strikes over formation discipline. During the post-Otterburn retreat, she pursued a withdrawing enemy unit without orders. The force turned out to be a decoy. She was killed in the ambush before aid arrived.",
+      "Reincarnation": "After perishing while shielding her sister from a fatal blow, Selina awakens in a mystical realm where flames obey her will. Reborn as a flame-born knight of the new world, she channels her burning spirit into her sword, fighting not only for justice but to reunite with Serena and protect those she holds dear."
+    },
+    "zh-CN": {
+      "Name": "塞琳娜·瓦倫",
+      "Time": "英格兰 - 1388 年（金雀花王朝晚期）",
+      "Background": "塞琳娜·瓦伦与姐姐一同参与英苏边境战事。她性格炽烈，偏好迅速进攻，轻视阵型与等待。奥特本战役后撤离途中，她未经命令擅自追击看似溃退的敌军，实为诱敌伏兵。援军未能及时抵达，她在包围中阵亡。",
+      "Reincarnation": "在为保护姐姐挡下致命一击而牺牲后，塞琳娜·瓦倫在一个火焰受她意志驱动的神秘世界醒来。作为火焰之生的骑士重生，她将炽烈的精神灌注于剑锋之中，不仅为正义而战，也为与瑟琳娜·瓦倫重聚、守护挚爱。"
+    },
+    "zh-TW": {
+      "Name": "賽琳娜·瓦倫",
+      "Time": "英格蘭 - 1388 年（金雀花王朝晚期）",
+      "Background": "賽琳娜·瓦倫與姊姊一同參與英蘇邊境戰事。她個性熾烈，偏好迅速進攻，輕視陣型與等待。奧特本戰役後撤離途中，她未經命令擅自追擊看似潰退的敵軍，實為誘敵伏兵。援軍未能及時抵達，她在包圍中陣亡。"
+    },
+    "ja": {
+      "Name": "セリナ・ヴァレン",
+      "Time": "イングランド：1388年（プランタジネット朝末期）",
+      "Background": "セリナ・ヴァレンは、姉とともに同じ国境の戦役に参加した。情熱的で衝動的な彼女は、隊列の規律より素早い攻撃を好んだ。オッターバーンの戦いの後の退却中、命令を受けずに、撤退する敵の部隊を追った。だがそれはおとりだった。援軍が来る前に待ち伏せで命を落とした。",
+      "Reincarnation": "姉への致命的な一撃をかばって命を落としたセリナは、炎が意志に従う神秘的な世界に目覚める。新世界の炎に生まれた騎士として、燃える心を剣に込める。正義のためだけでなく、セリーナと再会し、大切な者を守るために戦う。"
+    },
+    "ru": {
+      "Name": "Селина Вален",
+      "Time": "Англия: 1388 год н. э. (поздняя эпоха Плантагенетов)",
+      "Background": "Селина Вален сражалась вместе с сестрой в тех же пограничных походах. Страстная и импульсивная, она предпочитала быстрые удары дисциплине строя. Во время отступления после Оттерберна она без приказа погналась за отходящим вражеским отрядом. Он оказался приманкой. Селина погибла в засаде до прихода помощи.",
+      "Reincarnation": "Погибнув, заслонив сестру от смертельного удара, Селина пробуждается в мистическом мире, где пламя повинуется её воле. Она перерождается огнерождённым рыцарем и вкладывает пылающий дух в меч. Она сражается за справедливость, за воссоединение с Сереной и за защиту дорогих ей людей."
     }
   },
   "Leilani Mahelona": {
     "en": {
       "Name": "Leilani Mahelona",
       "Time": "Solomon Islands - 2016 CE",
-      "Background": "Leilani Mahelona was a Melanesian field researcher documenting pre-Lapita coastal sites. In April 2016, while surveying Malaita Island, a cyclone approached. Aware of the risk, she chose to remain to finish recording newly exposed artifacts before tidal loss. The storm surge collapsed the shoreline. She was swept away, and her body was never recovered."
+      "Background": "Leilani Mahelona was a Melanesian field researcher documenting pre-Lapita coastal sites. In April 2016, while surveying Malaita Island, a cyclone approached. Aware of the risk, she chose to remain to finish recording newly exposed artifacts before tidal loss. The storm surge collapsed the shoreline. She was swept away, and her body was never recovered.",
+      "Reincarnation": "During an expedition to an uncharted island, a sudden storm claimed her life as she tried to protect a sacred relic. When she awakens, Leilani finds herself in a vast, mythical realm where the ruins she once studied now pulse with life. Reborn as a keeper of lost knowledge, she wields both intellect and intuition to uncover the truth behind forgotten worlds and the power that binds them."
+    },
+    "zh-CN": {
+      "Name": "莉拉妮·馬赫羅娜",
+      "Time": "所罗门群岛 - 2016 年",
+      "Background": "莉拉妮·马赫罗娜是研究拉皮塔文明前期遗址的田野学者。2016 年 4 月，她在马莱塔岛沿岸调查时， 遭遇风暴。她明知风险，仍选择留下完成对新暴露遗迹的记录。风暴潮随后冲毁海岸，她被卷入海中，遗体未寻回。",
+      "Reincarnation": "在一场为保护神圣遗物而遭遇的暴风中失去生命后，莉拉妮·馬赫羅娜在一片广阔神话领域中醒来，那些她曾经研究的遗迹如今充满生命。重生为失落知识的守护者，她以理性与直觉探寻被遗忘世界背后的真相与力量。"
+    },
+    "zh-TW": {
+      "Name": "莉拉妮馬赫羅娜",
+      "Time": "所羅門群島 - 2016 年",
+      "Background": "莉拉妮·馬赫羅娜是研究拉皮塔文明前期遺址的田野學者。 2016 年 4 月，她在馬萊塔島沿岸調查時， 遭遇風暴。她明知風險，仍選擇留下完成新暴露遺蹟的紀錄。風暴潮隨後沖毀海岸，她被捲入海中，遺體未尋回。"
+    },
+    "ja": {
+      "Name": "レイラニ・マヘロナ",
+      "Time": "ソロモン諸島：2016年",
+      "Background": "レイラニ・マヘロナは、ラピタ文化以前の沿岸遺跡を記録するメラネシアの野外研究者だった。2016年4月、マライタ島の調査中にサイクロンが近づいた。危険は承知していたが、新たに露出した遺物が潮に失われる前に記録を終えるため、その場に残ることを選んだ。高潮が海岸を崩し、彼女は流された。遺体はついに見つからなかった。",
+      "Reincarnation": "未知の島への遠征中、聖なる遺物を守ろうとした彼女は、突然の嵐に命を奪われた。目覚めたレイラニが見たのは、かつて調べた遺跡が命を脈打たせる、広大な神話の世界だった。失われた知識の守り手として生まれ変わり、知性と直感で、忘れ去られた世界と、それらを結びつける力の真実を探る。"
+    },
+    "ru": {
+      "Name": "Лейлани Махелона",
+      "Time": "Соломоновы Острова: 2016 год н. э.",
+      "Background": "Лейлани Махелона была меланезийской полевой исследовательницей, документировавшей прибрежные памятники долапитской эпохи. В апреле 2016 года, во время обследования острова Малаита, приблизился циклон. Осознавая риск, она решила остаться и закончить запись вновь открывшихся артефактов, пока их не поглотил прилив. Штормовой нагон разрушил берег. Лейлани унесло водой, и её тело так и не нашли.",
+      "Reincarnation": "Во время экспедиции на неизведанный остров внезапная буря унесла её жизнь, когда она пыталась защитить священную реликвию. Пробудившись, Лейлани оказывается в огромном мифическом мире, где изученные ею руины пульсируют жизнью. Переродившись хранительницей утраченных знаний, она использует ум и интуицию, чтобы раскрыть истину о забытых мирах и силе, связывающей их."
     }
   },
   "Robert Weston": {
     "en": {
       "Name": "Robert Weston",
       "Time": "United States - 1892 CE",
-      "Background": "Robert Weston was a self-taught adventurer during the American mining boom, known for relying on luck more than planning. Frequently lost but rarely discouraged, he wandered from claim to claim on instinct alone. In 1892, near Deadwood, South Dakota, he stumbled upon an abandoned gold shaft he believed safe. While celebrating inside, a decayed support beam collapsed, killing him instantly, ending a life that had survived far greater dangers."
+      "Background": "Robert Weston was a self-taught adventurer during the American mining boom, known for relying on luck more than planning. Frequently lost but rarely discouraged, he wandered from claim to claim on instinct alone. In 1892, near Deadwood, South Dakota, he stumbled upon an abandoned gold shaft he believed safe. While celebrating inside, a decayed support beam collapsed, killing him instantly, ending a life that had survived far greater dangers.",
+      "Reincarnation": "After a fateful accident during one of his daring treasure hunts, Robert awakens in the RPG world alive, bewildered, and still smiling. Though stripped of his tools and maps, his unshakable spirit remains intact. Once again, he sets out on the open road, relying on his gut, grit, and good fortune to survive the impossible. His laughter echoes even in the darkest caves, a reminder that sometimes, luck is the best weapon of all."
+    },
+    "zh-CN": {
+      "Name": "羅伯特·韋斯頓",
+      "Time": "美国 - 1892 年",
+      "Background": "罗伯特·韦斯顿是美国淘金热末期的冒险者，习惯依赖运气而非规划，经常迷路却从不气馁，凭直觉四处闯荡。1892 年，他在南达科他州戴德伍德附近误闯一处自以为安全的废弃金矿。进入矿井庆祝时，内部腐朽支架突然断裂，矿道坍塌，当场身亡，讽刺地终结了他曾多次死里逃生的人生。",
+      "Reincarnation": "在一次危险寻宝意外中丧命后，羅伯特·韋斯頓在 RPG 世界醒来，依旧活着、迷茫，却还在笑。尽管失去了工具与地图，但他坚定的精神仍在。于是他再次踏上冒险旅途，凭直觉、胆量与好运穿越危机。他的笑声在最黑暗的洞穴中回荡，提醒着人们：有时，幸运就是最强的武器。"
+    },
+    "zh-TW": {
+      "Name": "羅伯特·韋斯頓",
+      "Time": "美國 - 1892 年",
+      "Background": "羅伯特·韋斯頓是美國淘金熱末期的冒險者，習慣依賴運氣而非規劃，經常迷路卻從不氣餒，憑直覺四處闖蕩。 1892 年，他在南達科他州戴德伍德附近誤闖一處自以為安全的廢棄金礦。進入礦井慶祝時，內部腐朽支架突然斷裂，礦道坍塌，當場身亡，諷刺地終結了他曾多次死裡逃生的人生。"
+    },
+    "ja": {
+      "Name": "ロバート・ウェストン",
+      "Time": "アメリカ合衆国：1892年",
+      "Background": "ロバート・ウェストンは、アメリカの鉱業ブームの時代に活躍した独学の冒険者で、計画より運に頼ることで知られていた。よく道に迷ったが、めったにくじけず、直感だけを頼りに採掘地を渡り歩いた。1892年、サウスダコタ州デッドウッドの近くで、安全だと思った廃金鉱の立坑を偶然見つけた。中で喜んでいると、腐った支柱が崩れ、即死した。はるかに大きな危険を生き延びてきた人生が、そこで幕を閉じた。",
+      "Reincarnation": "大胆な宝探しの最中に運命的な事故に遭ったロバートは、RPGの世界に目覚める。生きていて、戸惑いながらも、まだ笑っていた。道具も地図も失ったが、不屈の心はそのままだ。再び開けた道へ踏み出し、直感、根性、幸運を頼りに、ありえない状況を生き延びる。最も暗い洞窟にも笑い声が響く。時には、幸運こそが最高の武器なのだ。"
+    },
+    "ru": {
+      "Name": "Роберт Уэстон",
+      "Time": "Соединённые Штаты: 1892 год н. э.",
+      "Background": "Роберт Уэстон был приключенцем-самоучкой времён американского горнодобывающего бума. Он чаще полагался на удачу, чем на планирование. Постоянно теряясь, но редко унывая, Роберт бродил от одного участка к другому по одному лишь чутью. В 1892 году возле Дедвуда в Южной Дакоте он случайно нашёл заброшенную золотую шахту, которую счёл безопасной. Пока он праздновал внутри, прогнившая опора обрушилась и мгновенно убила его. Так оборвалась жизнь, пережившая куда более серьёзные опасности.",
+      "Reincarnation": "После роковой случайности во время смелой охоты за сокровищами Роберт пробуждается в мире RPG живым, растерянным и всё ещё улыбающимся. Инструменты и карты исчезли, но несгибаемый дух остался. Он вновь выходит на дорогу, полагаясь на чутьё, упорство и удачу, чтобы пережить невозможное. Его смех звучит даже в самых тёмных пещерах, напоминая: порой удача лучше любого оружия."
     }
   },
   "Patricia Vaughn": {
     "en": {
       "Name": "Patricia Vaughn",
       "Time": "Holy Roman Empire (Saxony) - 1361 CE",
-      "Background": "Patricia Vaughn was a mercenary in Saxony during a succession conflict of the Holy Roman Empire. In 1361, after defending city walls for days without rest, fighting ceased. During night watch, she chose to remain at her post despite exhaustion and untreated wounds. She collapsed quietly."
+      "Background": "Patricia Vaughn was a mercenary in Saxony during a succession conflict of the Holy Roman Empire. In 1361, after defending city walls for days without rest, fighting ceased. During night watch, she chose to remain at her post despite exhaustion and untreated wounds. She collapsed quietly.",
+      "Reincarnation": "After falling in her final battle while protecting her comrades, Patricia awakens in a new world where her fighting spirit is reborn. No longer bound by contracts or coin, she takes up arms once more this time to protect what truly matters. Her quiet determination and hardened body make her an immovable wall on the battlefield."
+    },
+    "zh-CN": {
+      "Name": "派翠西亞·沃恩",
+      "Time": "神圣罗马帝国（萨克森） - 1361 年",
+      "Background": "派翠西娅·沃恩是德意志萨克森地区的雇佣兵。1361 年继承权战争期间，她连续数日守卫城墙，几乎未曾休息。战斗暂歇后，她在夜间值守时仍选择坚守岗位，最终因长期疲劳与伤势恶化倒下，无人察觉，静静死去。",
+      "Reincarnation": "在为保护战友而战死之后，派翠西亞·沃恩在新世界重生，她的战斗意志再度觉醒。不再受雇佣金所束，她再次提起武器，这一次是为了守护真正重要的事物。她的沉默决心与坚韧身躯，使她成为战场上不可撼动的钢铁壁垒。"
+    },
+    "zh-TW": {
+      "Name": "派翠西亞·沃恩",
+      "Time": "神聖羅馬帝國（薩克森） - 1361 年",
+      "Background": "派翠西亞·沃恩是德意志薩克森地區的傭兵。 1361 年繼承權戰爭期間，她連續數日守護城牆，幾乎未曾休息。戰鬥暫歇後，她在夜間值守時仍選擇堅守崗位，最終因長期疲勞與傷勢惡化倒下，無人察覺，靜靜死去。"
+    },
+    "ja": {
+      "Name": "パトリシア・ヴォーン",
+      "Time": "神聖ローマ帝国（ザクセン）：1361年",
+      "Background": "パトリシア・ヴォーンは、神聖ローマ帝国の継承争いの時代にザクセンで戦った傭兵だった。1361年、幾日も休みなく城壁を守り続けた後、戦闘が途切れた。夜警の時間、疲労と手当てされていない傷を抱えながらも持ち場に残ることを選び、静かに倒れた。",
+      "Reincarnation": "仲間を守る最後の戦いで倒れたパトリシアは、闘志が生まれ変わる新世界に目覚める。もう契約や金に縛られず、再び武器を取る。今度は、本当に大切なものを守るためだ。静かな決意と鍛えた体によって、戦場の動かざる壁となる。"
+    },
+    "ru": {
+      "Name": "Патриция Вон",
+      "Time": "Священная Римская империя (Саксония): 1361 год н. э.",
+      "Background": "Патриция Вон была наёмницей в Саксонии во время борьбы за наследование в Священной Римской империи. В 1361 году после нескольких дней защиты городских стен без отдыха бои прекратились. Во время ночной стражи она решила остаться на посту вопреки усталости и необработанным ранам. Она тихо упала.",
+      "Reincarnation": "Пав в последнем бою, защищая товарищей, Патриция пробуждается в новом мире, где её боевой дух рождается заново. Больше не связанная контрактами и монетами, она снова берётся за оружие, теперь ради защиты действительно важного. Тихая решимость и закалённое тело делают её несдвигаемой стеной на поле боя."
     }
   },
   "Jennifer Vale": {
     "en": {
       "Name": "Jennifer Vale",
       "Time": "Republic of Venice - 1514 CE",
-      "Background": "Jennifer Vale operated in Venice’s port districts as a thief and smuggler. In 1514, she joined a spice warehouse robbery near the Arsenal. Trusting her partner’s plan, she had no reason to suspect betrayal. Her partner secretly traded her identity to guards for immunity. When exits were sealed, Jennifer was captured and executed without trial."
+      "Background": "Jennifer Vale operated in Venice’s port districts as a thief and smuggler. In 1514, she joined a spice warehouse robbery near the Arsenal. Trusting her partner’s plan, she had no reason to suspect betrayal. Her partner secretly traded her identity to guards for immunity. When exits were sealed, Jennifer was captured and executed without trial.",
+      "Reincarnation": "After a fateful heist gone wrong, Jennifer awakens in a vast new world of ruins and relics, her agility and wit once again her greatest assets. She embraces this strange land as her new playground, treating every dungeon as a puzzle waiting to be unraveled and every risk as an adventure worth taking."
+    },
+    "zh-CN": {
+      "Name": "珍妮弗·維爾",
+      "Time": "威尼斯共和国 - 1514 年",
+      "Background": "珍妮弗·维尔活跃于威尼斯港口与军械库一带，从事盗窃与走私。1514 年，她参与香料仓库抢劫，并信任同伙的计划，未曾察觉背叛。对方暗中出卖她以换取赦免。守卫封锁出口后，她被当场捕获，未经正式审判即被处决。",
+      "Reincarnation": "在一次失败的盗窃行动中丧命后，珍妮弗·維爾在充满废墟与遗迹的新世界醒来。她的敏捷与机智再次成为最强武器。她以全新领域为乐园，将每座地城视为等待解开的谜题，将每一次风险视为值得一试的冒险。"
+    },
+    "zh-TW": {
+      "Name": "珍妮佛·維爾",
+      "Time": "威尼斯共和國 - 1514 年",
+      "Background": "珍妮佛·維爾活躍於威尼斯港與軍械庫一帶，從事竊盜與走私。 1514 年，她參與香料倉庫搶劫，並信任同夥的計劃，未曾察覺背叛。對方暗中出賣她以換取赦免。守衛封鎖出口後，她被當場捕獲，未經正式審判即被處決。"
+    },
+    "ja": {
+      "Name": "ジェニファー・ヴェイル",
+      "Time": "ヴェネツィア共和国：1514年",
+      "Background": "ジェニファー・ヴェイルは、ヴェネツィアの港で盗賊と密輸業者として活動していた。1514年、アルセナーレ近くの香辛料倉庫の強盗に加わった。相棒の計画を信じており、裏切りを疑う理由はなかった。だが相棒は免責と引き換えに、密かに衛兵へ彼女の身元を売っていた。出口を封鎖され、ジェニファーは捕らえられ、裁判もなく処刑された。",
+      "Reincarnation": "運命を変える強盗の失敗の後、ジェニファーは遺跡と遺物に満ちた広い新世界に目覚める。敏捷さと機転が、再び最大の武器になる。この奇妙な土地を新たな遊び場として受け入れ、すべてのダンジョンを解くべき謎、すべての危険を挑む価値のある冒険として楽しむ。"
+    },
+    "ru": {
+      "Name": "Дженнифер Вейл",
+      "Time": "Венецианская республика: 1514 год н. э.",
+      "Background": "Дженнифер Вейл промышляла в портовых кварталах Венеции воровством и контрабандой. В 1514 году она участвовала в ограблении склада пряностей возле Арсенала. Доверяя плану сообщника, она не подозревала предательства. Но тот тайно выдал её личность стражникам в обмен на неприкосновенность. Когда выходы перекрыли, Дженнифер схватили и казнили без суда.",
+      "Reincarnation": "После рокового провала ограбления Дженнифер пробуждается в огромном новом мире руин и реликвий. Ловкость и остроумие снова становятся её главными достоинствами. Она принимает странную землю как новую площадку для игр, считая каждое подземелье загадкой, ждущей разгадки, а каждый риск приключением, которое стоит пережить."
     }
   },
   "Linda Maren": {
     "en": {
       "Name": "Linda Maren",
       "Time": "Denmark-Norway - 1582 CE",
-      "Background": "Linda Maren commanded an armed Danish merchant vessel carrying valuable cargo across the North Sea. Known for personally leading her crew against raiders, she refused to surrender when pirates attacked near the Jutland coast. Linda ordered an immediate counterattack during a gathering storm. Her crew prevailed, securing both the ship and its cargo."
+      "Background": "Linda Maren commanded an armed Danish merchant vessel carrying valuable cargo across the North Sea. Known for personally leading her crew against raiders, she refused to surrender when pirates attacked near the Jutland coast. Linda ordered an immediate counterattack during a gathering storm. Her crew prevailed, securing both the ship and its cargo.",
+      "Reincarnation": "During a fierce storm at sea, Linda was claimed by the ocean she loved, only to awaken in a new world surrounded by endless blue. The waves still answer her call, and the salt breeze carries her spirit forward. In this realm, she sails once more, following the whispers of the deep toward adventure and destiny."
+    },
+    "zh-CN": {
+      "Name": "琳達·瑪倫",
+      "Time": "丹麦-挪威联合王国 - 1582 年",
+      "Background": "琳达·马伦指挥着一艘武装丹麦商船，运送贵重货物穿越北海。她以亲自带领船员对抗劫掠者而闻名。船只在日德兰海岸附近遭到海盗袭击时，她拒绝投降，并在风暴逐渐逼近之际下令立刻反击。最终，她的船员击退了海盗，成功保住了商船和货物。",
+      "Reincarnation": "在一次猛烈风暴中被她深爱的海洋吞没后，琳達·瑪倫在一个被无尽蓝色包围的新世界醒来。海浪依旧回应她的召唤，海风亦承载她的灵魂。在此领域中，她再次扬帆远航，追随深海低语启程走向冒险与命运。"
+    },
+    "zh-TW": {
+      "Name": "琳達·瑪倫",
+      "Time": "丹麥-挪威聯合王國 - 1582 年",
+      "Background": "琳達·馬倫指揮著一艘武裝丹麥商船，運送貴重貨物穿越北海。她以親自帶領船員對抗劫掠者而聞名。船隻在日德蘭海岸附近遭到海盜襲擊時，她拒絕投降，並在風暴逐漸逼近之際下令立刻反擊。最終，她的船員擊退了海盜，成功保住了商船和貨物。"
+    },
+    "ja": {
+      "Name": "リンダ・マレン",
+      "Time": "デンマーク＝ノルウェー：1582年",
+      "Background": "リンダ・マレンは、貴重な貨物を北海で運ぶ、武装したデンマークの商船を指揮していた。襲撃者に対し自ら船員を率いることで知られ、ユトランド半島の沿岸で海賊に襲われても降伏を拒んだ。嵐が迫る中、リンダは即座の反撃を命じた。船員たちは勝利し、船と貨物の両方を守り抜いた。",
+      "Reincarnation": "海で激しい嵐に遭い、愛した海に奪われたリンダは、果てしない青に囲まれた新世界に目覚める。波は今も呼び声に応え、潮風がその魂を前へ運ぶ。この世界でも再び帆を上げ、深海のささやきを追って、冒険と運命へ向かう。"
+    },
+    "ru": {
+      "Name": "Линда Марен",
+      "Time": "Дания и Норвегия: 1582 год н. э.",
+      "Background": "Линда Марен командовала вооружённым датским торговым судном, перевозившим ценный груз через Северное море. Она была известна тем, что лично вела команду против налётчиков. Когда у побережья Ютландии напали пираты, Линда отказалась сдаваться и приказала немедленно контратаковать на фоне надвигающейся бури. Её команда победила, сохранив корабль и груз.",
+      "Reincarnation": "Во время яростной морской бури Линду забрал любимый океан, но она пробудилась в новом мире бесконечной синевы. Волны всё ещё отвечают на её зов, а солёный ветер несёт дух вперёд. Здесь она вновь поднимает паруса и следует шёпоту глубин навстречу приключениям и судьбе."
     }
   },
   "Nolan Ardent": {
     "en": {
       "Name": "Nolan Ardent",
       "Time": "France - 1396 CE (Hundred Years’ War)",
-      "Background": "Nolan Ardent was a French knight serving near Calais during the Hundred Years’ War. Earlier in 1396, he spared a wounded English soldier after a skirmish. During a later retreat, Nolan was struck down from behind by the same man. Witnesses reported he chose not to resist."
+      "Background": "Nolan Ardent was a French knight serving near Calais during the Hundred Years’ War. Earlier in 1396, he spared a wounded English soldier after a skirmish. During a later retreat, Nolan was struck down from behind by the same man. Witnesses reported he chose not to resist.",
+      "Reincarnation": "During a decisive battle defending his comrades, Nolan is mortally wounded but awakens in a new realm where valor and loyalty manifest as real strength. His steadfast nature, honed through years of discipline, allows him to guide allies, uphold justice, and turn his dedication into tangible power in this world."
+    },
+    "zh-CN": {
+      "Name": "諾蘭·阿登特",
+      "Time": "法国 - 1396 年（英法百年战争）",
+      "Background": "诺兰·阿登特是驻守加来附近的法国骑士。1396 年一次小规模交战后，他出于骑士信念饶过一名受伤的英军士兵。数周后撤退混乱中，他被同一人从背后袭击。据目击者称，他选择不反抗，当场倒下。",
+      "Reincarnation": "在为保护同伴的关键战斗中重伤倒下后，諾蘭·阿登特在一个以勇气与忠诚为真实力量的新世界醒来。他多年磨练的坚定本性化为能守护盟友、维护正义的力量，使他的奉献化为实质力量。"
+    },
+    "zh-TW": {
+      "Name": "諾蘭·阿登特",
+      "Time": "法國 - 1396 年（英法百年戰爭）",
+      "Background": "諾蘭·阿登特是駐守加來附近的法國騎士。 1396 年一次小規模交戰後，他出於騎士信念饒過一名受傷的英軍士兵。數週後撤退混亂中，他被同一人從背後攻擊。據目擊者稱，他選擇不反抗，當場倒下。"
+    },
+    "ja": {
+      "Name": "ノーラン・アーデント",
+      "Time": "フランス：1396年（百年戦争）",
+      "Background": "ノーラン・アーデントは、百年戦争でカレーの近くに仕えたフランスの騎士だった。1396年の初め、小競り合いの後に負傷したイングランド兵を見逃した。その後の退却中、同じ男に背後から襲われて倒れた。目撃者によれば、彼は抵抗しないことを選んだという。",
+      "Reincarnation": "仲間を守る決戦で致命傷を負ったノーランは、勇気と忠義が本物の強さになる新世界に目覚める。長年の規律に磨かれた揺るがぬ気質によって、味方を導き、正義を貫き、この世界で献身を確かな力へ変える。"
+    },
+    "ru": {
+      "Name": "Нолан Ардент",
+      "Time": "Франция: 1396 год н. э. (Столетняя война)",
+      "Background": "Нолан Ардент был французским рыцарем, служившим возле Кале во время Столетней войны. В начале 1396 года после стычки он пощадил раненого английского солдата. Позже, во время отступления, тот же человек сразил Нолана ударом в спину. По словам очевидцев, он решил не сопротивляться.",
+      "Reincarnation": "В решающей битве за товарищей Нолан получает смертельную рану, но пробуждается в новом мире, где доблесть и верность становятся реальной силой. Стойкость, воспитанная годами дисциплины, позволяет ему направлять союзников, отстаивать справедливость и превращать преданность в осязаемое могущество."
+    }
+  },
+  "Cindy Becker": {
+    "en": {
+      "Name": "Cindy Becker",
+      "Time": "United States - Halloween Night, 1997 CE",
+      "Background": "Cindy Becker was a cheerful American teenager who loved horror movies but never believed their stories could happen in real life. On Halloween night in 1997, she received a mysterious phone call while walking home alone. The caller asked about her favorite horror movie before revealing that someone was following her. Terrified, Cindy fled into an old telephone booth and desperately called for help. However, every number she dialed connected to the same stranger. Before anyone could reach her, the killer found the booth and murdered her. The following Halloween, the disconnected telephone began ringing again, playing Cindy's final cries for help.",
+      "Reincarnation": "Cindy's last memory is calling for help and hearing the killer answer. In this world, she sometimes hears a telephone ringing where none exists. Monsters keep finding her, as though something is still calling them to her. She watches every exit and moves at the first warning, but the fear of that night still shakes her. When she is knocked down, she struggles back up. This time, she means to get herself and her companions out alive."
+    },
+    "zh-CN": {
+      "Name": "辛迪·贝克尔",
+      "Time": "美国 - 1997年万圣节之夜",
+      "Background": "辛迪·贝克尔是一名活泼开朗的美国少女，热爱恐怖电影，却从不相信电影里的故事会发生在现实中。1997 年万圣节之夜，她独自回家时接到一通神秘电话。对方先问她最喜欢哪部恐怖电影，随后透露有人正在跟踪她。惊恐的辛迪逃进一座旧电话亭，拼命拨打电话求救。然而，无论拨打什么号码，接电话的始终是同一个陌生人。还没等救援赶到，凶手便找到了电话亭，将她杀害。第二年的万圣节，那部早已断线的电话再次响起，传出了辛迪临死前的求救声。",
+      "Reincarnation": "辛迪最后的记忆，是拨通求救电话后，听见凶手的声音。来到这个世界，她有时会在根本没有电话的地方听见铃声。怪物总能找到她，仿佛仍有什么东西在呼唤它们前来。她时刻留意退路，稍有动静便迅速行动，可那一夜的恐惧仍会让她发抖。即使被击倒，她也会挣扎着站起来。这一次，她要带着同伴一起活着离开。"
+    },
+    "zh-TW": {
+      "Name": "辛蒂·貝克爾",
+      "Time": "美國 - 1997年萬聖節之夜",
+      "Background": "辛蒂·貝克爾是一名活潑開朗的美國少女，熱愛恐怖電影，卻從不相信電影裡的故事會發生在現實中。1997 年萬聖節之夜，她獨自回家時接到一通神祕電話。對方先問她最喜歡哪部恐怖電影，隨後透露有人正在跟蹤她。驚恐的辛蒂逃進一座舊電話亭，拚命撥打電話求救。然而，無論撥打什麼號碼，接電話的始終是同一個陌生人。還沒等救援趕到，兇手便找到了電話亭，將她殺害。第二年的萬聖節，那部早已斷線的電話再次響起，傳出了辛蒂臨死前的求救聲。",
+      "Reincarnation": "辛蒂最後的記憶，是撥通求救電話後，聽見兇手的聲音。來到這個世界，她有時會在根本沒有電話的地方聽見鈴聲。怪物總能找到她，彷彿仍有什麼東西在呼喚牠們前來。她時刻留意退路，稍有動靜便迅速行動，可那一夜的恐懼仍會讓她發抖。即使被擊倒，她也會掙扎著站起來。這一次，她要帶著同伴一起活著離開。"
+    },
+    "ja": {
+      "Name": "シンディ・ベッカー",
+      "Time": "アメリカ合衆国 - 1997年ハロウィンの夜",
+      "Background": "シンディ・ベッカーは、ホラー映画が大好きな明るいアメリカの少女だったが、映画のような出来事が現実に起こるとは信じていなかった。1997年のハロウィンの夜、一人で帰宅する途中、謎の電話を受けた。相手は好きなホラー映画を尋ねた後、何者かが彼女を尾行していると告げた。恐怖に駆られたシンディは古い電話ボックスに逃げ込み、必死に助けを求めた。しかし、どの番号にかけても同じ見知らぬ人物につながった。救助が来る前に犯人は電話ボックスを見つけ、彼女を殺害した。翌年のハロウィン、回線が切られたはずの電話が再び鳴り、シンディの最期の助けを求める声が流れた。",
+      "Reincarnation": "シンディが最後に覚えているのは、必死に助けを求めて電話をかけても、毎回聞こえてくるのは殺人鬼の声だったこと。見知らぬ新世界に転生した彼女は、あのハロウィンの夜の恐怖とともに、逃げ延びようと必死だった時の鋭い直感と素早い反応も持ち続けている。今でも電話のベルが鳴るたびに背筋が凍るが、シンディは二度と誰かの無力な犠牲者にはならないと心に誓っている。"
+    },
+    "ru": {
+      "Name": "Синди Беккер",
+      "Time": "США - Ночь Хэллоуина, 1997 год",
+      "Background": "Синди Беккер была жизнерадостной американской девушкой, обожавшей фильмы ужасов, но никогда не верившей, что подобные истории могут произойти в действительности. В ночь Хэллоуина 1997 года, возвращаясь домой одна, она получила загадочный телефонный звонок. Незнакомец спросил о её любимом фильме ужасов, а затем сообщил, что за ней кто-то следит. В ужасе Синди спряталась в старой телефонной будке и отчаянно пыталась вызвать помощь. Однако какой бы номер она ни набирала, ей отвечал один и тот же незнакомец. Прежде чем помощь успела прибыть, убийца нашёл будку и убил её. На следующий Хэллоуин давно отключённый телефон снова зазвонил, воспроизводя последние крики Синди о помощи.",
+      "Reincarnation": "Последнее, что помнит Синди, — как она отчаянно пыталась дозвониться до помощи, но каждый раз слышала голос убийцы. Возродившись в незнакомом мире, она сохранила не только страх той ночи Хэллоуина, но и острое чутьё и быструю реакцию, которые помогали ей пытаться спастись. Хотя телефонный звонок до сих пор пробирает её до мурашек, Синди твёрдо решила больше никогда не становиться беспомощной жертвой."
     }
   }
 }
