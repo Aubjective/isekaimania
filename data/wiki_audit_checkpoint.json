@@ -90,6 +90,12 @@
       "kind": "targeted-category-sync",
       "coverage": "Adventure Map 16 groups, 89 Main Quests; 349–354 included, Witch Hunters drafts excluded.",
       "fullVersionParity": false
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "targeted-category-sync",
+      "coverage": "Old Garrison Quests 325–348; 21 guild, 3 standard; three existing NPC description corrections; hidden events unchanged.",
+      "fullVersionParity": false
     }
   ],
   "sourceCheckpoint": {
@@ -127,7 +133,12 @@
       "privateUnlocalizedGroupCount": 12,
       "privateUnlocalizedStatus": "source-retained-public-hidden",
       "newSourceCandidateIds": "325-348",
-      "newSourceStatus": "requires group-level inclusion classification; raw range is not a confirmed missing count"
+      "newSourceStatus": "IDs 325–348 synchronized",
+      "lastVerified": "2026-12-06",
+      "guildGroupCount": 224,
+      "eventGroupCount": 32,
+      "otherEventGroupCount": 10,
+      "pending": "Independent named interaction review; GoddessQuest196 lacks objective/condition/outcome; twelve previously hidden events unchanged"
     },
     "ongoing": {
       "description": "Skills, mechanics, delivery and optional descriptions remain separate workstreams; not release data parity claims."

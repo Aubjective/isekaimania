@@ -3654,6 +3654,384 @@
           "completeCondition": "DefeatRareEncounterMonster-64-1"
         }
       ]
+    },
+    {
+      "key": "OldGarrisonArea80Patrol",
+      "grade": "EGrade",
+      "locations": [
+        {
+          "tileData": "BeginnerTownHero",
+          "tileArea": "80"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea80Patrol",
+          "descriptionKey": "QuestOldGarrisonArea80PatrolDescription",
+          "descriptionVariables": "80-5",
+          "completeCondition": "DefeatAreaMonster-80-5"
+        }
+      ]
+    },
+    {
+      "key": "OldGarrisonArea80CoastalCrabs",
+      "grade": "EGrade",
+      "locations": [
+        {
+          "tileData": "BeginnerTownHero",
+          "tileArea": "80"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea80CoastalCrabs",
+          "descriptionKey": "QuestOldGarrisonArea80CoastalCrabsDescription",
+          "descriptionVariables": "KingdomSeashore-80-82-Sea Crab-4",
+          "completeCondition": "DefeatMonster-Sea Crab-4"
+        }
+      ]
+    },
+    {
+      "key": "OldGarrisonArea80VialRecovery",
+      "grade": "EGrade",
+      "locations": [
+        {
+          "tileData": "BeginnerTownHero",
+          "tileArea": "80"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea80VialRecovery",
+          "descriptionKey": "QuestOldGarrisonArea80VialRecoveryDescription",
+          "descriptionVariables": "Small Glass Vial-4-KingdomLandA-KingdomLandB-80-82",
+          "completeCondition": "HaveItem-Small Glass Vial-4"
+        }
+      ]
+    },
+    {
+      "key": "OldGarrisonArea80RoadScouts",
+      "grade": "DGrade",
+      "locations": [
+        {
+          "tileData": "BeginnerTownHero",
+          "tileArea": "80"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea80RoadScouts",
+          "descriptionKey": "QuestOldGarrisonArea80RoadScoutsDescription",
+          "descriptionVariables": "OldGarrisonRoad-81-83-Skeleton Hare-3-Skeleton Archer-2",
+          "completeCondition": "DefeatMonster-Skeleton Hare-3|DefeatMonster-Skeleton Archer-2"
+        }
+      ]
+    },
+    {
+      "key": "OldGarrisonArea80BoneSamples",
+      "grade": "DGrade",
+      "locations": [
+        {
+          "tileData": "BeginnerTownHero",
+          "tileArea": "80"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea80BoneSamples",
+          "descriptionKey": "QuestOldGarrisonArea80BoneSamplesDescription",
+          "descriptionVariables": "Bone-6-81-83",
+          "completeCondition": "HaveItem-Bone-6"
+        }
+      ]
+    },
+    {
+      "key": "OldGarrisonArea80TowerSurvey",
+      "grade": "DGrade",
+      "locations": [
+        {
+          "tileData": "BeginnerTownHero",
+          "tileArea": "80"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea80TowerSurvey",
+          "descriptionKey": "QuestOldGarrisonArea80TowerSurveyDescription",
+          "descriptionVariables": "Alarm Tower-81-5",
+          "completeCondition": "EngagedTileData-Alarm Tower-1|DefeatAreaMonster-81-5"
+        }
+      ]
+    },
+    {
+      "key": "OldGarrisonArea80NightUndead",
+      "grade": "CGrade",
+      "locations": [
+        {
+          "tileData": "BeginnerTownHero",
+          "tileArea": "80"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea80NightUndead",
+          "descriptionKey": "QuestOldGarrisonArea80NightUndeadDescription",
+          "descriptionVariables": "81-DarkDarkLandNormal-DarkForestDeadNormal-2",
+          "completeCondition": "DefeatRareEncounterMonster-81-2"
+        }
+      ]
+    },
+    {
+      "key": "OldGarrisonArea80DeadForestThreat",
+      "grade": "CGrade",
+      "locations": [
+        {
+          "tileData": "BeginnerTownHero",
+          "tileArea": "80"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea80DeadForestThreat",
+          "descriptionKey": "QuestOldGarrisonArea80DeadForestThreatDescription",
+          "descriptionVariables": "DarkForestDeadNormal-81-83-Darkness Seeker-2-Beast Horn-2",
+          "completeCondition": "DefeatMonster-Darkness Seeker-2|HaveItem-Beast Horn-2"
+        }
+      ]
+    },
+    {
+      "key": "OldGarrisonArea80SoulAshStorage",
+      "grade": "CGrade",
+      "locations": [
+        {
+          "tileData": "BeginnerTownHero",
+          "tileArea": "80"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea80SoulAshStorage",
+          "descriptionKey": "QuestOldGarrisonArea80SoulAshStorageDescription",
+          "descriptionVariables": "Soul Ash-6-81-83-Medium Glass Flask-2-CastleMilitaryHero-82",
+          "completeCondition": "HaveItem-Soul Ash-6|HaveItem-Medium Glass Flask-2"
+        }
+      ]
+    },
+    {
+      "key": "OldGarrisonArea82UnrulySoldiers",
+      "grade": "CGrade",
+      "locations": [
+        {
+          "tileData": "CastleMilitaryHero",
+          "tileArea": "82"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea82UnrulySoldiers",
+          "descriptionKey": "QuestOldGarrisonArea82UnrulySoldiersDescription",
+          "descriptionVariables": "OldGarrisonRoad-81-83-Skeleton Soldier-5",
+          "completeCondition": "DefeatMonster-Skeleton Soldier-5"
+        }
+      ]
+    },
+    {
+      "key": "OldGarrisonArea82RepairCrewMedicine",
+      "grade": "CGrade",
+      "locations": [
+        {
+          "tileData": "CastleMilitaryHero",
+          "tileArea": "82"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea82RepairCrewMedicine",
+          "descriptionKey": "QuestOldGarrisonArea82RepairCrewMedicineDescription",
+          "descriptionVariables": "Standard Healing Potion-2-Cloth-1",
+          "completeCondition": "HaveItem-Standard Healing Potion-2|HaveItem-Cloth-1"
+        }
+      ]
+    },
+    {
+      "key": "OldGarrisonArea81UndeadSlimes",
+      "grade": "EGrade",
+      "locations": [
+        {
+          "tileData": "Alarm Tower",
+          "tileArea": "81"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea81UndeadSlimes",
+          "descriptionKey": "QuestOldGarrisonArea81UndeadSlimesDescription",
+          "descriptionVariables": "DarkSeashoreRedNormal-DarkDarkLandNormal-81-Undead Slime-4-Alarm Tower",
+          "completeCondition": "DefeatMonster-Undead Slime-4"
+        }
+      ]
+    },
+    {
+      "key": "OldGarrisonArea81WatchLighting",
+      "grade": "EGrade",
+      "locations": [
+        {
+          "tileData": "Alarm Tower",
+          "tileArea": "81"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea81WatchLighting",
+          "descriptionKey": "QuestOldGarrisonArea81WatchLightingDescription",
+          "descriptionVariables": "Flint-5-DarkSeashoreRedNormal-81",
+          "completeCondition": "HaveItem-Flint-5"
+        }
+      ]
+    },
+    {
+      "key": "OldGarrisonArea81ShorelineSamples",
+      "grade": "EGrade",
+      "locations": [
+        {
+          "tileData": "Alarm Tower",
+          "tileArea": "81"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea81ShorelineSamples",
+          "descriptionKey": "QuestOldGarrisonArea81ShorelineSamplesDescription",
+          "descriptionVariables": "Shell Fragments-5-DarkSeashoreRedNormal-81",
+          "completeCondition": "HaveItem-Shell Fragments-5"
+        }
+      ]
+    },
+    {
+      "key": "OldGarrisonArea81WanderingDead",
+      "grade": "DGrade",
+      "locations": [
+        {
+          "tileData": "Alarm Tower",
+          "tileArea": "81"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea81WanderingDead",
+          "descriptionKey": "QuestOldGarrisonArea81WanderingDeadDescription",
+          "descriptionVariables": "DarkDarkLandNormal-DarkForestDeadNormal-81-Undead Walker-4",
+          "completeCondition": "DefeatMonster-Undead Walker-4"
+        }
+      ]
+    },
+    {
+      "key": "OldGarrisonArea81TrailSamples",
+      "grade": "DGrade",
+      "locations": [
+        {
+          "tileData": "Alarm Tower",
+          "tileArea": "81"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea81TrailSamples",
+          "descriptionKey": "QuestOldGarrisonArea81TrailSamplesDescription",
+          "descriptionVariables": "Beast Fang-3-Beast Claw-3-DarkDarkLandNormal-81",
+          "completeCondition": "HaveItem-Beast Fang-3|HaveItem-Beast Claw-3"
+        }
+      ]
+    },
+    {
+      "key": "OldGarrisonArea81ManaReserve",
+      "grade": "DGrade",
+      "locations": [
+        {
+          "tileData": "Alarm Tower",
+          "tileArea": "81"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea81ManaReserve",
+          "descriptionKey": "QuestOldGarrisonArea81ManaReserveDescription",
+          "descriptionVariables": "Standard Mana Potion-2",
+          "completeCondition": "HaveItem-Standard Mana Potion-2"
+        }
+      ]
+    },
+    {
+      "key": "OldGarrisonArea81DarkSlimeOutbreak",
+      "grade": "CGrade",
+      "locations": [
+        {
+          "tileData": "Alarm Tower",
+          "tileArea": "81"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea81DarkSlimeOutbreak",
+          "descriptionKey": "QuestOldGarrisonArea81DarkSlimeOutbreakDescription",
+          "descriptionVariables": "DarkForestDeadNormal-81-Dark Slimega-6-Dark Slimera-4-DarkDarkLandNormal",
+          "completeCondition": "DefeatMonster-Dark Slimega-6|DefeatMonster-Dark Slimera-4"
+        }
+      ]
+    },
+    {
+      "key": "OldGarrisonArea81JiangshiHunt",
+      "grade": "CGrade",
+      "locations": [
+        {
+          "tileData": "Alarm Tower",
+          "tileArea": "81"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea81JiangshiHunt",
+          "descriptionKey": "QuestOldGarrisonArea81JiangshiHuntDescription",
+          "descriptionVariables": "Undead Jiangshi-1-DarkDarkLandNormal-81-Undead Walker-5-DarkForestDeadNormal",
+          "completeCondition": "DefeatMonster-Undead Jiangshi-1|DefeatMonster-Undead Walker-5"
+        }
+      ]
+    },
+    {
+      "key": "OldGarrisonArea81ResidualMagicSamples",
+      "grade": "CGrade",
+      "locations": [
+        {
+          "tileData": "Alarm Tower",
+          "tileArea": "81"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea81ResidualMagicSamples",
+          "descriptionKey": "QuestOldGarrisonArea81ResidualMagicSamplesDescription",
+          "descriptionVariables": "Dark Substance-3-Soul Ash-5-DarkForestDeadNormal-81",
+          "completeCondition": "HaveItem-Dark Substance-3|HaveItem-Soul Ash-5"
+        }
+      ]
+    },
+    {
+      "key": "OldGarrisonArea82ArmorySupplies",
+      "grade": "CGrade",
+      "locations": [
+        {
+          "tileData": "CastleMilitaryHero",
+          "tileArea": "82"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea82ArmorySupplies",
+          "descriptionKey": "QuestOldGarrisonArea82ArmorySuppliesDescription",
+          "descriptionVariables": "Iron Ingot-3-Leather-3-Rope-2-CastleMilitaryHero-82",
+          "completeCondition": "HaveItem-Iron Ingot-3|HaveItem-Leather-3|HaveItem-Rope-2"
+        }
+      ]
     }
   ]
 }

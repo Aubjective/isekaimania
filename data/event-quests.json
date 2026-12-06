@@ -167,7 +167,7 @@
         {
           "key": "QuestSlimeWave1",
           "descriptionKey": "DefeatAmountMonsterAndReportToAtArea",
-          "descriptionVariables": "11-KingdomSlimeLand-Slime-OldVillager-5",
+          "descriptionVariables": "11-KingdomSlimeLand-Slime-Old Man-5",
           "completeCondition": null
         }
       ]
@@ -209,7 +209,7 @@
         {
           "key": "QuestTheGemstonesQuest1",
           "descriptionKey": "QuestTheGemstonesQuest1Description",
-          "descriptionVariables": "TheGems-56-WeaponMerchant-Castle-10",
+          "descriptionVariables": "TheGems-56-Weapon Merchant-Castle-10",
           "completeCondition": null
         }
       ]
@@ -291,7 +291,7 @@
         {
           "key": "QuestUndeadIncidents1",
           "descriptionKey": "DefeatTeamAndReportToAtArea",
-          "descriptionVariables": "61-DarkMountainDarkNormal-WalkingDead-OldVillager",
+          "descriptionVariables": "61-DarkMountainDarkNormal-WalkingDead-Old Man",
           "completeCondition": null
         }
       ]
@@ -586,6 +586,57 @@
           "descriptionKey": "QuestDryadPineGroveTheRestlessGroveDescription",
           "descriptionVariables": "Living Pineheart-DryadPineGroveDungeon-78",
           "completeCondition": "DefeatTeam-Dryad Princess-1|EncounteredBefore-1152-1"
+        }
+      ]
+    },
+    {
+      "key": "OldGarrisonArea80MendingThread",
+      "locations": [
+        {
+          "tileData": "BeginnerTownHero",
+          "tileArea": "80"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea80MendingThread",
+          "descriptionKey": "QuestOldGarrisonArea80MendingThreadDescription",
+          "descriptionVariables": "KingdomForest-80-82-Silk-3-BeginnerTownHero-80-Villager",
+          "completeCondition": null
+        }
+      ]
+    },
+    {
+      "key": "OldGarrisonArea80TravelRations",
+      "locations": [
+        {
+          "tileData": "BeginnerTownHero",
+          "tileArea": "80"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea80TravelRations",
+          "descriptionKey": "QuestOldGarrisonArea80TravelRationsDescription",
+          "descriptionVariables": "Bread-3-Drinking Water-3-BeginnerTownHero-80-Villager",
+          "completeCondition": null
+        }
+      ]
+    },
+    {
+      "key": "OldGarrisonArea80LeakyRoof",
+      "locations": [
+        {
+          "tileData": "CommonHouse",
+          "tileArea": "80"
+        }
+      ],
+      "quests": [
+        {
+          "key": "QuestOldGarrisonArea80LeakyRoof",
+          "descriptionKey": "QuestOldGarrisonArea80LeakyRoofDescription",
+          "descriptionVariables": "Wood-3-Rope-1-CommonHouse-80-Villager",
+          "completeCondition": null
         }
       ]
     }

@@ -5906,5 +5906,341 @@
     "zh-Hant": "擊敗{2}後，前往區域{0}的 {1}，向 {3} 報告。",
     "ja": "{2}を倒し、エリア{0}の{1}にいる{3}に報告する。",
     "ru": "Победите противника «{2}», затем доложите персонажу «{3}» в месте «{1}», в области {0}."
+  },
+  "QuestOldGarrisonArea80Patrol": {
+    "en": "Town Outskirts Patrol",
+    "zh": "镇外巡路",
+    "zh-Hant": "鎮外巡路",
+    "ja": "町はずれの巡回",
+    "ru": "Патруль у города"
+  },
+  "QuestOldGarrisonArea80PatrolDescription": {
+    "en": "Defeat {1} monsters in Area {0}.",
+    "zh": "击败区域{0}内的{1}只怪物。",
+    "zh-Hant": "擊敗區域{0}內的{1}隻怪物。",
+    "ja": "エリア{0}で魔物を{1}体倒す。",
+    "ru": "Победите {1} монстров в области {0}."
+  },
+  "QuestOldGarrisonArea80CoastalCrabs": {
+    "en": "Coastal Crab Trouble",
+    "zh": "海岸蟹患",
+    "zh-Hant": "海岸蟹患",
+    "ja": "海岸のカニ退治",
+    "ru": "Крабы на побережье"
+  },
+  "QuestOldGarrisonArea80CoastalCrabsDescription": {
+    "en": "At {0} in Area {1} or {2}, defeat {4} {3}.",
+    "zh": "前往区域{1}或{2}的{0}，击败{4}只{3}。",
+    "zh-Hant": "前往區域{1}或{2}的{0}，擊敗{4}隻{3}。",
+    "ja": "エリア{1}か{2}の{0}で{3}を{4}体倒す。",
+    "ru": "Победите {4} монстров {3} в {0} (область {1} или {2})."
+  },
+  "QuestOldGarrisonArea80VialRecovery": {
+    "en": "Recover the Vials",
+    "zh": "回收药瓶",
+    "zh-Hant": "回收藥瓶",
+    "ja": "小瓶の回収",
+    "ru": "Сбор пузырьков"
+  },
+  "QuestOldGarrisonArea80VialRecoveryDescription": {
+    "en": "Search {2} and {3} in Area {4} or {5} for {1} {0}.",
+    "zh": "在区域{4}或{5}的{2}、{3}收集{1}个{0}。",
+    "zh-Hant": "在區域{4}或{5}的{2}、{3}收集{1}個{0}。",
+    "ja": "エリア{4}か{5}の{2}と{3}で{0}を{1}個集める。",
+    "ru": "Соберите {0} в {2} и {3} (область {4} или {5}): {1} шт."
+  },
+  "QuestOldGarrisonArea80RoadScouts": {
+    "en": "Scouts on the Old Road",
+    "zh": "旧路斥候",
+    "zh-Hant": "舊路斥候",
+    "ja": "旧道の斥候",
+    "ru": "Разведчики на старой дороге"
+  },
+  "QuestOldGarrisonArea80RoadScoutsDescription": {
+    "en": "At {0} in Area {1} or {2}, defeat {4} {3} and {6} {5}.",
+    "zh": "前往区域{1}或{2}的{0}，击败{4}只{3}和{6}只{5}。",
+    "zh-Hant": "前往區域{1}或{2}的{0}，擊敗{4}隻{3}和{6}隻{5}。",
+    "ja": "エリア{1}か{2}の{0}で{3}を{4}体、{5}を{6}体倒す。",
+    "ru": "В {0} (область {1} или {2}) победите {4} монстров {3} и {6} монстров {5}."
+  },
+  "QuestOldGarrisonArea80BoneSamples": {
+    "en": "Bone Samples",
+    "zh": "骨骸取样",
+    "zh-Hant": "骨骸採樣",
+    "ja": "骨の採取",
+    "ru": "Образцы костей"
+  },
+  "QuestOldGarrisonArea80BoneSamplesDescription": {
+    "en": "Collect {1} {0} in Area {2} or {3}. The Adventurers Guild needs them for examination.",
+    "zh": "在区域{2}或{3}收集{1}个{0}。冒险公会需要它们进行检查。",
+    "zh-Hant": "在區域{2}或{3}收集{1}個{0}。冒險公會需要它們進行檢查。",
+    "ja": "エリア{2}か{3}で{0}を{1}個集める。冒険者ギルドが調査のために必要としている。",
+    "ru": "Соберите {1} шт. {0} в области {2} или {3}. Они нужны Гильдии искателей приключений для исследования."
+  },
+  "QuestOldGarrisonArea80TowerSurvey": {
+    "en": "Survey the Tower Route",
+    "zh": "警报塔路线勘查",
+    "zh-Hant": "警報塔路線勘查",
+    "ja": "警報塔への道を調査",
+    "ru": "Путь к сигнальной башне"
+  },
+  "QuestOldGarrisonArea80TowerSurveyDescription": {
+    "en": "Visit {0} in Area {1} and defeat {2} monsters in that area.",
+    "zh": "前往区域{1}的{0}，并击败该区域内的{2}只怪物。",
+    "zh-Hant": "前往區域{1}的{0}，並擊敗該區域內的{2}隻怪物。",
+    "ja": "エリア{1}の{0}を訪れ、同エリアで魔物を{2}体倒す。",
+    "ru": "Посетите {0} в области {1} и победите там {2} монстров."
+  },
+  "QuestOldGarrisonArea80NightUndead": {
+    "en": "The Night-Walking Dead",
+    "zh": "夜行死者",
+    "zh-Hant": "夜行死者",
+    "ja": "夜を歩く死者",
+    "ru": "Мертвецы в ночи"
+  },
+  "QuestOldGarrisonArea80NightUndeadDescription": {
+    "en": "At night, search {1} or {2} in Area {0} and defeat {3} rare encounter monsters.",
+    "zh": "夜间前往区域{0}的{1}或{2}，击败{3}只稀有遭遇怪物。",
+    "zh-Hant": "夜間前往區域{0}的{1}或{2}，擊敗{3}隻稀有遭遇怪物。",
+    "ja": "夜にエリア{0}の{1}か{2}を探索し、レア遭遇の魔物を{3}体倒す。",
+    "ru": "Ночью найдите и победите {3} редких монстров в {1} или {2} (область {0})."
+  },
+  "QuestOldGarrisonArea80DeadForestThreat": {
+    "en": "Threat in the Dead Forest",
+    "zh": "死林威胁",
+    "zh-Hant": "死林威脅",
+    "ja": "枯れ森の脅威",
+    "ru": "Угроза в мёртвом лесу"
+  },
+  "QuestOldGarrisonArea80DeadForestThreatDescription": {
+    "en": "At {0} in Area {1} or {2}, defeat {4} {3} and collect {6} {5} from local loot.",
+    "zh": "前往区域{1}或{2}的{0}，击败{4}只{3}，并从当地拾取物中收集{6}个{5}。",
+    "zh-Hant": "前往區域{1}或{2}的{0}，擊敗{4}隻{3}，並從當地拾取物中收集{6}個{5}。",
+    "ja": "エリア{1}か{2}の{0}で{3}を{4}体倒し、周辺の拾得物から{5}を{6}個集める。",
+    "ru": "В {0} (область {1} или {2}) победите {4} монстров {3} и соберите {5}: {6} шт."
+  },
+  "QuestOldGarrisonArea80SoulAshStorage": {
+    "en": "Contain the Soul Ash",
+    "zh": "魂灰封存",
+    "zh-Hant": "魂灰封存",
+    "ja": "魂の灰の保管",
+    "ru": "Хранение праха душ"
+  },
+  "QuestOldGarrisonArea80SoulAshStorageDescription": {
+    "en": "Collect {1} {0} in Area {2} or {3}. Obtain {5} {4}; the merchant at {6} in Area {7} sells them.",
+    "zh": "在区域{2}或{3}收集{1}份{0}，再准备{5}个{4}。区域{7}的{6}商人有售。",
+    "zh-Hant": "在區域{2}或{3}收集{1}份{0}，再準備{5}個{4}。區域{7}的{6}商人有售。",
+    "ja": "エリア{2}か{3}で{0}を{1}個集め、{4}を{5}個用意する。{4}はエリア{7}の{6}で購入できる。",
+    "ru": "Соберите {0} в области {2} или {3}: {1} шт. Подготовьте {4}: {5} шт. Их продают в {6} (область {7})."
+  },
+  "QuestOldGarrisonArea80MendingThread": {
+    "en": "Thread for Mending",
+    "zh": "补衣的丝线",
+    "zh-Hant": "補衣的絲線",
+    "ja": "繕い物の糸",
+    "ru": "Нити для починки"
+  },
+  "QuestOldGarrisonArea80MendingThreadDescription": {
+    "en": "Collect {4} {3} at {0} in Area {1} or {2}. Return to {5} in Area {6} and give them to the {7} who asked for help.",
+    "zh": "在区域{1}或{2}的{0}收集{4}份{3}，然后返回区域{6}的{5}，交给请你帮忙的{7}。",
+    "zh-Hant": "在區域{1}或{2}的{0}收集{4}份{3}，然後返回區域{6}的{5}，交給請你幫忙的{7}。",
+    "ja": "エリア{1}か{2}の{0}で{3}を{4}個集め、エリア{6}の{5}で依頼した{7}に渡す。",
+    "ru": "Соберите {3} в {0} (область {1} или {2}): {4} шт. Вернитесь к {7} в {5} (область {6}) и передайте материалы."
+  },
+  "QuestOldGarrisonArea80TravelRations": {
+    "en": "Rations for the Road",
+    "zh": "商队断供后的干粮",
+    "zh-Hant": "商隊斷供後的乾糧",
+    "ja": "途絶えた補給の代わりに",
+    "ru": "Припасы в дорогу"
+  },
+  "QuestOldGarrisonArea80TravelRationsDescription": {
+    "en": "Prepare {1} {0} and {3} {2}. Give them to the {6} waiting at {4} in Area {5}. Local merchants sell the supplies.",
+    "zh": "准备{1}份{0}和{3}份{2}，交给区域{5}的{4}中等候的{6}。这些物品可以向当地商人购买。",
+    "zh-Hant": "準備{1}份{0}和{3}份{2}，交給區域{5}的{4}中等候的{6}。這些物品可以向當地商人購買。",
+    "ja": "{0}を{1}個、{2}を{3}個用意し、エリア{5}の{4}で待つ{6}に渡す。近くの商人から購入できる。",
+    "ru": "Подготовьте {0}: {1} шт., и {2}: {3} шт. Передайте их {6} в {4} (область {5}). Припасы продаются у местных торговцев."
+  },
+  "QuestOldGarrisonArea80LeakyRoof": {
+    "en": "The Leaky Roof",
+    "zh": "漏风的屋顶",
+    "zh-Hant": "漏風的屋頂",
+    "ja": "すきま風の入る屋根",
+    "ru": "Дырявая крыша"
+  },
+  "QuestOldGarrisonArea80LeakyRoofDescription": {
+    "en": "Prepare {1} {0} and {3} {2}. Return to {4} in Area {5} and give them to the {6} repairing the roof.",
+    "zh": "准备{1}份{0}和{3}份{2}，返回区域{5}的{4}，交给正在修屋顶的{6}。",
+    "zh-Hant": "準備{1}份{0}和{3}份{2}，返回區域{5}的{4}，交給正在修屋頂的{6}。",
+    "ja": "{0}を{1}個、{2}を{3}個用意し、エリア{5}の{4}で屋根を修理している{6}に渡す。",
+    "ru": "Подготовьте {0}: {1} шт., и {2}: {3} шт. Вернитесь к {6}, который чинит крышу в {4} (область {5})."
+  },
+  "QuestOldGarrisonArea82UnrulySoldiers": {
+    "en": "Hold Back the Unruly Soldiers",
+    "zh": "拦住失控士兵",
+    "zh-Hant": "攔住失控士兵",
+    "ja": "暴走兵を食い止めろ",
+    "ru": "Сдержать обезумевших солдат"
+  },
+  "QuestOldGarrisonArea82UnrulySoldiersDescription": {
+    "en": "At {0} in Area {1} or {2}, repel {4} {3} threatening travelers.",
+    "zh": "前往区域{1}或{2}的{0}，击退{4}名威胁行人的{3}。",
+    "zh-Hant": "前往區域{1}或{2}的{0}，擊退{4}名威脅旅人的{3}。",
+    "ja": "エリア{1}か{2}の{0}で旅人を脅かす{3}を{4}体退ける。",
+    "ru": "В {0} (область {1} или {2}) отбейте нападения {3}: {4}."
+  },
+  "QuestOldGarrisonArea82RepairCrewMedicine": {
+    "en": "Medicine for the Repair Crew",
+    "zh": "维修队的伤药",
+    "zh-Hant": "維修隊的傷藥",
+    "ja": "修理班への傷薬",
+    "ru": "Лекарства для ремонтников"
+  },
+  "QuestOldGarrisonArea82RepairCrewMedicineDescription": {
+    "en": "Prepare {1} {0} and {3} {2} for the injured repair workers.",
+    "zh": "为受伤的维修工准备{1}份{0}和{3}份{2}。",
+    "zh-Hant": "為受傷的維修工準備{1}份{0}和{3}份{2}。",
+    "ja": "負傷した修理作業員のため、{0}を{1}個と{2}を{3}個用意する。",
+    "ru": "Подготовьте {0}: {1} шт., и {2}: {3} шт. для раненых ремонтников."
+  },
+  "QuestOldGarrisonArea81UndeadSlimes": {
+    "en": "Keep the Approach Clear",
+    "zh": "清理塔外道路",
+    "zh-Hant": "清理塔外道路",
+    "ja": "塔への道を確保",
+    "ru": "Расчистить подходы"
+  },
+  "QuestOldGarrisonArea81UndeadSlimesDescription": {
+    "en": "At {0} and {1} in Area {2}, defeat {4} {3} to keep the road to {5} clear.",
+    "zh": "前往区域{2}的{0}或{1}，击败{4}只{3}，保障通往{5}的道路安全。",
+    "zh-Hant": "前往區域{2}的{0}或{1}，擊敗{4}隻{3}，確保通往{5}的道路安全。",
+    "ja": "エリア{2}の{0}か{1}で{3}を{4}体倒し、{5}へ続く道の安全を確保する。",
+    "ru": "Победите {3}: {4} шт. в {0} или {1} (область {2}), чтобы обезопасить дорогу к {5}."
+  },
+  "QuestOldGarrisonArea81WatchLighting": {
+    "en": "Fire-Starting Supplies",
+    "zh": "守望点火补给",
+    "zh-Hant": "守望生火補給",
+    "ja": "見張りの火起こし用品",
+    "ru": "Припасы для розжига"
+  },
+  "QuestOldGarrisonArea81WatchLightingDescription": {
+    "en": "Collect {1} {0} at {2} in Area {3} for the watch's fire-starting supplies.",
+    "zh": "到区域{3}的{2}收集{1}份{0}，补充守望人员的生火用品。",
+    "zh-Hant": "到區域{3}的{2}收集{1}份{0}，補充守望人員的生火用品。",
+    "ja": "エリア{3}の{2}で{0}を{1}個集め、見張りの火起こし用品を補充する。",
+    "ru": "Соберите {0}: {1} шт. в {2} (область {3}) для розжига сигнальных огней."
+  },
+  "QuestOldGarrisonArea81ShorelineSamples": {
+    "en": "Shoreline Samples",
+    "zh": "海岸样本",
+    "zh-Hant": "海岸樣本",
+    "ja": "海岸のサンプル",
+    "ru": "Образцы с побережья"
+  },
+  "QuestOldGarrisonArea81ShorelineSamplesDescription": {
+    "en": "Collect {1} {0} at {2} in Area {3} for the watch's coastal survey.",
+    "zh": "到区域{3}的{2}收集{1}份{0}，协助守望人员调查海岸。",
+    "zh-Hant": "到區域{3}的{2}收集{1}份{0}，協助守望人員調查海岸。",
+    "ja": "エリア{3}の{2}で{0}を{1}個集め、見張りの海岸調査に協力する。",
+    "ru": "Соберите {0}: {1} шт. в {2} (область {3}) для обследования побережья."
+  },
+  "QuestOldGarrisonArea81WanderingDead": {
+    "en": "The Wandering Dead",
+    "zh": "游荡的亡者",
+    "zh-Hant": "遊蕩的亡者",
+    "ja": "さまよう死者",
+    "ru": "Бродячие мертвецы"
+  },
+  "QuestOldGarrisonArea81WanderingDeadDescription": {
+    "en": "At {0} or {1} in Area {2}, defeat {4} {3} threatening the watch's patrol routes.",
+    "zh": "前往区域{2}的{0}或{1}，击败{4}只威胁巡逻路线的{3}。",
+    "zh-Hant": "前往區域{2}的{0}或{1}，擊敗{4}隻威脅巡邏路線的{3}。",
+    "ja": "エリア{2}の{0}か{1}で、巡回路を脅かす{3}を{4}体倒す。",
+    "ru": "Победите {3}: {4} шт. в {0} или {1} (область {2}), чтобы обезопасить дозорные маршруты."
+  },
+  "QuestOldGarrisonArea81TrailSamples": {
+    "en": "Fangs and Claws",
+    "zh": "獠牙与利爪",
+    "zh-Hant": "獠牙與利爪",
+    "ja": "牙と爪",
+    "ru": "Клыки и когти"
+  },
+  "QuestOldGarrisonArea81TrailSamplesDescription": {
+    "en": "Collect {1} {0} and {3} {2} at {4} in Area {5} to help identify beasts near the patrol routes.",
+    "zh": "到区域{5}的{4}收集{1}份{0}与{3}份{2}，协助辨认巡逻路线附近的野兽。",
+    "zh-Hant": "到區域{5}的{4}收集{1}份{0}與{3}份{2}，協助辨認巡邏路線附近的野獸。",
+    "ja": "エリア{5}の{4}で{0}を{1}個と{2}を{3}個集め、巡回路付近の獣の調査に協力する。",
+    "ru": "Соберите {0}: {1} шт. и {2}: {3} шт. в {4} (область {5}), чтобы определить зверей возле дозорных маршрутов."
+  },
+  "QuestOldGarrisonArea81ManaReserve": {
+    "en": "Emergency Mana Reserve",
+    "zh": "应急魔力储备",
+    "zh-Hant": "應急魔力儲備",
+    "ja": "緊急用の魔力備蓄",
+    "ru": "Аварийный запас маны"
+  },
+  "QuestOldGarrisonArea81ManaReserveDescription": {
+    "en": "Prepare {1} {0} for the watch.",
+    "zh": "为守望人员准备{1}份{0}。",
+    "zh-Hant": "為守望人員準備{1}份{0}。",
+    "ja": "見張りのために{0}を{1}個用意する。",
+    "ru": "Подготовьте {0}: {1} шт. для дозора."
+  },
+  "QuestOldGarrisonArea81DarkSlimeOutbreak": {
+    "en": "Dark Slime Outbreak",
+    "zh": "暗影黏液蔓延",
+    "zh-Hant": "暗影黏液蔓延",
+    "ja": "闇のスライム大発生",
+    "ru": "Нашествие тёмных слизней"
+  },
+  "QuestOldGarrisonArea81DarkSlimeOutbreakDescription": {
+    "en": "Defeat {3} {2} at {0} in Area {1}, and {5} {4} at {6} in the same area.",
+    "zh": "前往区域{1}的{0}击败{3}只{2}，并在同一区域的{6}击败{5}只{4}。",
+    "zh-Hant": "前往區域{1}的{0}擊敗{3}隻{2}，並在同一區域的{6}擊敗{5}隻{4}。",
+    "ja": "エリア{1}の{0}で{2}を{3}体、同じエリアの{6}で{4}を{5}体倒す。",
+    "ru": "Победите {2}: {3} шт. в {0} (область {1}) и {4}: {5} шт. в {6} той же области."
+  },
+  "QuestOldGarrisonArea81JiangshiHunt": {
+    "en": "Break the Undead Pack",
+    "zh": "击溃亡者群",
+    "zh-Hant": "擊潰亡者群",
+    "ja": "死者の群れを討て",
+    "ru": "Разбить стаю мертвецов"
+  },
+  "QuestOldGarrisonArea81JiangshiHuntDescription": {
+    "en": "Hunt {1} {0} in nighttime rare encounters at {2} in Area {3}. Also defeat {5} {4} at {2} or {6} in that area.",
+    "zh": "夜间前往区域{3}的{2}，通过稀有遭遇击败{1}只{0}；另在该区域的{2}或{6}击败{5}只{4}。",
+    "zh-Hant": "夜間前往區域{3}的{2}，透過稀有遭遇擊敗{1}隻{0}；另在該區域的{2}或{6}擊敗{5}隻{4}。",
+    "ja": "夜にエリア{3}の{2}のレア遭遇で{0}を{1}体倒す。さらに同エリアの{2}か{6}で{4}を{5}体倒す。",
+    "ru": "Ночью победите {0}: {1} шт. в редких встречах в {2} (область {3}). Также победите {4}: {5} шт. в {2} или {6} той же области."
+  },
+  "QuestOldGarrisonArea81ResidualMagicSamples": {
+    "en": "Lingering Dark Magic",
+    "zh": "残留的暗魔力",
+    "zh-Hant": "殘留的暗魔力",
+    "ja": "残留する闇の魔力",
+    "ru": "Остаточная тёмная магия"
+  },
+  "QuestOldGarrisonArea81ResidualMagicSamplesDescription": {
+    "en": "Gather {1} {0} and {3} {2} from {4} in Area {5} to investigate the lingering dark magic.",
+    "zh": "到区域{5}的{4}收集{1}份{0}与{3}份{2}，协助调查残留的暗魔力。",
+    "zh-Hant": "到區域{5}的{4}收集{1}份{0}與{3}份{2}，協助調查殘留的暗魔力。",
+    "ja": "エリア{5}の{4}で{0}を{1}個と{2}を{3}個集め、残留する闇の魔力の調査に協力する。",
+    "ru": "Соберите {0}: {1} шт. и {2}: {3} шт. в {4} (область {5}) для исследования остаточной тёмной магии."
+  },
+  "QuestOldGarrisonArea82ArmorySupplies": {
+    "en": "Supplies for the Armory",
+    "zh": "军械库补给",
+    "zh-Hant": "軍械庫補給",
+    "ja": "武器庫への補給",
+    "ru": "Припасы для оружейной"
+  },
+  "QuestOldGarrisonArea82ArmorySuppliesDescription": {
+    "en": "Prepare {1} {0}, {3} {2} and {5} {4} for the armory at {6} in Area {7}.",
+    "zh": "为区域{7}的{6}军械库准备{1}份{0}、{3}份{2}与{5}份{4}。",
+    "zh-Hant": "為區域{7}的{6}軍械庫準備{1}份{0}、{3}份{2}與{5}份{4}。",
+    "ja": "エリア{7}の{6}の武器庫用に{0}を{1}個、{2}を{3}個、{4}を{5}個用意する。",
+    "ru": "Подготовьте {0}: {1} шт., {2}: {3} шт. и {4}: {5} шт. для оружейной в {6} (область {7})."
   }
 }
