@@ -241,18 +241,26 @@
       "status": "documentation-only",
       "summary": "Expanded repository version_log.json with historical verification counts, category baselines, distinction between source records/JSON retention/public visibility, explicit exclusions, and an incremental audit continuation protocol.",
       "notes": "No Wiki gameplay JSON synchronized. Public UI remains summarized via publicStatus/publicSections; lastAuditedGameVersion and lastSyncedGameVersion remain null."
+    },
+    {
+      "date": "2026-12-06",
+      "wikiVersion": "1.0",
+      "type": "targeted_category_sync",
+      "status": "scoped",
+      "summary": "Characters and Jobs synchronized with approved ID-backed source scope. Added Cindy Becker and five jobs (Royal Knight through Storm Raider), removed inactive Corsair, corrected Marauder and Sky Bandit active skill assignments, synchronized official name localization.",
+      "notes": "Character displayed Name/Time/Background complete in five languages; ten source Traditional Chinese reincarnation descriptions absent. Job localization 55 × 5 complete, Botanist mapped to official Verdant Adept key by matching English display name. Five new job sprites pending. Full game parity not asserted."
     }
   ],
   "publicStatus": {
-    "asOf": "2026-11-10",
-    "summary": "Live Sheets 1.2.2 observed; 1.2.1–1.2.2 source changes identified but NOT fully synchronized. Wiki source-data verification remains scoped; skill/mechanics work is tracked separately.",
+    "asOf": "2026-12-06",
+    "summary": "Characters and Jobs synchronized within approved scope. Other categories and full game-version parity remain under review.",
     "ongoing": [
-      "Verify source 1.2.1–1.2.2 additions in characters, jobs, items, equipment, chests and relevant quest groups against the established Wiki scope.",
-      "Resolve Character Cindy Becker (ID 11) and Job ID 51 source-vs-Wiki conflict before data import.",
+      "Verify source 1.2.1–1.2.2 additions in items, equipment, chests and relevant quest groups against the established Wiki scope.",
       "Skill descriptions, mechanics and delivery remain separately ongoing."
     ],
     "sheetsVersion": "1.2.2",
     "updated": [
+      "Synchronized 11 Characters and 55 Jobs with confirmed source data, including five-language displayed character text and job names.",
       "Reviewed completed Ver Log rows through 1.2.2 against the last recorded 1.2.0 review; no gameplay JSON synchronization was claimed.",
       "Reconciled prior quest/event publication decisions and linked a permanent incremental audit checkpoint."
     ],
@@ -262,16 +270,16 @@
       "Pending or unfinished source features are not considered released Wiki content."
     ],
     "editorialNote": "Internal audit ledger preserves 12 source-retained but publicly hidden named events, universal exclusions, Adventure Map/Main Quest distinction, and Chest 77 naming exception.",
-    "lastReviewed": "2026-11-10"
+    "lastReviewed": "2026-12-06"
   },
   "publicSections": {
     "updated": [
+      "Synchronized 11 Characters and 55 Jobs with confirmed source data, including five-language displayed character text and job names.",
       "Reviewed completed Ver Log rows through 1.2.2 against the last recorded 1.2.0 review; no gameplay JSON synchronization was claimed.",
       "Reconciled prior quest/event publication decisions and linked a permanent incremental audit checkpoint."
     ],
     "ongoing": [
-      "Verify source 1.2.1–1.2.2 additions in characters, jobs, items, equipment, chests and relevant quest groups against the established Wiki scope.",
-      "Resolve Character Cindy Becker (ID 11) and Job ID 51 source-vs-Wiki conflict before data import.",
+      "Verify source 1.2.1–1.2.2 additions in items, equipment, chests and relevant quest groups against the established Wiki scope.",
       "Skill descriptions, mechanics and delivery remain separately ongoing."
     ],
     "excluded": [
@@ -306,7 +314,7 @@
   "internalAudit": {
     "schemaVersion": 1,
     "visibility": "Repository-only technical ledger. Never dump directly into the public Wiki Version Log. publicStatus/publicSections control the public summary.",
-    "lastUpdated": "2026-11-10",
+    "lastUpdated": "2026-12-06",
     "purpose": "Give future maintainers a precise historical baseline and decision log so audits resume only from new source changes rather than recalculating every Sheet row or reopening exclusions.",
     "sourceOfTruth": {
       "database": "https://docs.google.com/spreadsheets/d/1ZbQ6oPdS_x3lrI9RcIQ-Wf3Mm8KulFDtMqCAI01D4uI",
@@ -429,6 +437,12 @@
         "scope": "Game source 1.2.2 observation",
         "verification": "Completed 1.2.1 and 1.2.2 Ver Log changes observed; missing/changed candidate categories identified. Wiki gameplay JSON not synced in this audit.",
         "status": "review-only"
+      },
+      {
+        "date": "2026-12-06",
+        "scope": "Characters and Jobs",
+        "verification": "11 character IDs and 55 approved job IDs, all stored gameplay fields compared; five-language displayed character fields and job names populated. Corsair excluded by explicit decision, ID51 Royal Knight. Marauder Ground Assault, Sky Bandit Sky Assault. Five job sprites pending.",
+        "status": "scoped-source-data-sync"
       }
     ],
     "wikiDataBaseline": {

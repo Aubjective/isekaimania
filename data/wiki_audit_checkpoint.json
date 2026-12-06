@@ -42,6 +42,12 @@
       "kind": "incremental-observation-only",
       "coverage": "Ver Log source now 1.2.2, changes found; gameplay data not synchronized in this policy review.",
       "fullVersionParity": false
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "targeted-category-sync",
+      "coverage": "Characters 1–11; Jobs 1–55 through Storm Raider. Exclude Corsair and unready drafts; preserve old sprites. Character displayed localization and job names complete in five languages.",
+      "fullVersionParity": false
     }
   ],
   "sourceCheckpoint": {
@@ -82,6 +88,20 @@
     },
     "ongoing": {
       "description": "Skills, mechanics, delivery and optional descriptions remain separate workstreams; not release data parity claims."
+    },
+    "characters": {
+      "lastVerified": "2026-12-06",
+      "sourceCount": 11,
+      "wikiCount": 11,
+      "scope": "ID, key, gender, faction, role, traits, travel levels; Name/Time/Background five languages",
+      "pending": "10 zh-TW reincarnation source descriptions missing (not displayed)"
+    },
+    "jobs": {
+      "lastVerified": "2026-12-06",
+      "sourceCount": 55,
+      "wikiCount": 55,
+      "scope": "IDs 1–55, all existing gameplay fields and five-language names",
+      "pending": "Five new sprites; inactive Corsair excluded by user; blank-ID and distant unready concepts excluded"
     }
   },
   "explicitExceptions": {
