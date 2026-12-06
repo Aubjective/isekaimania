@@ -288,6 +288,13 @@
       "status": "scoped",
       "summary": "Synchronized Tile Data 1–147, including Old Waystation and Old Freight Tunnel, merchant/event/lock/reward changes and available official names.",
       "notes": "Preserved HeartwoodCache, normalized source typo SquirrelDefender and double-hyphen chest separator to existing valid keys. EarthGolemDungeon retained existing three-language names because source localization missing. Custody Access Pass source unlock ID147 conflicts with Old Freight Tunnel (unlocked); WitchHunterHold unnumbered and excluded. Enemy team definitions and quest links not independently validated."
+    },
+    {
+      "date": "2026-12-06",
+      "type": "targeted_category_sync",
+      "status": "scoped",
+      "summary": "Synchronized 84 Tile Areas; nine existing layouts updated and Area 84 added, including Old Waystation and Old Freight Tunnel.",
+      "notes": "All 84 12×12 grids and numbered Tile Data references checked against source. Existing blank connection representation retained. Force Include outside existing schema (Area78 value21); no dedicated TileArea localization tab. Unnumbered drafts excluded."
     }
   ],
   "publicStatus": {
@@ -299,6 +306,7 @@
     ],
     "sheetsVersion": "1.2.2",
     "updated": [
+      "Synchronized 84 Tile Areas and their map layouts.",
       "Synchronized 147 Tile Data records and available official localized names.",
       "Synchronized 84 Chests, including new reward pools and available official names.",
       "Synchronized 308 Monster records and five-language monster names.",
@@ -318,6 +326,7 @@
   },
   "publicSections": {
     "updated": [
+      "Synchronized 84 Tile Areas and their map layouts.",
       "Synchronized 147 Tile Data records and available official localized names.",
       "Synchronized 84 Chests, including new reward pools and available official names.",
       "Synchronized 308 Monster records and five-language monster names.",
@@ -521,6 +530,12 @@
         "date": "2026-12-06",
         "scope": "Tile Data",
         "verification": "147 IDs; stored fields compared; item, equipment, skill, chest and HaveItem keys checked against source. Two source formatting anomalies normalized to established references. EarthGolemDungeon official localization absent; Custody Access Pass target discrepancy remains.",
+        "status": "scoped-source-data-sync"
+      },
+      {
+        "date": "2026-12-06",
+        "scope": "Tile Areas",
+        "verification": "84 numbered 12×12 layouts; nine existing maps and Area84 updated; zero unresolved numbered Tile Data keys.",
         "status": "scoped-source-data-sync"
       }
     ],

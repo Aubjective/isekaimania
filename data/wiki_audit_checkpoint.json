@@ -78,6 +78,12 @@
       "kind": "targeted-category-sync",
       "coverage": "Tile Data 1–147; existing gameplay fields and available names; no draft imports.",
       "fullVersionParity": false
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "targeted-category-sync",
+      "coverage": "Tile Areas 1–84; grid, metadata, tile references; drafts excluded.",
+      "fullVersionParity": false
     }
   ],
   "sourceCheckpoint": {
@@ -167,6 +173,13 @@
       "wikiCount": 147,
       "scope": "All existing gameplay fields; reward, merchant, item-lock references and available localization",
       "pending": "EarthGolemDungeon missing source localization; Custody Access Pass ID147 points to unlocked OldFreightTunnel, not unnumbered WitchHunterHold; enemy team definitions and tile-area/quest links pending"
+    },
+    "tileAreas": {
+      "lastVerified": "2026-12-06",
+      "sourceCount": 84,
+      "wikiCount": 84,
+      "scope": "Existing fields and 12×12 map cells; Tile Data keys",
+      "pending": "Force Include outside existing schema; Area78 source value21; no separate official area localization tab"
     }
   },
   "explicitExceptions": {
