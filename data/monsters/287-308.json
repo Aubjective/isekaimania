@@ -1,0 +1,557 @@
+[
+  {
+    "ID": 287,
+    "MonsterKey": "Skeleton Hare",
+    "Rarity": 2,
+    "Race": "Spiritkin",
+    "Element": "Dark",
+    "Growth": "Dual",
+    "Stats": {
+      "Constitution": 32,
+      "Strength": 25,
+      "Agility": 48,
+      "Intelligence": 20
+    },
+    "PassiveSkillKeys": [
+      "Undead"
+    ],
+    "ActiveSkillKeys": [
+      "Bite",
+      "Stealth"
+    ],
+    "ItemLootKeys": [
+      "Bone",
+      "Soul Ash"
+    ],
+    "EquipmentLootKeys": []
+  },
+  {
+    "ID": 288,
+    "MonsterKey": "Skeleton Archer",
+    "Rarity": 3,
+    "Race": "Spiritkin",
+    "Element": "Dark",
+    "Growth": "Focus",
+    "Stats": {
+      "Constitution": 45,
+      "Strength": 50,
+      "Agility": 78,
+      "Intelligence": 27
+    },
+    "PassiveSkillKeys": [
+      "Undead",
+      "Sharpshooter Instinct"
+    ],
+    "ActiveSkillKeys": [
+      "Shoot",
+      "Piercing Strike"
+    ],
+    "ItemLootKeys": [
+      "Bone-2",
+      "Dusk Stone",
+      "Soul Ash"
+    ],
+    "EquipmentLootKeys": []
+  },
+  {
+    "ID": 289,
+    "MonsterKey": "Skeleton Soldier",
+    "Rarity": 3,
+    "Race": "Spiritkin",
+    "Element": "Dark",
+    "Growth": "Dual",
+    "Stats": {
+      "Constitution": 82,
+      "Strength": 60,
+      "Agility": 48,
+      "Intelligence": 30
+    },
+    "PassiveSkillKeys": [
+      "Undead",
+      "Battle Instinct"
+    ],
+    "ActiveSkillKeys": [
+      "Bite",
+      "Strike"
+    ],
+    "ItemLootKeys": [
+      "Bone-2",
+      "Dusk Stone",
+      "Soul Ash"
+    ],
+    "EquipmentLootKeys": []
+  },
+  {
+    "ID": 290,
+    "MonsterKey": "Skeleton Necromancer",
+    "Rarity": 4,
+    "Race": "Spiritkin",
+    "Element": "Dark",
+    "Growth": "Focus",
+    "Stats": {
+      "Constitution": 75,
+      "Strength": 55,
+      "Agility": 62,
+      "Intelligence": 115
+    },
+    "PassiveSkillKeys": [
+      "Undead",
+      "Mystic Instinct"
+    ],
+    "ActiveSkillKeys": [
+      "Dark Flicker",
+      "Dark Pulse",
+      "Life Binding"
+    ],
+    "ItemLootKeys": [
+      "Bone-3",
+      "Soul Ash-2",
+      "Dusk Stone"
+    ],
+    "EquipmentLootKeys": []
+  },
+  {
+    "ID": 291,
+    "MonsterKey": "Skeleton Captain",
+    "Rarity": 4,
+    "Race": "Spiritkin",
+    "Element": "Dark",
+    "Growth": "Dual",
+    "Stats": {
+      "Constitution": 90,
+      "Strength": 105,
+      "Agility": 70,
+      "Intelligence": 50
+    },
+    "PassiveSkillKeys": [
+      "Undead",
+      "Trained Soldier"
+    ],
+    "ActiveSkillKeys": [
+      "Wide Slash",
+      "Veteran's Cut",
+      "Battle Cry"
+    ],
+    "ItemLootKeys": [
+      "Bone-3",
+      "Soul Ash-2",
+      "Dusk Stone"
+    ],
+    "EquipmentLootKeys": []
+  },
+  {
+    "ID": 292,
+    "MonsterKey": "Cloudwool Lamb",
+    "Rarity": 2,
+    "Race": "Beastkin",
+    "Element": "None",
+    "Growth": "Dual",
+    "Stats": {
+      "Constitution": 45,
+      "Strength": 25,
+      "Agility": 30,
+      "Intelligence": 10
+    },
+    "PassiveSkillKeys": [
+      "Fluffy"
+    ],
+    "ActiveSkillKeys": [
+      "Tackle",
+      "Quick Step"
+    ],
+    "ItemLootKeys": [
+      "Herb",
+      "Leather"
+    ],
+    "EquipmentLootKeys": []
+  },
+  {
+    "ID": 293,
+    "MonsterKey": "Apprentice Healer",
+    "Rarity": 2,
+    "Race": "Mortalkin",
+    "Element": "None",
+    "Growth": "Focus",
+    "Stats": {
+      "Constitution": 32,
+      "Strength": 15,
+      "Agility": 28,
+      "Intelligence": 35
+    },
+    "PassiveSkillKeys": [
+      "Restoration Gift"
+    ],
+    "ActiveSkillKeys": [
+      "Staff Attack",
+      "Healing Herb"
+    ],
+    "ItemLootKeys": [
+      "Herb",
+      "Cloth"
+    ],
+    "EquipmentLootKeys": []
+  },
+  {
+    "ID": 294,
+    "MonsterKey": "Elven Rogue",
+    "Rarity": 4,
+    "Race": "Mortalkin",
+    "Element": "None",
+    "Growth": "Dual",
+    "Stats": {
+      "Constitution": 70,
+      "Strength": 65,
+      "Agility": 115,
+      "Intelligence": 60
+    },
+    "PassiveSkillKeys": [
+      "Escape Artist",
+      "Outlaw"
+    ],
+    "ActiveSkillKeys": [
+      "Stab",
+      "Disarming Cut",
+      "Escape Dressing"
+    ],
+    "ItemLootKeys": [
+      "Cloth",
+      "Herb",
+      "Minor Healing Potion"
+    ],
+    "EquipmentLootKeys": []
+  },
+  {
+    "ID": 295,
+    "MonsterKey": "Elven Healer",
+    "Rarity": 4,
+    "Race": "Mortalkin",
+    "Element": "None",
+    "Growth": "Focus",
+    "Stats": {
+      "Constitution": 90,
+      "Strength": 30,
+      "Agility": 60,
+      "Intelligence": 130
+    },
+    "PassiveSkillKeys": [
+      "Herb Expert",
+      "Wound Mender"
+    ],
+    "ActiveSkillKeys": [
+      "Healing Herb",
+      "Gentle Restraint",
+      "Sheltering Care"
+    ],
+    "ItemLootKeys": [
+      "Herb-2",
+      "Cloth",
+      "Herbal Dressing"
+    ],
+    "EquipmentLootKeys": []
+  },
+  {
+    "ID": 296,
+    "MonsterKey": "Old Man",
+    "Rarity": 1,
+    "Race": "Mortalkin",
+    "Element": "None",
+    "Growth": "Balance",
+    "Stats": {
+      "Constitution": 17,
+      "Strength": 9,
+      "Agility": 11,
+      "Intelligence": 24
+    },
+    "PassiveSkillKeys": [
+      "Elderly"
+    ],
+    "ActiveSkillKeys": [
+      "Staff Attack",
+      "Shell"
+    ],
+    "ItemLootKeys": [],
+    "EquipmentLootKeys": []
+  },
+  {
+    "ID": 297,
+    "MonsterKey": "Old Lady",
+    "Rarity": 1,
+    "Race": "Mortalkin",
+    "Element": "None",
+    "Growth": "Balance",
+    "Stats": {
+      "Constitution": 16,
+      "Strength": 8,
+      "Agility": 13,
+      "Intelligence": 26
+    },
+    "PassiveSkillKeys": [
+      "Elderly"
+    ],
+    "ActiveSkillKeys": [
+      "Staff Attack",
+      "Bandage"
+    ],
+    "ItemLootKeys": [],
+    "EquipmentLootKeys": []
+  },
+  {
+    "ID": 298,
+    "MonsterKey": "Male Traveller",
+    "Rarity": 2,
+    "Race": "Mortalkin",
+    "Element": "None",
+    "Growth": "Balance",
+    "Stats": {
+      "Constitution": 31,
+      "Strength": 23,
+      "Agility": 29,
+      "Intelligence": 18
+    },
+    "PassiveSkillKeys": [
+      "Roadwise"
+    ],
+    "ActiveSkillKeys": [
+      "Steady Step",
+      "Tackle",
+      "Healing Herb"
+    ],
+    "ItemLootKeys": [],
+    "EquipmentLootKeys": []
+  },
+  {
+    "ID": 299,
+    "MonsterKey": "Fisherman",
+    "Rarity": 2,
+    "Race": "Mortalkin",
+    "Element": "None",
+    "Growth": "Balance",
+    "Stats": {
+      "Constitution": 33,
+      "Strength": 28,
+      "Agility": 31,
+      "Intelligence": 17
+    },
+    "PassiveSkillKeys": [
+      "Precision Gift"
+    ],
+    "ActiveSkillKeys": [
+      "Thrust",
+      "Hook Strike"
+    ],
+    "ItemLootKeys": [],
+    "EquipmentLootKeys": []
+  },
+  {
+    "ID": 300,
+    "MonsterKey": "Old Wanderer",
+    "Rarity": 2,
+    "Race": "Mortalkin",
+    "Element": "None",
+    "Growth": "Balance",
+    "Stats": {
+      "Constitution": 25,
+      "Strength": 13,
+      "Agility": 19,
+      "Intelligence": 37
+    },
+    "PassiveSkillKeys": [
+      "Roadwise"
+    ],
+    "ActiveSkillKeys": [
+      "Tackle",
+      "Shell",
+      "Cure"
+    ],
+    "ItemLootKeys": [],
+    "EquipmentLootKeys": []
+  },
+  {
+    "ID": 301,
+    "MonsterKey": "Repairman",
+    "Rarity": 2,
+    "Race": "Mortalkin",
+    "Element": "None",
+    "Growth": "Balance",
+    "Stats": {
+      "Constitution": 32,
+      "Strength": 26,
+      "Agility": 21,
+      "Intelligence": 29
+    },
+    "PassiveSkillKeys": [
+      "Artisan Gift"
+    ],
+    "ActiveSkillKeys": [
+      "Strike",
+      "Repair"
+    ],
+    "ItemLootKeys": [],
+    "EquipmentLootKeys": []
+  },
+  {
+    "ID": 302,
+    "MonsterKey": "Messenger",
+    "Rarity": 2,
+    "Race": "Mortalkin",
+    "Element": "None",
+    "Growth": "Balance",
+    "Stats": {
+      "Constitution": 27,
+      "Strength": 17,
+      "Agility": 43,
+      "Intelligence": 16
+    },
+    "PassiveSkillKeys": [
+      "Roadwise"
+    ],
+    "ActiveSkillKeys": [
+      "Tackle",
+      "Haste"
+    ],
+    "ItemLootKeys": [],
+    "EquipmentLootKeys": []
+  },
+  {
+    "ID": 303,
+    "MonsterKey": "Woodsman",
+    "Rarity": 2,
+    "Race": "Mortalkin",
+    "Element": "None",
+    "Growth": "Balance",
+    "Stats": {
+      "Constitution": 34,
+      "Strength": 42,
+      "Agility": 23,
+      "Intelligence": 13
+    },
+    "PassiveSkillKeys": [
+      "Hardy"
+    ],
+    "ActiveSkillKeys": [
+      "Strike",
+      "Heavy Smash"
+    ],
+    "ItemLootKeys": [],
+    "EquipmentLootKeys": []
+  },
+  {
+    "ID": 304,
+    "MonsterKey": "Miner",
+    "Rarity": 2,
+    "Race": "Mortalkin",
+    "Element": "None",
+    "Growth": "Balance",
+    "Stats": {
+      "Constitution": 43,
+      "Strength": 38,
+      "Agility": 14,
+      "Intelligence": 16
+    },
+    "PassiveSkillKeys": [
+      "Hardy"
+    ],
+    "ActiveSkillKeys": [
+      "Strike",
+      "Shield Break"
+    ],
+    "ItemLootKeys": [],
+    "EquipmentLootKeys": []
+  },
+  {
+    "ID": 305,
+    "MonsterKey": "Tailor",
+    "Rarity": 2,
+    "Race": "Mortalkin",
+    "Element": "None",
+    "Growth": "Balance",
+    "Stats": {
+      "Constitution": 24,
+      "Strength": 12,
+      "Agility": 41,
+      "Intelligence": 31
+    },
+    "PassiveSkillKeys": [
+      "Finesse Gift"
+    ],
+    "ActiveSkillKeys": [
+      "Mend",
+      "Stab"
+    ],
+    "ItemLootKeys": [],
+    "EquipmentLootKeys": []
+  },
+  {
+    "ID": 306,
+    "MonsterKey": "Farmer",
+    "Rarity": 2,
+    "Race": "Mortalkin",
+    "Element": "None",
+    "Growth": "Balance",
+    "Stats": {
+      "Constitution": 39,
+      "Strength": 31,
+      "Agility": 23,
+      "Intelligence": 14
+    },
+    "PassiveSkillKeys": [
+      "Hardy"
+    ],
+    "ActiveSkillKeys": [
+      "Strike",
+      "Healing Herb"
+    ],
+    "ItemLootKeys": [],
+    "EquipmentLootKeys": []
+  },
+  {
+    "ID": 307,
+    "MonsterKey": "Nun",
+    "Rarity": 3,
+    "Race": "Mortalkin",
+    "Element": "None",
+    "Growth": "Focus",
+    "Stats": {
+      "Constitution": 46,
+      "Strength": 13,
+      "Agility": 37,
+      "Intelligence": 62
+    },
+    "PassiveSkillKeys": [
+      "Restoration Gift",
+      "Merciful Heart"
+    ],
+    "ActiveSkillKeys": [
+      "Cura",
+      "Faith Prayer",
+      "Cleanse"
+    ],
+    "ItemLootKeys": [],
+    "EquipmentLootKeys": []
+  },
+  {
+    "ID": 308,
+    "MonsterKey": "High Nun",
+    "Rarity": 4,
+    "Race": "Mortalkin",
+    "Element": "None",
+    "Growth": "Focus",
+    "Stats": {
+      "Constitution": 67,
+      "Strength": 19,
+      "Agility": 47,
+      "Intelligence": 91
+    },
+    "PassiveSkillKeys": [
+      "Unwavering Faith",
+      "Merciful Heart"
+    ],
+    "ActiveSkillKeys": [
+      "Curaga",
+      "Faith Prayer",
+      "Sheltering Care"
+    ],
+    "ItemLootKeys": [],
+    "EquipmentLootKeys": []
+  }
+]

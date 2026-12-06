@@ -6,12 +6,12 @@
     "data/monsters/151-200.json",
     "data/monsters/201-250.json",
     "data/monsters/251-286.json",
-    "data/monsters/287-291.json"
+    "data/monsters/287-308.json"
   ],
   "localisationParts": [
     "data/monsters/localisation/001-100.json",
     "data/monsters/localisation/101-200.json",
     "data/monsters/localisation/201-286.json",
-    "data/monsters/localisation/287-291.json"
+    "data/monsters/localisation/287-308.json"
   ]
 }

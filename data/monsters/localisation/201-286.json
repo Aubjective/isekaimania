@@ -1,1 +1,604 @@
-{"Desert Cactus":{"en":"Desert Cactus","zh-CN":"沙漠仙人掌","zh-TW":"沙漠仙人掌"},"Desert Cactus Triple":{"en":"Desert Cactus Triple","zh-CN":"沙漠仙人掌三怪","zh-TW":"沙漠仙人掌三怪"},"Rock Lizard":{"en":"Rock Lizard","zh-CN":"岩石蜥蜴","zh-TW":"岩石蜥蜴"},"Giant Mosquito":{"en":"Giant Mosquito","zh-CN":"巨型蚊子","zh-TW":"巨型蚊子"},"Earth Bull":{"en":"Earth Bull","zh-CN":"岩牛","zh-TW":"岩牛"},"Young Ground Dragon":{"en":"Young Ground Dragon","zh-CN":"年幼地龙","zh-TW":"年幼地龍"},"Big Ground Dragon":{"en":"Big Ground Dragon","zh-CN":"大地龙","zh-TW":"大地龍"},"Sand Colossus":{"en":"Sand Colossus","zh-CN":"沙漠巨像","zh-TW":"沙漠巨像"},"Earth Rock Golem":{"en":"Earth Rock Golem","zh-CN":"巨石魔像","zh-TW":"巨石魔像"},"Light Spirit":{"en":"Light Spirit","zh-CN":"光灵","zh-TW":"光靈"},"Orb Angel":{"en":"Orb Angel","zh-CN":"宝珠天使","zh-TW":"寶珠天使"},"Avian Elephant":{"en":"Avian Elephant","zh-CN":"禽象","zh-TW":"禽象"},"Halo Wolf":{"en":"Halo Wolf","zh-CN":"光之狼","zh-TW":"光之狼"},"Scholar Angel":{"en":"Scholar Angel","zh-CN":"学者天使","zh-TW":"學者天使"},"Halo Dragon":{"en":"Halo Dragon","zh-CN":"光之龙","zh-TW":"光之龍"},"Maiden Angel":{"en":"Maiden Angel","zh-CN":"圣女天使","zh-TW":"聖女天使"},"Knight Angel":{"en":"Knight Angel","zh-CN":"骑士天使","zh-TW":"騎士天使"},"Cherub Sentinel Golem":{"en":"Cherub Sentinel Golem","zh-CN":"智天使魔像","zh-TW":"智天使魔像"},"Devil Bat":{"en":"Devil Bat","zh-CN":"恶魔蝙蝠","zh-TW":"惡魔蝙蝠"},"Undead Slime":{"en":"Undead Slime","zh-CN":"不死史莱姆","zh-TW":"不死史萊姆"},"Mutant Creature":{"en":"Mutant Creature","zh-CN":"变异生物","zh-TW":"變異生物"},"Darkness Seeker":{"en":"Darkness Seeker","zh-CN":"黑暗猎捕兽","zh-TW":"黑暗獵捕獸"},"Undead Walker":{"en":"Undead Walker","zh-CN":"不死族丧尸","zh-TW":"不死族殭屍"},"Undead Jiangshi":{"en":"Undead Jiangshi","zh-CN":"不死族僵尸","zh-TW":"不死族殭屍"},"Ruinhorn Lion":{"en":"Ruinhorn Lion","zh-CN":"破灭的角狮","zh-TW":"破滅的角獅"},"Vampire":{"en":"Vampire","zh-CN":"吸血鬼","zh-TW":"吸血鬼"},"Cursed Bone Golem":{"en":"Cursed Bone Golem","zh-CN":"诅咒邪骨魔像","zh-TW":"詛咒邪骨魔像"},"Furby":{"en":"Furby","zh-CN":"菲比","zh-TW":"菲比"},"Luffby":{"en":"Luffby","zh-CN":"卢比","zh-TW":"盧比"},"Hot Spirit Cat":{"en":"Hot Spirit Cat","zh-CN":"火热精灵猫","zh-TW":"火熱精靈貓"},"Cold Spirit Cat":{"en":"Cold Spirit Cat","zh-CN":"冰冻精灵猫","zh-TW":"冰凍精靈貓"},"Night Spirit Cat":{"en":"Night Spirit Cat","zh-CN":"睡梦精灵猫","zh-TW":"睡夢精靈貓"},"Fire Lion":{"en":"Fire Lion","zh-CN":"火狮子","zh-TW":"火獅子"},"Ice Lion":{"en":"Ice Lion","zh-CN":"冰狮子","zh-TW":"冰獅子"},"Nature Lion":{"en":"Nature Lion","zh-CN":"自然狮子","zh-TW":"自然獅子"},"Wind Lion":{"en":"Wind Lion","zh-CN":"风狮子","zh-TW":"風獅子"},"Cryofox":{"en":"Cryofox","zh-CN":"寒霜之狐","zh-TW":"寒霜之狐"},"Galefox":{"en":"Galefox","zh-CN":"狂风之狐","zh-TW":"狂風之狐"},"Voltfox":{"en":"Voltfox","zh-CN":"伏特之狐","zh-TW":"伏特之狐"},"Mimic Book":{"en":"Mimic Book","zh-CN":"伪书本","zh-TW":"偽書本"},"Mimic Rock":{"en":"Mimic Rock","zh-CN":"伪石头","zh-TW":"偽石頭"},"Mimic Slime":{"en":"Mimic Slime","zh-CN":"伪史莱姆","zh-TW":"偽史萊姆"},"Mimic Sword":{"en":"Mimic Sword","zh-CN":"伪宝剑","zh-TW":"偽寶劍"},"Mimic Shield":{"en":"Mimic Shield","zh-CN":"伪护盾","zh-TW":"偽護盾"},"Mimic Chest":{"en":"Mimic Chest","zh-CN":"伪宝箱","zh-TW":"偽寶箱"},"Hungry Mimic Chest":{"en":"Hungry Mimic Chest","zh-CN":"贪食伪宝箱","zh-TW":"貪食偽寶箱"},"Demon Mimic Chest":{"en":"Demon Mimic Chest","zh-CN":"邪魔伪宝箱","zh-TW":"邪魔偽寶箱"},"Mimic Armor":{"en":"Mimic Armor","zh-CN":"伪装甲","zh-TW":"偽裝甲"},"Arcane Slime":{"en":"Arcane Slime","zh-CN":"奥术史莱姆","zh-TW":"奧術史萊姆"},"Coral Slime":{"en":"Coral Slime","zh-CN":"珊瑚史莱姆","zh-TW":"珊瑚史萊姆"},"Spider Slime":{"en":"Spider Slime","zh-CN":"蜘蛛史莱姆","zh-TW":"蜘蛛史萊姆"},"Sea Stalker Slime":{"en":"Sea Stalker Slime","zh-CN":"潜行史莱姆","zh-TW":"潛行史萊姆"},"Sea Slime Overmind":{"en":"Sea Slime Overmind","zh-CN":"海史莱姆主脑","zh-TW":"海史萊姆主腦"},"Seeker Bird":{"en":"Seeker Bird","zh-CN":"索敌鸟","zh-TW":"索敵鳥"},"Peaceful Monkey":{"en":"Peaceful Monkey","zh-CN":"和平的猴子","zh-TW":"和平的猴子"},"Egg Cockatrice":{"en":"Egg Cockatrice","zh-CN":"鸡蛇兽蛋","zh-TW":"雞蛇獸蛋"},"Young Cockatrice":{"en":"Young Cockatrice","zh-CN":"年幼鸡蛇兽","zh-TW":"年幼雞蛇獸"},"Giant Cockatrice":{"en":"Giant Cockatrice","zh-CN":"巨型蛇鸡兽","zh-TW":"巨型蛇雞獸"},"Volcanic Maiden":{"en":"Volcanic Maiden","zh-CN":"熔岩之女","zh-TW":"熔岩之女"},"Glacial Maiden":{"en":"Glacial Maiden","zh-CN":"冰霜之女","zh-TW":"冰霜之女"},"Dryad Archer":{"en":"Dryad Archer","zh-CN":"德律阿得斯射手","zh-TW":"德律阿得斯射手"},"Dryad Mage":{"en":"Dryad Mage","zh-CN":"德律阿得斯法师","zh-TW":"德律阿得斯法師"},"Dryad Warrior":{"en":"Dryad Warrior","zh-CN":"德律阿得斯战士","zh-TW":"德律阿得斯戰士"},"Dryad Princess":{"en":"Dryad Princess","zh-CN":"德律阿得斯公主","zh-TW":"德律阿得斯公主"},"Blossom Treant":{"en":"Blossom Treant","zh-CN":"樱木精","zh-TW":"櫻木精"},"Cyber Slime":{"en":"Cyber Slime","zh-CN":"电子史莱姆","zh-TW":"電子史萊姆"},"Cyber Hawk":{"en":"Cyber Hawk","zh-CN":"电子鹰","zh-TW":"電子鷹"},"Cyber Blader":{"en":"Cyber Blader","zh-CN":"电子刀锋","zh-TW":"電子刀鋒"},"Cyber Pegasus":{"en":"Cyber Pegasus","zh-CN":"电子飞马","zh-TW":"電子飛馬"},"Cybermancer":{"en":"Cybermancer","zh-CN":"电子法师","zh-TW":"電子法師"},"Elf Sword Knight":{"en":"Elf Sword Knight","zh-CN":"精灵族剑士","zh-TW":"精靈族劍士"},"Elf Crossbow Knight":{"en":"Elf Crossbow Knight","zh-CN":"精灵族弩弓手","zh-TW":"精靈族弩弓手"},"Elf Dualwield Knight":{"en":"Elf Dualwield Knight","zh-CN":"精灵族双刀士","zh-TW":"精靈族雙刀士"},"Elf Spear Knight":{"en":"Elf Spear Knight","zh-CN":"精灵族长枪手","zh-TW":"精靈族長槍手"},"Elf Knight Captain":{"en":"Elf Knight Captain","zh-CN":"精灵族队长","zh-TW":"精靈族隊長"},"Voidoll":{"en":"Voidoll","zh-CN":"虚空娃娃","zh-TW":"虛空娃娃"},"Voidolli":{"en":"Voidolli","zh-CN":"中虚空娃娃","zh-TW":"中虛空娃娃"},"Voidolla":{"en":"Voidolla","zh-CN":"大虚空娃娃","zh-TW":"大虛空娃娃"},"Young Salamander":{"en":"Young Salamander","zh-CN":"幼年火蜥蜴","zh-TW":"幼年火蜥蜴"},"Elder Salamander":{"en":"Elder Salamander","zh-CN":"年长火蜥蜴","zh-TW":"年長火蜥蜴"},"Young Fault Scarab":{"en":"Young Fault Scarab","zh-CN":"幼年断层圣甲虫","zh-TW":"幼年斷層聖甲蟲"},"Fault Scarab Queen":{"en":"Fault Scarab Queen","zh-CN":"断层圣甲虫女王","zh-TW":"斷層聖甲蟲女王"},"Forest Caterpillar":{"en":"Forest Caterpillar","zh-CN":"森林毛虫","zh-TW":"森林毛蟲"},"Black Ant Berserker":{"en":"Black Ant Berserker","zh-CN":"黑蚁狂战士","zh-TW":"黑蟻狂戰士"},"Black Ant Protector":{"en":"Black Ant Protector","zh-CN":"黑蚁守护者","zh-TW":"黑蟻守護者"},"Tempest Roc":{"en":"Tempest Roc","zh-CN":"风暴巨鹏","zh-TW":"風暴巨鵬"}}
+{
+  "Desert Cactus": {
+    "en": "Desert Cactus",
+    "zh-CN": "沙漠仙人掌",
+    "zh-TW": "沙漠仙人掌",
+    "ja": "砂漠のサボテン",
+    "ru": "Пустынный кактус"
+  },
+  "Desert Cactus Triple": {
+    "en": "Desert Cactus Triple",
+    "zh-CN": "沙漠仙人掌三怪",
+    "zh-TW": "沙漠仙人掌三怪",
+    "ja": "砂漠の三連サボテン",
+    "ru": "Тройной пустынный кактус"
+  },
+  "Rock Lizard": {
+    "en": "Rock Lizard",
+    "zh-CN": "岩石蜥蜴",
+    "zh-TW": "岩石蜥蜴",
+    "ja": "岩のトカゲ",
+    "ru": "Каменная ящерица"
+  },
+  "Giant Mosquito": {
+    "en": "Giant Mosquito",
+    "zh-CN": "巨型蚊子",
+    "zh-TW": "巨型蚊子",
+    "ja": "巨大な蚊",
+    "ru": "Гигантский комар"
+  },
+  "Earth Bull": {
+    "en": "Earth Bull",
+    "zh-CN": "岩牛",
+    "zh-TW": "岩牛",
+    "ja": "大地の雄牛",
+    "ru": "Земляной бык"
+  },
+  "Young Ground Dragon": {
+    "en": "Young Ground Dragon",
+    "zh-CN": "年幼地龙",
+    "zh-TW": "年幼地龍",
+    "ja": "幼い地竜",
+    "ru": "Юный земляной дракон"
+  },
+  "Big Ground Dragon": {
+    "en": "Big Ground Dragon",
+    "zh-CN": "大地龙",
+    "zh-TW": "大地龍",
+    "ja": "大きな地竜",
+    "ru": "Большой земляной дракон"
+  },
+  "Sand Colossus": {
+    "en": "Sand Colossus",
+    "zh-CN": "沙漠巨像",
+    "zh-TW": "沙漠巨像",
+    "ja": "砂の巨像",
+    "ru": "Песчаный колосс"
+  },
+  "Earth Rock Golem": {
+    "en": "Earth Rock Golem",
+    "zh-CN": "巨石魔像",
+    "zh-TW": "巨石魔像",
+    "ja": "大地の岩ゴーレム",
+    "ru": "Земляной каменный голем"
+  },
+  "Light Spirit": {
+    "en": "Light Spirit",
+    "zh-CN": "光灵",
+    "zh-TW": "光靈",
+    "ja": "光の精霊",
+    "ru": "Дух света"
+  },
+  "Orb Angel": {
+    "en": "Orb Angel",
+    "zh-CN": "宝珠天使",
+    "zh-TW": "寶珠天使",
+    "ja": "オーブの天使",
+    "ru": "Ангел сферы"
+  },
+  "Avian Elephant": {
+    "en": "Avian Elephant",
+    "zh-CN": "禽象",
+    "zh-TW": "禽象",
+    "ja": "鳥の象",
+    "ru": "Птицеслон"
+  },
+  "Halo Wolf": {
+    "en": "Halo Wolf",
+    "zh-CN": "光之狼",
+    "zh-TW": "光之狼",
+    "ja": "光輪の狼",
+    "ru": "Волк ореола"
+  },
+  "Scholar Angel": {
+    "en": "Scholar Angel",
+    "zh-CN": "学者天使",
+    "zh-TW": "學者天使",
+    "ja": "学者の天使",
+    "ru": "Ангел-учёный"
+  },
+  "Halo Dragon": {
+    "en": "Halo Dragon",
+    "zh-CN": "光之龙",
+    "zh-TW": "光之龍",
+    "ja": "光輪の竜",
+    "ru": "Дракон ореола"
+  },
+  "Maiden Angel": {
+    "en": "Maiden Angel",
+    "zh-CN": "圣女天使",
+    "zh-TW": "聖女天使",
+    "ja": "乙女の天使",
+    "ru": "Ангел-дева"
+  },
+  "Knight Angel": {
+    "en": "Knight Angel",
+    "zh-CN": "骑士天使",
+    "zh-TW": "騎士天使",
+    "ja": "騎士の天使",
+    "ru": "Ангел-рыцарь"
+  },
+  "Cherub Sentinel Golem": {
+    "en": "Cherub Sentinel Golem",
+    "zh-CN": "智天使魔像",
+    "zh-TW": "智天使魔像",
+    "ja": "ケルビムの番兵ゴーレム",
+    "ru": "Голем-страж херувим"
+  },
+  "Devil Bat": {
+    "en": "Devil Bat",
+    "zh-CN": "恶魔蝙蝠",
+    "zh-TW": "惡魔蝙蝠",
+    "ja": "悪魔コウモリ",
+    "ru": "Дьявольская летучая мышь"
+  },
+  "Undead Slime": {
+    "en": "Undead Slime",
+    "zh-CN": "不死史莱姆",
+    "zh-TW": "不死史萊姆",
+    "ja": "アンデッドスライム",
+    "ru": "Слайм-нежить"
+  },
+  "Mutant Creature": {
+    "en": "Mutant Creature",
+    "zh-CN": "变异生物",
+    "zh-TW": "變異生物",
+    "ja": "変異生物",
+    "ru": "Мутант"
+  },
+  "Darkness Seeker": {
+    "en": "Darkness Seeker",
+    "zh-CN": "黑暗猎捕兽",
+    "zh-TW": "黑暗獵捕獸",
+    "ja": "闇の追跡者",
+    "ru": "Искатель тьмы"
+  },
+  "Undead Walker": {
+    "en": "Undead Walker",
+    "zh-CN": "不死族丧尸",
+    "zh-TW": "不死族殭屍",
+    "ja": "歩く死者",
+    "ru": "Ходячий мертвец"
+  },
+  "Undead Jiangshi": {
+    "en": "Undead Jiangshi",
+    "zh-CN": "不死族僵尸",
+    "zh-TW": "不死族殭屍",
+    "ja": "アンデッドキョンシー",
+    "ru": "Цзянши-нежить"
+  },
+  "Ruinhorn Lion": {
+    "en": "Ruinhorn Lion",
+    "zh-CN": "破灭的角狮",
+    "zh-TW": "破滅的角獅",
+    "ja": "滅びの角獅子",
+    "ru": "Руинорогий лев"
+  },
+  "Vampire": {
+    "en": "Vampire",
+    "zh-CN": "吸血鬼",
+    "zh-TW": "吸血鬼",
+    "ja": "吸血鬼",
+    "ru": "Вампир"
+  },
+  "Cursed Bone Golem": {
+    "en": "Cursed Bone Golem",
+    "zh-CN": "诅咒邪骨魔像",
+    "zh-TW": "詛咒邪骨魔像",
+    "ja": "呪われた骨のゴーレム",
+    "ru": "Проклятый костяной голем"
+  },
+  "Furby": {
+    "en": "Furby",
+    "zh-CN": "菲比",
+    "zh-TW": "菲比",
+    "ja": "ファービー",
+    "ru": "Фёрби"
+  },
+  "Luffby": {
+    "en": "Luffby",
+    "zh-CN": "卢比",
+    "zh-TW": "盧比",
+    "ja": "ルフビー",
+    "ru": "Лаффби"
+  },
+  "Hot Spirit Cat": {
+    "en": "Hot Spirit Cat",
+    "zh-CN": "火热精灵猫",
+    "zh-TW": "火熱精靈貓",
+    "ja": "熱の精霊猫",
+    "ru": "Кошка-дух жара"
+  },
+  "Cold Spirit Cat": {
+    "en": "Cold Spirit Cat",
+    "zh-CN": "冰冻精灵猫",
+    "zh-TW": "冰凍精靈貓",
+    "ja": "冷気の精霊猫",
+    "ru": "Кошка-дух холода"
+  },
+  "Night Spirit Cat": {
+    "en": "Night Spirit Cat",
+    "zh-CN": "睡梦精灵猫",
+    "zh-TW": "睡夢精靈貓",
+    "ja": "夜の精霊猫",
+    "ru": "Кошка-дух ночи"
+  },
+  "Fire Lion": {
+    "en": "Fire Lion",
+    "zh-CN": "火狮子",
+    "zh-TW": "火獅子",
+    "ja": "火の獅子",
+    "ru": "Огненный лев"
+  },
+  "Ice Lion": {
+    "en": "Ice Lion",
+    "zh-CN": "冰狮子",
+    "zh-TW": "冰獅子",
+    "ja": "氷の獅子",
+    "ru": "Ледяной лев"
+  },
+  "Nature Lion": {
+    "en": "Nature Lion",
+    "zh-CN": "自然狮子",
+    "zh-TW": "自然獅子",
+    "ja": "自然の獅子",
+    "ru": "Лев природы"
+  },
+  "Wind Lion": {
+    "en": "Wind Lion",
+    "zh-CN": "风狮子",
+    "zh-TW": "風獅子",
+    "ja": "風の獅子",
+    "ru": "Лев ветра"
+  },
+  "Cryofox": {
+    "en": "Cryofox",
+    "zh-CN": "寒霜之狐",
+    "zh-TW": "寒霜之狐",
+    "ja": "フロストフォックス",
+    "ru": "Морозная лиса"
+  },
+  "Galefox": {
+    "en": "Galefox",
+    "zh-CN": "狂风之狐",
+    "zh-TW": "狂風之狐",
+    "ja": "ゲイルフォックス",
+    "ru": "Шквальная лиса"
+  },
+  "Voltfox": {
+    "en": "Voltfox",
+    "zh-CN": "伏特之狐",
+    "zh-TW": "伏特之狐",
+    "ja": "ボルトフォックス",
+    "ru": "Вольт-лиса"
+  },
+  "Mimic Book": {
+    "en": "Mimic Book",
+    "zh-CN": "伪书本",
+    "zh-TW": "偽書本",
+    "ja": "本のミミック",
+    "ru": "Мимик-книга"
+  },
+  "Mimic Rock": {
+    "en": "Mimic Rock",
+    "zh-CN": "伪石头",
+    "zh-TW": "偽石頭",
+    "ja": "岩のミミック",
+    "ru": "Мимик-камень"
+  },
+  "Mimic Slime": {
+    "en": "Mimic Slime",
+    "zh-CN": "伪史莱姆",
+    "zh-TW": "偽史萊姆",
+    "ja": "スライムのミミック",
+    "ru": "Мимик-слайм"
+  },
+  "Mimic Sword": {
+    "en": "Mimic Sword",
+    "zh-CN": "伪宝剑",
+    "zh-TW": "偽寶劍",
+    "ja": "剣のミミック",
+    "ru": "Мимик-меч"
+  },
+  "Mimic Shield": {
+    "en": "Mimic Shield",
+    "zh-CN": "伪护盾",
+    "zh-TW": "偽護盾",
+    "ja": "盾のミミック",
+    "ru": "Мимик-щит"
+  },
+  "Mimic Chest": {
+    "en": "Mimic Chest",
+    "zh-CN": "伪宝箱",
+    "zh-TW": "偽寶箱",
+    "ja": "宝箱のミミック",
+    "ru": "Мимик-сундук"
+  },
+  "Hungry Mimic Chest": {
+    "en": "Hungry Mimic Chest",
+    "zh-CN": "贪食伪宝箱",
+    "zh-TW": "貪食偽寶箱",
+    "ja": "腹ぺこの宝箱ミミック",
+    "ru": "Голодный мимик-сундук"
+  },
+  "Demon Mimic Chest": {
+    "en": "Demon Mimic Chest",
+    "zh-CN": "邪魔伪宝箱",
+    "zh-TW": "邪魔偽寶箱",
+    "ja": "悪魔の宝箱ミミック",
+    "ru": "Демонический мимик-сундук"
+  },
+  "Mimic Armor": {
+    "en": "Mimic Armor",
+    "zh-CN": "伪装甲",
+    "zh-TW": "偽裝甲",
+    "ja": "鎧のミミック",
+    "ru": "Мимик-доспех"
+  },
+  "Arcane Slime": {
+    "en": "Arcane Slime",
+    "zh-CN": "奥术史莱姆",
+    "zh-TW": "奧術史萊姆",
+    "ja": "秘術のスライム",
+    "ru": "Магический слайм"
+  },
+  "Coral Slime": {
+    "en": "Coral Slime",
+    "zh-CN": "珊瑚史莱姆",
+    "zh-TW": "珊瑚史萊姆",
+    "ja": "サンゴスライム",
+    "ru": "Коралловый слайм"
+  },
+  "Spider Slime": {
+    "en": "Spider Slime",
+    "zh-CN": "蜘蛛史莱姆",
+    "zh-TW": "蜘蛛史萊姆",
+    "ja": "クモスライム",
+    "ru": "Паучий слайм"
+  },
+  "Sea Stalker Slime": {
+    "en": "Sea Stalker Slime",
+    "zh-CN": "潜行史莱姆",
+    "zh-TW": "潛行史萊姆",
+    "ja": "海の追跡者スライム",
+    "ru": "Морской слайм-преследователь"
+  },
+  "Sea Slime Overmind": {
+    "en": "Sea Slime Overmind",
+    "zh-CN": "海史莱姆主脑",
+    "zh-TW": "海史萊姆主腦",
+    "ja": "海のスライム統合意識",
+    "ru": "Сверхразум морских слаймов"
+  },
+  "Seeker Bird": {
+    "en": "Seeker Bird",
+    "zh-CN": "索敌鸟",
+    "zh-TW": "索敵鳥",
+    "ja": "探索鳥",
+    "ru": "Птица-искатель"
+  },
+  "Peaceful Monkey": {
+    "en": "Peaceful Monkey",
+    "zh-CN": "和平的猴子",
+    "zh-TW": "和平的猴子",
+    "ja": "おとなしいサル",
+    "ru": "Мирная обезьяна"
+  },
+  "Egg Cockatrice": {
+    "en": "Egg Cockatrice",
+    "zh-CN": "鸡蛇兽蛋",
+    "zh-TW": "雞蛇獸蛋",
+    "ja": "コカトリスの卵",
+    "ru": "Яйцо кокатриса"
+  },
+  "Young Cockatrice": {
+    "en": "Young Cockatrice",
+    "zh-CN": "年幼鸡蛇兽",
+    "zh-TW": "年幼雞蛇獸",
+    "ja": "幼いコカトリス",
+    "ru": "Юный кокатрис"
+  },
+  "Giant Cockatrice": {
+    "en": "Giant Cockatrice",
+    "zh-CN": "巨型蛇鸡兽",
+    "zh-TW": "巨型蛇雞獸",
+    "ja": "巨大コカトリス",
+    "ru": "Гигантский кокатрис"
+  },
+  "Volcanic Maiden": {
+    "en": "Volcanic Maiden",
+    "zh-CN": "熔岩之女",
+    "zh-TW": "熔岩之女",
+    "ja": "火山の乙女",
+    "ru": "Вулканическая дева"
+  },
+  "Glacial Maiden": {
+    "en": "Glacial Maiden",
+    "zh-CN": "冰霜之女",
+    "zh-TW": "冰霜之女",
+    "ja": "氷河の乙女",
+    "ru": "Ледниковая дева"
+  },
+  "Dryad Archer": {
+    "en": "Dryad Archer",
+    "zh-CN": "德律阿得斯射手",
+    "zh-TW": "德律阿得斯射手",
+    "ja": "ドライアドの射手",
+    "ru": "Дриада-лучница"
+  },
+  "Dryad Mage": {
+    "en": "Dryad Mage",
+    "zh-CN": "德律阿得斯法师",
+    "zh-TW": "德律阿得斯法師",
+    "ja": "ドライアド術師",
+    "ru": "Дриада-маг"
+  },
+  "Dryad Warrior": {
+    "en": "Dryad Warrior",
+    "zh-CN": "德律阿得斯战士",
+    "zh-TW": "德律阿得斯戰士",
+    "ja": "ドライアド戦士",
+    "ru": "Дриада-воительница"
+  },
+  "Dryad Princess": {
+    "en": "Dryad Princess",
+    "zh-CN": "德律阿得斯公主",
+    "zh-TW": "德律阿得斯公主",
+    "ja": "ドライアドの姫",
+    "ru": "Принцесса дриад"
+  },
+  "Blossom Treant": {
+    "en": "Blossom Treant",
+    "zh-CN": "樱木精",
+    "zh-TW": "櫻木精",
+    "ja": "花咲くトレント",
+    "ru": "Цветущий энт"
+  },
+  "Cyber Slime": {
+    "en": "Cyber Slime",
+    "zh-CN": "电子史莱姆",
+    "zh-TW": "電子史萊姆",
+    "ja": "サイバースライム",
+    "ru": "Киберслайм"
+  },
+  "Cyber Hawk": {
+    "en": "Cyber Hawk",
+    "zh-CN": "电子鹰",
+    "zh-TW": "電子鷹",
+    "ja": "サイバーホーク",
+    "ru": "Киберястреб"
+  },
+  "Cyber Blader": {
+    "en": "Cyber Blader",
+    "zh-CN": "电子刀锋",
+    "zh-TW": "電子刀鋒",
+    "ja": "サイバーブレイダー",
+    "ru": "Киберклинок"
+  },
+  "Cyber Pegasus": {
+    "en": "Cyber Pegasus",
+    "zh-CN": "电子飞马",
+    "zh-TW": "電子飛馬",
+    "ja": "サイバーペガサス",
+    "ru": "Киберпегас"
+  },
+  "Cybermancer": {
+    "en": "Cybermancer",
+    "zh-CN": "电子法师",
+    "zh-TW": "電子法師",
+    "ja": "サイバー術師",
+    "ru": "Кибермаг"
+  },
+  "Elf Sword Knight": {
+    "en": "Elf Sword Knight",
+    "zh-CN": "精灵族剑士",
+    "zh-TW": "精靈族劍士",
+    "ja": "エルフの剣騎士",
+    "ru": "Эльфийский рыцарь с мечом"
+  },
+  "Elf Crossbow Knight": {
+    "en": "Elf Crossbow Knight",
+    "zh-CN": "精灵族弩弓手",
+    "zh-TW": "精靈族弩弓手",
+    "ja": "エルフの弩騎士",
+    "ru": "Эльфийский рыцарь с арбалетом"
+  },
+  "Elf Dualwield Knight": {
+    "en": "Elf Dualwield Knight",
+    "zh-CN": "精灵族双刀士",
+    "zh-TW": "精靈族雙刀士",
+    "ja": "エルフの双刀騎士",
+    "ru": "Эльфийский рыцарь с двумя клинками"
+  },
+  "Elf Spear Knight": {
+    "en": "Elf Spear Knight",
+    "zh-CN": "精灵族长枪手",
+    "zh-TW": "精靈族長槍手",
+    "ja": "エルフの槍騎士",
+    "ru": "Эльфийский рыцарь с копьём"
+  },
+  "Elf Knight Captain": {
+    "en": "Elf Knight Captain",
+    "zh-CN": "精灵族队长",
+    "zh-TW": "精靈族隊長",
+    "ja": "エルフの騎士隊長",
+    "ru": "Капитан эльфийских рыцарей"
+  },
+  "Voidoll": {
+    "en": "Voidoll",
+    "zh-CN": "虚空娃娃",
+    "zh-TW": "虛空娃娃",
+    "ja": "ボイドール",
+    "ru": "Войдолл"
+  },
+  "Voidolli": {
+    "en": "Voidolli",
+    "zh-CN": "中虚空娃娃",
+    "zh-TW": "中虛空娃娃",
+    "ja": "ボイドーリ",
+    "ru": "Войдолли"
+  },
+  "Voidolla": {
+    "en": "Voidolla",
+    "zh-CN": "大虚空娃娃",
+    "zh-TW": "大虛空娃娃",
+    "ja": "ボイドーラ",
+    "ru": "Войдолла"
+  },
+  "Young Salamander": {
+    "en": "Young Salamander",
+    "zh-CN": "幼年火蜥蜴",
+    "zh-TW": "幼年火蜥蜴",
+    "ja": "幼いサラマンダー",
+    "ru": "Юный саламандр"
+  },
+  "Elder Salamander": {
+    "en": "Elder Salamander",
+    "zh-CN": "年长火蜥蜴",
+    "zh-TW": "年長火蜥蜴",
+    "ja": "老いたサラマンダー",
+    "ru": "Старший саламандр"
+  },
+  "Young Fault Scarab": {
+    "en": "Young Fault Scarab",
+    "zh-CN": "幼年断层圣甲虫",
+    "zh-TW": "幼年斷層聖甲蟲",
+    "ja": "幼い断層スカラベ",
+    "ru": "Юный разломный скарабей"
+  },
+  "Fault Scarab Queen": {
+    "en": "Fault Scarab Queen",
+    "zh-CN": "断层圣甲虫女王",
+    "zh-TW": "斷層聖甲蟲女王",
+    "ja": "断層スカラベの女王",
+    "ru": "Королева разломных скарабеев"
+  },
+  "Forest Caterpillar": {
+    "en": "Forest Caterpillar",
+    "zh-CN": "森林毛虫",
+    "zh-TW": "森林毛蟲",
+    "ja": "森の毛虫",
+    "ru": "Лесная гусеница"
+  },
+  "Black Ant Berserker": {
+    "en": "Black Ant Berserker",
+    "zh-CN": "黑蚁狂战士",
+    "zh-TW": "黑蟻狂戰士",
+    "ja": "黒アリの狂戦士",
+    "ru": "Чёрный муравей-берсерк"
+  },
+  "Black Ant Protector": {
+    "en": "Black Ant Protector",
+    "zh-CN": "黑蚁守护者",
+    "zh-TW": "黑蟻守護者",
+    "ja": "黒アリの守護者",
+    "ru": "Чёрный муравей-защитник"
+  },
+  "Tempest Roc": {
+    "en": "Tempest Roc",
+    "zh-CN": "风暴巨鹏",
+    "zh-TW": "風暴巨鵬",
+    "ja": "嵐のロック鳥",
+    "ru": "Буревестный рух"
+  }
+}

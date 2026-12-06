@@ -1,0 +1,156 @@
+{
+  "Skeleton Hare": {
+    "en": "Skeleton Hare",
+    "zh-CN": "骷髅野兔",
+    "zh-TW": "骷髏野兔",
+    "ja": "スケルトンヘア",
+    "ru": "Скелетный заяц"
+  },
+  "Skeleton Archer": {
+    "en": "Skeleton Archer",
+    "zh-CN": "骷髅弓手",
+    "zh-TW": "骷髏弓手",
+    "ja": "スケルトンアーチャー",
+    "ru": "Скелет-лучник"
+  },
+  "Skeleton Soldier": {
+    "en": "Skeleton Soldier",
+    "zh-CN": "骷髅士兵",
+    "zh-TW": "骷髏士兵",
+    "ja": "スケルトンソルジャー",
+    "ru": "Скелет-солдат"
+  },
+  "Skeleton Necromancer": {
+    "en": "Skeleton Necromancer",
+    "zh-CN": "骷髅死灵法师",
+    "zh-TW": "骷髏死靈法師",
+    "ja": "スケルトンネクロマンサー",
+    "ru": "Скелет-некромант"
+  },
+  "Skeleton Captain": {
+    "en": "Skeleton Captain",
+    "zh-CN": "骷髅队长",
+    "zh-TW": "骷髏隊長",
+    "ja": "スケルトンキャプテン",
+    "ru": "Скелет-капитан"
+  },
+  "Cloudwool Lamb": {
+    "en": "Cloudwool Lamb",
+    "zh-CN": "云绒羊",
+    "zh-TW": "雲絨羊",
+    "ja": "雲綿の子羊",
+    "ru": "Облачный ягнёнок"
+  },
+  "Apprentice Healer": {
+    "en": "Apprentice Elven Herbalist",
+    "zh-CN": "精灵见习医师",
+    "zh-TW": "精靈見習醫師",
+    "ja": "エルフの見習い薬草師",
+    "ru": "Эльфийский травник-ученик"
+  },
+  "Elven Rogue": {
+    "en": "Elven Rogue",
+    "zh-CN": "精灵盗贼",
+    "zh-TW": "精靈盜賊",
+    "ja": "エルフの盗賊",
+    "ru": "Эльфийская воровка"
+  },
+  "Elven Healer": {
+    "en": "Elven Herbalist",
+    "zh-CN": "精灵医师",
+    "zh-TW": "精靈醫師",
+    "ja": "エルフの薬草師",
+    "ru": "Эльфийская травница"
+  },
+  "Old Man": {
+    "en": "Old Man",
+    "zh-CN": "老人",
+    "zh-TW": "老人",
+    "ja": "老人",
+    "ru": "Пожилой мужчина"
+  },
+  "Old Lady": {
+    "en": "Old Lady",
+    "zh-CN": "老妇人",
+    "zh-TW": "老婦人",
+    "ja": "老婦人",
+    "ru": "Пожилая дама"
+  },
+  "Male Traveller": {
+    "en": "Male Traveller",
+    "zh-CN": "旅人",
+    "zh-TW": "旅人",
+    "ja": "男性の旅人",
+    "ru": "Путешественник"
+  },
+  "Fisherman": {
+    "en": "Fisherman",
+    "zh-CN": "渔夫",
+    "zh-TW": "漁夫",
+    "ja": "漁師",
+    "ru": "Рыбак"
+  },
+  "Old Wanderer": {
+    "en": "Old Wanderer",
+    "zh-CN": "流浪老人",
+    "zh-TW": "流浪老人",
+    "ja": "年老いた放浪者",
+    "ru": "Старый странник"
+  },
+  "Repairman": {
+    "en": "Repairman",
+    "zh-CN": "修理工",
+    "zh-TW": "修理工",
+    "ja": "修理工",
+    "ru": "Ремонтник"
+  },
+  "Messenger": {
+    "en": "Messenger",
+    "zh-CN": "信使",
+    "zh-TW": "信使",
+    "ja": "伝令",
+    "ru": "Посыльный"
+  },
+  "Woodsman": {
+    "en": "Woodsman",
+    "zh-CN": "伐木工",
+    "zh-TW": "伐木工",
+    "ja": "木こり",
+    "ru": "Лесоруб"
+  },
+  "Miner": {
+    "en": "Miner",
+    "zh-CN": "矿工",
+    "zh-TW": "礦工",
+    "ja": "鉱夫",
+    "ru": "Шахтёр"
+  },
+  "Tailor": {
+    "en": "Tailor",
+    "zh-CN": "裁缝",
+    "zh-TW": "裁縫",
+    "ja": "仕立て屋",
+    "ru": "Портной"
+  },
+  "Farmer": {
+    "en": "Farmer",
+    "zh-CN": "农夫",
+    "zh-TW": "農夫",
+    "ja": "農夫",
+    "ru": "Фермер"
+  },
+  "Nun": {
+    "en": "Nun",
+    "zh-CN": "修女",
+    "zh-TW": "修女",
+    "ja": "修道女",
+    "ru": "Монахиня"
+  },
+  "High Nun": {
+    "en": "High Nun",
+    "zh-CN": "高阶修女",
+    "zh-TW": "高階修女",
+    "ja": "上級修道女",
+    "ru": "Старшая монахиня"
+  }
+}
