@@ -1,0 +1,216 @@
+{
+  "GoblinHexCache": {
+    "Name": {
+      "en": "Goblin Hex Cache",
+      "zh-CN": "哥布林咒印秘藏",
+      "zh-TW": "哥布林咒印秘藏",
+      "ja": "ゴブリン呪術の秘蔵",
+      "ru": "Колдовской тайник гоблинов"
+    }
+  },
+  "WarSpoilsCache": {
+    "Name": {
+      "en": "War Spoils Cache",
+      "zh-CN": "战利品储备",
+      "zh-TW": "戰利品儲備",
+      "ja": "戦利品の貯蔵",
+      "ru": "Тайник военных трофеев"
+    }
+  },
+  "OrcsRavagedSpoils": {
+    "Name": {
+      "en": "Orcs Ravaged Spoils",
+      "zh-CN": "兽人劫掠物资",
+      "zh-TW": "獸人劫掠物資",
+      "ja": "オークの略奪品",
+      "ru": "Награбленное орками"
+    }
+  },
+  "VampiresTreasure": {
+    "Name": {
+      "en": "Vampires Treasure",
+      "zh-CN": "吸血鬼宝藏",
+      "zh-TW": "吸血鬼寶藏",
+      "ja": "吸血鬼の財宝",
+      "ru": "Сокровища вампиров"
+    }
+  },
+  "SmugglerCache": {
+    "Name": {
+      "en": "Smuggler Cache",
+      "zh-CN": "走私者宝箱",
+      "zh-TW": "走私者寶箱",
+      "ja": "密輸業者の秘蔵",
+      "ru": "Тайник контрабандиста"
+    }
+  },
+  "BootyCache": {
+    "Name": {
+      "en": "Booty Cache",
+      "zh-CN": "海盗分赃箱",
+      "zh-TW": "海盜分贓物箱",
+      "ja": "海賊の戦利品貯蔵",
+      "ru": "Тайник пиратской добычи"
+    }
+  },
+  "CaptainTreasureChest": {
+    "Name": {
+      "en": "Captain Treasure Chest",
+      "zh-CN": "船长宝藏箱",
+      "zh-TW": "船長寶藏箱",
+      "ja": "船長の宝箱",
+      "ru": "Сундук сокровищ капитана"
+    }
+  },
+  "PearlTrove": {
+    "Name": {
+      "en": "Pearl Trove",
+      "zh-CN": "珍珠秘库",
+      "zh-TW": "珍珠秘庫",
+      "ja": "真珠の宝庫",
+      "ru": "Жемчужная сокровищница"
+    }
+  },
+  "PearlHoard": {
+    "Name": {
+      "en": "Pearl Hoard",
+      "zh-CN": "珍珠聚宝盆",
+      "zh-TW": "珍珠聚寶盆",
+      "ja": "真珠の財宝",
+      "ru": "Жемчужные сокровища"
+    }
+  },
+  "CoralTrove": {
+    "Name": {
+      "en": "Coral Trove",
+      "zh-CN": "珊瑚珍宝",
+      "zh-TW": "珊瑚珍寶",
+      "ja": "サンゴの宝庫",
+      "ru": "Коралловая сокровищница"
+    }
+  },
+  "SirenReliquary": {
+    "Name": {
+      "en": "Siren Reliquary",
+      "zh-CN": "塞壬圣物匣",
+      "zh-TW": "塞壬聖物匣",
+      "ja": "セイレーンの聖遺物匣",
+      "ru": "Реликварий сирены"
+    }
+  },
+  "VoidRemnan": {
+    "Name": {
+      "en": "Void Remnan",
+      "zh-CN": "虚空藏箱",
+      "zh-TW": "虛空藏箱",
+      "ja": "虚空の残滓",
+      "ru": "Осколок пустоты"
+    }
+  },
+  "VolcanicChest": {
+    "Name": {
+      "en": "Volcanic Hoard",
+      "zh-CN": "火山秘藏",
+      "zh-TW": "火山秘藏",
+      "ja": "火山の財宝",
+      "ru": "Вулканические сокровища"
+    }
+  },
+  "GlacialChest": {
+    "Name": {
+      "en": "Glacial Hoard",
+      "zh-CN": "冰川秘藏",
+      "zh-TW": "冰川秘藏",
+      "ja": "氷河の財宝",
+      "ru": "Ледниковые сокровища"
+    }
+  },
+  "VerdantChest": {
+    "Name": {
+      "en": "Verdant Hoard",
+      "zh-CN": "翠绿秘藏",
+      "zh-TW": "翠綠秘藏",
+      "ja": "緑の財宝",
+      "ru": "Сокровища природы"
+    }
+  },
+  "StoneheartChest": {
+    "Name": {
+      "en": "Stoneheart Hoard",
+      "zh-CN": "石心秘藏",
+      "zh-TW": "石心秘藏",
+      "ja": "石の心の財宝",
+      "ru": "Сокровища каменного сердца"
+    }
+  },
+  "HeartwoodCache": {
+    "Name": {
+      "en": "Heartwood Cache",
+      "zh-CN": "心木储藏箱",
+      "zh-TW": "心木儲藏箱"
+    }
+  },
+  "TempestChest": {
+    "Name": {
+      "en": "Tempest Chest",
+      "zh-CN": "风暴宝箱",
+      "zh-TW": "風暴寶箱",
+      "ja": "嵐の宝箱",
+      "ru": "Сундук бури"
+    }
+  },
+  "FulminantChest": {
+    "Name": {
+      "en": "Fulminant Chest",
+      "zh-CN": "雷霆宝箱",
+      "zh-TW": "雷霆寶箱",
+      "ja": "雷霆の宝箱",
+      "ru": "Сундук грома"
+    }
+  },
+  "GalecrestChampionChest": {
+    "Name": {
+      "en": "Galecrest Champion Chest",
+      "zh-CN": "风冠冠军宝箱",
+      "zh-TW": "風冠冠軍寶箱",
+      "ja": "風冠闘技場の王者の宝箱",
+      "ru": "Сундук чемпиона Ветрогребня"
+    }
+  },
+  "StormgridCoreCache": {
+    "Name": {
+      "en": "Stormgrid Core Cache",
+      "zh-CN": "雷网核心秘藏",
+      "zh-TW": "雷網核心秘藏",
+      "ja": "嵐網の中核の秘蔵",
+      "ru": "Тайник ядра Грозовой сети"
+    }
+  },
+  "SoulbindingCache": {
+    "Name": {
+      "en": "Soulbinding Cache",
+      "zh-CN": "缚魂秘藏",
+      "zh-TW": "縛魂秘藏",
+      "ja": "魂縛りの秘蔵",
+      "ru": "Тайник скованных душ"
+    }
+  },
+  "FreightSupplyCache": {
+    "Name": {
+      "en": "Freight Supply Cache",
+      "zh-CN": "货运补给箱",
+      "zh-TW": "貨運補給箱",
+      "ja": "貨物の補給箱",
+      "ru": "Грузовой тайник"
+    }
+  },
+  "HealerDepartureSupplies": {
+    "Name": {
+      "en": "Healer's Departure Supplies",
+      "zh-CN": "医师的临行补给",
+      "zh-TW": "醫師的臨行補給",
+      "ja": "治療師の旅立ち支度",
+      "ru": "Дорожные припасы целительницы"
+    }
+  }
+}

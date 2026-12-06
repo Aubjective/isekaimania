@@ -1,1 +1,182 @@
-{"DarkUtilityCrate1":{"Name":{"en":"Dark Utility Crate","zh-CN":"暗元素宝箱","zh-TW":"暗元素寶箱"}},"DarkUtilityCrate2":{"Name":{"en":"Dark Utility Coffer","zh-CN":"暗元素宝匣","zh-TW":"暗元素寶箱"}},"SeaSupplyChest1":{"Name":{"en":"Sea Supply Case","zh-CN":"近海物资匣","zh-TW":"近海物資匣"}},"SeaSupplyChest2":{"Name":{"en":"Sea Supply Crate","zh-CN":"近海物资箱","zh-TW":"近海物資箱"}},"DeepSeaSupplyChest1":{"Name":{"en":"Deep Sea Supply Case","zh-CN":"深海物资匣","zh-TW":"深海物資匣"}},"DeepSeaSupplyChest2":{"Name":{"en":"Deep Sea Supply Crate","zh-CN":"深海物资箱","zh-TW":"深海物資箱"}},"MudHiddenChest":{"Name":{"en":"Mud Hidden Chest","zh-CN":"沼地隐藏宝箱","zh-TW":"沼地隱藏寶箱"}},"SakuraUtilityCrate":{"Name":{"en":"Sakura Utility Crate","zh-CN":"樱花林宝箱","zh-TW":"櫻花林寶箱"}},"WhereIsCastleChest":{"Name":{"en":"Missing Castle Chest","zh-CN":"遗失古堡宝箱","zh-TW":"遺失古堡寶箱"}},"MysteriousOneEyeChest":{"Name":{"en":"Mysterious One Eye Chest","zh-CN":"神秘独眼宝箱","zh-TW":"神秘獨眼寶箱"}},"TheVampWarningChest":{"Name":{"en":"Mysteriuos Vampire Chest","zh-CN":"吸血鬼迷之宝箱","zh-TW":"吸血鬼迷之寶箱"}},"KingdomResearchSecrect1":{"Name":{"en":"Kingdom Research Hidden Chest","zh-CN":"王国秘研隐匣","zh-TW":"王國秘研隱匣"}},"KingdomResearchSecrect2":{"Name":{"en":"Kingdom Research Secrect Chest","zh-CN":"王国秘研宝箱","zh-TW":"王國秘研寶箱"}},"KingSlimeVault":{"Name":{"en":"King Slime Vault","zh-CN":"史莱姆王宝箱","zh-TW":"史萊姆王寶箱"}},"FakeKingSlimeVault":{"Name":{"en":"Fake King Slime Vault","zh-CN":"伪史莱姆王宝箱","zh-TW":"偽史萊姆王寶箱"}},"ArcanePowerDiscovery":{"Name":{"en":"Arcane Power Discovery","zh-CN":"奥术能量宝物","zh-TW":"奧術能量寶物"}},"GemCache":{"Name":{"en":"Gem Cache","zh-CN":"宝石秘藏","zh-TW":"寶石秘藏"}},"PrismaticGemHoard":{"Name":{"en":"Prismatic Gem Hoard","zh-CN":"棱光宝石秘藏","zh-TW":"棱光寶石秘藏"}},"PlunderStash":{"Name":{"en":"Plunder Stash","zh-CN":"掠夺者私藏","zh-TW":"掠奪者私藏"}},"GoblinSupplyCache":{"Name":{"en":"Goblin Supply Cache","zh-CN":"哥布林物资补给","zh-TW":"哥布林物資補給"}}}
+{
+  "DarkUtilityCrate1": {
+    "Name": {
+      "en": "Dark Utility Crate",
+      "zh-CN": "暗元素宝箱",
+      "zh-TW": "暗元素寶箱",
+      "ja": "闇の道具木箱",
+      "ru": "Ящик предметов тьмы"
+    }
+  },
+  "DarkUtilityCrate2": {
+    "Name": {
+      "en": "Dark Utility Coffer",
+      "zh-CN": "暗元素宝匣",
+      "zh-TW": "暗元素寶箱",
+      "ja": "闇の道具宝匣",
+      "ru": "Ларец предметов тьмы"
+    }
+  },
+  "SeaSupplyChest1": {
+    "Name": {
+      "en": "Sea Supply Case",
+      "zh-CN": "近海物资匣",
+      "zh-TW": "近海物資匣",
+      "ja": "海の物資小箱",
+      "ru": "Футляр морских припасов"
+    }
+  },
+  "SeaSupplyChest2": {
+    "Name": {
+      "en": "Sea Supply Crate",
+      "zh-CN": "近海物资箱",
+      "zh-TW": "近海物資箱",
+      "ja": "海の物資木箱",
+      "ru": "Ящик морских припасов"
+    }
+  },
+  "DeepSeaSupplyChest1": {
+    "Name": {
+      "en": "Deep Sea Supply Case",
+      "zh-CN": "深海物资匣",
+      "zh-TW": "深海物資匣",
+      "ja": "深海の物資小箱",
+      "ru": "Футляр глубоководных припасов"
+    }
+  },
+  "DeepSeaSupplyChest2": {
+    "Name": {
+      "en": "Deep Sea Supply Crate",
+      "zh-CN": "深海物资箱",
+      "zh-TW": "深海物資箱",
+      "ja": "深海の物資木箱",
+      "ru": "Ящик глубоководных припасов"
+    }
+  },
+  "MudHiddenChest": {
+    "Name": {
+      "en": "Mud Hidden Chest",
+      "zh-CN": "沼地隐藏宝箱",
+      "zh-TW": "沼地隱藏寶箱",
+      "ja": "泥に隠れた宝箱",
+      "ru": "Сундук, скрытый в грязи"
+    }
+  },
+  "SakuraUtilityCrate": {
+    "Name": {
+      "en": "Sakura Utility Crate",
+      "zh-CN": "樱花林宝箱",
+      "zh-TW": "櫻花林寶箱",
+      "ja": "桜の道具木箱",
+      "ru": "Ящик предметов сакуры"
+    }
+  },
+  "WhereIsCastleChest": {
+    "Name": {
+      "en": "Missing Castle Chest",
+      "zh-CN": "遗失古堡宝箱",
+      "zh-TW": "遺失古堡寶箱",
+      "ja": "失われた城の宝箱",
+      "ru": "Сундук потерянного замка"
+    }
+  },
+  "MysteriousOneEyeChest": {
+    "Name": {
+      "en": "Mysterious One Eye Chest",
+      "zh-CN": "神秘独眼宝箱",
+      "zh-TW": "神秘獨眼寶箱",
+      "ja": "謎の一つ目の宝箱",
+      "ru": "Сундук таинственного одноглазого"
+    }
+  },
+  "TheVampWarningChest": {
+    "Name": {
+      "en": "Mysteriuos Vampire Chest",
+      "zh-CN": "吸血鬼迷之宝箱",
+      "zh-TW": "吸血鬼迷之寶箱",
+      "ja": "謎の吸血鬼の宝箱",
+      "ru": "Таинственный сундук вампира"
+    }
+  },
+  "KingdomResearchSecrect1": {
+    "Name": {
+      "en": "Kingdom Research Hidden Chest",
+      "zh-CN": "王国秘研隐匣",
+      "zh-TW": "王國秘研隱匣",
+      "ja": "王国研究所の隠し宝箱",
+      "ru": "Скрытый сундук королевской лаборатории"
+    }
+  },
+  "KingdomResearchSecrect2": {
+    "Name": {
+      "en": "Kingdom Research Secrect Chest",
+      "zh-CN": "王国秘研宝箱",
+      "zh-TW": "王國秘研寶箱",
+      "ja": "王国研究所の秘密の宝箱",
+      "ru": "Тайный сундук королевской лаборатории"
+    }
+  },
+  "KingSlimeVault": {
+    "Name": {
+      "en": "King Slime Vault",
+      "zh-CN": "史莱姆王宝箱",
+      "zh-TW": "史萊姆王寶箱",
+      "ja": "キングスライムの宝庫",
+      "ru": "Хранилище короля слаймов"
+    }
+  },
+  "FakeKingSlimeVault": {
+    "Name": {
+      "en": "Fake King Slime Vault",
+      "zh-CN": "伪史莱姆王宝箱",
+      "zh-TW": "偽史萊姆王寶箱",
+      "ja": "偽キングスライムの宝庫",
+      "ru": "Хранилище лже-короля слаймов"
+    }
+  },
+  "ArcanePowerDiscovery": {
+    "Name": {
+      "en": "Arcane Power Discovery",
+      "zh-CN": "奥术能量宝物",
+      "zh-TW": "奧術能量寶物",
+      "ja": "秘術の力の発見",
+      "ru": "Находка магической силы"
+    }
+  },
+  "GemCache": {
+    "Name": {
+      "en": "Gem Cache",
+      "zh-CN": "宝石秘藏",
+      "zh-TW": "寶石秘藏",
+      "ja": "宝石の秘蔵",
+      "ru": "Тайник самоцветов"
+    }
+  },
+  "PrismaticGemHoard": {
+    "Name": {
+      "en": "Prismatic Gem Hoard",
+      "zh-CN": "棱光宝石秘藏",
+      "zh-TW": "棱光寶石秘藏",
+      "ja": "虹色宝石の財宝",
+      "ru": "Сокровища радужных самоцветов"
+    }
+  },
+  "PlunderStash": {
+    "Name": {
+      "en": "Plunder Stash",
+      "zh-CN": "掠夺者私藏",
+      "zh-TW": "掠奪者私藏",
+      "ja": "略奪品の隠し場所",
+      "ru": "Тайник награбленного"
+    }
+  },
+  "GoblinSupplyCache": {
+    "Name": {
+      "en": "Goblin Supply Cache",
+      "zh-CN": "哥布林物资补给",
+      "zh-TW": "哥布林物資補給",
+      "ja": "ゴブリンの物資貯蔵",
+      "ru": "Тайник припасов гоблинов"
+    }
+  }
+}

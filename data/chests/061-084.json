@@ -914,6 +914,11 @@
             "Type": "Item",
             "Key": "Standard Healing Potion",
             "Quantity": 2
+          },
+          {
+            "Type": "Item",
+            "Key": "Standard EXP Potion",
+            "Quantity": 2
           }
         ]
       },
@@ -929,6 +934,11 @@
           {
             "Type": "Item",
             "Key": "Greater Healing Potion",
+            "Quantity": 2
+          },
+          {
+            "Type": "Item",
+            "Key": "Greater EXP Potion",
             "Quantity": 2
           }
         ]
@@ -1003,6 +1013,11 @@
             "Type": "Item",
             "Key": "Standard Mana Potion",
             "Quantity": 2
+          },
+          {
+            "Type": "Item",
+            "Key": "Standard EXP Potion",
+            "Quantity": 2
           }
         ]
       },
@@ -1018,6 +1033,11 @@
           {
             "Type": "Item",
             "Key": "Greater Mana Potion",
+            "Quantity": 2
+          },
+          {
+            "Type": "Item",
+            "Key": "Greater EXP Potion",
             "Quantity": 2
           }
         ]
@@ -1092,6 +1112,11 @@
             "Type": "Item",
             "Key": "Standard Hybrid Potion",
             "Quantity": 2
+          },
+          {
+            "Type": "Item",
+            "Key": "Standard EXP Potion",
+            "Quantity": 2
           }
         ]
       },
@@ -1107,6 +1132,11 @@
           {
             "Type": "Item",
             "Key": "Greater Hybrid Potion",
+            "Quantity": 2
+          },
+          {
+            "Type": "Item",
+            "Key": "Greater EXP Potion",
             "Quantity": 2
           }
         ]
@@ -1181,6 +1211,11 @@
             "Type": "Item",
             "Key": "Standard Healing Potion",
             "Quantity": 2
+          },
+          {
+            "Type": "Item",
+            "Key": "Standard EXP Potion",
+            "Quantity": 2
           }
         ]
       },
@@ -1196,6 +1231,11 @@
           {
             "Type": "Item",
             "Key": "Greater Healing Potion",
+            "Quantity": 2
+          },
+          {
+            "Type": "Item",
+            "Key": "Greater EXP Potion",
             "Quantity": 2
           }
         ]
@@ -1364,6 +1404,11 @@
             "Type": "Item",
             "Key": "Standard Mana Potion",
             "Quantity": 2
+          },
+          {
+            "Type": "Item",
+            "Key": "Standard EXP Potion",
+            "Quantity": 2
           }
         ]
       },
@@ -1379,6 +1424,11 @@
           {
             "Type": "Item",
             "Key": "Greater Mana Potion",
+            "Quantity": 2
+          },
+          {
+            "Type": "Item",
+            "Key": "Greater EXP Potion",
             "Quantity": 2
           }
         ]
@@ -1453,6 +1503,11 @@
             "Type": "Item",
             "Key": "Standard Energy Potion",
             "Quantity": 2
+          },
+          {
+            "Type": "Item",
+            "Key": "Standard EXP Potion",
+            "Quantity": 2
           }
         ]
       },
@@ -1468,6 +1523,11 @@
           {
             "Type": "Item",
             "Key": "Greater Energy Potion",
+            "Quantity": 2
+          },
+          {
+            "Type": "Item",
+            "Key": "Greater EXP Potion",
             "Quantity": 2
           }
         ]
@@ -1657,5 +1717,247 @@
       }
     ],
     "ChestSprite": "Purple"
+  },
+  {
+    "ID": 82,
+    "ChestKey": "SoulbindingCache",
+    "Rarity": "Epic",
+    "ExpGain": 500,
+    "CoinsGain": 18000,
+    "FixedRewards": [
+      {
+        "Type": "Item",
+        "Key": "Horn Of Endurance",
+        "Quantity": 1
+      }
+    ],
+    "RandomCount": {
+      "Min": 3,
+      "Max": 3
+    },
+    "LootPools": [
+      {
+        "Rarity": "Common",
+        "ChancePercent": 40,
+        "Rewards": [
+          {
+            "Type": "Item",
+            "Key": "Bone",
+            "Quantity": 10
+          },
+          {
+            "Type": "Item",
+            "Key": "Bone",
+            "Quantity": 20
+          },
+          {
+            "Type": "Item",
+            "Key": "Soul Ash",
+            "Quantity": 5
+          },
+          {
+            "Type": "Item",
+            "Key": "Soul Ash",
+            "Quantity": 8
+          }
+        ]
+      },
+      {
+        "Rarity": "Rare",
+        "ChancePercent": 30,
+        "Rewards": [
+          {
+            "Type": "Item",
+            "Key": "Dusk Stone",
+            "Quantity": 5
+          },
+          {
+            "Type": "Item",
+            "Key": "Dark Substance",
+            "Quantity": 2
+          },
+          {
+            "Type": "Item",
+            "Key": "Soul Ash",
+            "Quantity": 10
+          }
+        ]
+      },
+      {
+        "Rarity": "Epic",
+        "ChancePercent": 20,
+        "Rewards": [
+          {
+            "Type": "Equipment",
+            "Key": "Skull Pendant",
+            "Quantity": 1
+          }
+        ]
+      },
+      {
+        "Rarity": "Legendary",
+        "ChancePercent": 10,
+        "Rewards": []
+      }
+    ],
+    "ChestSprite": "Purple"
+  },
+  {
+    "ID": 83,
+    "ChestKey": "FreightSupplyCache",
+    "Rarity": "Rare",
+    "ExpGain": 0,
+    "CoinsGain": 3000,
+    "FixedRewards": [
+      {
+        "Type": "Item",
+        "Key": "Drinking Water",
+        "Quantity": 2
+      }
+    ],
+    "RandomCount": {
+      "Min": 2,
+      "Max": 2
+    },
+    "LootPools": [
+      {
+        "Rarity": "Common",
+        "ChancePercent": 40,
+        "Rewards": [
+          {
+            "Type": "Item",
+            "Key": "Herb",
+            "Quantity": 2
+          },
+          {
+            "Type": "Item",
+            "Key": "Cloth",
+            "Quantity": 1
+          },
+          {
+            "Type": "Item",
+            "Key": "Rope",
+            "Quantity": 1
+          },
+          {
+            "Type": "Item",
+            "Key": "Minor Healing Potion",
+            "Quantity": 1
+          }
+        ]
+      },
+      {
+        "Rarity": "Rare",
+        "ChancePercent": 30,
+        "Rewards": [
+          {
+            "Type": "Item",
+            "Key": "Herbal Dressing",
+            "Quantity": 1
+          },
+          {
+            "Type": "Item",
+            "Key": "Minor Mana Potion",
+            "Quantity": 1
+          }
+        ]
+      },
+      {
+        "Rarity": "Epic",
+        "ChancePercent": 20,
+        "Rewards": [
+          {
+            "Type": "Equipment",
+            "Key": "Smuggler's Sash",
+            "Quantity": 1
+          }
+        ]
+      },
+      {
+        "Rarity": "Legendary",
+        "ChancePercent": 10,
+        "Rewards": []
+      }
+    ],
+    "ChestSprite": 2
+  },
+  {
+    "ID": 84,
+    "ChestKey": "HealerDepartureSupplies",
+    "Rarity": "Rare",
+    "ExpGain": 0,
+    "CoinsGain": 8000,
+    "FixedRewards": [
+      {
+        "Type": "Equipment",
+        "Key": "Field Healer's Pouch",
+        "Quantity": 1
+      },
+      {
+        "Type": "Item",
+        "Key": "Herbal Dressing",
+        "Quantity": 2
+      }
+    ],
+    "RandomCount": {
+      "Min": 2,
+      "Max": 2
+    },
+    "LootPools": [
+      {
+        "Rarity": "Common",
+        "ChancePercent": 40,
+        "Rewards": [
+          {
+            "Type": "Item",
+            "Key": "Herb",
+            "Quantity": 3
+          },
+          {
+            "Type": "Item",
+            "Key": "Cloth",
+            "Quantity": 1
+          },
+          {
+            "Type": "Item",
+            "Key": "Drinking Water",
+            "Quantity": 2
+          }
+        ]
+      },
+      {
+        "Rarity": "Rare",
+        "ChancePercent": 30,
+        "Rewards": [
+          {
+            "Type": "Item",
+            "Key": "Standard Healing Potion",
+            "Quantity": 1
+          },
+          {
+            "Type": "Item",
+            "Key": "Standard Mana Potion",
+            "Quantity": 1
+          }
+        ]
+      },
+      {
+        "Rarity": "Epic",
+        "ChancePercent": 20,
+        "Rewards": [
+          {
+            "Type": "Equipment",
+            "Key": "Smuggler's Sash",
+            "Quantity": 1
+          }
+        ]
+      },
+      {
+        "Rarity": "Legendary",
+        "ChancePercent": 10,
+        "Rewards": []
+      }
+    ],
+    "ChestSprite": "Green"
   }
 ]

@@ -1,1 +1,182 @@
-{"BeginnerGearChest1":{"Name":{"en":"Common Gear Case","zh-CN":"普通装备匣","zh-TW":"普通裝備匣"}},"BeginnerGearChest2":{"Name":{"en":"Common Gear Crate","zh-CN":"普通装备箱","zh-TW":"普通裝備箱"}},"BeginnerGearChest3":{"Name":{"en":"Common Gear Trunk","zh-CN":"普通装备柜","zh-TW":"普通裝備櫃"}},"IntermidiateGearChest1":{"Name":{"en":"Uncommon Gear Case","zh-CN":"非凡装备匣","zh-TW":"非凡裝備匣"}},"IntermidiateGearChest2":{"Name":{"en":"Uncommon Gear Crate","zh-CN":"非凡装备箱","zh-TW":"非凡裝備箱"}},"IntermidiateGearChest3":{"Name":{"en":"Uncommon Gear Trunk","zh-CN":"非凡装备柜","zh-TW":"非凡裝備櫃"}},"ExpertGearChest1":{"Name":{"en":"Epic Gear Case","zh-CN":"史诗装备匣","zh-TW":"史詩裝備匣"}},"ExpertGearChest2":{"Name":{"en":"Epic Gear Crate","zh-CN":"史诗装备箱","zh-TW":"史詩裝備箱"}},"ExpertGearChest3":{"Name":{"en":"Epic Gear Trunk","zh-CN":"史诗装备柜","zh-TW":"史詩裝備櫃"}},"ExpertGearChest4":{"Name":{"en":"Epic Gear Coffer","zh-CN":"史诗装备宝匣","zh-TW":"史詩裝備寶藏"}},"ExpertGearChest5":{"Name":{"en":"Epic Gear Vault","zh-CN":"史诗装备宝箱","zh-TW":"史詩裝備寶箱"}},"ExpertGearChest6":{"Name":{"en":"Epic Gear Respository","zh-CN":"史诗装备宝柜","zh-TW":"史詩裝備寶櫃"}},"BeginnerSupplyChest1":{"Name":{"en":"Common Supply Case","zh-CN":"普通物资匣","zh-TW":"普通物資匣"}},"BeginnerSupplyChest2":{"Name":{"en":"Common Supply Crate","zh-CN":"普通物资箱","zh-TW":"普通物資箱"}},"BeginnerSupplyChest3":{"Name":{"en":"Common Supply Trunk","zh-CN":"普通物资柜","zh-TW":"一般物資櫃"}},"BeginnerSupplyChest4":{"Name":{"en":"Common Supply Coffer","zh-CN":"普通物资宝匣","zh-TW":"普通物資寶匣"}},"IntermidiateSupplyChest1":{"Name":{"en":"Uncommon Supply Case","zh-CN":"非凡物资匣","zh-TW":"非凡物資匣"}},"IntermidiateSupplyChest2":{"Name":{"en":"Uncommon Supply Crate","zh-CN":"非凡物资箱","zh-TW":"非凡物資箱"}},"IntermidiateSupplyChest3":{"Name":{"en":"Uncommon Supply Trunk","zh-CN":"非凡物资柜","zh-TW":"非凡物資櫃"}},"IntermidiateSupplyChest4":{"Name":{"en":"Uncommon Supply Coffer","zh-CN":"非凡物资宝匣","zh-TW":"非凡物資寶匣"}}}
+{
+  "BeginnerGearChest1": {
+    "Name": {
+      "en": "Common Gear Case",
+      "zh-CN": "普通装备匣",
+      "zh-TW": "普通裝備匣",
+      "ja": "コモン装備小箱",
+      "ru": "Футляр снаряжения обычного ранга"
+    }
+  },
+  "BeginnerGearChest2": {
+    "Name": {
+      "en": "Common Gear Crate",
+      "zh-CN": "普通装备箱",
+      "zh-TW": "普通裝備箱",
+      "ja": "コモン装備木箱",
+      "ru": "Ящик снаряжения обычного ранга"
+    }
+  },
+  "BeginnerGearChest3": {
+    "Name": {
+      "en": "Common Gear Trunk",
+      "zh-CN": "普通装备柜",
+      "zh-TW": "普通裝備櫃",
+      "ja": "コモン装備大箱",
+      "ru": "Ларь снаряжения обычного ранга"
+    }
+  },
+  "IntermidiateGearChest1": {
+    "Name": {
+      "en": "Uncommon Gear Case",
+      "zh-CN": "非凡装备匣",
+      "zh-TW": "非凡裝備匣",
+      "ja": "アンコモン装備小箱",
+      "ru": "Футляр снаряжения необычного ранга"
+    }
+  },
+  "IntermidiateGearChest2": {
+    "Name": {
+      "en": "Uncommon Gear Crate",
+      "zh-CN": "非凡装备箱",
+      "zh-TW": "非凡裝備箱",
+      "ja": "アンコモン装備木箱",
+      "ru": "Ящик снаряжения необычного ранга"
+    }
+  },
+  "IntermidiateGearChest3": {
+    "Name": {
+      "en": "Uncommon Gear Trunk",
+      "zh-CN": "非凡装备柜",
+      "zh-TW": "非凡裝備櫃",
+      "ja": "アンコモン装備大箱",
+      "ru": "Ларь снаряжения необычного ранга"
+    }
+  },
+  "ExpertGearChest1": {
+    "Name": {
+      "en": "Epic Gear Case",
+      "zh-CN": "史诗装备匣",
+      "zh-TW": "史詩裝備匣",
+      "ja": "エピック装備小箱",
+      "ru": "Футляр снаряжения эпического ранга"
+    }
+  },
+  "ExpertGearChest2": {
+    "Name": {
+      "en": "Epic Gear Crate",
+      "zh-CN": "史诗装备箱",
+      "zh-TW": "史詩裝備箱",
+      "ja": "エピック装備木箱",
+      "ru": "Ящик снаряжения эпического ранга"
+    }
+  },
+  "ExpertGearChest3": {
+    "Name": {
+      "en": "Epic Gear Trunk",
+      "zh-CN": "史诗装备柜",
+      "zh-TW": "史詩裝備櫃",
+      "ja": "エピック装備大箱",
+      "ru": "Ларь снаряжения эпического ранга"
+    }
+  },
+  "ExpertGearChest4": {
+    "Name": {
+      "en": "Epic Gear Coffer",
+      "zh-CN": "史诗装备宝匣",
+      "zh-TW": "史詩裝備寶藏",
+      "ja": "エピック装備宝匣",
+      "ru": "Ларец снаряжения эпического ранга"
+    }
+  },
+  "ExpertGearChest5": {
+    "Name": {
+      "en": "Epic Gear Vault",
+      "zh-CN": "史诗装备宝箱",
+      "zh-TW": "史詩裝備寶箱",
+      "ja": "エピック装備宝庫",
+      "ru": "Хранилище снаряжения эпического ранга"
+    }
+  },
+  "ExpertGearChest6": {
+    "Name": {
+      "en": "Epic Gear Respository",
+      "zh-CN": "史诗装备宝柜",
+      "zh-TW": "史詩裝備寶櫃",
+      "ja": "エピック装備収蔵庫",
+      "ru": "Сокровищница снаряжения эпического ранга"
+    }
+  },
+  "BeginnerSupplyChest1": {
+    "Name": {
+      "en": "Common Supply Case",
+      "zh-CN": "普通物资匣",
+      "zh-TW": "普通物資匣",
+      "ja": "コモン物資小箱",
+      "ru": "Футляр припасов обычного ранга"
+    }
+  },
+  "BeginnerSupplyChest2": {
+    "Name": {
+      "en": "Common Supply Crate",
+      "zh-CN": "普通物资箱",
+      "zh-TW": "普通物資箱",
+      "ja": "コモン物資木箱",
+      "ru": "Ящик припасов обычного ранга"
+    }
+  },
+  "BeginnerSupplyChest3": {
+    "Name": {
+      "en": "Common Supply Trunk",
+      "zh-CN": "普通物资柜",
+      "zh-TW": "一般物資櫃",
+      "ja": "コモン物資大箱",
+      "ru": "Ларь припасов обычного ранга"
+    }
+  },
+  "BeginnerSupplyChest4": {
+    "Name": {
+      "en": "Common Supply Coffer",
+      "zh-CN": "普通物资宝匣",
+      "zh-TW": "普通物資寶匣",
+      "ja": "コモン物資宝匣",
+      "ru": "Ларец припасов обычного ранга"
+    }
+  },
+  "IntermidiateSupplyChest1": {
+    "Name": {
+      "en": "Uncommon Supply Case",
+      "zh-CN": "非凡物资匣",
+      "zh-TW": "非凡物資匣",
+      "ja": "アンコモン物資小箱",
+      "ru": "Футляр припасов необычного ранга"
+    }
+  },
+  "IntermidiateSupplyChest2": {
+    "Name": {
+      "en": "Uncommon Supply Crate",
+      "zh-CN": "非凡物资箱",
+      "zh-TW": "非凡物資箱",
+      "ja": "アンコモン物資木箱",
+      "ru": "Ящик припасов необычного ранга"
+    }
+  },
+  "IntermidiateSupplyChest3": {
+    "Name": {
+      "en": "Uncommon Supply Trunk",
+      "zh-CN": "非凡物资柜",
+      "zh-TW": "非凡物資櫃",
+      "ja": "アンコモン物資大箱",
+      "ru": "Ларь припасов необычного ранга"
+    }
+  },
+  "IntermidiateSupplyChest4": {
+    "Name": {
+      "en": "Uncommon Supply Coffer",
+      "zh-CN": "非凡物资宝匣",
+      "zh-TW": "非凡物資寶匣",
+      "ja": "アンコモン物資宝匣",
+      "ru": "Ларец припасов необычного ранга"
+    }
+  }
+}

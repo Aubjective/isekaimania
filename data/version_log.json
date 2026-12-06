@@ -273,6 +273,14 @@
       "status": "scoped",
       "summary": "Synchronized 308 Monster records through High Nun, including 17 additions, three Skeleton renames, skill/stat/loot updates and five-language names.",
       "notes": "Existing schema fields compared; source Octopus loot token -3 preserved pending clarification. Three renamed sprite filenames and external monster references require follow-up. Source EXP/coins/icon metadata outside current JSON schema; no full game parity claim."
+    },
+    {
+      "date": "2026-12-06",
+      "wikiVersion": "1.0",
+      "type": "targeted_category_sync",
+      "status": "scoped",
+      "summary": "Synchronized 84 Chests, adding IDs 82–84 and loot additions in 43 existing chests. Preserved approved HeartwoodCache key and existing name translations.",
+      "notes": "All source reward keys resolve to numbered Items/Equipment. Five-language official names for 83 chests; ID77 retains approved English and Chinese translations, Japanese and Russian pending approved names. Existing loot-pool chance policy retained; full game parity not asserted."
     }
   ],
   "publicStatus": {
@@ -284,6 +292,7 @@
     ],
     "sheetsVersion": "1.2.2",
     "updated": [
+      "Synchronized 84 Chests, including new reward pools and available official names.",
       "Synchronized 308 Monster records and five-language monster names.",
       "Synchronized 127 Equipment records, balance and recipe corrections, and five-language names and descriptions.",
       "Synchronized 196 Items with confirmed source gameplay fields and five-language names and descriptions.",
@@ -301,6 +310,7 @@
   },
   "publicSections": {
     "updated": [
+      "Synchronized 84 Chests, including new reward pools and available official names.",
       "Synchronized 308 Monster records and five-language monster names.",
       "Synchronized 127 Equipment records, balance and recipe corrections, and five-language names and descriptions.",
       "Synchronized 196 Items with confirmed source gameplay fields and five-language names and descriptions.",
@@ -490,6 +500,12 @@
         "date": "2026-12-06",
         "scope": "Monsters",
         "verification": "308 confirmed IDs, existing schema fields compared, source skill/loot references checked; Octopus malformed loot token preserved pending clarification.",
+        "status": "scoped-source-data-sync"
+      },
+      {
+        "date": "2026-12-06",
+        "scope": "Chests",
+        "verification": "84 IDs; all stored gameplay fields compared; 43 existing loot-pool additions, three new chests; all reward keys checked against source IDs; approved ID77 naming exception retained.",
         "status": "scoped-source-data-sync"
       }
     ],

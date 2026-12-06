@@ -66,6 +66,12 @@
       "kind": "targeted-category-sync",
       "coverage": "308 Monsters, existing gameplay fields and five-language names; external renamed references pending.",
       "fullVersionParity": false
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "targeted-category-sync",
+      "coverage": "Chests 1–84, reward keys and quantities, official localization; approved Chest 77 exception retained.",
+      "fullVersionParity": false
     }
   ],
   "sourceCheckpoint": {
@@ -141,6 +147,13 @@
       "wikiCount": 308,
       "scope": "IDs, names, rarity, race, element, growth, base stats, skill and loot keys; five-language names",
       "pending": "Octopus malformed loot token -3; three Skeleton sprite renames and external references; EXP/coins not in existing schema"
+    },
+    "chests": {
+      "lastVerified": "2026-12-06",
+      "sourceCount": 84,
+      "wikiCount": 84,
+      "scope": "IDs 1–84, all existing gameplay fields, reward keys and available official names",
+      "pending": "HeartwoodCache approved Japanese and Russian names unavailable; external Tile Data and quest links pending"
     }
   },
   "explicitExceptions": {

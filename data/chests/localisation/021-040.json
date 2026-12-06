@@ -1,1 +1,182 @@
-{"ExpertSupplyChest1":{"Name":{"en":"Epic Supply Case","zh-CN":"史诗物资匣","zh-TW":"史詩物資匣"}},"ExpertSupplyChest2":{"Name":{"en":"Epic Supply Crate","zh-CN":"史诗物资箱","zh-TW":"史詩物資箱"}},"ExpertSupplyChest3":{"Name":{"en":"Epic Supply Trunk","zh-CN":"史诗物资柜","zh-TW":"史詩物資櫃"}},"ExpertSupplyChest4":{"Name":{"en":"Epic Supply Coffer","zh-CN":"史诗物资宝匣","zh-TW":"史詩物資寶匣"}},"MasterSupplyChest1":{"Name":{"en":"Master Supply Case","zh-CN":"巅峰物资匣","zh-TW":"巔峰物資匣"}},"MasterSupplyChest2":{"Name":{"en":"Master Supply Crate","zh-CN":"巅峰物资箱","zh-TW":"巔峰物資箱"}},"FireUtilityCrate1":{"Name":{"en":"Fire Utility Crate","zh-CN":"火元素宝箱","zh-TW":"火元素寶箱"}},"FireUtilityCrate2":{"Name":{"en":"Fire Utility Coffer","zh-CN":"火元素宝匣","zh-TW":"火元素寶箱"}},"WindUtilityCrate1":{"Name":{"en":"Wind Utility Crate","zh-CN":"风元素宝箱","zh-TW":"風元素寶箱"}},"WindUtilityCrate2":{"Name":{"en":"Wind Utility Coffer","zh-CN":"风元素宝匣","zh-TW":"風元素寶箱"}},"NatureUtilityCrate1":{"Name":{"en":"Nature Utility Crate","zh-CN":"木元素宝箱","zh-TW":"木元素寶箱"}},"NatureUtilityCrate2":{"Name":{"en":"Nature Utility Coffer","zh-CN":"木元素宝匣","zh-TW":"木元素寶箱"}},"ThunderUtilityCrate1":{"Name":{"en":"Thunder Utility Crate","zh-CN":"雷元素宝箱","zh-TW":"雷元素寶箱"}},"ThunderUtilityCrate2":{"Name":{"en":"Thunder Utility Coffer","zh-CN":"雷元素宝匣","zh-TW":"雷元素寶匣"}},"WaterUtilityCrate1":{"Name":{"en":"Water Utility Crate","zh-CN":"水元素宝箱","zh-TW":"水元素寶箱"}},"WaterUtilityCrate2":{"Name":{"en":"Water Utility Coffer","zh-CN":"水元素宝匣","zh-TW":"水元素寶箱"}},"EarthUtilityCrate1":{"Name":{"en":"Earth Utility Crate","zh-CN":"地元素宝箱","zh-TW":"地元素寶箱"}},"EarthUtilityCrate2":{"Name":{"en":"Earth Utility Coffer","zh-CN":"地元素宝匣","zh-TW":"地元素寶箱"}},"LightUtilityCrate1":{"Name":{"en":"Light Utility Crate","zh-CN":"光元素宝箱","zh-TW":"光元素寶箱"}},"LightUtilityCrate2":{"Name":{"en":"Light Utility Coffer","zh-CN":"光元素宝匣","zh-TW":"光元素寶箱"}}}
+{
+  "ExpertSupplyChest1": {
+    "Name": {
+      "en": "Epic Supply Case",
+      "zh-CN": "史诗物资匣",
+      "zh-TW": "史詩物資匣",
+      "ja": "エピック物資小箱",
+      "ru": "Футляр припасов эпического ранга"
+    }
+  },
+  "ExpertSupplyChest2": {
+    "Name": {
+      "en": "Epic Supply Crate",
+      "zh-CN": "史诗物资箱",
+      "zh-TW": "史詩物資箱",
+      "ja": "エピック物資木箱",
+      "ru": "Ящик припасов эпического ранга"
+    }
+  },
+  "ExpertSupplyChest3": {
+    "Name": {
+      "en": "Epic Supply Trunk",
+      "zh-CN": "史诗物资柜",
+      "zh-TW": "史詩物資櫃",
+      "ja": "エピック物資大箱",
+      "ru": "Ларь припасов эпического ранга"
+    }
+  },
+  "ExpertSupplyChest4": {
+    "Name": {
+      "en": "Epic Supply Coffer",
+      "zh-CN": "史诗物资宝匣",
+      "zh-TW": "史詩物資寶匣",
+      "ja": "エピック物資宝匣",
+      "ru": "Ларец припасов эпического ранга"
+    }
+  },
+  "MasterSupplyChest1": {
+    "Name": {
+      "en": "Master Supply Case",
+      "zh-CN": "巅峰物资匣",
+      "zh-TW": "巔峰物資匣",
+      "ja": "マスター物資小箱",
+      "ru": "Футляр припасов высшего ранга"
+    }
+  },
+  "MasterSupplyChest2": {
+    "Name": {
+      "en": "Master Supply Crate",
+      "zh-CN": "巅峰物资箱",
+      "zh-TW": "巔峰物資箱",
+      "ja": "マスター物資木箱",
+      "ru": "Ящик припасов высшего ранга"
+    }
+  },
+  "FireUtilityCrate1": {
+    "Name": {
+      "en": "Fire Utility Crate",
+      "zh-CN": "火元素宝箱",
+      "zh-TW": "火元素寶箱",
+      "ja": "火の道具木箱",
+      "ru": "Ящик предметов огня"
+    }
+  },
+  "FireUtilityCrate2": {
+    "Name": {
+      "en": "Fire Utility Coffer",
+      "zh-CN": "火元素宝匣",
+      "zh-TW": "火元素寶箱",
+      "ja": "火の道具宝匣",
+      "ru": "Ларец предметов огня"
+    }
+  },
+  "WindUtilityCrate1": {
+    "Name": {
+      "en": "Wind Utility Crate",
+      "zh-CN": "风元素宝箱",
+      "zh-TW": "風元素寶箱",
+      "ja": "風の道具木箱",
+      "ru": "Ящик предметов ветра"
+    }
+  },
+  "WindUtilityCrate2": {
+    "Name": {
+      "en": "Wind Utility Coffer",
+      "zh-CN": "风元素宝匣",
+      "zh-TW": "風元素寶箱",
+      "ja": "風の道具宝匣",
+      "ru": "Ларец предметов ветра"
+    }
+  },
+  "NatureUtilityCrate1": {
+    "Name": {
+      "en": "Nature Utility Crate",
+      "zh-CN": "木元素宝箱",
+      "zh-TW": "木元素寶箱",
+      "ja": "自然の道具木箱",
+      "ru": "Ящик предметов природы"
+    }
+  },
+  "NatureUtilityCrate2": {
+    "Name": {
+      "en": "Nature Utility Coffer",
+      "zh-CN": "木元素宝匣",
+      "zh-TW": "木元素寶箱",
+      "ja": "自然の道具宝匣",
+      "ru": "Ларец предметов природы"
+    }
+  },
+  "ThunderUtilityCrate1": {
+    "Name": {
+      "en": "Thunder Utility Crate",
+      "zh-CN": "雷元素宝箱",
+      "zh-TW": "雷元素寶箱",
+      "ja": "雷の道具木箱",
+      "ru": "Ящик предметов молнии"
+    }
+  },
+  "ThunderUtilityCrate2": {
+    "Name": {
+      "en": "Thunder Utility Coffer",
+      "zh-CN": "雷元素宝匣",
+      "zh-TW": "雷元素寶匣",
+      "ja": "雷の道具宝匣",
+      "ru": "Ларец предметов молнии"
+    }
+  },
+  "WaterUtilityCrate1": {
+    "Name": {
+      "en": "Water Utility Crate",
+      "zh-CN": "水元素宝箱",
+      "zh-TW": "水元素寶箱",
+      "ja": "水の道具木箱",
+      "ru": "Ящик предметов воды"
+    }
+  },
+  "WaterUtilityCrate2": {
+    "Name": {
+      "en": "Water Utility Coffer",
+      "zh-CN": "水元素宝匣",
+      "zh-TW": "水元素寶箱",
+      "ja": "水の道具宝匣",
+      "ru": "Ларец предметов воды"
+    }
+  },
+  "EarthUtilityCrate1": {
+    "Name": {
+      "en": "Earth Utility Crate",
+      "zh-CN": "地元素宝箱",
+      "zh-TW": "地元素寶箱",
+      "ja": "土の道具木箱",
+      "ru": "Ящик предметов земли"
+    }
+  },
+  "EarthUtilityCrate2": {
+    "Name": {
+      "en": "Earth Utility Coffer",
+      "zh-CN": "地元素宝匣",
+      "zh-TW": "地元素寶箱",
+      "ja": "土の道具宝匣",
+      "ru": "Ларец предметов земли"
+    }
+  },
+  "LightUtilityCrate1": {
+    "Name": {
+      "en": "Light Utility Crate",
+      "zh-CN": "光元素宝箱",
+      "zh-TW": "光元素寶箱",
+      "ja": "光の道具木箱",
+      "ru": "Ящик предметов света"
+    }
+  },
+  "LightUtilityCrate2": {
+    "Name": {
+      "en": "Light Utility Coffer",
+      "zh-CN": "光元素宝匣",
+      "zh-TW": "光元素寶箱",
+      "ja": "光の道具宝匣",
+      "ru": "Ларец предметов света"
+    }
+  }
+}
