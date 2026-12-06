@@ -5,7 +5,7 @@
     "data/items/101-125.json",
     "data/items/126-150.json",
     "data/items/151-187.json",
-    "data/items/188-194.json"
+    "data/items/188-196.json"
   ],
   "localisationParts": [
     "data/items/localisation/001-050.json",
@@ -13,6 +13,6 @@
     "data/items/localisation/101-125.json",
     "data/items/localisation/126-150.json",
     "data/items/localisation/151-187.json",
-    "data/items/localisation/188-194.json"
+    "data/items/localisation/188-196.json"
   ]
 }

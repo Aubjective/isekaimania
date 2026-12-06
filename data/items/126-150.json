@@ -340,7 +340,7 @@
     "ID": 135,
     "ItemKey": "Monster Snack",
     "Rarity": "Rare",
-    "Type": "BattleItem",
+    "Type": "Consumable",
     "Price": 2500,
     "UseAt": "All",
     "CraftType": "Cook",
@@ -349,9 +349,9 @@
         "Action": "Increase",
         "Value": "Recruit",
         "Multiplier": 50,
-        "Duration": null,
-        "Target": null,
-        "AreaOfEffect": null
+        "Duration": 12,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
       }
     ],
     "CraftMaterials": [
@@ -377,7 +377,7 @@
     "ID": 136,
     "ItemKey": "Monster Snack EX",
     "Rarity": "Epic",
-    "Type": "BattleItem",
+    "Type": "Consumable",
     "Price": 6000,
     "UseAt": "All",
     "CraftType": "Cook",
@@ -386,9 +386,9 @@
         "Action": "Increase",
         "Value": "Recruit",
         "Multiplier": 80,
-        "Duration": null,
-        "Target": null,
-        "AreaOfEffect": null
+        "Duration": 12,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
       }
     ],
     "CraftMaterials": [
@@ -398,7 +398,7 @@
       },
       {
         "ItemKey": "Fire Substance",
-        "Quantity": 2
+        "Quantity": 1
       }
     ]
   },
@@ -406,7 +406,7 @@
     "ID": 137,
     "ItemKey": "Charm Powder",
     "Rarity": "Rare",
-    "Type": "Consumable",
+    "Type": "BattleItem",
     "Price": 2500,
     "UseAt": "All",
     "CraftType": "Cook",
@@ -416,8 +416,8 @@
         "Value": "Recruit",
         "Multiplier": 30,
         "Duration": null,
-        "Target": null,
-        "AreaOfEffect": null
+        "Target": "Enemy",
+        "AreaOfEffect": "O"
       }
     ],
     "CraftMaterials": [
@@ -447,7 +447,7 @@
     "ID": 138,
     "ItemKey": "Charm Powder EX",
     "Rarity": "Epic",
-    "Type": "Consumable",
+    "Type": "BattleItem",
     "Price": 6000,
     "UseAt": "All",
     "CraftType": "Cook",
@@ -457,8 +457,8 @@
         "Value": "Recruit",
         "Multiplier": 50,
         "Duration": null,
-        "Target": null,
-        "AreaOfEffect": null
+        "Target": "Enemy",
+        "AreaOfEffect": "O"
       }
     ],
     "CraftMaterials": [
@@ -468,7 +468,7 @@
       },
       {
         "ItemKey": "Light Substance",
-        "Quantity": 2
+        "Quantity": 1
       }
     ]
   },
@@ -656,7 +656,7 @@
       },
       {
         "ItemKey": "Iron Nails",
-        "Quantity": 2
+        "Quantity": 1
       },
       {
         "ItemKey": "Rope",
@@ -687,10 +687,6 @@
       }
     ],
     "CraftMaterials": [
-      {
-        "ItemKey": "Iron Ingot",
-        "Quantity": 2
-      },
       {
         "ItemKey": "Silver Ingot",
         "Quantity": 1
@@ -742,7 +738,7 @@
       },
       {
         "ItemKey": "Iron Nails",
-        "Quantity": 4
+        "Quantity": 2
       },
       {
         "ItemKey": "Cloth",

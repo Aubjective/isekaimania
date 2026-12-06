@@ -416,7 +416,7 @@
       },
       {
         "ItemKey": "Worm",
-        "Quantity": 10
+        "Quantity": 5
       }
     ]
   },
@@ -444,6 +444,14 @@
         "Duration": null,
         "Target": "Ally",
         "AreaOfEffect": "All"
+      },
+      {
+        "Action": "Decrease",
+        "Value": "Trap",
+        "Multiplier": 1,
+        "Duration": null,
+        "Target": null,
+        "AreaOfEffect": null
       }
     ],
     "CraftMaterials": []
@@ -460,6 +468,14 @@
       {
         "Action": "Increase",
         "Value": "Sea",
+        "Multiplier": 1,
+        "Duration": null,
+        "Target": null,
+        "AreaOfEffect": null
+      },
+      {
+        "Action": "Increase",
+        "Value": "Drop",
         "Multiplier": 1,
         "Duration": null,
         "Target": null,
@@ -884,7 +900,7 @@
       },
       {
         "ItemKey": "Silver Ingot",
-        "Quantity": 2
+        "Quantity": 1
       },
       {
         "ItemKey": "Nature Substance",
@@ -1081,7 +1097,7 @@
       },
       {
         "ItemKey": "Silver Ingot",
-        "Quantity": 2
+        "Quantity": 1
       },
       {
         "ItemKey": "Wind Substance",

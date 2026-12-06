@@ -48,6 +48,12 @@
       "kind": "targeted-category-sync",
       "coverage": "Characters 1–11; Jobs 1–55 through Storm Raider. Exclude Corsair and unready drafts; preserve old sprites. Character displayed localization and job names complete in five languages.",
       "fullVersionParity": false
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "targeted-category-sync",
+      "coverage": "Items 1–196, gameplay fields and five-language name/description localization; external references pending.",
+      "fullVersionParity": false
     }
   ],
   "sourceCheckpoint": {
@@ -102,6 +108,13 @@
       "wikiCount": 55,
       "scope": "IDs 1–55, all existing gameplay fields and five-language names",
       "pending": "Five new sprites; inactive Corsair excluded by user; blank-ID and distant unready concepts excluded"
+    },
+    "items": {
+      "lastVerified": "2026-12-06",
+      "sourceCount": 196,
+      "wikiCount": 196,
+      "scope": "All stored gameplay fields, recipe keys and five-language names/descriptions",
+      "pending": "Military Access Pass external key references; missing sprites; Custody Access Pass tile ID147 pending Tile Data synchronization"
     }
   },
   "explicitExceptions": {

@@ -1,1 +1,594 @@
-{"Sled Wolves":{"Name":{"en":"Sled Wolves","zh-CN":"狼拉雪橇","zh-TW":"狼拉雪橇"},"Description":{"en":"A team of powerful wolves harnessed to a sled, perfect for high-speed travel across frozen snow.","zh-CN":"一队套在雪橇上的强壮狼群，非常适合在冰封雪原上高速穿行。","zh-TW":"一隊套在雪橇上的強壯狼群，非常適合在冰封雪原上高速穿梭。"}},"Boat":{"Name":{"en":"Wooden Boat","zh-CN":"木船","zh-TW":"木船"},"Description":{"en":"A simple wooden boat used for short coastal travel.","zh-CN":"一种用于短途沿海航行的简易木船。","zh-TW":"一種用於短程沿海航行的簡易木船。"}},"Ship":{"Name":{"en":"Sailing Ship","zh-CN":"舰船","zh-TW":"艦船"},"Description":{"en":"A sturdy ship built for long-distance sea travel.","zh-CN":"一艘坚固的木制船，专为远洋航行而建造。","zh-TW":"一艘堅固的木製船，專為遠洋航行而建造。"}},"War Vessel":{"Name":{"en":"War Vessel","zh-CN":"战舰","zh-TW":"戰艦"},"Description":{"en":"A heavily reinforced vessel designed to dominate any sea.","zh-CN":"一艘经过重度加固的战舰，旨在称霸任何海域。","zh-TW":"一艘經過重度加固的戰艦，旨在稱霸任何海域。"}},"Cold Pouch":{"Name":{"en":"Cold Pouch","zh-CN":"冷气袋","zh-TW":"冷氣袋"},"Description":{"en":"A pouch that emits cool air, perfect for hot-land travel.","zh-CN":"一个散发清凉气流的袋子，适合炎热地带旅行。","zh-TW":"一個散發清涼氣流的袋子，適合炎熱地帶旅行。"}},"Hot Pouch":{"Name":{"en":"Hot Pouch","zh-CN":"暖火袋","zh-TW":"暖火袋"},"Description":{"en":"A pouch that emits warm heat, perfect for cold-land travel.","zh-CN":"一个散发温暖热量的袋子，适合寒冷地带旅行。","zh-TW":"一個散發溫暖熱量的袋子，適合寒冷地帶旅行。"}},"Camouflage Cloak":{"Name":{"en":"Camouflage Cloak","zh-CN":"迷彩斗篷","zh-TW":"迷彩斗篷"},"Description":{"en":"A versatile cloak designed to mask your presence in forest and snow environments.","zh-CN":"一件有助于在雪地和森林中隐匿行踪的伪装斗篷。","zh-TW":"有助於在雪地和森林中隱匿行蹤的偽裝斗篷。"}},"Compass":{"Name":{"en":"Compass","zh-CN":"罗盘","zh-TW":"羅盤"},"Description":{"en":"A precision tool designed to guide travelers through lands, steep peaks, and open waters.","zh-CN":"一种有助于在陆地、山脉和海洋中旅行的导航道具。","zh-TW":"一種有助於在陸地、山脈和海洋中旅行的導航道具。"}},"Fishing Rod":{"Name":{"en":"Fishingrod","zh-CN":"鱼竿","zh-TW":"釣竿"},"Description":{"en":"An item that buffs monster encounters and increases drop rates.","zh-CN":"一种能增加怪物遭遇率并提高掉落率的道具。","zh-TW":"一種能增加怪物遭遇率並提高掉落率的道具。"}},"Golem Statue":{"Name":{"en":"Golem Statue","zh-CN":"傀儡雕像","zh-TW":"傀儡雕像"},"Description":{"en":"A mystical totem that strengthens magical warding and accelerates the growth of the wearer.","zh-CN":"一种能增加魔法防御并提升经验值获取的道具。","zh-TW":"一種能增加魔法防禦並提升經驗值獲取的道具。"}},"Golden Turtle Shell":{"Name":{"en":"Golden Turtle Shell","zh-CN":"金龟壳","zh-TW":"金龜殼"},"Description":{"en":"Enhances sea travel efficiency and provides a bonus to all coins collected.","zh-CN":"增加航海行动力，并提升金币获取量。","zh-TW":"增加航海行動力，並提升金幣獲取量。"}},"Slime Kingdom Key":{"Name":{"en":"Slime Kingdom Key","zh-CN":"史莱姆王国之钥","zh-TW":"史萊姆王國之鑰"},"Description":{"en":"A key to open the dungeon gate of the Slime Kingdom.","zh-CN":"开启通往史莱姆王国地牢的大门。","zh-TW":"開啟通往史萊姆王國地牢的大門。"}},"Hunting License":{"Name":{"en":"Hunting Permit","zh-CN":"狩猎许可证","zh-TW":"狩獵許可證"},"Description":{"en":"A permit allowing legal monster hunting.","zh-CN":"允许合法猎杀怪物的许可证。","zh-TW":"允許合法獵殺怪物的許可證。"}},"Vampire Manor Key":{"Name":{"en":"Vampire Manor Key","zh-CN":"吸血鬼庄园钥匙","zh-TW":"吸血鬼莊園鑰匙"},"Description":{"en":"A key to unlock the hidden dungeon entrance in Vampire Manor.","zh-CN":"用于解锁隐藏在吸血鬼庄园中的地牢入口。","zh-TW":"用於解鎖隱藏在吸血鬼莊園中的地牢入口。"}},"Pirates Hideout Map":{"Name":{"en":"Pirates' Hideout Map","zh-CN":"海贼藏卧地图","zh-TW":"海賊藏臥地圖"},"Description":{"en":"A map to guide you to the location of pirates hideout.","zh-CN":"指引你找到海贼藏卧的位点。","zh-TW":"指引你找到海賊藏臥的位點。"}},"Pirate Ship Token":{"Name":{"en":"Pirate Ship Token","zh-CN":"海盗船令牌","zh-TW":"海盜船令牌"},"Description":{"en":"A token marked with the emblem of a pirate ship. Use it to reveal the infamous pirate ship’s location.","zh-CN":"刻有海盗船徽记的令牌。使用后可揭示那艘臭名昭著的海盗船所在的位置。","zh-TW":"刻有海盜船徽記的令牌。使用後可揭示那艘臭名昭著的海盜船所在的位置。"}},"High Nun Necklace":{"Name":{"en":"High Nun's Necklace","zh-CN":"高阶修女的项链","zh-TW":"高階修女的項鍊"},"Description":{"en":"A sacred necklace worn in religious ceremonies.","zh-CN":"宗教仪式中佩戴的神圣项链。","zh-TW":"宗教儀式中所穿戴的神聖項鍊。"}},"Mary Letter":{"Name":{"en":"A Letter for Mary","zh-CN":"玛丽的信件","zh-TW":"瑪麗的信件"},"Description":{"en":"A written message for Mary.","zh-CN":"一封给玛丽的书信","zh-TW":"一封給瑪莉的書信"}},"Lost Grey Cat":{"Name":{"en":"Lost Grey Cat","zh-CN":"走失的宠物：灰色猫","zh-TW":"走失的寵物：灰色貓"},"Description":{"en":"A frightened grey cat that seems to have lost its way. It should be returned to its owner. She seems to afraid of water.","zh-CN":"一只看起来迷路又受惊的灰色小猫，应该尽快将它送回主人身边。她看似很怕水。","zh-TW":"一隻看起來迷路又受驚的灰色小貓，應該盡快將它送回主人身邊。她看似很怕水。"}},"Glowing Crystal":{"Name":{"en":"Glowing Crystal","zh-CN":"光能结晶","zh-TW":"光能結晶"},"Description":{"en":"A crystal infused with condensed light energy.","zh-CN":"蕴含高度光能的结晶，持续散发柔和却强烈的光芒。","zh-TW":"蘊含高度光能的結晶，持續散發柔和卻強烈的光芒。"}},"Broken Glowing Crystal":{"Name":{"en":"Broken Glowing Crystal","zh-CN":"被破坏的光能结晶","zh-TW":"被破壞的光能結晶"},"Description":{"en":"A damaged crystal with most of its light energy dispersed. It no longer attracts creatures.","zh-CN":"被破坏的光能结晶，大部分光芒已经消散，不再吸引生物。","zh-TW":"被破壞的光能結晶，大部分光芒已經消散，不再吸引生物。"}},"Road Guard Stone":{"Name":{"en":"Road Guard Stone","zh-CN":"道路守卫石","zh-TW":"道路守衛石"},"Description":{"en":"A stone guardian marker engraved with ancient runes, used to mark roads that were officially protected in the past.","zh-CN":"一块刻有古老符文的石质守护标记，用来标示曾经被正式纳入守护系统的旧道路。","zh-TW":"一塊刻有古老符文的石質守護標記，用來標示曾經被正式納入守護系統的舊道路。"}},"Stone Oath Fragment":{"Name":{"en":"Stone Oath Fragment","zh-CN":"守护约定碎片","zh-TW":"守護約定碎片"},"Description":{"en":"A fragment broken off from a guardian core, still holding faint protective energy that represents an unbroken ancient vow.","zh-CN":"从守护核心中剥落的碎片，内部仍残留着微弱的守护能量，象征尚未消散的旧约定。","zh-TW":"從守護核心剝落的碎片，內部仍殘留著微弱的守護能量，象徵尚未消散的舊約。"}},"Ignis Key":{"Name":{"en":"Ignis Key","zh-CN":"炎之钥","zh-TW":"炎之鑰"},"Description":{"en":"A key radiating intense heat. It unlocks the sealed entrance to the Fire Golem Dungeon.","zh-CN":"一把散发强烈热量的钥匙，能解开炎魔像地下城入口的封印。","zh-TW":"一把散發強烈熱量的鑰匙，能解開炎魔像地下城入口的封印。"}},"Glacial Key":{"Name":{"en":"Glacial Key","zh-CN":"冰川钥匙","zh-TW":"冰川鑰匙"},"Description":{"en":"An ancient key restored from a frozen warden's seal. It opens the Glacial Vault.","zh-CN":"由冰封守卫的封印残片修复而成的古老钥匙，可打开冰川秘库。","zh-TW":"由冰封守衛的封印殘片修復而成的古老鑰匙，可打開冰川秘庫。"}},"Flora Key":{"Name":{"en":"Flora Key","zh-CN":"自然之钥","zh-TW":"自然之鑰"},"Description":{"en":"A key pulsing with the vitality of nature. It unlocks the sealed entrance to the Nature Golem Dungeon.","zh-CN":"一把涌动着自然生命力的钥匙，能解开自然魔像地下城入口的封印。","zh-TW":"一把湧動著自然生命力的鑰匙，能解開自然魔像地下城入口的封印。"}},"Fulmen Key":{"Name":{"en":"Fulmen Key","zh-CN":"雷之钥","zh-TW":"雷之鑰"},"Description":{"en":"A key crackling with lightning. It unlocks the sealed entrance to the Thunder Golem Dungeon.","zh-CN":"一把缠绕着雷电的钥匙，能解开雷魔像地下城入口的封印。","zh-TW":"一把纏繞著雷電的鑰匙，能解開雷魔像地下城入口的封印。"}},"Ventus Key":{"Name":{"en":"Ventus Key","zh-CN":"风之钥","zh-TW":"風之鑰"},"Description":{"en":"A key surrounded by a restless breeze. It unlocks the sealed entrance to the Wind Golem Dungeon.","zh-CN":"一把被不息微风环绕的钥匙，能解开风魔像地下城入口的封印。","zh-TW":"一把被不息微風環繞的鑰匙，能解開風魔像地下城入口的封印。"}},"Lithos Key":{"Name":{"en":"Lithos Key","zh-CN":"大地之钥","zh-TW":"大地之鑰"},"Description":{"en":"A heavy stone key imbued with the power of earth. It unlocks the sealed entrance to the Earth Golem Dungeon.","zh-CN":"一把蕴含大地之力的沉重石钥匙，能解开大地魔像地下城入口的封印。","zh-TW":"一把蘊含大地之力的沉重石鑰匙，能解開大地魔像地下城入口的封印。"}},"Lux Key":{"Name":{"en":"Lux Key","zh-CN":"光之钥","zh-TW":"光之鑰"},"Description":{"en":"A key shining with sacred light. It unlocks the sealed entrance to the Light Golem Dungeon.","zh-CN":"一把闪耀着神圣光芒的钥匙，能解开光明魔像地下城入口的封印。","zh-TW":"一把閃耀著神聖光芒的鑰匙，能解開光明魔像地下城入口的封印。"}},"Umbra Key":{"Name":{"en":"Umbra Key","zh-CN":"暗之钥","zh-TW":"暗之鑰"},"Description":{"en":"A key veiled in restless shadows. It unlocks the sealed entrance to the Dark Golem Dungeon.","zh-CN":"一把被流动暗影笼罩的钥匙，能解开黑暗魔像地下城入口的封印。","zh-TW":"一把被流動暗影籠罩的鑰匙，能解開黑暗魔像地下城入口的封印。"}},"Grappling Rope":{"Name":{"en":"Grappling Rope","zh-CN":"抓钩绳","zh-TW":"抓鉤繩"},"Description":{"en":"A durable rope designed to assist with movement through dense woods and steep terrain.","zh-CN":"一种高强度的绳索，有助于在森林和山地中穿行。","zh-TW":"一種高強度的繩索，有助於在森林和山地中穿行。"}},"Herbward Lantern":{"Name":{"en":"Herbward Lantern","zh-CN":"驱虫灯","zh-TW":"驅蟲燈"},"Description":{"en":"Emits a gentle herbal smoke that repels insects while traveling through forests.","zh-CN":"散发温和的草药烟雾，在森林中驱赶虫类。","zh-TW":"散發溫和的草藥煙霧，在森林中驅趕蟲類。"}},"Minor Energy Potion":{"Name":{"en":"Minor Energy Potion","zh-CN":"初级能量药水","zh-TW":"初級能量藥水"},"Description":{"en":"Restores a small amount of energy.","zh-CN":"恢复少量的能量。","zh-TW":"恢復少量的能量。"}},"Standard Energy Potion":{"Name":{"en":"Standard Energy Potion","zh-CN":"标准能量药水","zh-TW":"標準能量藥水"},"Description":{"en":"Restores a medium amount of energy.","zh-CN":"恢复適量的能量。","zh-TW":"恢復適量的能量。"}},"Greater Energy Potion":{"Name":{"en":"Greater Energy Potion","zh-CN":"高级能量药水","zh-TW":"高級能量藥水"},"Description":{"en":"Restores a large amount of energy.","zh-CN":"恢复大量的能量。","zh-TW":"恢復大量的能量。"}},"Flight Stabilizer":{"Name":{"en":"Flight Stabilizer","zh-CN":"飞行稳定器","zh-TW":"飛行穩定器"},"Description":{"en":"A precision component that keeps a flying construct stable in violent electrical currents.","zh-CN":"让飞行构造体在强烈电流中保持稳定的精密部件。","zh-TW":"讓飛行構造體在強烈電流中保持穩定的精密部件。"}}}
+{
+  "Sled Wolves": {
+    "Name": {
+      "en": "Sled Wolves",
+      "zh-CN": "狼拉雪橇",
+      "zh-TW": "狼拉雪橇",
+      "ja": "狼ぞり",
+      "ru": "Волчья упряжка"
+    },
+    "Description": {
+      "en": "A team of powerful wolves harnessed to a sled, perfect for high-speed travel across frozen snow.",
+      "zh-CN": "一队套在雪橇上的强壮狼群，非常适合在冰封雪原上高速穿行。",
+      "zh-TW": "一隊套在雪橇上的強壯狼群，非常適合在冰封雪原上高速穿梭。",
+      "ja": "そりにつながれた強力な狼の一隊。凍った雪原を高速で移動するのに最適。",
+      "ru": "Упряжка сильных волков с санями, идеальная для быстрого движения по замёрзшим снегам."
+    }
+  },
+  "Boat": {
+    "Name": {
+      "en": "Wooden Boat",
+      "zh-CN": "木船",
+      "zh-TW": "木船",
+      "ja": "木の舟",
+      "ru": "Деревянная лодка"
+    },
+    "Description": {
+      "en": "A simple wooden boat used for short coastal travel.",
+      "zh-CN": "一种用于短途沿海航行的简易木船。",
+      "zh-TW": "一種用於短程沿海航行的簡易木船。",
+      "ja": "短い沿岸航行に使う簡素な木の舟。",
+      "ru": "Простая деревянная лодка для коротких прибрежных поездок."
+    }
+  },
+  "Ship": {
+    "Name": {
+      "en": "Sailing Ship",
+      "zh-CN": "舰船",
+      "zh-TW": "艦船",
+      "ja": "帆船",
+      "ru": "Парусный корабль"
+    },
+    "Description": {
+      "en": "A sturdy ship built for long-distance sea travel.",
+      "zh-CN": "一艘坚固的木制船，专为远洋航行而建造。",
+      "zh-TW": "一艘堅固的木製船，專為遠洋航行而建造。",
+      "ja": "長距離の海の旅に向けて造られた丈夫な船。",
+      "ru": "Прочный корабль для дальних морских путешествий."
+    }
+  },
+  "War Vessel": {
+    "Name": {
+      "en": "War Vessel",
+      "zh-CN": "战舰",
+      "zh-TW": "戰艦",
+      "ja": "軍艦",
+      "ru": "Военный корабль"
+    },
+    "Description": {
+      "en": "A heavily reinforced vessel designed to dominate any sea.",
+      "zh-CN": "一艘经过重度加固的战舰，旨在称霸任何海域。",
+      "zh-TW": "一艘經過重度加固的戰艦，旨在稱霸任何海域。",
+      "ja": "どんな海でも制するために造られた、強固に補強された艦。",
+      "ru": "Сильно укреплённый корабль для господства в любом море."
+    }
+  },
+  "Cold Pouch": {
+    "Name": {
+      "en": "Cold Pouch",
+      "zh-CN": "冷气袋",
+      "zh-TW": "冷氣袋",
+      "ja": "冷気の袋",
+      "ru": "Мешочек прохлады"
+    },
+    "Description": {
+      "en": "A pouch that emits cool air, perfect for hot-land travel.",
+      "zh-CN": "一个散发清凉气流的袋子，适合炎热地带旅行。",
+      "zh-TW": "一個散發清涼氣流的袋子，適合炎熱地帶旅行。",
+      "ja": "涼しい空気を放つ袋。高温地帯の旅に最適。",
+      "ru": "Мешочек, испускающий прохладный воздух, идеальный для путешествий в жарких землях."
+    }
+  },
+  "Hot Pouch": {
+    "Name": {
+      "en": "Hot Pouch",
+      "zh-CN": "暖火袋",
+      "zh-TW": "暖火袋",
+      "ja": "暖気の袋",
+      "ru": "Мешочек тепла"
+    },
+    "Description": {
+      "en": "A pouch that emits warm heat, perfect for cold-land travel.",
+      "zh-CN": "一个散发温暖热量的袋子，适合寒冷地带旅行。",
+      "zh-TW": "一個散發溫暖熱量的袋子，適合寒冷地帶旅行。",
+      "ja": "暖かな熱を放つ袋。低温地帯の旅に最適。",
+      "ru": "Мешочек, испускающий тепло, идеальный для путешествий в холодных землях."
+    }
+  },
+  "Camouflage Cloak": {
+    "Name": {
+      "en": "Camouflage Cloak",
+      "zh-CN": "迷彩斗篷",
+      "zh-TW": "迷彩斗篷",
+      "ja": "迷彩マント",
+      "ru": "Маскировочный плащ"
+    },
+    "Description": {
+      "en": "A versatile cloak designed to mask your presence in forest and snow environments.",
+      "zh-CN": "一件有助于在雪地和森林中隐匿行踪的伪装斗篷。",
+      "zh-TW": "有助於在雪地和森林中隱匿行蹤的偽裝斗篷。",
+      "ja": "森や雪原で姿を隠すための、用途の広いマント。",
+      "ru": "Универсальный плащ для сокрытия вашего присутствия в лесах и снегах."
+    }
+  },
+  "Compass": {
+    "Name": {
+      "en": "Compass",
+      "zh-CN": "罗盘",
+      "zh-TW": "羅盤",
+      "ja": "方位磁針",
+      "ru": "Компас"
+    },
+    "Description": {
+      "en": "A precision tool designed to guide travelers through lands, steep peaks, and open waters.",
+      "zh-CN": "一种有助于在陆地、山脉和海洋中旅行的导航道具。",
+      "zh-TW": "一種有助於在陸地、山脈和海洋中旅行的導航道具。",
+      "ja": "陸地、険しい山頂、広い海を旅する人を導く精密な道具。",
+      "ru": "Точный инструмент для ориентирования на суше, крутых вершинах и открытой воде."
+    }
+  },
+  "Fishing Rod": {
+    "Name": {
+      "en": "Fishingrod",
+      "zh-CN": "鱼竿",
+      "zh-TW": "釣竿",
+      "ja": "釣り竿",
+      "ru": "Удочка"
+    },
+    "Description": {
+      "en": "An item that buffs monster encounters and increases drop rates.",
+      "zh-CN": "一种能增加怪物遭遇率并提高掉落率的道具。",
+      "zh-TW": "一種能增加怪物遭遇率並提高掉落率的道具。",
+      "ja": "モンスターとの遭遇率とドロップ率を高める道具。",
+      "ru": "Предмет, повышающий частоту встреч с монстрами и шанс выпадения добычи."
+    }
+  },
+  "Golem Statue": {
+    "Name": {
+      "en": "Golem Statue",
+      "zh-CN": "傀儡雕像",
+      "zh-TW": "傀儡雕像",
+      "ja": "ゴーレムの像",
+      "ru": "Статуя голема"
+    },
+    "Description": {
+      "en": "A mystical totem that strengthens magical warding and accelerates the growth of the wearer.",
+      "zh-CN": "一种能增加魔法防御并提升经验值获取的道具。",
+      "zh-TW": "一種能增加魔法防禦並提升經驗值獲取的道具。",
+      "ja": "魔法の守りを強め、持ち主の成長を促す神秘的なトーテム。",
+      "ru": "Мистический тотем, усиливающий магическую защиту и ускоряющий развитие владельца."
+    }
+  },
+  "Golden Turtle Shell": {
+    "Name": {
+      "en": "Golden Turtle Shell",
+      "zh-CN": "金龟壳",
+      "zh-TW": "金龜殼",
+      "ja": "黄金の亀の甲羅",
+      "ru": "Золотой черепаший панцирь"
+    },
+    "Description": {
+      "en": "Enhances sea travel efficiency and provides a bonus to all coins collected.",
+      "zh-CN": "增加航海行动力，并提升金币获取量。",
+      "zh-TW": "增加航海行動力，並提升金幣獲取量。",
+      "ja": "海での移動効率を高め、集めるすべてのコインにボーナスを与える。",
+      "ru": "Повышает эффективность морского перемещения и даёт бонус ко всем собираемым монетам."
+    }
+  },
+  "Slime Kingdom Key": {
+    "Name": {
+      "en": "Slime Kingdom Key",
+      "zh-CN": "史莱姆王国之钥",
+      "zh-TW": "史萊姆王國之鑰",
+      "ja": "スライム王国の鍵",
+      "ru": "Ключ королевства слаймов"
+    },
+    "Description": {
+      "en": "A key to open the dungeon gate of the Slime Kingdom.",
+      "zh-CN": "开启通往史莱姆王国地牢的大门。",
+      "zh-TW": "開啟通往史萊姆王國地牢的大門。",
+      "ja": "スライム王国のダンジョンの門を開く鍵。",
+      "ru": "Ключ от ворот подземелья королевства слаймов."
+    }
+  },
+  "Hunting License": {
+    "Name": {
+      "en": "Hunting Permit",
+      "zh-CN": "狩猎许可证",
+      "zh-TW": "狩獵許可證",
+      "ja": "狩猟許可証",
+      "ru": "Разрешение на охоту"
+    },
+    "Description": {
+      "en": "A permit allowing legal monster hunting.",
+      "zh-CN": "允许合法猎杀怪物的许可证。",
+      "zh-TW": "允許合法獵殺怪物的許可證。",
+      "ja": "合法的なモンスター狩りを認める許可証。",
+      "ru": "Разрешение на законную охоту на монстров."
+    }
+  },
+  "Vampire Manor Key": {
+    "Name": {
+      "en": "Vampire Manor Key",
+      "zh-CN": "吸血鬼庄园钥匙",
+      "zh-TW": "吸血鬼莊園鑰匙",
+      "ja": "吸血鬼の館の鍵",
+      "ru": "Ключ поместья вампира"
+    },
+    "Description": {
+      "en": "A key to unlock the hidden dungeon entrance in Vampire Manor.",
+      "zh-CN": "用于解锁隐藏在吸血鬼庄园中的地牢入口。",
+      "zh-TW": "用於解鎖隱藏在吸血鬼莊園中的地牢入口。",
+      "ja": "吸血鬼の館に隠されたダンジョンの入口を開く鍵。",
+      "ru": "Ключ от скрытого входа в подземелье в Поместье вампира."
+    }
+  },
+  "Pirates Hideout Map": {
+    "Name": {
+      "en": "Pirates' Hideout Map",
+      "zh-CN": "海贼藏卧地图",
+      "zh-TW": "海賊藏臥地圖",
+      "ja": "海賊の隠れ家の地図",
+      "ru": "Карта пиратского убежища"
+    },
+    "Description": {
+      "en": "A map to guide you to the location of pirates hideout.",
+      "zh-CN": "指引你找到海贼藏卧的位点。",
+      "zh-TW": "指引你找到海賊藏臥的位點。",
+      "ja": "海賊の隠れ家まで案内してくれる地図。",
+      "ru": "Карта, ведущая к пиратскому убежищу."
+    }
+  },
+  "Pirate Ship Token": {
+    "Name": {
+      "en": "Pirate Ship Token",
+      "zh-CN": "海盗船令牌",
+      "zh-TW": "海盜船令牌",
+      "ja": "海賊船の印章",
+      "ru": "Жетон пиратского корабля"
+    },
+    "Description": {
+      "en": "A token marked with the emblem of a pirate ship. Use it to reveal the infamous pirate ship’s location.",
+      "zh-CN": "刻有海盗船徽记的令牌。使用后可揭示那艘臭名昭著的海盗船所在的位置。",
+      "zh-TW": "刻有海盜船徽記的令牌。使用後可揭示那艘臭名昭著的海盜船所在的位置。",
+      "ja": "海賊船の紋章が刻まれた印章。使うと、悪名高い海賊船の場所が明らかになる。",
+      "ru": "Жетон с эмблемой пиратского корабля. Используйте, чтобы раскрыть местоположение печально известного пиратского судна."
+    }
+  },
+  "High Nun Necklace": {
+    "Name": {
+      "en": "High Nun's Necklace",
+      "zh-CN": "高阶修女的项链",
+      "zh-TW": "高階修女的項鍊",
+      "ja": "高位修道女の首飾り",
+      "ru": "Ожерелье старшей монахини"
+    },
+    "Description": {
+      "en": "A sacred necklace worn in religious ceremonies.",
+      "zh-CN": "宗教仪式中佩戴的神圣项链。",
+      "zh-TW": "宗教儀式中所穿戴的神聖項鍊。",
+      "ja": "宗教儀式で身につける神聖な首飾り。",
+      "ru": "Священное ожерелье, надеваемое на религиозные церемонии."
+    }
+  },
+  "Mary Letter": {
+    "Name": {
+      "en": "A Letter for Mary",
+      "zh-CN": "玛丽的信件",
+      "zh-TW": "瑪麗的信件",
+      "ja": "メアリーへの手紙",
+      "ru": "Письмо для Мэри"
+    },
+    "Description": {
+      "en": "A written message for Mary.",
+      "zh-CN": "一封给玛丽的书信",
+      "zh-TW": "一封給瑪莉的書信",
+      "ja": "メアリーへの書き置き。",
+      "ru": "Письменное сообщение для Мэри."
+    }
+  },
+  "Lost Grey Cat": {
+    "Name": {
+      "en": "Lost Grey Cat",
+      "zh-CN": "走失的宠物：灰色猫",
+      "zh-TW": "走失的寵物：灰色貓",
+      "ja": "迷子の灰色猫",
+      "ru": "Потерявшаяся серая кошка"
+    },
+    "Description": {
+      "en": "A frightened grey cat that seems to have lost its way. It should be returned to its owner. She seems to afraid of water.",
+      "zh-CN": "一只看起来迷路又受惊的灰色小猫，应该尽快将它送回主人身边。她看似很怕水。",
+      "zh-TW": "一隻看起來迷路又受驚的灰色小貓，應該盡快將它送回主人身邊。她看似很怕水。",
+      "ja": "道に迷ったらしい、怯えた灰色の猫。飼い主に返してあげるべきだ。水を怖がっているようだ。",
+      "ru": "Испуганная серая кошка, которая, похоже, заблудилась. Её стоит вернуть хозяину. Кажется, она боится воды."
+    }
+  },
+  "Glowing Crystal": {
+    "Name": {
+      "en": "Glowing Crystal",
+      "zh-CN": "光能结晶",
+      "zh-TW": "光能結晶",
+      "ja": "光る結晶",
+      "ru": "Светящийся кристалл"
+    },
+    "Description": {
+      "en": "A crystal infused with condensed light energy.",
+      "zh-CN": "蕴含高度光能的结晶，持续散发柔和却强烈的光芒。",
+      "zh-TW": "蘊含高度光能的結晶，持續散發柔和卻強烈的光芒。",
+      "ja": "凝縮された光のエネルギーを宿す結晶。",
+      "ru": "Кристалл, наполненный сгущённой энергией света."
+    }
+  },
+  "Broken Glowing Crystal": {
+    "Name": {
+      "en": "Broken Glowing Crystal",
+      "zh-CN": "被破坏的光能结晶",
+      "zh-TW": "被破壞的光能結晶",
+      "ja": "壊れた光る結晶",
+      "ru": "Разбитый светящийся кристалл"
+    },
+    "Description": {
+      "en": "A damaged crystal with most of its light energy dispersed. It no longer attracts creatures.",
+      "zh-CN": "被破坏的光能结晶，大部分光芒已经消散，不再吸引生物。",
+      "zh-TW": "被破壞的光能結晶，大部分光芒已經消散，不再吸引生物。",
+      "ja": "光のエネルギーの大半が散った、傷ついた結晶。もう生き物を引き寄せない。",
+      "ru": "Повреждённый кристалл, утративший большую часть энергии света. Он больше не привлекает существ."
+    }
+  },
+  "Road Guard Stone": {
+    "Name": {
+      "en": "Road Guard Stone",
+      "zh-CN": "道路守卫石",
+      "zh-TW": "道路守衛石",
+      "ja": "道の守護石",
+      "ru": "Камень дорожной стражи"
+    },
+    "Description": {
+      "en": "A stone guardian marker engraved with ancient runes, used to mark roads that were officially protected in the past.",
+      "zh-CN": "一块刻有古老符文的石质守护标记，用来标示曾经被正式纳入守护系统的旧道路。",
+      "zh-TW": "一塊刻有古老符文的石質守護標記，用來標示曾經被正式納入守護系統的舊道路。",
+      "ja": "古代のルーンを刻んだ石の守護標識。かつて公認の守護下にあった道を示している。",
+      "ru": "Каменный охранный знак с древними рунами, отмечающий дороги, которые прежде находились под официальной защитой."
+    }
+  },
+  "Stone Oath Fragment": {
+    "Name": {
+      "en": "Stone Oath Fragment",
+      "zh-CN": "守护约定碎片",
+      "zh-TW": "守護約定碎片",
+      "ja": "石の誓いの欠片",
+      "ru": "Осколок каменной клятвы"
+    },
+    "Description": {
+      "en": "A fragment broken off from a guardian core, still holding faint protective energy that represents an unbroken ancient vow.",
+      "zh-CN": "从守护核心中剥落的碎片，内部仍残留着微弱的守护能量，象征尚未消散的旧约定。",
+      "zh-TW": "從守護核心剝落的碎片，內部仍殘留著微弱的守護能量，象徵尚未消散的舊約。",
+      "ja": "守護の核から割れ落ちた欠片。かすかな守護の力が残り、破られていない古の誓いを表している。",
+      "ru": "Осколок ядра стража, ещё хранящий слабую защитную энергию и символизирующий нерушимую древнюю клятву."
+    }
+  },
+  "Ignis Key": {
+    "Name": {
+      "en": "Ignis Key",
+      "zh-CN": "炎之钥",
+      "zh-TW": "炎之鑰",
+      "ja": "イグニスの鍵",
+      "ru": "Ключ Игнис"
+    },
+    "Description": {
+      "en": "A key radiating intense heat. It unlocks the sealed entrance to the Fire Golem Dungeon.",
+      "zh-CN": "一把散发强烈热量的钥匙，能解开炎魔像地下城入口的封印。",
+      "zh-TW": "一把散發強烈熱量的鑰匙，能解開炎魔像地下城入口的封印。",
+      "ja": "強烈な熱を放つ鍵。火のゴーレムダンジョンの封印された入口を開く。",
+      "ru": "Ключ, излучающий сильный жар. Открывает запечатанный вход в подземелье огненного голема."
+    }
+  },
+  "Glacial Key": {
+    "Name": {
+      "en": "Glacial Key",
+      "zh-CN": "冰川钥匙",
+      "zh-TW": "冰川鑰匙",
+      "ja": "氷河の鍵",
+      "ru": "Ледниковый ключ"
+    },
+    "Description": {
+      "en": "An ancient key restored from a frozen warden's seal. It opens the Glacial Vault.",
+      "zh-CN": "由冰封守卫的封印残片修复而成的古老钥匙，可打开冰川秘库。",
+      "zh-TW": "由冰封守衛的封印殘片修復而成的古老鑰匙，可打開冰川秘庫。",
+      "ja": "氷結した番人の封印から復元された古の鍵。氷河の秘庫を開く。",
+      "ru": "Древний ключ, восстановленный из печати замёрзшего стража. Открывает Ледниковое хранилище."
+    }
+  },
+  "Flora Key": {
+    "Name": {
+      "en": "Flora Key",
+      "zh-CN": "自然之钥",
+      "zh-TW": "自然之鑰",
+      "ja": "フローラの鍵",
+      "ru": "Ключ Флора"
+    },
+    "Description": {
+      "en": "A key pulsing with the vitality of nature. It unlocks the sealed entrance to the Nature Golem Dungeon.",
+      "zh-CN": "一把涌动着自然生命力的钥匙，能解开自然魔像地下城入口的封印。",
+      "zh-TW": "一把湧動著自然生命力的鑰匙，能解開自然魔像地下城入口的封印。",
+      "ja": "自然の生命力が脈打つ鍵。自然のゴーレムダンジョンの封印された入口を開く。",
+      "ru": "Ключ, пульсирующий жизненной силой природы. Открывает запечатанный вход в подземелье голема природы."
+    }
+  },
+  "Fulmen Key": {
+    "Name": {
+      "en": "Fulmen Key",
+      "zh-CN": "雷之钥",
+      "zh-TW": "雷之鑰",
+      "ja": "フルメンの鍵",
+      "ru": "Ключ Фульмен"
+    },
+    "Description": {
+      "en": "A key crackling with lightning. It unlocks the sealed entrance to the Thunder Golem Dungeon.",
+      "zh-CN": "一把缠绕着雷电的钥匙，能解开雷魔像地下城入口的封印。",
+      "zh-TW": "一把纏繞著雷電的鑰匙，能解開雷魔像地下城入口的封印。",
+      "ja": "稲妻がはじける鍵。雷のゴーレムダンジョンの封印された入口を開く。",
+      "ru": "Ключ, потрескивающий молниями. Открывает запечатанный вход в подземелье голема молнии."
+    }
+  },
+  "Ventus Key": {
+    "Name": {
+      "en": "Ventus Key",
+      "zh-CN": "风之钥",
+      "zh-TW": "風之鑰",
+      "ja": "ウェントゥスの鍵",
+      "ru": "Ключ Вентус"
+    },
+    "Description": {
+      "en": "A key surrounded by a restless breeze. It unlocks the sealed entrance to the Wind Golem Dungeon.",
+      "zh-CN": "一把被不息微风环绕的钥匙，能解开风魔像地下城入口的封印。",
+      "zh-TW": "一把被不息微風環繞的鑰匙，能解開風魔像地下城入口的封印。",
+      "ja": "絶え間ないそよ風に包まれた鍵。風のゴーレムダンジョンの封印された入口を開く。",
+      "ru": "Ключ, окружённый неугомонным ветерком. Открывает запечатанный вход в подземелье голема ветра."
+    }
+  },
+  "Lithos Key": {
+    "Name": {
+      "en": "Lithos Key",
+      "zh-CN": "大地之钥",
+      "zh-TW": "大地之鑰",
+      "ja": "リトスの鍵",
+      "ru": "Ключ Литос"
+    },
+    "Description": {
+      "en": "A heavy stone key imbued with the power of earth. It unlocks the sealed entrance to the Earth Golem Dungeon.",
+      "zh-CN": "一把蕴含大地之力的沉重石钥匙，能解开大地魔像地下城入口的封印。",
+      "zh-TW": "一把蘊含大地之力的沉重石鑰匙，能解開大地魔像地下城入口的封印。",
+      "ja": "大地の力を宿した重い石の鍵。大地のゴーレムダンジョンの封印された入口を開く。",
+      "ru": "Тяжёлый каменный ключ, наполненный силой земли. Открывает запечатанный вход в подземелье земляного голема."
+    }
+  },
+  "Lux Key": {
+    "Name": {
+      "en": "Lux Key",
+      "zh-CN": "光之钥",
+      "zh-TW": "光之鑰",
+      "ja": "ルクスの鍵",
+      "ru": "Ключ Люкс"
+    },
+    "Description": {
+      "en": "A key shining with sacred light. It unlocks the sealed entrance to the Light Golem Dungeon.",
+      "zh-CN": "一把闪耀着神圣光芒的钥匙，能解开光明魔像地下城入口的封印。",
+      "zh-TW": "一把閃耀著神聖光芒的鑰匙，能解開光明魔像地下城入口的封印。",
+      "ja": "神聖な光を放つ鍵。光のゴーレムダンジョンの封印された入口を開く。",
+      "ru": "Ключ, сияющий священным светом. Открывает запечатанный вход в подземелье голема света."
+    }
+  },
+  "Umbra Key": {
+    "Name": {
+      "en": "Umbra Key",
+      "zh-CN": "暗之钥",
+      "zh-TW": "暗之鑰",
+      "ja": "アンブラの鍵",
+      "ru": "Ключ Умбра"
+    },
+    "Description": {
+      "en": "A key veiled in restless shadows. It unlocks the sealed entrance to the Dark Golem Dungeon.",
+      "zh-CN": "一把被流动暗影笼罩的钥匙，能解开黑暗魔像地下城入口的封印。",
+      "zh-TW": "一把被流動暗影籠罩的鑰匙，能解開黑暗魔像地下城入口的封印。",
+      "ja": "絶えず動く影に包まれた鍵。闇のゴーレムダンジョンの封印された入口を開く。",
+      "ru": "Ключ, окутанный беспокойными тенями. Открывает запечатанный вход в подземелье голема тьмы."
+    }
+  },
+  "Grappling Rope": {
+    "Name": {
+      "en": "Grappling Rope",
+      "zh-CN": "抓钩绳",
+      "zh-TW": "抓鉤繩",
+      "ja": "かぎ縄",
+      "ru": "Верёвка с крюком"
+    },
+    "Description": {
+      "en": "A durable rope designed to assist with movement through dense woods and steep terrain.",
+      "zh-CN": "一种高强度的绳索，有助于在森林和山地中穿行。",
+      "zh-TW": "一種高強度的繩索，有助於在森林和山地中穿行。",
+      "ja": "密林や険しい地形での移動を助けるための丈夫なロープ。",
+      "ru": "Прочная верёвка для облегчения движения через густые леса и крутые склоны."
+    }
+  },
+  "Herbward Lantern": {
+    "Name": {
+      "en": "Herbward Lantern",
+      "zh-CN": "驱虫灯",
+      "zh-TW": "驅蟲燈",
+      "ja": "薬草の虫除けランタン",
+      "ru": "Травяной фонарь отпугивания"
+    },
+    "Description": {
+      "en": "Emits a gentle herbal smoke that repels insects while traveling through forests.",
+      "zh-CN": "散发温和的草药烟雾，在森林中驱赶虫类。",
+      "zh-TW": "散發溫和的草藥煙霧，在森林中驅趕蟲類。",
+      "ja": "穏やかな薬草の煙を放ち、森での移動中に虫を遠ざける。",
+      "ru": "Испускает мягкий травяной дым, отпугивающий насекомых при путешествии по лесу."
+    }
+  },
+  "Minor Energy Potion": {
+    "Name": {
+      "en": "Minor Energy Potion",
+      "zh-CN": "初级能量药水",
+      "zh-TW": "初級能量藥水",
+      "ja": "エネルギーポーション（小）",
+      "ru": "Малое зелье энергии"
+    },
+    "Description": {
+      "en": "Restores a small amount of energy.",
+      "zh-CN": "恢复少量的能量。",
+      "zh-TW": "恢復少量的能量。",
+      "ja": "エネルギーを少量回復する。",
+      "ru": "Восстанавливает немного энергии."
+    }
+  },
+  "Standard Energy Potion": {
+    "Name": {
+      "en": "Standard Energy Potion",
+      "zh-CN": "标准能量药水",
+      "zh-TW": "標準能量藥水",
+      "ja": "エネルギーポーション（標準）",
+      "ru": "Стандартное зелье энергии"
+    },
+    "Description": {
+      "en": "Restores a medium amount of energy.",
+      "zh-CN": "恢复適量的能量。",
+      "zh-TW": "恢復適量的能量。",
+      "ja": "エネルギーを適量回復する。",
+      "ru": "Восстанавливает умеренное количество энергии."
+    }
+  },
+  "Greater Energy Potion": {
+    "Name": {
+      "en": "Greater Energy Potion",
+      "zh-CN": "高级能量药水",
+      "zh-TW": "高級能量藥水",
+      "ja": "エネルギーポーション（大）",
+      "ru": "Большое зелье энергии"
+    },
+    "Description": {
+      "en": "Restores a large amount of energy.",
+      "zh-CN": "恢复大量的能量。",
+      "zh-TW": "恢復大量的能量。",
+      "ja": "エネルギーを大量回復する。",
+      "ru": "Восстанавливает много энергии."
+    }
+  },
+  "Flight Stabilizer": {
+    "Name": {
+      "en": "Flight Stabilizer",
+      "zh-CN": "飞行稳定器",
+      "zh-TW": "飛行穩定器",
+      "ja": "飛行安定装置",
+      "ru": "Стабилизатор полёта"
+    },
+    "Description": {
+      "en": "A precision component that keeps a flying construct stable in violent electrical currents.",
+      "zh-CN": "让飞行构造体在强烈电流中保持稳定的精密部件。",
+      "zh-TW": "讓飛行構造體在強烈電流中保持穩定的精密部件。",
+      "ja": "激しい電流の中でも飛行する構造体を安定させる精密部品。",
+      "ru": "Точная деталь, стабилизирующая летящий конструкт в мощных электрических потоках."
+    }
+  }
+}

@@ -184,7 +184,7 @@
   },
   {
     "ID": 194,
-    "ItemKey": "Military Access Seal",
+    "ItemKey": "Military Access Pass",
     "Rarity": "Rare",
     "Type": "KeyItem",
     "Price": 0,
@@ -201,5 +201,66 @@
       }
     ],
     "CraftMaterials": []
+  },
+  {
+    "ID": 195,
+    "ItemKey": "Custody Access Pass",
+    "Rarity": "Common",
+    "Type": "KeyItem",
+    "Price": 0,
+    "UseAt": "All",
+    "CraftType": "None",
+    "Units": [
+      {
+        "Action": "Unlock",
+        "Value": "TileData",
+        "Multiplier": 147,
+        "Duration": null,
+        "Target": null,
+        "AreaOfEffect": null
+      }
+    ],
+    "CraftMaterials": []
+  },
+  {
+    "ID": 196,
+    "ItemKey": "Herbal Dressing",
+    "Rarity": "Uncommon",
+    "Type": "BattleItem",
+    "Price": 900,
+    "UseAt": "All",
+    "CraftType": "Craft",
+    "Units": [
+      {
+        "Action": "Heal",
+        "Value": "Normal",
+        "Multiplier": 700,
+        "Duration": null,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      },
+      {
+        "Action": "Dispel",
+        "Value": "Poison",
+        "Multiplier": null,
+        "Duration": null,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      }
+    ],
+    "CraftMaterials": [
+      {
+        "ItemKey": "Cloth",
+        "Quantity": 1
+      },
+      {
+        "ItemKey": "Herb",
+        "Quantity": 2
+      },
+      {
+        "ItemKey": "Drinking Water",
+        "Quantity": 1
+      }
+    ]
   }
 ]

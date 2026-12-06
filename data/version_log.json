@@ -249,6 +249,14 @@
       "status": "scoped",
       "summary": "Characters and Jobs synchronized with approved ID-backed source scope. Added Cindy Becker and five jobs (Royal Knight through Storm Raider), removed inactive Corsair, corrected Marauder and Sky Bandit active skill assignments, synchronized official name localization.",
       "notes": "Character displayed Name/Time/Background complete in five languages; ten source Traditional Chinese reincarnation descriptions absent. Job localization 55 × 5 complete, Botanist mapped to official Verdant Adept key by matching English display name. Five new job sprites pending. Full game parity not asserted."
+    },
+    {
+      "date": "2026-12-06",
+      "wikiVersion": "1.0",
+      "type": "targeted_category_sync",
+      "status": "scoped",
+      "summary": "Items IDs 1–196 synchronized, including food balance, scroll duration, recruitment items, recipes, Military Access Pass rename and two additions. Official names and descriptions in five languages.",
+      "notes": "Custody Access Pass unlock target tile ID147 pending Tile Data sync; sprite and external item-key references require follow-up. Blank-ID drafts excluded; full game parity not asserted."
     }
   ],
   "publicStatus": {
@@ -260,6 +268,7 @@
     ],
     "sheetsVersion": "1.2.2",
     "updated": [
+      "Synchronized 196 Items with confirmed source gameplay fields and five-language names and descriptions.",
       "Synchronized 11 Characters and 55 Jobs with confirmed source data, including five-language displayed character text and job names.",
       "Reviewed completed Ver Log rows through 1.2.2 against the last recorded 1.2.0 review; no gameplay JSON synchronization was claimed.",
       "Reconciled prior quest/event publication decisions and linked a permanent incremental audit checkpoint."
@@ -274,6 +283,7 @@
   },
   "publicSections": {
     "updated": [
+      "Synchronized 196 Items with confirmed source gameplay fields and five-language names and descriptions.",
       "Synchronized 11 Characters and 55 Jobs with confirmed source data, including five-language displayed character text and job names.",
       "Reviewed completed Ver Log rows through 1.2.2 against the last recorded 1.2.0 review; no gameplay JSON synchronization was claimed.",
       "Reconciled prior quest/event publication decisions and linked a permanent incremental audit checkpoint."
@@ -442,6 +452,12 @@
         "date": "2026-12-06",
         "scope": "Characters and Jobs",
         "verification": "11 character IDs and 55 approved job IDs, all stored gameplay fields compared; five-language displayed character fields and job names populated. Corsair excluded by explicit decision, ID51 Royal Knight. Marauder Ground Assault, Sky Bandit Sky Assault. Five job sprites pending.",
+        "status": "scoped-source-data-sync"
+      },
+      {
+        "date": "2026-12-06",
+        "scope": "Items",
+        "verification": "196 ID-backed items; all stored gameplay fields and recipe keys checked, 196 names and descriptions in five languages; tile ID147 pending.",
         "status": "scoped-source-data-sync"
       }
     ],
