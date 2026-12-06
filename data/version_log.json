@@ -295,17 +295,25 @@
       "status": "scoped",
       "summary": "Synchronized 84 Tile Areas; nine existing layouts updated and Area 84 added, including Old Waystation and Old Freight Tunnel.",
       "notes": "All 84 12×12 grids and numbered Tile Data references checked against source. Existing blank connection representation retained. Force Include outside existing schema (Area78 value21); no dedicated TileArea localization tab. Unnumbered drafts excluded."
+    },
+    {
+      "date": "2026-12-06",
+      "type": "targeted_category_sync",
+      "status": "scoped",
+      "summary": "Adventure Map synchronized to 16 Main Quest groups and 89 quests; added The Village That Couldn't Leave (349–354), updated unlock links and Messenger references, refreshed official five-language quest titles and descriptions.",
+      "notes": "Witch Hunters blank-ID chapter excluded. Existing quest format retained; source malformed Baron reward separator and Russian template irregularities retained pending clarification. No full game parity claim."
     }
   ],
   "publicStatus": {
     "asOf": "2026-12-06",
-    "summary": "Characters and Jobs synchronized within approved scope. Other categories and full game-version parity remain under review.",
+    "summary": "Confirmed catalogue and Adventure Map updates synchronized within scoped data fields; non-main quests and outstanding source discrepancies remain under review.",
     "ongoing": [
-      "Verify source 1.2.1–1.2.2 additions in items, equipment, chests and relevant quest groups against the established Wiki scope.",
-      "Skill descriptions, mechanics and delivery remain separately ongoing."
+      "Skill descriptions, mechanics and delivery remain separately ongoing.",
+      "Verify remaining eligible non-main quest groups."
     ],
-    "sheetsVersion": "1.2.2",
+    "sheetsVersion": "1.3.2",
     "updated": [
+      "Synchronized 16 Adventure Map chapters and 89 Main Quests.",
       "Synchronized 84 Tile Areas and their map layouts.",
       "Synchronized 147 Tile Data records and available official localized names.",
       "Synchronized 84 Chests, including new reward pools and available official names.",
@@ -326,6 +334,7 @@
   },
   "publicSections": {
     "updated": [
+      "Synchronized 16 Adventure Map chapters and 89 Main Quests.",
       "Synchronized 84 Tile Areas and their map layouts.",
       "Synchronized 147 Tile Data records and available official localized names.",
       "Synchronized 84 Chests, including new reward pools and available official names.",
@@ -337,8 +346,8 @@
       "Reconciled prior quest/event publication decisions and linked a permanent incremental audit checkpoint."
     ],
     "ongoing": [
-      "Verify source 1.2.1–1.2.2 additions in items, equipment, chests and relevant quest groups against the established Wiki scope.",
-      "Skill descriptions, mechanics and delivery remain separately ongoing."
+      "Skill descriptions, mechanics and delivery remain separately ongoing.",
+      "Verify remaining eligible non-main quest groups."
     ],
     "excluded": [
       "Universal/system events, dialogue transcripts, blank-ID drafts and unverified objectives/conditions.",
@@ -536,6 +545,12 @@
         "date": "2026-12-06",
         "scope": "Tile Areas",
         "verification": "84 numbered 12×12 layouts; nine existing maps and Area84 updated; zero unresolved numbered Tile Data keys.",
+        "status": "scoped-source-data-sync"
+      },
+      {
+        "date": "2026-12-06",
+        "scope": "Adventure Map",
+        "verification": "16 groups, 89 numbered Main Quests; existing 83 compared across stored fields; six new quests and official names/descriptions imported; blank-ID Witch Hunters excluded.",
         "status": "scoped-source-data-sync"
       }
     ],

@@ -2166,7 +2166,7 @@
     "en": "The Sticky Welcome",
     "zh": "黏糊糊的“欢迎”",
     "zh-Hant": "黏糊糊的“歡迎”",
-    "ja": "ねばねばの歓迎",
+    "ja": "ねばねばの歡迎",
     "ru": "Липкое приветствие"
   },
   "MainQuestSlimeStoryTheCleanup": {
@@ -5799,82 +5799,182 @@
     "en": "The Silent Signal",
     "zh": "沉默的信号",
     "zh-Hant": "沉默的訊號",
-    "ja": "沈黙の合図"
+    "ja": "沈黙の合図",
+    "ru": "Безмолвный сигнал"
   },
   "MainQuestBaronMabonAnswerTheMessenger": {
     "en": "Answer the Messenger",
     "zh": "答复信使",
     "zh-Hant": "答覆信使",
-    "ja": "伝令に応える"
+    "ja": "伝令に応える",
+    "ru": "Ответить гонцу"
   },
   "MainQuestBaronMabonAnswerTheMessengerDescription": {
     "en": "Head to {0} in Area {1} and speak with {2}. Make a {3} to conceal your presence as you venture through the perilous forest.",
     "zh": "前往区域{1}的{0}，与{2}交谈。制作{3}，借助它的掩护穿过危机四伏的森林。",
     "zh-Hant": "前往區域{1}的{0}，與{2}交談。製作{3}，借助它的掩護穿過危機四伏的森林。",
-    "ja": "エリア{1}の{0}へ向かい、{2}と話そう。{3}を作り、その力で気配を隠しながら、危険に満ちた森を抜けよう。"
+    "ja": "エリア{1}の{0}へ向かい、{2}と話そう。{3}を作り、その力で気配を隠しながら、危険に満ちた森を抜けよう。",
+    "ru": "Отправляйтесь в {0} (область {1}) и поговорите с {2}. Изготовьте {3}, чтобы скрыть своё присутствие и пройти через опасный лес."
   },
   "MainQuestBaronMabonStopTheScout": {
     "en": "The Missing Patrol",
     "zh": "失踪的巡逻队",
     "zh-Hant": "失蹤的巡邏隊",
-    "ja": "消えた巡回隊"
+    "ja": "消えた巡回隊",
+    "ru": "Пропавший патруль"
   },
   "MainQuestBaronMabonStopTheScoutDescription": {
     "en": "Head to {0} in Area {1} and investigate the strange occurrences along the way.",
     "zh": "前往区域{1}的{0}，调查这一路上发生的异常事件。",
     "zh-Hant": "前往區域{1}的{0}，調查這一路上發生的異常事件。",
-    "ja": "エリア{1}の{0}へ向かい、道中で起きた異変を調査しよう。"
+    "ja": "エリア{1}の{0}へ向かい、道中で起きた異変を調査しよう。",
+    "ru": "Отправляйтесь в {0} (область {1}) и расследуйте странные происшествия по пути."
   },
   "MainQuestBaronMabonEnterTheFortress": {
     "en": "The Silent Castle",
     "zh": "沉默的城堡",
     "zh-Hant": "沉默的城堡",
-    "ja": "静かな城"
+    "ja": "静かな城",
+    "ru": "Безмолвный замок"
   },
   "MainQuestBaronMabonEnterTheFortressDescription": {
     "en": "Go to {0} (Area {1}) and speak with {2}. Help him fight off the out-of-control soldiers, investigate their strange movements, and check the military horn in the castle storeroom.",
     "zh": "前往区域{1}的{0}与{2}交谈，协助他击退失控的士兵，调查士兵异常的行动，并检查城堡库房里的军用号角。",
     "zh-Hant": "前往區域{1}的{0}與{2}交談，協助他擊退失控的士兵，調查士兵異常的行動，並檢查城堡庫房裡的軍用號角。",
     "ja": "エリア{1}の{0}へ向かい、{2}と話す。彼と共に暴走した兵士たちを撃退し、不審な動きを調査して、城の倉庫にある軍用の角笛を確認する。",
-    "ru": "Отправляйтесь к объекту {0} (область {1}) и поговорите с {2}. Помогите ему сдержать патруль гарнизона и выясните, что тянет солдат к замку."
+    "ru": "Отправляйтесь в {0} (область {1}) и поговорите с {2}. Помогите ему отбиться от вышедших из-под контроля солдат, расследуйте их странные действия и проверьте военный рог в замковой кладовой."
   },
   "MainQuestBaronMabonDisableTheRelay": {
     "en": "The Black Transmitter",
     "zh": "黑色传声片",
     "zh-Hant": "黑色傳聲片",
-    "ja": "黒い伝声板"
+    "ja": "黒い伝声板",
+    "ru": "Чёрная сигнальная пластина"
   },
   "MainQuestBaronMabonDisableTheRelayDescription": {
     "en": "Head to {1} in Area {2} and speak with the repairman, {0}. Then prepare a {3} and return to {1} in Area {2} to hand it over to him.",
     "zh": "前往区域{2}的{1}找到维修工{0}，与他交谈，随后准备一个{3}，准备好后返回区域{2}的{1}交给他。",
     "zh-Hant": "前往區域{2}的{1}找到維修工{0}，與他交談，隨後準備一個{3}，準備好後返回區域{2}的{1}交給他。",
-    "ja": "エリア{2}の{1}へ向かい、修理工の{0}を見つけて話そう。その後、{3}を1つ用意し、エリア{2}の{1}に戻って彼に渡そう。"
+    "ja": "エリア{2}の{1}へ向かい、修理工の{0}を見つけて話そう。その後、{3}を1つ用意し、エリア{2}の{1}に戻って彼に渡そう。",
+    "ru": "Отправляйтесь в {1} (область {2}) и поговорите с ремонтником {0}. {3}атем подготовьте {3} и вернитесь в {2} (область {2}), чтобы передать его ремонтнику."
   },
   "MainQuestBaronMabonRecoverTheMilitaryHorn": {
     "en": "Path to the Old Garrison Dungeon",
     "zh": "通往旧驻军地下城",
     "zh-Hant": "通往舊駐軍地下城",
-    "ja": "旧守備隊地下施設への道"
+    "ja": "旧守備隊地下施設への道",
+    "ru": "Путь в подземелье старого гарнизона"
   },
   "MainQuestBaronMabonRecoverTheMilitaryHornDescription": {
     "en": "At {0} (Area {1}), inspect the old quartermaster's records with {2} and obtain {3}.",
     "zh": "在区域{1}的{0}与{2}一起检查旧军需官的记录，并取得{3}。",
     "zh-Hant": "在區域{1}的{0}與{2}一起檢查舊軍需官的紀錄，並取得{3}。",
     "ja": "エリア{1}の{0}で{2}と共に旧兵站係の記録を調べ、{3}を入手する。",
-    "ru": "В {0} (область {1}) изучите старые записи интенданта вместе с {2} и получите {3}. {3}атем войдите в {4} (область {5}) и победите {6}."
+    "ru": "В {0} (область {1}) изучите старые записи интенданта вместе с {2} и получите {3}."
   },
   "MainQuestBaronMabonReportToVillageMessenger": {
     "en": "Former Comrades, Final Confrontation",
     "zh": "昔日战友，最终对决",
     "zh-Hant": "昔日戰友，最終對決",
     "ja": "かつての戦友、最後の対決",
-    "ru": "Доложить деревенскому гонцу"
+    "ru": "Бывшие соратники: Последнее противостояние"
   },
   "MainQuestBaronMabonReportToVillageMessengerDescription": {
     "en": "Enter {0} (Area {1}) and defeat {2}. Then return to {3} (Area {4}) and report to {5}.",
     "zh": "进入区域{1}的{0}，击败{2}。随后返回区域{4}的{3}，向{5}汇报。",
     "zh-Hant": "進入區域{1}的{0}，擊敗{2}。隨後返回區域{4}的{3}，向{5}匯報。",
     "ja": "エリア{1}の{0}に入り、{2}を倒す。その後、エリア{4}の{3}に戻り、{5}に報告する。",
-    "ru": "Вернитесь в {0} (область {1}) и поговорите с {2}."
+    "ru": "Войдите в {0} (область {1}) и победите {2}. Затем вернитесь в {3} (область {4}) и доложите {5}."
+  },
+  "MainQuestElvenHealerTheFirstJourney": {
+    "en": "The First Journey",
+    "zh": "第一次远行",
+    "zh-Hant": "第一次遠行",
+    "ja": "初めての旅",
+    "ru": "Первое путешествие"
+  },
+  "MainQuestElvenHealerTheVillageThatCouldntLeave": {
+    "en": "The Village That Couldn't Leave",
+    "zh": "出不了院的村庄",
+    "zh-Hant": "出不了院的村莊",
+    "ja": "退院できない村",
+    "ru": "Деревня, из которой нельзя уйти"
+  },
+  "MainQuestElvenHealerTheFirstJourneyDescription": {
+    "en": "Return to {1} in Area {0}. Help {2} arrange the patients' journey home, then see off {3} and the escort outside the clinic.",
+    "zh": "返回区域{0}的{1}，与{2}安排康复者返乡，并在诊所外为{3}和护送队伍送行。",
+    "zh-Hant": "返回區域{0}的{1}，與{2}安排康復者返鄉，並在診所外為{3}和護送隊伍送行。",
+    "ja": "エリア{0}の{1}に戻り、{2}と患者たちの帰郷を手配する。その後、診療所の外で{3}と護送隊を見送る。",
+    "ru": "Вернитесь в {1}, область {0}. Помогите {2} подготовить возвращение выздоровевших домой, затем проводите {3} и сопровождение у лечебницы."
+  },
+  "MainQuestElvenHealerTheRightToLeave": {
+    "en": "The Right to Leave",
+    "zh": "离开的权利",
+    "zh-Hant": "離開的權利",
+    "ja": "旅立つ権利",
+    "ru": "Право уйти"
+  },
+  "MainQuestElvenHealerTheRightToLeaveDescription": {
+    "en": "Enter {1} in Area {0} to investigate the old freight route. Deal with the monsters along the way and determine whether the recovered patients can use it to return home.",
+    "zh": "进入区域{0}的{1}调查旧货运路线，处理沿途魔物，并确认康复者能否从这里返乡。",
+    "zh-Hant": "進入區域{0}的{1}調查舊貨運路線，處理沿途魔物，並確認康復者能否從這裡返鄉。",
+    "ja": "エリア{0}の{1}に入り、旧貨物ルートを調べる。道中の魔物を退け、回復した患者たちが帰郷に使えるか確かめる。",
+    "ru": "Войдите в {1}, область {0}, и исследуйте старый грузовой маршрут. Разберитесь с чудовищами по пути и выясните, смогут ли выздоровевшие вернуться здесь домой."
+  },
+  "MainQuestElvenHealerTheOldFreightRoute": {
+    "en": "The Old Freight Route",
+    "zh": "旧货运路线",
+    "zh-Hant": "舊貨運路線",
+    "ja": "古い貨物ルート",
+    "ru": "Старый грузовой путь"
+  },
+  "MainQuestElvenHealerTheOldFreightRouteDescription": {
+    "en": "Discuss the route home with {2} at {1} in Area {0}. Investigate the old freight tunnel entrance at {3} in the same area and deal with the nearby monsters.",
+    "zh": "前往区域{0}的{1}与{2}商量返乡路线，再到同区域的{3}调查旧货运地道入口，处理附近的魔物。",
+    "zh-Hant": "前往區域{0}的{1}與{2}商量返鄉路線，再到同區域的{3}調查舊貨運地道入口，處理附近的魔物。",
+    "ja": "エリア{0}の{1}で{2}と帰郷ルートを相談し、同じエリアの{3}で旧貨物地下道の入口を調べ、付近の魔物を退ける。",
+    "ru": "Обсудите путь домой с {2} в {1}, область {0}. Затем исследуйте вход в старый грузовой туннель в {3} той же области и разберитесь с чудовищами поблизости."
+  },
+  "MainQuestElvenHealerThePatientsWhoStayed": {
+    "en": "The Patients Who Stayed",
+    "zh": "留下的病人",
+    "zh-Hant": "留下的病人",
+    "ja": "残った患者たち",
+    "ru": "Пациенты, которые остались"
+  },
+  "MainQuestElvenHealerThePatientsWhoStayedDescription": {
+    "en": "Return to {1} in Area {0} and speak with {2}. Prepare {3} {4} and deliver them to the clinic. During the delivery, hear {5}'s account of her mother's past.",
+    "zh": "返回区域{0}的{1}与{2}交谈。准备{3}份{4}并交回诊所，交付时听{5}讲述母亲的往事。",
+    "zh-Hant": "返回區域{0}的{1}與{2}交談。準備{3}份{4}並交回診所，交付時聽{5}講述母親的往事。",
+    "ja": "エリア{0}の{1}に戻って{2}と話す。{4}を{3}個用意して診療所に届け、そこで{5}から母親の過去について話を聞く。",
+    "ru": "Вернитесь в {1}, область {0}, и поговорите с {2}. Подготовьте {4} в количестве {3} и отнесите в лечебницу. При передаче выслушайте рассказ {5} о прошлом её матери."
+  },
+  "MainQuestElvenHealerTheMissingMedicine": {
+    "en": "The Missing Medicine",
+    "zh": "失窃的药品",
+    "zh-Hant": "失竊的藥品",
+    "ja": "盗まれた薬",
+    "ru": "Пропавшие лекарства"
+  },
+  "MainQuestElvenHealerTheMissingMedicineDescription": {
+    "en": "Return to {1} in Area {0} and report to {2}. Then investigate the missing medicine at {4} in Area {3}.",
+    "zh": "返回区域{0}的{1}向{2}汇报，再前往区域{3}的{4}追查失窃药品。",
+    "zh-Hant": "返回區域{0}的{1}向{2}彙報，再前往區域{3}的{4}追查失竊藥品。",
+    "ja": "エリア{0}の{1}に戻って{2}に報告し、エリア{3}の{4}で盗まれた薬を調べる。",
+    "ru": "Вернитесь в {1}, область {0}, и доложите {2}. Затем разыщите пропавшие лекарства в {4}, область {3}."
+  },
+  "MainQuestElvenHealerTheMissingLamb": {
+    "en": "The Missing Lamb",
+    "zh": "走失的小羊",
+    "zh-Hant": "走失的小羊",
+    "ja": "迷子の子羊",
+    "ru": "Пропавший ягнёнок"
+  },
+  "MainQuestElvenHealerTheMissingLambDescription": {
+    "en": "Speak with {2} at {1} in Area {0}, then rescue {4} at {3} in the same area.",
+    "zh": "前往区域{0}的{1}与{2}交谈，再到同区域的{3}救出{4}。",
+    "zh-Hant": "前往區域{0}的{1}與{2}交談，再到同區域的{3}救出{4}。",
+    "ja": "エリア{0}の{1}で{2}と話し、同じエリアの{3}で{4}を助ける。",
+    "ru": "Поговорите с {2} в {1}, область {0}, затем спасите {4} в {3} той же области."
   }
 }

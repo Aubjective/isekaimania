@@ -84,6 +84,12 @@
       "kind": "targeted-category-sync",
       "coverage": "Tile Areas 1–84; grid, metadata, tile references; drafts excluded.",
       "fullVersionParity": false
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "targeted-category-sync",
+      "coverage": "Adventure Map 16 groups, 89 Main Quests; 349–354 included, Witch Hunters drafts excluded.",
+      "fullVersionParity": false
     }
   ],
   "sourceCheckpoint": {
@@ -102,10 +108,11 @@
         "MainQuest"
       ],
       "policy": "Main Quests are Adventure Map only, never counted as missing from Quests tab",
-      "lastVerified": "2026-10-20",
-      "verifiedScope": "15 groups, 83 quests compared in source fields",
-      "newSourceCandidateIds": "349-360",
-      "newSourceStatus": "not yet audited for publication or synchronised"
+      "lastVerified": "2026-12-06",
+      "verifiedScope": "16 groups, 89 Main Quests, stored gameplay fields and official five-language titles/descriptions",
+      "newSourceCandidateIds": "349–354",
+      "newSourceStatus": "synchronized; unnumbered Witch Hunters excluded",
+      "pending": "Existing Baron malformed outcome separator/Russian source template anomalies; browser rendering not verified"
     },
     "quests": {
       "sourceKinds": [

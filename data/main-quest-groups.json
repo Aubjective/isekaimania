@@ -20,6 +20,11 @@
     "file": "MainQuestEarthGolemTheShiftingFoundation.json"
   },
   {
+    "key": "MainQuestElvenHealerTheVillageThatCouldntLeave",
+    "questCount": 6,
+    "file": "MainQuestElvenHealerTheVillageThatCouldntLeave.json"
+  },
+  {
     "key": "MainQuestFireGolemTheBurningMountain",
     "questCount": 5,
     "file": "MainQuestFireGolemTheBurningMountain.json"

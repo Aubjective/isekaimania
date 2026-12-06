@@ -60,7 +60,7 @@
       "mainQuestImage": "Luffby",
       "mainQuestImageType": "Monster",
       "locked": false,
-      "unlockQuestId": null,
+      "unlockQuestId": "354",
       "getFragment": "Luffby",
       "specialeventRateupTileData": "ElementalGrassLandA",
       "specialeventRateupTileArea": 69

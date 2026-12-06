@@ -123,7 +123,7 @@
       "mainQuestImage": "Goblin Enforcer",
       "mainQuestImageType": "Monster",
       "locked": false,
-      "unlockQuestId": null,
+      "unlockQuestId": "354",
       "getFragment": "Goblin Enforcer",
       "specialeventRateupTileData": "GoblinMountain",
       "specialeventRateupTileArea": 14
