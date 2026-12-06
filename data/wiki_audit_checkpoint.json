@@ -54,6 +54,12 @@
       "kind": "targeted-category-sync",
       "coverage": "Items 1–196, gameplay fields and five-language name/description localization; external references pending.",
       "fullVersionParity": false
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "targeted-category-sync",
+      "coverage": "127 Equipment records, all stored gameplay fields and five-language localization; ID120 absent in source; two sprites pending.",
+      "fullVersionParity": false
     }
   ],
   "sourceCheckpoint": {
@@ -115,6 +121,13 @@
       "wikiCount": 196,
       "scope": "All stored gameplay fields, recipe keys and five-language names/descriptions",
       "pending": "Military Access Pass external key references; missing sprites; Custody Access Pass tile ID147 pending Tile Data synchronization"
+    },
+    "equipments": {
+      "lastVerified": "2026-12-06",
+      "sourceCount": 127,
+      "wikiCount": 127,
+      "scope": "IDs 1–128 excluding 120; gameplay fields, recipe keys and five-language names/descriptions",
+      "pending": "Field Healer's Pouch and Smuggler's Sash sprites pending at inspection; blank-ID concepts excluded"
     }
   },
   "explicitExceptions": {

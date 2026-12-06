@@ -257,6 +257,14 @@
       "status": "scoped",
       "summary": "Items IDs 1–196 synchronized, including food balance, scroll duration, recruitment items, recipes, Military Access Pass rename and two additions. Official names and descriptions in five languages.",
       "notes": "Custody Access Pass unlock target tile ID147 pending Tile Data sync; sprite and external item-key references require follow-up. Blank-ID drafts excluded; full game parity not asserted."
+    },
+    {
+      "date": "2026-12-06",
+      "wikiVersion": "1.0",
+      "type": "targeted_category_sync",
+      "status": "scoped",
+      "summary": "Synchronized 127 confirmed Equipment records (IDs 1–128 excluding absent 120). Added Field Healer's Pouch and Smuggler's Sash; corrected Terra Staff recipe and Goblin Pendant monster encounter amount. Imported official five-language names and descriptions.",
+      "notes": "All stored gameplay fields compared; recipe keys checked against current Items and Equipment. Two sprites pending at inspection. Blank-ID concepts excluded. No full game parity claim."
     }
   ],
   "publicStatus": {
@@ -268,6 +276,7 @@
     ],
     "sheetsVersion": "1.2.2",
     "updated": [
+      "Synchronized 127 Equipment records, balance and recipe corrections, and five-language names and descriptions.",
       "Synchronized 196 Items with confirmed source gameplay fields and five-language names and descriptions.",
       "Synchronized 11 Characters and 55 Jobs with confirmed source data, including five-language displayed character text and job names.",
       "Reviewed completed Ver Log rows through 1.2.2 against the last recorded 1.2.0 review; no gameplay JSON synchronization was claimed.",
@@ -283,6 +292,7 @@
   },
   "publicSections": {
     "updated": [
+      "Synchronized 127 Equipment records, balance and recipe corrections, and five-language names and descriptions.",
       "Synchronized 196 Items with confirmed source gameplay fields and five-language names and descriptions.",
       "Synchronized 11 Characters and 55 Jobs with confirmed source data, including five-language displayed character text and job names.",
       "Reviewed completed Ver Log rows through 1.2.2 against the last recorded 1.2.0 review; no gameplay JSON synchronization was claimed.",
@@ -458,6 +468,12 @@
         "date": "2026-12-06",
         "scope": "Items",
         "verification": "196 ID-backed items; all stored gameplay fields and recipe keys checked, 196 names and descriptions in five languages; tile ID147 pending.",
+        "status": "scoped-source-data-sync"
+      },
+      {
+        "date": "2026-12-06",
+        "scope": "Equipment",
+        "verification": "127 records, IDs 1–128 excluding absent 120; gameplay and recipe keys compared; five-language names and descriptions complete.",
         "status": "scoped-source-data-sync"
       }
     ],
