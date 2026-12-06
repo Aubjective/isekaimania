@@ -124,12 +124,12 @@
     "EnemyTeamsDay": [
       "2 Skeleton Hare",
       "2 Skeleton Archer",
-      "2 Skeleton Warrior"
+      "2 Skeleton Soldier"
     ],
     "EnemyTeamsNight": [
       "2 Skeleton Hare",
       "2 Skeleton Archer",
-      "2 Skeleton Warrior"
+      "2 Skeleton Soldier"
     ],
     "SpecialTeamsDay": [],
     "SpecialTeamsNight": [],
@@ -187,12 +187,14 @@
       "Dusk Stone"
     ],
     "EquipmentLootKeys": [],
-    "ChestKeys": [],
+    "ChestKeys": [
+      "SoulbindingCache"
+    ],
     "ItemMerchantKeys": [],
     "EquipmentMerchantKeys": [],
     "SkillMerchantKeys": [],
     "TileType": "Dungeon",
-    "OneTimeRewards": false,
+    "OneTimeRewards": true,
     "StandardEvents": [
       "Battle",
       "Trap",
@@ -202,7 +204,7 @@
     ],
     "Locked": true,
     "LockHintDescr": "HaveItem",
-    "LockHintVariable": "1-Military Access Seal"
+    "LockHintVariable": "1-Military Access Pass"
   },
   {
     "ID": 145,
@@ -225,8 +227,32 @@
     "ItemLootKeys": [],
     "EquipmentLootKeys": [],
     "ChestKeys": [],
-    "ItemMerchantKeys": [],
-    "EquipmentMerchantKeys": [],
+    "ItemMerchantKeys": [
+      "Dusk Stone",
+      "Soul Ash",
+      "Iron Ore",
+      "Drinking Water",
+      "Rope",
+      "Blank Scroll",
+      "Medium Glass Flask",
+      "Candle",
+      "Sleeping Bag",
+      "Minor Healing Potion",
+      "Standard Healing Potion",
+      "Minor Mana Potion",
+      "Tool Box"
+    ],
+    "EquipmentMerchantKeys": [
+      "Copper Sword",
+      "Copper Bow",
+      "Copper Staff",
+      "Copper Axe",
+      "Copper Dagger",
+      "Copper Wand",
+      "Copper Armor",
+      "Copper Helm",
+      "Copper Bracer"
+    ],
     "SkillMerchantKeys": [],
     "TileType": "Residential",
     "OneTimeRewards": false,
@@ -236,6 +262,101 @@
       "MaterialMerchant",
       "EquipmentMerchant",
       "Portal",
+      "SpecialEvent"
+    ],
+    "Locked": false,
+    "LockHintDescr": "",
+    "LockHintVariable": ""
+  },
+  {
+    "ID": 146,
+    "TileDataKey": "OldWaystation",
+    "SpriteKey": "CampA",
+    "SubLayer": "None",
+    "TravelLevel": [
+      {
+        "Type": "Structure",
+        "Level": 1
+      }
+    ],
+    "ExtraTravelTime": 0,
+    "MinimumLevel": 10,
+    "MaximumLevel": 20,
+    "EnemyTeamsDay": [],
+    "EnemyTeamsNight": [],
+    "SpecialTeamsDay": [],
+    "SpecialTeamsNight": [],
+    "ItemLootKeys": [],
+    "EquipmentLootKeys": [],
+    "ChestKeys": [],
+    "ItemMerchantKeys": [
+      "Herb",
+      "Cloth",
+      "Drinking Water",
+      "Tool Box",
+      "Minor Healing Potion",
+      "Minor Mana Potion",
+      "Rope",
+      "Candle",
+      "Sleeping Bag"
+    ],
+    "EquipmentMerchantKeys": [],
+    "SkillMerchantKeys": [],
+    "TileType": "Residential",
+    "OneTimeRewards": false,
+    "StandardEvents": [
+      "GeneralMerchant",
+      "SpecialEvent"
+    ],
+    "Locked": false,
+    "LockHintDescr": "",
+    "LockHintVariable": ""
+  },
+  {
+    "ID": 147,
+    "TileDataKey": "OldFreightTunnel",
+    "SpriteKey": "CaveA",
+    "SubLayer": "None",
+    "TravelLevel": [
+      {
+        "Type": "Structure",
+        "Level": 2
+      }
+    ],
+    "ExtraTravelTime": 60,
+    "MinimumLevel": 15,
+    "MaximumLevel": 25,
+    "EnemyTeamsDay": [
+      "2 Stone Spider",
+      "3 Stone Spider"
+    ],
+    "EnemyTeamsNight": [],
+    "SpecialTeamsDay": [
+      "ElvenHealerBoss"
+    ],
+    "SpecialTeamsNight": [
+      "ElvenRogueBoss"
+    ],
+    "ItemLootKeys": [
+      "Stones",
+      "Iron Ore",
+      "Cloth",
+      "Herb"
+    ],
+    "EquipmentLootKeys": [],
+    "ChestKeys": [
+      "FreightSupplyCache"
+    ],
+    "ItemMerchantKeys": [],
+    "EquipmentMerchantKeys": [],
+    "SkillMerchantKeys": [],
+    "TileType": "Dungeon",
+    "OneTimeRewards": true,
+    "StandardEvents": [
+      "Battle",
+      "Trap",
+      "Loots",
+      "Chest",
       "SpecialEvent"
     ],
     "Locked": false,

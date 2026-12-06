@@ -281,6 +281,13 @@
       "status": "scoped",
       "summary": "Synchronized 84 Chests, adding IDs 82–84 and loot additions in 43 existing chests. Preserved approved HeartwoodCache key and existing name translations.",
       "notes": "All source reward keys resolve to numbered Items/Equipment. Five-language official names for 83 chests; ID77 retains approved English and Chinese translations, Japanese and Russian pending approved names. Existing loot-pool chance policy retained; full game parity not asserted."
+    },
+    {
+      "date": "2026-12-06",
+      "type": "targeted_category_sync",
+      "status": "scoped",
+      "summary": "Synchronized Tile Data 1–147, including Old Waystation and Old Freight Tunnel, merchant/event/lock/reward changes and available official names.",
+      "notes": "Preserved HeartwoodCache, normalized source typo SquirrelDefender and double-hyphen chest separator to existing valid keys. EarthGolemDungeon retained existing three-language names because source localization missing. Custody Access Pass source unlock ID147 conflicts with Old Freight Tunnel (unlocked); WitchHunterHold unnumbered and excluded. Enemy team definitions and quest links not independently validated."
     }
   ],
   "publicStatus": {
@@ -292,6 +299,7 @@
     ],
     "sheetsVersion": "1.2.2",
     "updated": [
+      "Synchronized 147 Tile Data records and available official localized names.",
       "Synchronized 84 Chests, including new reward pools and available official names.",
       "Synchronized 308 Monster records and five-language monster names.",
       "Synchronized 127 Equipment records, balance and recipe corrections, and five-language names and descriptions.",
@@ -310,6 +318,7 @@
   },
   "publicSections": {
     "updated": [
+      "Synchronized 147 Tile Data records and available official localized names.",
       "Synchronized 84 Chests, including new reward pools and available official names.",
       "Synchronized 308 Monster records and five-language monster names.",
       "Synchronized 127 Equipment records, balance and recipe corrections, and five-language names and descriptions.",
@@ -506,6 +515,12 @@
         "date": "2026-12-06",
         "scope": "Chests",
         "verification": "84 IDs; all stored gameplay fields compared; 43 existing loot-pool additions, three new chests; all reward keys checked against source IDs; approved ID77 naming exception retained.",
+        "status": "scoped-source-data-sync"
+      },
+      {
+        "date": "2026-12-06",
+        "scope": "Tile Data",
+        "verification": "147 IDs; stored fields compared; item, equipment, skill, chest and HaveItem keys checked against source. Two source formatting anomalies normalized to established references. EarthGolemDungeon official localization absent; Custody Access Pass target discrepancy remains.",
         "status": "scoped-source-data-sync"
       }
     ],

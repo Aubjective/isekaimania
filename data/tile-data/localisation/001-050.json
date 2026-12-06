@@ -1,1 +1,452 @@
-{"Portal":{"Name":{"en":"Portal","zh-CN":"传送门","zh-TW":"傳送門"}},"BeginnerTownHero":{"Name":{"en":"Beginner Town","zh-CN":"初始之镇","zh-TW":"初始之鎮"}},"CommonHouse":{"Name":{"en":"Common House","zh-CN":"民居","zh-TW":"民居"}},"RoadsideCamp":{"Name":{"en":"Roadside Camp","zh-CN":"路边营地","zh-TW":"路邊營地"}},"CastleHero":{"Name":{"en":"Kingdom Castle","zh-CN":"王国城堡","zh-TW":"王國城堡"}},"CastleMilitaryHero":{"Name":{"en":"Military Castle","zh-CN":"军事城堡","zh-TW":"軍事城堡"}},"SnowCastleHero":{"Name":{"en":"Snow Castle","zh-CN":"雪原城堡","zh-TW":"雪原城堡"}},"DesertCastleHero":{"Name":{"en":"Desert Castle","zh-CN":"沙漠城堡","zh-TW":"沙漠城堡"}},"JapanCastleHero":{"Name":{"en":"Sakura Castle","zh-CN":"樱花城","zh-TW":"櫻花城"}},"Sea":{"Name":{"en":"Sea","zh-CN":"海","zh-TW":"海"}},"DeepSeaHard":{"Name":{"en":"Deep Sea Abyss","zh-CN":"深海深渊","zh-TW":"深海深淵"}},"SmallwoodForest":{"Name":{"en":"Smallwood Forest","zh-CN":"小木林","zh-TW":"小木林"}},"BeachForestTropical":{"Name":{"en":"Tropical Beach Forest","zh-CN":"热带海滨林","zh-TW":"熱帶海濱林"}},"GelgroveCamp":{"Name":{"en":"Gelgrove Camp","zh-CN":"凝胶林营地","zh-TW":"凝膠林營地"}},"SlimeLandA":{"Name":{"en":"Slime Plains","zh-CN":"史莱姆平原","zh-TW":"史萊姆平原"}},"SlimeLandB":{"Name":{"en":"Slime Meadow","zh-CN":"史莱姆草地","zh-TW":"史萊姆草地"}},"SlimeMountain":{"Name":{"en":"Slime Mountain","zh-CN":"史莱姆山","zh-TW":"史萊姆山"}},"SlimeSeashore":{"Name":{"en":"Slime Shore","zh-CN":"史莱姆海岸","zh-TW":"史萊姆海岸"}},"SlimeSea":{"Name":{"en":"Slime Sea","zh-CN":"史莱姆海","zh-TW":"史萊姆海"}},"SlimeDeepSea":{"Name":{"en":"Slime Deep Sea","zh-CN":"史莱姆深海","zh-TW":"史萊姆深海"}},"SlimeForest":{"Name":{"en":"Slime Forest","zh-CN":"史莱姆森林","zh-TW":"史萊姆森林"}},"SlimeDungeon":{"Name":{"en":"Slime Dungeon","zh-CN":"史莱姆地下城","zh-TW":"史萊姆地下城"}},"SlimeKingdom":{"Name":{"en":"Slime Kingdom","zh-CN":"史莱姆王国","zh-TW":"史萊姆王國"}},"RadiantSakuraGrove":{"Name":{"en":"Radiant Sakura Grove","zh-CN":"辉光樱林","zh-TW":"輝光櫻林"}},"VowboundForest":{"Name":{"en":"Vowbound Forest","zh-CN":"誓约森林","zh-TW":"誓約森林"}},"RaidersRest":{"Name":{"en":"Raider’s Rest","zh-CN":"掠夺者营地","zh-TW":"掠奪者營地"}},"GoblinLandA":{"Name":{"en":"Goblin Plains","zh-CN":"哥布林平原","zh-TW":"哥布林平原"}},"GoblinLandB":{"Name":{"en":"Goblin Meadow","zh-CN":"哥布林草地","zh-TW":"哥布林草地"}},"GoblinForestNormal":{"Name":{"en":"Goblin Forest","zh-CN":"哥布林森林","zh-TW":"哥布林森林"}},"GunblinForestPine":{"Name":{"en":"Goblin Pine Forest","zh-CN":"哥布林松林","zh-TW":"哥布林松林"}},"GoblinDarkLand":{"Name":{"en":"Goblin Mire","zh-CN":"哥布林沼地","zh-TW":"哥布林沼地"}},"GoblinMountain":{"Name":{"en":"Goblin Mountain","zh-CN":"哥布林山","zh-TW":"哥布林山"}},"GoblinSeashore":{"Name":{"en":"Goblin Shore","zh-CN":"哥布林海岸","zh-TW":"哥布林海岸"}},"GoblinCamp":{"Name":{"en":"Goblin Camp","zh-CN":"哥布林营地","zh-TW":"哥布林營地"}},"GoblinWatchtower":{"Name":{"en":"Goblin Watchtower","zh-CN":"哥布林瞭望塔","zh-TW":"哥布林瞭望塔"}},"OrcSeashore":{"Name":{"en":"Orc Shore","zh-CN":"兽人海岸","zh-TW":"獸人海岸"}},"OrcDarkLand":{"Name":{"en":"Orc Wasteland","zh-CN":"兽人荒地","zh-TW":"獸人荒地"}},"OrcsHuntingGround":{"Name":{"en":"Orc Hunting Ground","zh-CN":"兽人猎场","zh-TW":"獸人獵場"}},"OrcsRavagedVillage":{"Name":{"en":"Ravaged Village","zh-CN":"被毁村庄","zh-TW":"被毀村莊"}},"KingdomLandA":{"Name":{"en":"Kingdom Plains","zh-CN":"王国平原","zh-TW":"王國平原"}},"KingdomLandB":{"Name":{"en":"Kingdom Meadow","zh-CN":"王国草地","zh-TW":"王國草地"}},"KingdomForest":{"Name":{"en":"Kingdom Forest","zh-CN":"王国森林","zh-TW":"王國森林"}},"KingdomMountain":{"Name":{"en":"Kingdom Mountain","zh-CN":"王国山脉","zh-TW":"王國山脈"}},"KingdomSeashore":{"Name":{"en":"Kingdom Shore","zh-CN":"王国海岸","zh-TW":"王國海岸"}},"KingdomSlimeLand":{"Name":{"en":"Kingdom Slime Field","zh-CN":"王国史莱姆地","zh-TW":"王國史萊姆地"}},"KingdomResearchFacility":{"Name":{"en":"Kingdom Research Lab","zh-CN":"王国研究所","zh-TW":"王國研究所"}},"BanditsGrassLandB":{"Name":{"en":"Bandit Plains","zh-CN":"强盗平原","zh-TW":"強盜平原"}},"VampireManor":{"Name":{"en":"Vampire Manor","zh-CN":"吸血鬼庄园","zh-TW":"吸血鬼莊園"}},"GemwatchTown":{"Name":{"en":"Gemwatch Town","zh-CN":"宝石镇","zh-TW":"寶石鎮"}},"ElementalGrassLandA":{"Name":{"en":"Elemental Plains","zh-CN":"元素平原","zh-TW":"元素平原"}}}
+{
+  "Portal": {
+    "Name": {
+      "en": "Portal",
+      "zh-CN": "传送门",
+      "zh-TW": "傳送門",
+      "ja": "ポータル",
+      "ru": "Портал"
+    }
+  },
+  "BeginnerTownHero": {
+    "Name": {
+      "en": "Beginner Town",
+      "zh-CN": "初始之镇",
+      "zh-TW": "初始之鎮",
+      "ja": "はじまりの町",
+      "ru": "Город новичков"
+    }
+  },
+  "CommonHouse": {
+    "Name": {
+      "en": "Common House",
+      "zh-CN": "民居",
+      "zh-TW": "民居",
+      "ja": "民家",
+      "ru": "Обычный дом"
+    }
+  },
+  "RoadsideCamp": {
+    "Name": {
+      "en": "Roadside Camp",
+      "zh-CN": "路边营地",
+      "zh-TW": "路邊營地",
+      "ja": "道端の野営地",
+      "ru": "Придорожный лагерь"
+    }
+  },
+  "CastleHero": {
+    "Name": {
+      "en": "Kingdom Castle",
+      "zh-CN": "王国城堡",
+      "zh-TW": "王國城堡",
+      "ja": "王国の城",
+      "ru": "Королевский замок"
+    }
+  },
+  "CastleMilitaryHero": {
+    "Name": {
+      "en": "Military Castle",
+      "zh-CN": "军事城堡",
+      "zh-TW": "軍事城堡",
+      "ja": "軍事城塞",
+      "ru": "Военный замок"
+    }
+  },
+  "SnowCastleHero": {
+    "Name": {
+      "en": "Snow Castle",
+      "zh-CN": "雪原城堡",
+      "zh-TW": "雪原城堡",
+      "ja": "雪原の城",
+      "ru": "Снежный замок"
+    }
+  },
+  "DesertCastleHero": {
+    "Name": {
+      "en": "Desert Castle",
+      "zh-CN": "沙漠城堡",
+      "zh-TW": "沙漠城堡",
+      "ja": "砂漠の城",
+      "ru": "Пустынный замок"
+    }
+  },
+  "JapanCastleHero": {
+    "Name": {
+      "en": "Sakura Castle",
+      "zh-CN": "樱花城",
+      "zh-TW": "櫻花城",
+      "ja": "桜の城",
+      "ru": "Замок сакуры"
+    }
+  },
+  "Sea": {
+    "Name": {
+      "en": "Sea",
+      "zh-CN": "海",
+      "zh-TW": "海",
+      "ja": "海",
+      "ru": "Море"
+    }
+  },
+  "DeepSeaHard": {
+    "Name": {
+      "en": "Deep Sea Abyss",
+      "zh-CN": "深海深渊",
+      "zh-TW": "深海深淵",
+      "ja": "深海の深淵",
+      "ru": "Глубоководная бездна"
+    }
+  },
+  "SmallwoodForest": {
+    "Name": {
+      "en": "Smallwood Forest",
+      "zh-CN": "小木林",
+      "zh-TW": "小木林",
+      "ja": "小木の森",
+      "ru": "Лесок"
+    }
+  },
+  "BeachForestTropical": {
+    "Name": {
+      "en": "Tropical Beach Forest",
+      "zh-CN": "热带海滨林",
+      "zh-TW": "熱帶海濱林",
+      "ja": "熱帯海岸の森",
+      "ru": "Тропический прибрежный лес"
+    }
+  },
+  "GelgroveCamp": {
+    "Name": {
+      "en": "Gelgrove Camp",
+      "zh-CN": "凝胶林营地",
+      "zh-TW": "凝膠林營地",
+      "ja": "ゲルの森の野営地",
+      "ru": "Лагерь Гелевой рощи"
+    }
+  },
+  "SlimeLandA": {
+    "Name": {
+      "en": "Slime Plains",
+      "zh-CN": "史莱姆平原",
+      "zh-TW": "史萊姆平原",
+      "ja": "スライム平原",
+      "ru": "Равнины слаймов"
+    }
+  },
+  "SlimeLandB": {
+    "Name": {
+      "en": "Slime Meadow",
+      "zh-CN": "史莱姆草地",
+      "zh-TW": "史萊姆草地",
+      "ja": "スライム草地",
+      "ru": "Луг слаймов"
+    }
+  },
+  "SlimeMountain": {
+    "Name": {
+      "en": "Slime Mountain",
+      "zh-CN": "史莱姆山",
+      "zh-TW": "史萊姆山",
+      "ja": "スライム山",
+      "ru": "Гора слаймов"
+    }
+  },
+  "SlimeSeashore": {
+    "Name": {
+      "en": "Slime Shore",
+      "zh-CN": "史莱姆海岸",
+      "zh-TW": "史萊姆海岸",
+      "ja": "スライム海岸",
+      "ru": "Берег слаймов"
+    }
+  },
+  "SlimeSea": {
+    "Name": {
+      "en": "Slime Sea",
+      "zh-CN": "史莱姆海",
+      "zh-TW": "史萊姆海",
+      "ja": "スライム海",
+      "ru": "Море слаймов"
+    }
+  },
+  "SlimeDeepSea": {
+    "Name": {
+      "en": "Slime Deep Sea",
+      "zh-CN": "史莱姆深海",
+      "zh-TW": "史萊姆深海",
+      "ja": "スライム深海",
+      "ru": "Глубокое море слаймов"
+    }
+  },
+  "SlimeForest": {
+    "Name": {
+      "en": "Slime Forest",
+      "zh-CN": "史莱姆森林",
+      "zh-TW": "史萊姆森林",
+      "ja": "スライムの森",
+      "ru": "Лес слаймов"
+    }
+  },
+  "SlimeDungeon": {
+    "Name": {
+      "en": "Slime Dungeon",
+      "zh-CN": "史莱姆地下城",
+      "zh-TW": "史萊姆地下城",
+      "ja": "スライムダンジョン",
+      "ru": "Подземелье слаймов"
+    }
+  },
+  "SlimeKingdom": {
+    "Name": {
+      "en": "Slime Kingdom",
+      "zh-CN": "史莱姆王国",
+      "zh-TW": "史萊姆王國",
+      "ja": "スライム王国",
+      "ru": "Королевство слаймов"
+    }
+  },
+  "RadiantSakuraGrove": {
+    "Name": {
+      "en": "Radiant Sakura Grove",
+      "zh-CN": "辉光樱林",
+      "zh-TW": "輝光櫻林",
+      "ja": "輝く桜の林",
+      "ru": "Сияющая роща сакуры"
+    }
+  },
+  "VowboundForest": {
+    "Name": {
+      "en": "Vowbound Forest",
+      "zh-CN": "誓约森林",
+      "zh-TW": "誓約森林",
+      "ja": "誓約の森",
+      "ru": "Лес клятвы"
+    }
+  },
+  "RaidersRest": {
+    "Name": {
+      "en": "Raider’s Rest",
+      "zh-CN": "掠夺者营地",
+      "zh-TW": "掠奪者營地",
+      "ja": "略奪者の休息地",
+      "ru": "Привал налётчиков"
+    }
+  },
+  "GoblinLandA": {
+    "Name": {
+      "en": "Goblin Plains",
+      "zh-CN": "哥布林平原",
+      "zh-TW": "哥布林平原",
+      "ja": "ゴブリン平原",
+      "ru": "Равнины гоблинов"
+    }
+  },
+  "GoblinLandB": {
+    "Name": {
+      "en": "Goblin Meadow",
+      "zh-CN": "哥布林草地",
+      "zh-TW": "哥布林草地",
+      "ja": "ゴブリン草地",
+      "ru": "Луг гоблинов"
+    }
+  },
+  "GoblinForestNormal": {
+    "Name": {
+      "en": "Goblin Forest",
+      "zh-CN": "哥布林森林",
+      "zh-TW": "哥布林森林",
+      "ja": "ゴブリンの森",
+      "ru": "Лес гоблинов"
+    }
+  },
+  "GunblinForestPine": {
+    "Name": {
+      "en": "Goblin Pine Forest",
+      "zh-CN": "哥布林松林",
+      "zh-TW": "哥布林松林",
+      "ja": "ゴブリンの松林",
+      "ru": "Сосновый лес гоблинов"
+    }
+  },
+  "GoblinDarkLand": {
+    "Name": {
+      "en": "Goblin Mire",
+      "zh-CN": "哥布林沼地",
+      "zh-TW": "哥布林沼地",
+      "ja": "ゴブリンの沼地",
+      "ru": "Болото гоблинов"
+    }
+  },
+  "GoblinMountain": {
+    "Name": {
+      "en": "Goblin Mountain",
+      "zh-CN": "哥布林山",
+      "zh-TW": "哥布林山",
+      "ja": "ゴブリン山",
+      "ru": "Гора гоблинов"
+    }
+  },
+  "GoblinSeashore": {
+    "Name": {
+      "en": "Goblin Shore",
+      "zh-CN": "哥布林海岸",
+      "zh-TW": "哥布林海岸",
+      "ja": "ゴブリン海岸",
+      "ru": "Берег гоблинов"
+    }
+  },
+  "GoblinCamp": {
+    "Name": {
+      "en": "Goblin Camp",
+      "zh-CN": "哥布林营地",
+      "zh-TW": "哥布林營地",
+      "ja": "ゴブリンの野営地",
+      "ru": "Лагерь гоблинов"
+    }
+  },
+  "GoblinWatchtower": {
+    "Name": {
+      "en": "Goblin Watchtower",
+      "zh-CN": "哥布林瞭望塔",
+      "zh-TW": "哥布林瞭望塔",
+      "ja": "ゴブリンの見張り塔",
+      "ru": "Сторожевая башня гоблинов"
+    }
+  },
+  "OrcSeashore": {
+    "Name": {
+      "en": "Orc Shore",
+      "zh-CN": "兽人海岸",
+      "zh-TW": "獸人海岸",
+      "ja": "オーク海岸",
+      "ru": "Берег орков"
+    }
+  },
+  "OrcDarkLand": {
+    "Name": {
+      "en": "Orc Wasteland",
+      "zh-CN": "兽人荒地",
+      "zh-TW": "獸人荒地",
+      "ja": "オークの荒野",
+      "ru": "Пустошь орков"
+    }
+  },
+  "OrcsHuntingGround": {
+    "Name": {
+      "en": "Orc Hunting Ground",
+      "zh-CN": "兽人猎场",
+      "zh-TW": "獸人獵場",
+      "ja": "オークの狩場",
+      "ru": "Охотничьи угодья орков"
+    }
+  },
+  "OrcsRavagedVillage": {
+    "Name": {
+      "en": "Ravaged Village",
+      "zh-CN": "被毁村庄",
+      "zh-TW": "被毀村莊",
+      "ja": "荒らされた村",
+      "ru": "Разорённая деревня"
+    }
+  },
+  "KingdomLandA": {
+    "Name": {
+      "en": "Kingdom Plains",
+      "zh-CN": "王国平原",
+      "zh-TW": "王國平原",
+      "ja": "王国平原",
+      "ru": "Королевские равнины"
+    }
+  },
+  "KingdomLandB": {
+    "Name": {
+      "en": "Kingdom Meadow",
+      "zh-CN": "王国草地",
+      "zh-TW": "王國草地",
+      "ja": "王国草地",
+      "ru": "Королевский луг"
+    }
+  },
+  "KingdomForest": {
+    "Name": {
+      "en": "Kingdom Forest",
+      "zh-CN": "王国森林",
+      "zh-TW": "王國森林",
+      "ja": "王国の森",
+      "ru": "Королевский лес"
+    }
+  },
+  "KingdomMountain": {
+    "Name": {
+      "en": "Kingdom Mountain",
+      "zh-CN": "王国山脉",
+      "zh-TW": "王國山脈",
+      "ja": "王国の山々",
+      "ru": "Королевские горы"
+    }
+  },
+  "KingdomSeashore": {
+    "Name": {
+      "en": "Kingdom Shore",
+      "zh-CN": "王国海岸",
+      "zh-TW": "王國海岸",
+      "ja": "王国海岸",
+      "ru": "Королевский берег"
+    }
+  },
+  "KingdomSlimeLand": {
+    "Name": {
+      "en": "Kingdom Slime Field",
+      "zh-CN": "王国史莱姆地",
+      "zh-TW": "王國史萊姆地",
+      "ja": "王国のスライム地",
+      "ru": "Королевское поле слаймов"
+    }
+  },
+  "KingdomResearchFacility": {
+    "Name": {
+      "en": "Kingdom Research Lab",
+      "zh-CN": "王国研究所",
+      "zh-TW": "王國研究所",
+      "ja": "王国研究所",
+      "ru": "Королевская лаборатория"
+    }
+  },
+  "BanditsGrassLandB": {
+    "Name": {
+      "en": "Bandit Plains",
+      "zh-CN": "强盗平原",
+      "zh-TW": "強盜平原",
+      "ja": "盗賊平原",
+      "ru": "Разбойничьи равнины"
+    }
+  },
+  "VampireManor": {
+    "Name": {
+      "en": "Vampire Manor",
+      "zh-CN": "吸血鬼庄园",
+      "zh-TW": "吸血鬼莊園",
+      "ja": "吸血鬼の館",
+      "ru": "Поместье вампира"
+    }
+  },
+  "GemwatchTown": {
+    "Name": {
+      "en": "Gemwatch Town",
+      "zh-CN": "宝石镇",
+      "zh-TW": "寶石鎮",
+      "ja": "宝石見の町",
+      "ru": "Город Самоцветного дозора"
+    }
+  },
+  "ElementalGrassLandA": {
+    "Name": {
+      "en": "Elemental Plains",
+      "zh-CN": "元素平原",
+      "zh-TW": "元素平原",
+      "ja": "元素平原",
+      "ru": "Стихийные равнины"
+    }
+  }
+}

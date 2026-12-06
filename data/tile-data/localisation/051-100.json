@@ -1,1 +1,452 @@
-{"ElementalGrassLandB":{"Name":{"en":"Elemental Meadow","zh-CN":"元素草地","zh-TW":"元素草地"}},"ElementalForest":{"Name":{"en":"Elemental Forest","zh-CN":"元素森林","zh-TW":"元素森林"}},"ElementalMountain":{"Name":{"en":"Elemental Mountain","zh-CN":"元素山","zh-TW":"元素山"}},"ElementalSeashore":{"Name":{"en":"Elemental Shore","zh-CN":"元素海岸","zh-TW":"元素海岸"}},"ElementalSea":{"Name":{"en":"Elemental Sea","zh-CN":"元素之海","zh-TW":"元素之海"}},"ElementalDeepSea":{"Name":{"en":"Elemental Deep Sea","zh-CN":"元素深海","zh-TW":"元素深海"}},"UnstableElementalLand":{"Name":{"en":"Unstable Elemental Land","zh-CN":"不稳定元素地","zh-TW":"不穩定元素地"}},"ArcaneCavern":{"Name":{"en":"Arcane Cavern","zh-CN":"奥术洞穴","zh-TW":"奧術洞穴"}},"GemstoneCavern":{"Name":{"en":"Gemstone Cavern","zh-CN":"宝石洞穴","zh-TW":"寶石洞穴"}},"CinderTower":{"Name":{"en":"Cinder Tower","zh-CN":"余烬塔","zh-TW":"餘燼塔"}},"FireSeashoreNormal":{"Name":{"en":"Fire Shore","zh-CN":"火焰海岸","zh-TW":"火焰海岸"}},"FireBurningLandNormal":{"Name":{"en":"Burning Land","zh-CN":"燃烧之地","zh-TW":"燃燒之地"}},"FireBurningForestNormal":{"Name":{"en":"Burning Forest","zh-CN":"燃烧森林","zh-TW":"燃燒森林"}},"FireMountainHotNormal":{"Name":{"en":"Fire Mountain","zh-CN":"火焰山","zh-TW":"火焰山"}},"WinterRefuge":{"Name":{"en":"Winter Refuge","zh-CN":"凛冬避难所","zh-TW":"凜冬避難所"}},"WaterSeashoreBlueNormal":{"Name":{"en":"Water Shore","zh-CN":"水之海岸","zh-TW":"水之海岸"}},"WaterSnowLandNormal":{"Name":{"en":"Snowmelt Land","zh-CN":"融雪之地","zh-TW":"融雪之地"}},"WaterForestSnowNormal":{"Name":{"en":"Snowmelt Forest","zh-CN":"融雪森林","zh-TW":"融雪森林"}},"WaterMountainIceNormal":{"Name":{"en":"Icewater Mountain","zh-CN":"冰水山","zh-TW":"冰水山"}},"RootHaven":{"Name":{"en":"Root Haven","zh-CN":"根源庇护所","zh-TW":"根源庇護所"}},"NatureSeashoreGreenNormal":{"Name":{"en":"Nature Shore","zh-CN":"自然海岸","zh-TW":"自然海岸"}},"NatureGrassLandCNormal":{"Name":{"en":"Nature Meadow","zh-CN":"自然草地","zh-TW":"自然草地"}},"NatureMudLandNormal":{"Name":{"en":"Muddy Marsh","zh-CN":"泥泞沼泽","zh-TW":"泥濘沼澤"}},"NatureForestPineNormal":{"Name":{"en":"Pine Forest","zh-CN":"松木森林","zh-TW":"松木森林"}},"NatureForestTropicalNormal":{"Name":{"en":"Tropical Forest","zh-CN":"热带森林","zh-TW":"熱帶森林"}},"Breezewatch":{"Name":{"en":"Breezewatch","zh-CN":"观风哨站","zh-TW":"觀風哨站"}},"WindSeashoreGreenNormal":{"Name":{"en":"Wind Shore","zh-CN":"风之海岸","zh-TW":"風之海岸"}},"WindGrassSeashoreGreenHighNormal":{"Name":{"en":"Windy Grassland","zh-CN":"风吹草原","zh-TW":"風吹草原"}},"WindForestNormal":{"Name":{"en":"Wind Forest","zh-CN":"风之森林","zh-TW":"風之森林"}},"WindMountainNormal":{"Name":{"en":"Wind Mountain","zh-CN":"风之山","zh-TW":"風之山"}},"StormwatchPost":{"Name":{"en":"Stormwatch Post","zh-CN":"观雷哨站","zh-TW":"觀雷哨站"}},"ThunderSeashoreNormal":{"Name":{"en":"Thunder Shore","zh-CN":"雷之海岸","zh-TW":"雷之海岸"}},"ThunderSeashoreHighNormal":{"Name":{"en":"High Thunder Shore","zh-CN":"高雷海岸","zh-TW":"高雷海岸"}},"ThunderForestShortNormal":{"Name":{"en":"Thunder Forest","zh-CN":"雷之森林","zh-TW":"雷之森林"}},"ThunderMountainBrownNormal":{"Name":{"en":"Thunder Mountain","zh-CN":"雷之山","zh-TW":"雷之山"}},"Sandhold":{"Name":{"en":"Sandhold","zh-CN":"沙砾堡","zh-TW":"沙礫堡"}},"EarthSeashoreNormal":{"Name":{"en":"Desert Shore","zh-CN":"沙漠海岸","zh-TW":"沙漠海岸"}},"EarthDesertLandNormal":{"Name":{"en":"Desert Plains","zh-CN":"沙漠平原","zh-TW":"沙漠平原"}},"EarthForestTropicalNormal":{"Name":{"en":"Desert Tropical Forest","zh-CN":"沙漠森林","zh-TW":"沙漠森林"}},"EarthForestCactusNormal":{"Name":{"en":"Cactus Forest","zh-CN":"仙人掌林","zh-TW":"仙人掌林"}},"EarthMountainDesertNormal":{"Name":{"en":"Desert Mountain","zh-CN":"沙漠山","zh-TW":"沙漠山"}},"TwilightRest":{"Name":{"en":"Twilight Rest","zh-CN":"暮光栖地","zh-TW":"暮光棲地"}},"LightSeashorePinkNormal":{"Name":{"en":"Light Shore","zh-CN":"光之海岸","zh-TW":"光之海岸"}},"LightGrassLandANormal":{"Name":{"en":"Light Meadow","zh-CN":"光之草地","zh-TW":"光之草地"}},"LightSeashorePinkHighGroundNormal":{"Name":{"en":"High Light Shore","zh-CN":"高雷海岸","zh-TW":"高雷海岸"}},"LightMountainWhiteNormal":{"Name":{"en":"Light Mountain","zh-CN":"光之山","zh-TW":"光之山"}},"DarkSeashoreRedNormal":{"Name":{"en":"Dark Shore","zh-CN":"暗之海岸","zh-TW":"暗之海岸"}},"DarkDarkLandNormal":{"Name":{"en":"Dark Land","zh-CN":"黑暗之地","zh-TW":"黑暗之地"}},"DarkForestDeadNormal":{"Name":{"en":"Dead Forest","zh-CN":"枯死森林","zh-TW":"枯死森林"}},"DarkMountainDarkNormal":{"Name":{"en":"Dark Mountain","zh-CN":"暗之山","zh-TW":"暗之山"}}}
+{
+  "ElementalGrassLandB": {
+    "Name": {
+      "en": "Elemental Meadow",
+      "zh-CN": "元素草地",
+      "zh-TW": "元素草地",
+      "ja": "元素草地",
+      "ru": "Стихийный луг"
+    }
+  },
+  "ElementalForest": {
+    "Name": {
+      "en": "Elemental Forest",
+      "zh-CN": "元素森林",
+      "zh-TW": "元素森林",
+      "ja": "元素の森",
+      "ru": "Стихийный лес"
+    }
+  },
+  "ElementalMountain": {
+    "Name": {
+      "en": "Elemental Mountain",
+      "zh-CN": "元素山",
+      "zh-TW": "元素山",
+      "ja": "元素の山",
+      "ru": "Стихийная гора"
+    }
+  },
+  "ElementalSeashore": {
+    "Name": {
+      "en": "Elemental Shore",
+      "zh-CN": "元素海岸",
+      "zh-TW": "元素海岸",
+      "ja": "元素海岸",
+      "ru": "Стихийный берег"
+    }
+  },
+  "ElementalSea": {
+    "Name": {
+      "en": "Elemental Sea",
+      "zh-CN": "元素之海",
+      "zh-TW": "元素之海",
+      "ja": "元素の海",
+      "ru": "Стихийное море"
+    }
+  },
+  "ElementalDeepSea": {
+    "Name": {
+      "en": "Elemental Deep Sea",
+      "zh-CN": "元素深海",
+      "zh-TW": "元素深海",
+      "ja": "元素の深海",
+      "ru": "Стихийные морские глубины"
+    }
+  },
+  "UnstableElementalLand": {
+    "Name": {
+      "en": "Unstable Elemental Land",
+      "zh-CN": "不稳定元素地",
+      "zh-TW": "不穩定元素地",
+      "ja": "不安定な元素の地",
+      "ru": "Земля нестабильных стихий"
+    }
+  },
+  "ArcaneCavern": {
+    "Name": {
+      "en": "Arcane Cavern",
+      "zh-CN": "奥术洞穴",
+      "zh-TW": "奧術洞穴",
+      "ja": "秘術の洞窟",
+      "ru": "Магическая пещера"
+    }
+  },
+  "GemstoneCavern": {
+    "Name": {
+      "en": "Gemstone Cavern",
+      "zh-CN": "宝石洞穴",
+      "zh-TW": "寶石洞穴",
+      "ja": "宝石の洞窟",
+      "ru": "Самоцветная пещера"
+    }
+  },
+  "CinderTower": {
+    "Name": {
+      "en": "Cinder Tower",
+      "zh-CN": "余烬塔",
+      "zh-TW": "餘燼塔",
+      "ja": "残り火の塔",
+      "ru": "Башня углей"
+    }
+  },
+  "FireSeashoreNormal": {
+    "Name": {
+      "en": "Fire Shore",
+      "zh-CN": "火焰海岸",
+      "zh-TW": "火焰海岸",
+      "ja": "火の海岸",
+      "ru": "Огненный берег"
+    }
+  },
+  "FireBurningLandNormal": {
+    "Name": {
+      "en": "Burning Land",
+      "zh-CN": "燃烧之地",
+      "zh-TW": "燃燒之地",
+      "ja": "燃える大地",
+      "ru": "Горящая земля"
+    }
+  },
+  "FireBurningForestNormal": {
+    "Name": {
+      "en": "Burning Forest",
+      "zh-CN": "燃烧森林",
+      "zh-TW": "燃燒森林",
+      "ja": "燃える森",
+      "ru": "Горящий лес"
+    }
+  },
+  "FireMountainHotNormal": {
+    "Name": {
+      "en": "Fire Mountain",
+      "zh-CN": "火焰山",
+      "zh-TW": "火焰山",
+      "ja": "火の山",
+      "ru": "Огненная гора"
+    }
+  },
+  "WinterRefuge": {
+    "Name": {
+      "en": "Winter Refuge",
+      "zh-CN": "凛冬避难所",
+      "zh-TW": "凜冬避難所",
+      "ja": "冬の避難所",
+      "ru": "Зимнее убежище"
+    }
+  },
+  "WaterSeashoreBlueNormal": {
+    "Name": {
+      "en": "Water Shore",
+      "zh-CN": "水之海岸",
+      "zh-TW": "水之海岸",
+      "ja": "水の海岸",
+      "ru": "Водный берег"
+    }
+  },
+  "WaterSnowLandNormal": {
+    "Name": {
+      "en": "Snowmelt Land",
+      "zh-CN": "融雪之地",
+      "zh-TW": "融雪之地",
+      "ja": "雪解けの大地",
+      "ru": "Земля снеготаяния"
+    }
+  },
+  "WaterForestSnowNormal": {
+    "Name": {
+      "en": "Snowmelt Forest",
+      "zh-CN": "融雪森林",
+      "zh-TW": "融雪森林",
+      "ja": "雪解けの森",
+      "ru": "Лес снеготаяния"
+    }
+  },
+  "WaterMountainIceNormal": {
+    "Name": {
+      "en": "Icewater Mountain",
+      "zh-CN": "冰水山",
+      "zh-TW": "冰水山",
+      "ja": "氷水の山",
+      "ru": "Гора ледяной воды"
+    }
+  },
+  "RootHaven": {
+    "Name": {
+      "en": "Root Haven",
+      "zh-CN": "根源庇护所",
+      "zh-TW": "根源庇護所",
+      "ja": "根の隠れ里",
+      "ru": "Приют корней"
+    }
+  },
+  "NatureSeashoreGreenNormal": {
+    "Name": {
+      "en": "Nature Shore",
+      "zh-CN": "自然海岸",
+      "zh-TW": "自然海岸",
+      "ja": "自然の海岸",
+      "ru": "Берег природы"
+    }
+  },
+  "NatureGrassLandCNormal": {
+    "Name": {
+      "en": "Nature Meadow",
+      "zh-CN": "自然草地",
+      "zh-TW": "自然草地",
+      "ja": "自然の草地",
+      "ru": "Луг природы"
+    }
+  },
+  "NatureMudLandNormal": {
+    "Name": {
+      "en": "Muddy Marsh",
+      "zh-CN": "泥泞沼泽",
+      "zh-TW": "泥濘沼澤",
+      "ja": "ぬかるみの沼",
+      "ru": "Грязная топь"
+    }
+  },
+  "NatureForestPineNormal": {
+    "Name": {
+      "en": "Pine Forest",
+      "zh-CN": "松木森林",
+      "zh-TW": "松木森林",
+      "ja": "松林",
+      "ru": "Сосновый лес"
+    }
+  },
+  "NatureForestTropicalNormal": {
+    "Name": {
+      "en": "Tropical Forest",
+      "zh-CN": "热带森林",
+      "zh-TW": "熱帶森林",
+      "ja": "熱帯の森",
+      "ru": "Тропический лес"
+    }
+  },
+  "Breezewatch": {
+    "Name": {
+      "en": "Breezewatch",
+      "zh-CN": "观风哨站",
+      "zh-TW": "觀風哨站",
+      "ja": "風見哨所",
+      "ru": "Ветровой дозор"
+    }
+  },
+  "WindSeashoreGreenNormal": {
+    "Name": {
+      "en": "Wind Shore",
+      "zh-CN": "风之海岸",
+      "zh-TW": "風之海岸",
+      "ja": "風の海岸",
+      "ru": "Берег ветра"
+    }
+  },
+  "WindGrassSeashoreGreenHighNormal": {
+    "Name": {
+      "en": "Windy Grassland",
+      "zh-CN": "风吹草原",
+      "zh-TW": "風吹草原",
+      "ja": "風吹く草原",
+      "ru": "Ветреный луг"
+    }
+  },
+  "WindForestNormal": {
+    "Name": {
+      "en": "Wind Forest",
+      "zh-CN": "风之森林",
+      "zh-TW": "風之森林",
+      "ja": "風の森",
+      "ru": "Лес ветра"
+    }
+  },
+  "WindMountainNormal": {
+    "Name": {
+      "en": "Wind Mountain",
+      "zh-CN": "风之山",
+      "zh-TW": "風之山",
+      "ja": "風の山",
+      "ru": "Гора ветра"
+    }
+  },
+  "StormwatchPost": {
+    "Name": {
+      "en": "Stormwatch Post",
+      "zh-CN": "观雷哨站",
+      "zh-TW": "觀雷哨站",
+      "ja": "嵐見哨所",
+      "ru": "Грозовой дозор"
+    }
+  },
+  "ThunderSeashoreNormal": {
+    "Name": {
+      "en": "Thunder Shore",
+      "zh-CN": "雷之海岸",
+      "zh-TW": "雷之海岸",
+      "ja": "雷の海岸",
+      "ru": "Берег грома"
+    }
+  },
+  "ThunderSeashoreHighNormal": {
+    "Name": {
+      "en": "High Thunder Shore",
+      "zh-CN": "高雷海岸",
+      "zh-TW": "高雷海岸",
+      "ja": "高雷の海岸",
+      "ru": "Берег высокого грома"
+    }
+  },
+  "ThunderForestShortNormal": {
+    "Name": {
+      "en": "Thunder Forest",
+      "zh-CN": "雷之森林",
+      "zh-TW": "雷之森林",
+      "ja": "雷の森",
+      "ru": "Лес грома"
+    }
+  },
+  "ThunderMountainBrownNormal": {
+    "Name": {
+      "en": "Thunder Mountain",
+      "zh-CN": "雷之山",
+      "zh-TW": "雷之山",
+      "ja": "雷の山",
+      "ru": "Гора грома"
+    }
+  },
+  "Sandhold": {
+    "Name": {
+      "en": "Sandhold",
+      "zh-CN": "沙砾堡",
+      "zh-TW": "沙礫堡",
+      "ja": "砂砦",
+      "ru": "Песчаная твердыня"
+    }
+  },
+  "EarthSeashoreNormal": {
+    "Name": {
+      "en": "Desert Shore",
+      "zh-CN": "沙漠海岸",
+      "zh-TW": "沙漠海岸",
+      "ja": "砂漠海岸",
+      "ru": "Пустынный берег"
+    }
+  },
+  "EarthDesertLandNormal": {
+    "Name": {
+      "en": "Desert Plains",
+      "zh-CN": "沙漠平原",
+      "zh-TW": "沙漠平原",
+      "ja": "砂漠平原",
+      "ru": "Пустынные равнины"
+    }
+  },
+  "EarthForestTropicalNormal": {
+    "Name": {
+      "en": "Desert Tropical Forest",
+      "zh-CN": "沙漠森林",
+      "zh-TW": "沙漠森林",
+      "ja": "砂漠の熱帯林",
+      "ru": "Тропический лес пустыни"
+    }
+  },
+  "EarthForestCactusNormal": {
+    "Name": {
+      "en": "Cactus Forest",
+      "zh-CN": "仙人掌林",
+      "zh-TW": "仙人掌林",
+      "ja": "サボテンの森",
+      "ru": "Кактусовый лес"
+    }
+  },
+  "EarthMountainDesertNormal": {
+    "Name": {
+      "en": "Desert Mountain",
+      "zh-CN": "沙漠山",
+      "zh-TW": "沙漠山",
+      "ja": "砂漠の山",
+      "ru": "Пустынная гора"
+    }
+  },
+  "TwilightRest": {
+    "Name": {
+      "en": "Twilight Rest",
+      "zh-CN": "暮光栖地",
+      "zh-TW": "暮光棲地",
+      "ja": "黄昏の休息地",
+      "ru": "Сумеречный приют"
+    }
+  },
+  "LightSeashorePinkNormal": {
+    "Name": {
+      "en": "Light Shore",
+      "zh-CN": "光之海岸",
+      "zh-TW": "光之海岸",
+      "ja": "光の海岸",
+      "ru": "Берег света"
+    }
+  },
+  "LightGrassLandANormal": {
+    "Name": {
+      "en": "Light Meadow",
+      "zh-CN": "光之草地",
+      "zh-TW": "光之草地",
+      "ja": "光の草地",
+      "ru": "Луг света"
+    }
+  },
+  "LightSeashorePinkHighGroundNormal": {
+    "Name": {
+      "en": "High Light Shore",
+      "zh-CN": "高雷海岸",
+      "zh-TW": "高雷海岸",
+      "ja": "高光の海岸",
+      "ru": "Берег высокого света"
+    }
+  },
+  "LightMountainWhiteNormal": {
+    "Name": {
+      "en": "Light Mountain",
+      "zh-CN": "光之山",
+      "zh-TW": "光之山",
+      "ja": "光の山",
+      "ru": "Гора света"
+    }
+  },
+  "DarkSeashoreRedNormal": {
+    "Name": {
+      "en": "Dark Shore",
+      "zh-CN": "暗之海岸",
+      "zh-TW": "暗之海岸",
+      "ja": "闇の海岸",
+      "ru": "Берег тьмы"
+    }
+  },
+  "DarkDarkLandNormal": {
+    "Name": {
+      "en": "Dark Land",
+      "zh-CN": "黑暗之地",
+      "zh-TW": "黑暗之地",
+      "ja": "闇の大地",
+      "ru": "Земля тьмы"
+    }
+  },
+  "DarkForestDeadNormal": {
+    "Name": {
+      "en": "Dead Forest",
+      "zh-CN": "枯死森林",
+      "zh-TW": "枯死森林",
+      "ja": "枯れた森",
+      "ru": "Мёртвый лес"
+    }
+  },
+  "DarkMountainDarkNormal": {
+    "Name": {
+      "en": "Dark Mountain",
+      "zh-CN": "暗之山",
+      "zh-TW": "暗之山",
+      "ja": "闇の山",
+      "ru": "Гора тьмы"
+    }
+  }
+}

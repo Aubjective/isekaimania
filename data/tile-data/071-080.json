@@ -236,7 +236,8 @@
       "Trap",
       "Loots",
       "Chest",
-      "ItemMerchant"
+      "ItemMerchant",
+      "SpecialEvent"
     ],
     "Locked": false,
     "LockHintDescr": "",
