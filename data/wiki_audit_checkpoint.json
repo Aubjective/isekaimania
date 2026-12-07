@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Persistent private-style audit index for incremental Sheets-to-Wiki reviews. Never equate source recorded, JSON retained, wiki displayed and source parity.",
-  "lastPolicyReview": "2026-11-10",
+  "lastPolicyReview": "2026-12-07",
   "authoritativeFiles": [
     "WIKI_CONTENT_SCOPE.md",
     "data/version_log.json",
@@ -96,13 +96,100 @@
       "kind": "targeted-category-sync",
       "coverage": "Old Garrison Quests 325–348; 21 guild, 3 standard; three existing NPC description corrections; hidden events unchanged.",
       "fullVersionParity": false
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "consolidated-version-review",
+      "coverage": "All twelve primary categories; public summary and private checkpoint refreshed; documentation only",
+      "fullVersionParity": false
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "historical-candidate-reconciliation",
+      "coverage": "Prior candidate list superseded by December 6 scoped category records; remaining exceptions recorded in sections.",
+      "previousCandidates": [
+        {
+          "version": "1.2.1",
+          "type": "character",
+          "id": 11,
+          "key": "Cindy Becker",
+          "state": "confirmed source addition; missing from Wiki",
+          "sourceLogCompletion": "2026-10-31"
+        },
+        {
+          "version": "1.2.1",
+          "type": "visual",
+          "key": "New battle background",
+          "state": "completed game-only release note; not necessarily Wiki gameplay JSON"
+        },
+        {
+          "version": "1.2.2",
+          "type": "jobs",
+          "sourceIds": [
+            51,
+            52,
+            53,
+            54,
+            55
+          ],
+          "state": "Source new/changed compared to Wiki: ID51 key conflict (Wiki Corsair; source Royal Knight); others absent; investigate before writing."
+        },
+        {
+          "version": "1.2.2",
+          "type": "quests",
+          "sourceIds": "325-360",
+          "state": "Unclassified candidate differences; do not count whole range missing. Separate 325-348 under Quests screening, 349-360 under Adventure Map screening."
+        },
+        {
+          "version": "1.2.2",
+          "type": "items",
+          "sourceIds": [
+            195,
+            196
+          ],
+          "state": "Source ID present; verify publication and cross-references"
+        },
+        {
+          "version": "1.2.2",
+          "type": "equipment",
+          "sourceIds": [
+            126,
+            127,
+            128
+          ],
+          "state": "Source IDs present; verify publication and cross-references"
+        },
+        {
+          "version": "1.2.2",
+          "type": "chests",
+          "sourceIds": [
+            82,
+            83,
+            84
+          ],
+          "state": "Source IDs present; verify publication and cross-references"
+        },
+        {
+          "version": "1.2.2",
+          "type": "areas",
+          "key": "Alarm Tower / Common House",
+          "state": "Verify associated source event/quest and merchant changes, do not infer every quest published"
+        },
+        {
+          "version": "1.2.2",
+          "type": "pending-design",
+          "key": "Epic Old Garrison War Chest",
+          "state": "Ver Log pending, not a completed release"
+        }
+      ],
+      "fullVersionParity": false
     }
   ],
   "sourceCheckpoint": {
-    "latestSourceVersionObserved": "1.2.2",
-    "lastScopedReviewDate": "2026-11-10",
+    "latestSourceVersionObserved": "1.3.2",
+    "lastScopedReviewDate": "2026-12-07",
     "lastCategoryAuditBaselineDate": "2026-10-20",
-    "lastSourceReviewBeforeToday": "2026-11-02",
+    "lastSourceReviewBeforeToday": "2026-12-06",
     "lastFullyAuditedGameVersion": null,
     "lastFullySyncedGameVersion": null,
     "doNotPromoteOnPolicyEdits": true
@@ -131,7 +218,7 @@
       "publicEventGroupCountAtOct27": 39,
       "guildGroupCountAtOct27": 203,
       "privateUnlocalizedGroupCount": 12,
-      "privateUnlocalizedStatus": "source-retained-public-hidden",
+      "privateUnlocalizedStatus": "Keys retained in audit and private tracker; absent from current event JSON projections; remain hidden",
       "newSourceCandidateIds": "325-348",
       "newSourceStatus": "IDs 325–348 synchronized",
       "lastVerified": "2026-12-06",
@@ -155,28 +242,28 @@
       "sourceCount": 55,
       "wikiCount": 55,
       "scope": "IDs 1–55, all existing gameplay fields and five-language names",
-      "pending": "Five new sprites; inactive Corsair excluded by user; blank-ID and distant unready concepts excluded"
+      "pending": "Royal Knight sprite missing at December 7 inspection; inactive Corsair and drafts excluded."
     },
     "items": {
       "lastVerified": "2026-12-06",
       "sourceCount": 196,
       "wikiCount": 196,
       "scope": "All stored gameplay fields, recipe keys and five-language names/descriptions",
-      "pending": "Military Access Pass external key references; missing sprites; Custody Access Pass tile ID147 pending Tile Data synchronization"
+      "pending": "Military Access Pass and Custody Access Pass sprites missing; Custody Access Pass ID147 conflicts with Old Freight Tunnel; external reference checks pending."
     },
     "equipments": {
       "lastVerified": "2026-12-06",
       "sourceCount": 127,
       "wikiCount": 127,
       "scope": "IDs 1–128 excluding 120; gameplay fields, recipe keys and five-language names/descriptions",
-      "pending": "Field Healer's Pouch and Smuggler's Sash sprites pending at inspection; blank-ID concepts excluded"
+      "pending": "Smuggler's Sash sprite missing at December 7 inspection; drafts excluded."
     },
     "monsters": {
       "lastVerified": "2026-12-06",
       "sourceCount": 308,
       "wikiCount": 308,
       "scope": "IDs, names, rarity, race, element, growth, base stats, skill and loot keys; five-language names",
-      "pending": "Octopus malformed loot token -3; three Skeleton sprite renames and external references; EXP/coins not in existing schema"
+      "pending": "Octopus malformed loot token -3; external renamed references pending; all three renamed Skeleton sprite filenames present December 7; EXP/coins outside schema."
     },
     "chests": {
       "lastVerified": "2026-12-06",
@@ -198,6 +285,20 @@
       "wikiCount": 84,
       "scope": "Existing fields and 12×12 map cells; Tile Data keys",
       "pending": "Force Include outside existing schema; Area78 source value21; no separate official area localization tab"
+    },
+    "activeSkills": {
+      "lastVerified": "2026-12-06",
+      "sourceCount": 383,
+      "wikiCount": 383,
+      "scope": "Stored gameplay fields and five-language names",
+      "pending": "In-game statement comparison and source Verdant Wrath irregularity"
+    },
+    "passiveSkills": {
+      "lastVerified": "2026-12-06",
+      "sourceCount": 142,
+      "wikiCount": 142,
+      "scope": "Stored gameplay fields and five-language names; 30 automatic skill references valid",
+      "pending": "In-game statement comparison"
     }
   },
   "explicitExceptions": {
@@ -207,7 +308,7 @@
       "rule": "Preserve Wiki name by explicit prior decision"
     },
     "twelveNamedEvents": {
-      "rule": "Retain in source JSON but exclude from PUBLIC event catalogue until official localization is verified; not universal events; private Sheets Check only",
+      "rule": "Keep tracked privately and excluded from public catalogue until official localization and publication eligibility are verified; current event JSON projections do not contain these groups.",
       "keys": [
         "WhereIsCastle",
         "MysteriousOneEye",
@@ -231,81 +332,7 @@
       "Unfinished/untested content"
     ]
   },
-  "newlyObservedNotSynced": [
-    {
-      "version": "1.2.1",
-      "type": "character",
-      "id": 11,
-      "key": "Cindy Becker",
-      "state": "confirmed source addition; missing from Wiki",
-      "sourceLogCompletion": "2026-10-31"
-    },
-    {
-      "version": "1.2.1",
-      "type": "visual",
-      "key": "New battle background",
-      "state": "completed game-only release note; not necessarily Wiki gameplay JSON"
-    },
-    {
-      "version": "1.2.2",
-      "type": "jobs",
-      "sourceIds": [
-        51,
-        52,
-        53,
-        54,
-        55
-      ],
-      "state": "Source new/changed compared to Wiki: ID51 key conflict (Wiki Corsair; source Royal Knight); others absent; investigate before writing."
-    },
-    {
-      "version": "1.2.2",
-      "type": "quests",
-      "sourceIds": "325-360",
-      "state": "Unclassified candidate differences; do not count whole range missing. Separate 325-348 under Quests screening, 349-360 under Adventure Map screening."
-    },
-    {
-      "version": "1.2.2",
-      "type": "items",
-      "sourceIds": [
-        195,
-        196
-      ],
-      "state": "Source ID present; verify publication and cross-references"
-    },
-    {
-      "version": "1.2.2",
-      "type": "equipment",
-      "sourceIds": [
-        126,
-        127,
-        128
-      ],
-      "state": "Source IDs present; verify publication and cross-references"
-    },
-    {
-      "version": "1.2.2",
-      "type": "chests",
-      "sourceIds": [
-        82,
-        83,
-        84
-      ],
-      "state": "Source IDs present; verify publication and cross-references"
-    },
-    {
-      "version": "1.2.2",
-      "type": "areas",
-      "key": "Alarm Tower / Common House",
-      "state": "Verify associated source event/quest and merchant changes, do not infer every quest published"
-    },
-    {
-      "version": "1.2.2",
-      "type": "pending-design",
-      "key": "Epic Old Garrison War Chest",
-      "state": "Ver Log pending, not a completed release"
-    }
-  ],
+  "newlyObservedNotSynced": [],
   "nextAuditProcedure": [
     "Read this checkpoint, the scope policy, the full version log and Sheets Check before querying source.",
     "Determine newest completed game Ver Log rows since prior observed version; do not reclassify old excluded rows.",

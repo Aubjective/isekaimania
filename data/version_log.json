@@ -53,11 +53,11 @@
     "eventPublicationDecision": "Of 51 retained event source groups, 12 with unverified titles were excluded from public Quests on 2026-10-27 (39 displayed); issues are privately logged in Sheets Check. Zero attached quests alone does not make a group universal."
   },
   "checkpoints": {
-    "latestSourceGameVersionObserved": "1.2.2",
+    "latestSourceGameVersionObserved": "1.3.2",
     "lastAuditedGameVersion": null,
     "lastSyncedGameVersion": null,
-    "lastAuditDate": "2026-11-10",
-    "lastSyncDate": "2026-10-20"
+    "lastAuditDate": "2026-12-07",
+    "lastSyncDate": "2026-12-06"
   },
   "trackedCategories": [
     "Characters",
@@ -309,59 +309,54 @@
       "status": "scoped",
       "summary": "Added 24 numbered Old Garrison quests (21 grade quests, three named Standard quests) and corrected three NPC description references.",
       "notes": "Encounter locations verified against numbered SpecialEvents rows and ReceiveQuest actions. Existing display format, hidden event decisions and Other Events unchanged. Independent named interaction review remains pending."
+    },
+    {
+      "date": "2026-12-07",
+      "wikiVersion": "1.0",
+      "sourceVersion": "1.3.2",
+      "type": "consolidated_version_review",
+      "status": "documentation-only",
+      "summary": "Refreshed public and internal version records following synchronization of all twelve primary Wiki categories.",
+      "notes": "Historical entries preserved. Four sprite filenames absent at inspection; three renamed Skeleton sprites now available. Previously hidden events remain unpublished and tracked; full game parity and live deployment not asserted."
     }
   ],
   "publicStatus": {
-    "asOf": "2026-12-06",
-    "summary": "Confirmed catalogue, Adventure Map and Old Garrison quest additions synchronized within scoped fields; independent named interactions and outstanding source discrepancies remain under review.",
+    "asOf": "2026-12-07",
+    "summary": "All twelve primary Wiki content categories have been reviewed and synchronized within the confirmed source scope. Wiki version 1.0 remains unchanged.",
     "ongoing": [
-      "Skill descriptions, mechanics and delivery remain separately ongoing.",
-      "Review remaining eligible named interactions."
+      "Gameplay mechanics documentation, skill descriptions and presentation refinements.",
+      "Remaining asset, localization and cross-reference checks; eligible standalone interactions remain under review."
     ],
     "sheetsVersion": "1.3.2",
     "updated": [
-      "Added 24 Old Garrison quests and refreshed existing quest references.",
-      "Synchronized 16 Adventure Map chapters and 89 Main Quests.",
-      "Synchronized 84 Tile Areas and their map layouts.",
-      "Synchronized 147 Tile Data records and available official localized names.",
-      "Synchronized 84 Chests, including new reward pools and available official names.",
-      "Synchronized 308 Monster records and five-language monster names.",
-      "Synchronized 127 Equipment records, balance and recipe corrections, and five-language names and descriptions.",
-      "Synchronized 196 Items with confirmed source gameplay fields and five-language names and descriptions.",
-      "Synchronized 11 Characters and 55 Jobs with confirmed source data, including five-language displayed character text and job names.",
-      "Reviewed completed Ver Log rows through 1.2.2 against the last recorded 1.2.0 review; no gameplay JSON synchronization was claimed.",
-      "Reconciled prior quest/event publication decisions and linked a permanent incremental audit checkpoint."
+      "Updated all twelve primary content categories against confirmed source records: 11 Characters, 55 Jobs, 308 Monsters, 383 Active Skills, 142 Passive Skills and Traits, 196 Items, 127 Equipment, 84 Chests, 147 Tile Data and 84 Tile Areas.",
+      "Updated Adventure Map to 16 chapters and 89 Main Quests, including The Village That Couldn't Leave.",
+      "Updated Quests to 266 public groups, including 24 new Old Garrison quests.",
+      "Refreshed official localization in five languages and synchronized skill, stat, loot, recipe, merchant and map changes within existing Wiki scope.",
+      "Improved skill descriptions and responsive Tile Area presentation."
     ],
     "excluded": [
-      "Universal/system events, dialogue transcripts, blank-ID drafts and unverified objectives/conditions.",
-      "Twelve named event groups remain retained in source JSON but withheld from public Quests until official localization is confirmed; tracked privately.",
-      "Pending or unfinished source features are not considered released Wiki content."
+      "Universal/system events, NPC dialogue transcripts, unnumbered drafts and unverified objectives.",
+      "Previously withheld named events remain hidden until their official titles and publication eligibility are verified."
     ],
-    "editorialNote": "Internal audit ledger preserves 12 source-retained but publicly hidden named events, universal exclusions, Adventure Map/Main Quest distinction, and Chest 77 naming exception.",
-    "lastReviewed": "2026-12-06"
+    "editorialNote": "Historical decisions and outstanding exceptions are maintained in the private audit records.",
+    "lastReviewed": "2026-12-07"
   },
   "publicSections": {
     "updated": [
-      "Added 24 Old Garrison quests and refreshed existing quest references.",
-      "Synchronized 16 Adventure Map chapters and 89 Main Quests.",
-      "Synchronized 84 Tile Areas and their map layouts.",
-      "Synchronized 147 Tile Data records and available official localized names.",
-      "Synchronized 84 Chests, including new reward pools and available official names.",
-      "Synchronized 308 Monster records and five-language monster names.",
-      "Synchronized 127 Equipment records, balance and recipe corrections, and five-language names and descriptions.",
-      "Synchronized 196 Items with confirmed source gameplay fields and five-language names and descriptions.",
-      "Synchronized 11 Characters and 55 Jobs with confirmed source data, including five-language displayed character text and job names.",
-      "Reviewed completed Ver Log rows through 1.2.2 against the last recorded 1.2.0 review; no gameplay JSON synchronization was claimed.",
-      "Reconciled prior quest/event publication decisions and linked a permanent incremental audit checkpoint."
+      "Updated all twelve primary content categories against confirmed source records: 11 Characters, 55 Jobs, 308 Monsters, 383 Active Skills, 142 Passive Skills and Traits, 196 Items, 127 Equipment, 84 Chests, 147 Tile Data and 84 Tile Areas.",
+      "Updated Adventure Map to 16 chapters and 89 Main Quests, including The Village That Couldn't Leave.",
+      "Updated Quests to 266 public groups, including 24 new Old Garrison quests.",
+      "Refreshed official localization in five languages and synchronized skill, stat, loot, recipe, merchant and map changes within existing Wiki scope.",
+      "Improved skill descriptions and responsive Tile Area presentation."
     ],
     "ongoing": [
-      "Skill descriptions, mechanics and delivery remain separately ongoing.",
-      "Review remaining eligible named interactions."
+      "Gameplay mechanics documentation, skill descriptions and presentation refinements.",
+      "Remaining asset, localization and cross-reference checks; eligible standalone interactions remain under review."
     ],
     "excluded": [
-      "Universal/system events, dialogue transcripts, blank-ID drafts and unverified objectives/conditions.",
-      "Twelve named event groups remain retained in source JSON but withheld from public Quests until official localization is confirmed; tracked privately.",
-      "Pending or unfinished source features are not considered released Wiki content."
+      "Universal/system events, NPC dialogue transcripts, unnumbered drafts and unverified objectives.",
+      "Previously withheld named events remain hidden until their official titles and publication eligibility are verified."
     ]
   },
   "maintenance": {
@@ -385,12 +380,12 @@
       "notes"
     ],
     "displayPolicy": "Internal source IDs, canonical keys, diff payloads and technical filenames remain in machine-readable records, not on public Version Log page.",
-    "lastScopeReview": "2026-11-10"
+    "lastScopeReview": "2026-12-07"
   },
   "internalAudit": {
     "schemaVersion": 1,
     "visibility": "Repository-only technical ledger. Never dump directly into the public Wiki Version Log. publicStatus/publicSections control the public summary.",
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "purpose": "Give future maintainers a precise historical baseline and decision log so audits resume only from new source changes rather than recalculating every Sheet row or reopening exclusions.",
     "sourceOfTruth": {
       "database": "https://docs.google.com/spreadsheets/d/1ZbQ6oPdS_x3lrI9RcIQ-Wf3Mm8KulFDtMqCAI01D4uI",
@@ -567,6 +562,18 @@
         "scope": "Quests",
         "verification": "IDs 325–348, 24 new groups, source objectives/conditions, encounter locations and official five-language titles/descriptions; three existing NPC description references corrected. Twelve hidden events retained, GoddessQuest196 withheld.",
         "status": "scoped-source-data-sync"
+      },
+      {
+        "date": "2026-12-06",
+        "scope": "Active and Passive Skills",
+        "verification": "383 active and 142 passive/trait records compared; no reported field, multiplier or name-localization mismatches; 30 automatic skill references valid.",
+        "status": "scoped-source-data-recheck"
+      },
+      {
+        "date": "2026-12-07",
+        "scope": "Version Log",
+        "verification": "Reviewed current source Ver Log through 1.3.2 and consolidated completed December 6 category work; refreshed sprite availability and hidden-event retention status. Documentation only.",
+        "status": "documentation-only"
       }
     ],
     "wikiDataBaseline": {
@@ -673,7 +680,7 @@
         "rule": "Do not invent objectives, completion conditions, rewards, stage explanations, group-title translations."
       },
       "twelveNamedEvents": {
-        "retention": "retained in source JSON",
+        "retention": "Keys retained in audit checkpoint and private tracker; absent from current public event JSON projections at December 6 inspection",
         "publicVisibility": "intentionally hidden until verified localization",
         "privateTracker": "Isekaimania Wiki → Sheets Check",
         "keys": [
@@ -690,7 +697,7 @@
           "TheAbandonedHerbBasket",
           "TheEmptyHuntingCamp"
         ],
-        "rule": "Not universal; do not delete or automatically publish. Never report as newly missing source records."
+        "rule": "Keep hidden; do not publish or reconstruct without verified official localization and scope approval."
       },
       "drafts": {
         "publication": "excluded",
@@ -710,102 +717,115 @@
       ]
     },
     "latestSourceObservation": {
-      "observedAt": "2026-11-10",
-      "gameVersion": "1.2.2",
+      "observedAt": "2026-12-07",
+      "gameVersion": "1.3.2",
+      "latestCompletedChangeDate": "2026-11-27",
       "lastVerifiedSyncedGameVersion": null,
       "lastFullyAuditedGameVersion": null,
-      "completedReleaseChanges": [
-        {
-          "version": "1.2.1",
-          "completed": "2026-10-31",
-          "summary": [
-            "Cindy Becker character",
-            "New battle background"
-          ]
-        },
-        {
-          "version": "1.2.2",
-          "completed": "2026-11-03",
-          "summary": [
-            "Skeleton Captain unlimited recruitment fix",
-            "Alarm Tower merchant items",
-            "Special Events and Adventure Quests in Areas 80 and 81",
-            "Jobs Event / Mystery Cards and newly listed jobs"
-          ]
-        }
-      ],
-      "sourceDeltaCandidates": [
-        {
-          "category": "Characters",
-          "sourceIds": [
-            11
-          ],
-          "wikiIdsAbsent": [
-            11
-          ],
-          "label": "Cindy Becker",
-          "next": "Import verified source character fields and localization"
-        },
-        {
-          "category": "Jobs",
-          "sourceIds": [
-            51,
-            52,
-            53,
-            54,
-            55
-          ],
-          "conflict": "Wiki ID51 Corsair; Sheet ID51 Royal Knight",
-          "next": "Resolve source ID reassignment before writing; compare 52–55 gameplay fields. Blank-ID Trap Master is a draft."
-        },
-        {
-          "category": "Items",
-          "sourceIds": [
-            195,
-            196
-          ],
-          "next": "Verify ID-backed source release state, relationships and localization"
-        },
-        {
-          "category": "Equipments",
-          "sourceIds": [
-            126,
-            127,
-            128
-          ],
-          "next": "Verify published status and all relevant fields"
-        },
-        {
-          "category": "Chests",
-          "sourceIds": [
-            82,
-            83,
-            84
-          ],
-          "next": "Verify release status, loot and references"
-        },
-        {
-          "category": "Quests",
-          "sourceIds": "325–348",
-          "next": "Screen each group against Quests include/exclude rules, objective/condition clarity and public localization. Not automatically missing."
-        },
-        {
-          "category": "MainQuests",
-          "sourceIds": "349–360",
-          "next": "Screen separately under Adventure Map. Do not count as missing Quests-tab content."
-        }
-      ],
-      "notCompleted": [
-        {
-          "name": "Old Garrison War Chest / one-time dungeon rewards",
-          "sourceStatus": "Pending",
-          "rule": "Do not publish as completed"
-        }
-      ],
-      "notReleaseBlockers": [
-        "Skill descriptions",
-        "Mechanics explanations",
-        "Ongoing presentation refinements"
+      "previousObservation": {
+        "observedAt": "2026-11-10",
+        "gameVersion": "1.2.2",
+        "lastVerifiedSyncedGameVersion": null,
+        "lastFullyAuditedGameVersion": null,
+        "completedReleaseChanges": [
+          {
+            "version": "1.2.1",
+            "completed": "2026-10-31",
+            "summary": [
+              "Cindy Becker character",
+              "New battle background"
+            ]
+          },
+          {
+            "version": "1.2.2",
+            "completed": "2026-11-03",
+            "summary": [
+              "Skeleton Captain unlimited recruitment fix",
+              "Alarm Tower merchant items",
+              "Special Events and Adventure Quests in Areas 80 and 81",
+              "Jobs Event / Mystery Cards and newly listed jobs"
+            ]
+          }
+        ],
+        "sourceDeltaCandidates": [
+          {
+            "category": "Characters",
+            "sourceIds": [
+              11
+            ],
+            "wikiIdsAbsent": [
+              11
+            ],
+            "label": "Cindy Becker",
+            "next": "Import verified source character fields and localization"
+          },
+          {
+            "category": "Jobs",
+            "sourceIds": [
+              51,
+              52,
+              53,
+              54,
+              55
+            ],
+            "conflict": "Wiki ID51 Corsair; Sheet ID51 Royal Knight",
+            "next": "Resolve source ID reassignment before writing; compare 52–55 gameplay fields. Blank-ID Trap Master is a draft."
+          },
+          {
+            "category": "Items",
+            "sourceIds": [
+              195,
+              196
+            ],
+            "next": "Verify ID-backed source release state, relationships and localization"
+          },
+          {
+            "category": "Equipments",
+            "sourceIds": [
+              126,
+              127,
+              128
+            ],
+            "next": "Verify published status and all relevant fields"
+          },
+          {
+            "category": "Chests",
+            "sourceIds": [
+              82,
+              83,
+              84
+            ],
+            "next": "Verify release status, loot and references"
+          },
+          {
+            "category": "Quests",
+            "sourceIds": "325–348",
+            "next": "Screen each group against Quests include/exclude rules, objective/condition clarity and public localization. Not automatically missing."
+          },
+          {
+            "category": "MainQuests",
+            "sourceIds": "349–360",
+            "next": "Screen separately under Adventure Map. Do not count as missing Quests-tab content."
+          }
+        ],
+        "notCompleted": [
+          {
+            "name": "Old Garrison War Chest / one-time dungeon rewards",
+            "sourceStatus": "Pending",
+            "rule": "Do not publish as completed"
+          }
+        ],
+        "notReleaseBlockers": [
+          "Skill descriptions",
+          "Mechanics explanations",
+          "Ongoing presentation refinements"
+        ]
+      },
+      "summary": "All twelve primary categories reviewed through the December 6 scoped synchronization; source release notes through 1.3.2 reviewed December 7. Full runtime parity not established.",
+      "pending": [
+        "Royal Knight, Military Access Pass, Custody Access Pass and Smuggler's Sash sprite filenames absent at December 7 inspection.",
+        "Custody Access Pass target ID147 conflicts with Old Freight Tunnel; Octopus malformed loot token; remaining localization and external reference checks.",
+        "Standalone named interaction review, in-game statement comparison and live deployment verification."
       ]
     },
     "continuationProtocol": [
