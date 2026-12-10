@@ -30,7 +30,8 @@ function setActiveView(view) {
     if (window.innerWidth <= 768) document.getElementById('main-nav').classList.remove('open');
 }
 function ui(key, fallback = '') {
-    const row = wiki.generalLocalisation[wiki.generalKeys[key] || key];
+    const sourceKey = wiki.generalKeys[key] || key;
+    const row = wiki.generalLocalisation[sourceKey] || wiki.skillDescriptionLocalisation?.get(sourceKey);
     const value = row?.[wiki.locale] || row?.en;
     return (value ? String(value).replace(/<sprite[^>]*\/>/g, '').trim() : '') || wiki.ui[key] || fallback;
 }
@@ -185,12 +186,12 @@ function loadCharacterDetail(key, fromRoute = false) {
 }
 
 function jobSearchText(job) {
-    return [job.JobKey, jobText(job.JobKey), job.Role, job.PassiveSkillKey, job.ActiveSkillKey, job.BoostType, ...(job.PrerequisiteJobs || [])].filter(Boolean).join(' ').toLowerCase();
+    return [job.JobKey, jobText(job.JobKey), job.Role, ui(job.Role), job.PassiveSkillKey, typeof passiveSkillText === 'function' ? passiveSkillText(job.PassiveSkillKey) : '', job.ActiveSkillKey, typeof activeSkillText === 'function' ? activeSkillText(job.ActiveSkillKey) : '', job.BoostType, ui(job.BoostType), ...(job.PrerequisiteJobs || [])].filter(Boolean).join(' ').toLowerCase();
 }
 function renderJobs() {
     const cards = wiki.jobs.map(job => {
         const name = jobText(job.JobKey);
-        const previewInfo = [infoRow(ui('job', 'Job'), escapeHtml(name), 'entity-primary-row'), infoRow(ui('rarity', 'Rarity'), escapeHtml(rarityStars(job.Rarity))), infoRow(ui('role', 'Role'), escapeHtml(job.Role || ''))].join('');
+        const previewInfo = [infoRow(ui('job', 'Job'), escapeHtml(name), 'entity-primary-row'), infoRow(ui('rarity', 'Rarity'), escapeHtml(rarityStars(job.Rarity))), infoRow(ui('role', 'Role'), escapeHtml(ui(job.Role, job.Role || '')))].join('');
         return `<article class="card job-card entity-list-card" data-key="${escapeHtml(job.JobKey)}" data-search="${escapeHtml(jobSearchText(job))}" onclick="loadJobDetail(this.dataset.key)">${renderJobImage(job, name)}<div class="info-list list-info">${previewInfo}</div></article>`;
     }).join('');
     return `<div class="header-card"><h1>${escapeHtml(ui('jobs', 'Jobs'))}</h1><p><strong>${wiki.jobs.length} ${escapeHtml(ui('entries', 'entries'))}</strong></p><input type="text" id="searchInput" class="search-input" placeholder="${escapeHtml(ui('search', 'Search...'))}" aria-label="${escapeHtml(ui('search', 'Search...'))}"></div><div class="grid" id="jobGrid">${cards}</div>`;
@@ -206,8 +207,8 @@ function loadJobDetail(key, fromRoute = false) {
     if (!fromRoute && navigateHash('jobs', key)) return;
 
     const name = jobText(key);
-    const boostValue = job.BoostType ? `${escapeHtml(job.BoostType)}${job.Amount !== '' && job.Amount !== undefined ? ` <span class="boost-separator">·</span> ${escapeHtml(job.Amount)}` : ''}` : '';
-    const basicInfo = [infoRow(ui('job', 'Job'), escapeHtml(name)), infoRow(ui('rarity', 'Rarity'), escapeHtml(rarityStars(job.Rarity))), infoRow(ui('role', 'Role'), escapeHtml(job.Role || '')), boostValue ? infoRow(ui('boostType', 'Boost Type'), boostValue) : ''].join('');
+    const boostValue = job.BoostType ? `${escapeHtml(ui(job.BoostType, job.BoostType))}${job.Amount !== '' && job.Amount !== undefined ? ` <span class="boost-separator">·</span> ${escapeHtml(job.Amount)}` : ''}` : '';
+    const basicInfo = [infoRow(ui('job', 'Job'), escapeHtml(name)), infoRow(ui('rarity', 'Rarity'), escapeHtml(rarityStars(job.Rarity))), infoRow(ui('role', 'Role'), escapeHtml(ui(job.Role, job.Role || ''))), boostValue ? infoRow(ui('boostType', 'Boost Type'), boostValue) : ''].join('');
     const moreInfo = [job.PassiveSkillKey ? infoRow(ui('passiveSkill', 'Passive Skill'), skillLink(job.PassiveSkillKey)) : '', job.ActiveSkillKey ? infoRow(ui('activeSkill', 'Active Skill'), skillLink(job.ActiveSkillKey)) : ''].join('');
     const requiresRecipe = renderCraftRecipe(job);
     const craftsInto = wiki.jobs.filter(candidate => Array.isArray(candidate.PrerequisiteJobs) && candidate.PrerequisiteJobs.includes(key)).map(renderCraftRecipe).filter(Boolean).join('');
@@ -293,6 +294,8 @@ async function init() {
     const jobLoc = await loadJson('data/jobs_localisation.json', {});
     Object.entries(jobLoc).forEach(([key, value]) => wiki.jobLocalisation.set(key, value));
     document.querySelectorAll('[data-ui]').forEach(node => { const key = node.dataset.ui; node.textContent = ui(key, node.textContent); });
+    // Existing skill dictionaries also supply official shared stat names and linked skill names.
+    if (typeof passiveSkillDataPromise !== 'undefined') await passiveSkillDataPromise;
     wiki.ready = true;
     handleHashRoute();
 }
