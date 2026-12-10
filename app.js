@@ -276,8 +276,8 @@ async function loadJson(path, fallback) {
 async function init() {
     const localeData = await loadJson('data/wiki_localisation.json', {});
     const current = localeData[wiki.locale] || localeData.en || {};
-    wiki.ui = current.ui || {};
-    wiki.home = current.home || {};
+    wiki.ui = { ...(localeData.en?.ui || {}), ...(current.ui || {}) };
+    wiki.home = { ...(localeData.en?.home || {}), ...(current.home || {}) };
     wiki.characters = await loadJson('data/characters.json', []);
     const characterLoc = await loadJson('data/characters_localisation.json', {});
     Object.entries(characterLoc).forEach(([key, value]) => wiki.characterLocalisation.set(key, value));
