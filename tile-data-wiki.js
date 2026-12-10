@@ -91,7 +91,7 @@ function renderTileTravelLevel(travel) {
     return list.map(entry => {
         const type = entry && entry.Type !== undefined ? entry.Type : '';
         const level = entry && entry.Level !== undefined && entry.Level !== null ? entry.Level : '';
-        return `<span class="travel-ref">${escapeHtml(type)}${level !== '' ? `-${escapeHtml(level)}` : ''}</span>`;
+        return `<span class="travel-ref">${escapeHtml(ui(type + 'Tile', type))}${level !== '' ? `-${escapeHtml(level)}` : ''}</span>`;
     }).join('<span class="travel-separator"> · </span>');
 }
 
@@ -101,7 +101,7 @@ function tileBoolean(value) {
 
 function tileRawValue(value) {
     if (value === null || value === undefined || value === '') return `<span class="tile-none">${escapeHtml(ui('none', 'None'))}</span>`;
-    return escapeHtml(value);
+    return escapeHtml(ui(value, value));
 }
 
 function tileRecognisedTokenLink(token) {
@@ -129,13 +129,15 @@ function tileSearchText(tile) {
         tileDataText(tile.TileDataKey),
         tile.SpriteKey,
         tile.SubLayer,
+        ui(tile.SubLayer),
         tile.TileType,
+        tile.TileType === 'Portal' ? tileDataText('Portal') : ui(tile.TileType),
         tile.ExtraTravelTime,
         tile.MinimumLevel,
         tile.MaximumLevel,
         tile.LockHintDescr,
         tile.LockHintVariable,
-        ...(tile.TravelLevel || []).flatMap(entry => [entry.Type, entry.Level]),
+        ...(tile.TravelLevel || []).flatMap(entry => [entry.Type, ui(entry.Type + 'Tile'), entry.Level]),
         ...(tile.EnemyTeamsDay || []),
         ...(tile.EnemyTeamsNight || []),
         ...(tile.SpecialTeamsDay || []),
@@ -146,7 +148,7 @@ function tileSearchText(tile) {
         ...(tile.ItemMerchantKeys || []),
         ...(tile.EquipmentMerchantKeys || []),
         ...(tile.SkillMerchantKeys || []),
-        ...(tile.StandardEvents || [])
+        ...(tile.StandardEvents || []).flatMap(value => [value, value === 'Portal' ? tileDataText('Portal') : value === 'Chest' ? ui('chest', value) : ui(value)])
     ].filter(value => value !== undefined && value !== null).join(' ').toLowerCase();
 }
 
@@ -157,7 +159,7 @@ function renderTileDataList() {
         const levelRange = `${tile.MinimumLevel ?? ''}–${tile.MaximumLevel ?? ''}`;
         const previewInfo = [
             infoRow(ui('tileData', 'Tile Data'), escapeHtml(name), 'entity-primary-row'),
-            infoRow(ui('tileType', 'Tile Type'), escapeHtml(tile.TileType || '')),
+            infoRow(ui('tileType', 'Tile Type'), escapeHtml(tile.TileType === 'Portal' ? tileDataText('Portal') : ui(tile.TileType, tile.TileType || ''))),
             infoRow(ui('travelLevel', 'Travel Level'), renderTileTravelLevel(tile.TravelLevel)),
             infoRow(ui('levelRange', 'Level Range'), escapeHtml(levelRange))
         ].join('');
@@ -179,12 +181,12 @@ function renderTileBasicInfo(tile) {
 
 function renderTileMoreInfo(tile) {
     const rows = [
-        infoRow(ui('tileType', 'Tile Type'), tileRawValue(tile.TileType)),
+        infoRow(ui('tileType', 'Tile Type'), tile.TileType === 'Portal' ? escapeHtml(tileDataText('Portal')) : tileRawValue(tile.TileType)),
         infoRow(ui('oneTimeRewards', 'One Time Rewards'), tileBoolean(tile.OneTimeRewards)),
         infoRow(ui('locked', 'Locked'), tileBoolean(tile.Locked)),
         infoRow(ui('lockHintDescr', 'Lock Hint Descr'), tileRawValue(tile.LockHintDescr)),
         infoRow(ui('lockHintVariable', 'Lock Hint Variable'), renderLockHintVariable(tile.LockHintVariable)),
-        infoRow(ui('standardEvents', 'Standard Events'), tileReferenceList(tile.StandardEvents, value => `<span>${escapeHtml(value)}</span>`, true))
+        infoRow(ui('standardEvents', 'Standard Events'), tileReferenceList(tile.StandardEvents, value => `<span>${escapeHtml(value === 'Portal' ? tileDataText('Portal') : value === 'Chest' ? ui('chest', value) : ui(value, value))}</span>`, true))
     ].join('');
     return `<div class="card detail-section tile-more-info"><h2>${escapeHtml(ui('moreInfo', 'More Info'))}</h2><div class="info-list">${rows}</div></div>`;
 }
@@ -324,4 +326,5 @@ const tileDataPromise = (async () => {
 
     wiki.tileDataReady = true;
     if (wiki.ready && ['tiles', 'enemyteams'].includes(tileDataRouteInfo().section)) handleHashRoute();
+    if (wiki.ready && tileDataRouteInfo().section === 'items' && tileDataRouteInfo().key) loadItemDetail(tileDataRouteInfo().key, true);
 })();
