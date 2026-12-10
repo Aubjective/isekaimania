@@ -56,7 +56,7 @@
     "latestSourceGameVersionObserved": "1.3.2",
     "lastAuditedGameVersion": null,
     "lastSyncedGameVersion": null,
-    "lastAuditDate": "2026-12-07",
+    "lastAuditDate": "2026-12-10",
     "lastSyncDate": "2026-12-06"
   },
   "trackedCategories": [
@@ -318,11 +318,18 @@
       "status": "documentation-only",
       "summary": "Refreshed public and internal version records following synchronization of all twelve primary Wiki categories.",
       "notes": "Historical entries preserved. Four sprite filenames absent at inspection; three renamed Skeleton sprites now available. Previously hidden events remain unpublished and tracked; full game parity and live deployment not asserted."
+    },
+    {
+      "date": "2026-12-10",
+      "wikiVersion": "1.0",
+      "type": "source_review",
+      "summary": "Source count review: 12 numbered characters versus 11 in Wiki; ID 12 Owen Mercer is under construction and explicitly withheld by project owner. No new completed Ver Log entries; source remains 1.3.2. Other numbered category counts unchanged against December 7 baseline; no field-level parity asserted. No gameplay data synchronized.",
+      "status": "review-only"
     }
   ],
   "publicStatus": {
-    "asOf": "2026-12-07",
-    "summary": "All twelve primary Wiki content categories have been reviewed and synchronized within the confirmed source scope. Wiki version 1.0 remains unchanged.",
+    "asOf": "2026-12-10",
+    "summary": "Latest source review confirms Sheets version 1.3.2 remains unchanged. Wiki version 1.0 retains the December 6 confirmed content snapshot; unfinished content is excluded.",
     "ongoing": [
       "Gameplay mechanics documentation, skill descriptions and presentation refinements.",
       "Remaining asset, localization and cross-reference checks; eligible standalone interactions remain under review."
@@ -340,7 +347,7 @@
       "Previously withheld named events remain hidden until their official titles and publication eligibility are verified."
     ],
     "editorialNote": "Historical decisions and outstanding exceptions are maintained in the private audit records.",
-    "lastReviewed": "2026-12-07"
+    "lastReviewed": "2026-12-10"
   },
   "publicSections": {
     "updated": [
@@ -385,7 +392,7 @@
   "internalAudit": {
     "schemaVersion": 1,
     "visibility": "Repository-only technical ledger. Never dump directly into the public Wiki Version Log. publicStatus/publicSections control the public summary.",
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-10",
     "purpose": "Give future maintainers a precise historical baseline and decision log so audits resume only from new source changes rather than recalculating every Sheet row or reopening exclusions.",
     "sourceOfTruth": {
       "database": "https://docs.google.com/spreadsheets/d/1ZbQ6oPdS_x3lrI9RcIQ-Wf3Mm8KulFDtMqCAI01D4uI",
@@ -574,6 +581,12 @@
         "scope": "Version Log",
         "verification": "Reviewed current source Ver Log through 1.3.2 and consolidated completed December 6 category work; refreshed sprite availability and hidden-event retention status. Documentation only.",
         "status": "documentation-only"
+      },
+      {
+        "date": "2026-12-10",
+        "scope": "Version Log and numbered source counts",
+        "verification": "Source count review: 12 numbered characters versus 11 in Wiki; ID 12 Owen Mercer is under construction and explicitly withheld by project owner. No new completed Ver Log entries; source remains 1.3.2. Other numbered category counts unchanged against December 7 baseline; no field-level parity asserted. No gameplay data synchronized.",
+        "status": "review-only"
       }
     ],
     "wikiDataBaseline": {
@@ -717,7 +730,7 @@
       ]
     },
     "latestSourceObservation": {
-      "observedAt": "2026-12-07",
+      "observedAt": "2026-12-10",
       "gameVersion": "1.3.2",
       "latestCompletedChangeDate": "2026-11-27",
       "lastVerifiedSyncedGameVersion": null,
@@ -821,12 +834,20 @@
           "Ongoing presentation refinements"
         ]
       },
-      "summary": "All twelve primary categories reviewed through the December 6 scoped synchronization; source release notes through 1.3.2 reviewed December 7. Full runtime parity not established.",
+      "summary": "Source count review: 12 numbered characters versus 11 in Wiki; ID 12 Owen Mercer is under construction and explicitly withheld by project owner. No new completed Ver Log entries; source remains 1.3.2. Other numbered category counts unchanged against December 7 baseline; no field-level parity asserted. No gameplay data synchronized.",
       "pending": [
         "Royal Knight, Military Access Pass, Custody Access Pass and Smuggler's Sash sprite filenames absent at December 7 inspection.",
         "Custody Access Pass target ID147 conflicts with Old Freight Tunnel; Octopus malformed loot token; remaining localization and external reference checks.",
         "Standalone named interaction review, in-game statement comparison and live deployment verification."
-      ]
+      ],
+      "withheldCharacter": {
+        "id": 12,
+        "key": "Owen Mercer",
+        "status": "under-construction",
+        "decision": "excluded until confirmed ready",
+        "sourceCount": 12,
+        "wikiCount": 11
+      }
     },
     "continuationProtocol": [
       "1. Read data/version_log.json internalAudit, WIKI_CONTENT_SCOPE.md and the private Sheets Check tracker; also consult data/wiki_audit_checkpoint.json before proposing changes.",
