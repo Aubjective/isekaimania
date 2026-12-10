@@ -272,7 +272,6 @@ const itemDataPromise = (async () => {
     const localisationParts = await Promise.all((manifest.localisationParts || []).map(path => loadJson(path, {})));
     localisationParts.forEach(part => Object.entries(part).forEach(([key, value]) => wiki.itemLocalisation.set(key, value)));
     await activeSkillDataPromise;
-    if (typeof tileDataPromise !== 'undefined') await tileDataPromise;
     wiki.itemsReady = true;
 
     if (wiki.ready && itemRouteInfo().section === 'items') handleHashRoute();
