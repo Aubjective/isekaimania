@@ -53,10 +53,27 @@ function readableEquipmentValue(value) {
 }
 
 function renderEquipmentUnit(unit) {
-    const values = [unit.Action, unit.Value, unit.Amount]
-        .map(readableEquipmentValue)
-        .filter(value => value !== '');
-    return values.length ? `<div class="equipment-unit-line">${values.map(value => escapeHtml(value)).join('<span class="equipment-unit-separator"> · </span>')}</div>` : '';
+    const { Action: action, Value: value, Amount: amount } = unit;
+    const stat = ui(value, readableEquipmentValue(value));
+    const format = skillStatementFormat;
+    let line;
+    if (action === 'Set') line = format('SetTravelLevelX', stat, amount);
+    else if (action === 'Immune') line = format('ImmuneX', stat, skillDescriptionText('TargetOwn'));
+    else if (['Increase', 'Decrease', 'Buff', 'Debuff'].includes(action)) {
+        let label = stat;
+        let increase = action === 'Increase' || action === 'Buff';
+        if (value === 'Monster' || value === 'Trap') label = format('XEncounterRate', stat);
+        else if (value === 'FindRate') label = skillDescriptionText('LootDropRate');
+        else if (value === 'MovementSpeed') {
+            label = skillDescriptionText('TravelingTime');
+            increase = !increase;
+        } else if (value === 'Coin' || value === 'Experience') {
+            label = format('XGained', value === 'Experience' ? skillDescriptionText('MonsterExperience') : stat);
+        }
+        // Preserve the equipment source magnitude rather than assuming a unit.
+        line = format(increase ? 'IncreaseNoTargetX' : 'DecreaseNoTargetX', label, amount, '');
+    } else line = [ui(action, readableEquipmentValue(action)), stat, amount].filter(v => v != null && v !== '').join(' · ');
+    return line ? `<div class="equipment-unit-line">${escapeHtml(line)}</div>` : '';
 }
 
 function renderEquipmentDescription(equipment) {
@@ -110,9 +127,9 @@ function renderEquipmentCraftsInto(equipment) {
 }
 
 function equipmentSearchText(equipment) {
-    return [equipment.EquipmentKey, equipmentText(equipment.EquipmentKey), equipmentDescription(equipment.EquipmentKey), equipment.Rarity, equipment.Type, equipment.MerchantCraftType, equipment.Element, equipment.Price,
+    return [equipment.EquipmentKey, equipmentText(equipment.EquipmentKey), equipmentDescription(equipment.EquipmentKey), equipment.Rarity, ui('Rarity' + equipment.Rarity), equipment.Type, ui(equipment.Type), equipment.MerchantCraftType, ui(equipment.MerchantCraftType), equipment.Element, ui(equipment.Element || 'None'), equipment.Price,
         ...(equipment.CraftMaterials || []).map(material => material.Key),
-        ...(equipment.Units || []).flatMap(unit => [unit.Action, unit.Value, unit.Amount])
+        ...(equipment.Units || []).flatMap(unit => [unit.Action, unit.Value, ui(unit.Value), unit.Amount])
     ].filter(value => value !== undefined && value !== null).join(' ').toLowerCase();
 }
 
@@ -122,9 +139,9 @@ function renderEquipments() {
         const name = equipmentText(key);
         const previewInfo = [
             infoRow(ui('equipment', 'Equipment'), escapeHtml(name), 'entity-primary-row'),
-            infoRow(ui('rarity', 'Rarity'), escapeHtml(equipment.Rarity || '')),
-            infoRow(ui('type', 'Type'), escapeHtml(readableEquipmentValue(equipment.Type))),
-            infoRow(ui('element', 'Element'), escapeHtml(readableEquipmentValue(equipment.Element) || 'None'))
+            infoRow(ui('rarity', 'Rarity'), escapeHtml(ui('Rarity' + equipment.Rarity, equipment.Rarity || ''))),
+            infoRow(ui('type', 'Type'), escapeHtml(ui(equipment.Type, readableEquipmentValue(equipment.Type)))),
+            infoRow(ui('element', 'Element'), escapeHtml(ui(equipment.Element || 'None', equipment.Element || 'None')))
         ].join('');
         return `<article class="card equipment-card entity-list-card" data-key="${escapeHtml(key)}" data-search="${escapeHtml(equipmentSearchText(equipment))}" onclick="loadEquipmentDetail(this.dataset.key)">${renderEquipmentImage(equipment, name)}<div class="info-list list-info">${previewInfo}</div></article>`;
     }).join('');
@@ -139,9 +156,9 @@ function loadEquipmentDetail(key, fromRoute = false) {
     const name = equipmentText(key);
     const basicInfo = [
         infoRow(ui('equipment', 'Equipment'), escapeHtml(name)),
-        infoRow(ui('rarity', 'Rarity'), escapeHtml(equipment.Rarity || '')),
-        infoRow(ui('type', 'Type'), escapeHtml(readableEquipmentValue(equipment.Type))),
-        infoRow(ui('element', 'Element'), escapeHtml(readableEquipmentValue(equipment.Element) || 'None')),
+        infoRow(ui('rarity', 'Rarity'), escapeHtml(ui('Rarity' + equipment.Rarity, equipment.Rarity || ''))),
+        infoRow(ui('type', 'Type'), escapeHtml(ui(equipment.Type, readableEquipmentValue(equipment.Type)))),
+        infoRow(ui('element', 'Element'), escapeHtml(ui(equipment.Element || 'None', equipment.Element || 'None'))),
         infoRow(ui('price', 'Price'), escapeHtml(equipment.Price ?? ''))
     ].join('');
 
@@ -202,6 +219,7 @@ const equipmentDataPromise = (async () => {
 
     const localisationParts = await Promise.all((manifest.localisationParts || []).map(path => loadJson(path, {})));
     localisationParts.forEach(part => Object.entries(part).forEach(([key, value]) => wiki.equipmentLocalisation.set(key, value)));
+    await activeSkillDataPromise;
     wiki.equipmentsReady = true;
 
     const route = equipmentRouteInfo();
