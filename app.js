@@ -1,6 +1,8 @@
 const wiki = {
     locale: window.ISEKAIMANIA_LOCALE || 'en',
     ui: {},
+    generalLocalisation: {},
+    generalKeys: {},
     home: {},
     characters: [],
     characterLocalisation: new Map(),
@@ -27,7 +29,11 @@ function setActiveView(view) {
     document.querySelectorAll('.menu-item[data-view]').forEach(item => item.classList.toggle('active', item.dataset.view === (view === 'SpecialEvents' || view === 'Missions' ? 'Quests' : view)));
     if (window.innerWidth <= 768) document.getElementById('main-nav').classList.remove('open');
 }
-function ui(key, fallback = '') { return wiki.ui[key] || fallback; }
+function ui(key, fallback = '') {
+    const row = wiki.generalLocalisation[wiki.generalKeys[key] || key];
+    const value = row?.[wiki.locale] || row?.en;
+    return (value ? String(value).replace(/<sprite[^>]*\/>/g, '').trim() : '') || wiki.ui[key] || fallback;
+}
 function infoRow(label, valueHtml, extraClass = '') {
     return `<div class="info-row ${extraClass}"><div class="info-label">${escapeHtml(label)}:</div><div class="info-value">${valueHtml}</div></div>`;
 }
@@ -275,6 +281,8 @@ async function loadJson(path, fallback) {
 }
 async function init() {
     const localeData = await loadJson('data/wiki_localisation.json', {});
+    wiki.generalLocalisation = await loadJson('data/general_localisation.json', {});
+    wiki.generalKeys = localeData.generalKeys || {};
     const current = localeData[wiki.locale] || localeData.en || {};
     wiki.ui = { ...(localeData.en?.ui || {}), ...(current.ui || {}) };
     wiki.home = { ...(localeData.en?.home || {}), ...(current.home || {}) };
