@@ -65,8 +65,11 @@ function monsterSearchText(monster) {
         monsterText(monster.MonsterKey),
         monster.Rarity,
         monster.Race,
+        ui(monster.Race),
         monster.Element,
+        ui(monster.Element || 'None'),
         monster.Growth,
+        ui(monster.Growth),
         ...(monster.PassiveSkillKeys || []),
         ...(monster.ActiveSkillKeys || []),
         ...(monster.ItemLootKeys || []),
@@ -81,8 +84,8 @@ function renderMonsters() {
         const previewInfo = [
             infoRow(ui('monster', 'Monster'), escapeHtml(name), 'entity-primary-row'),
             infoRow(ui('rarity', 'Rarity'), escapeHtml(rarityStars(monster.Rarity))),
-            infoRow(ui('race', 'Race'), escapeHtml(monster.Race || '')),
-            infoRow(ui('element', 'Element'), escapeHtml(monster.Element || 'None'))
+            infoRow(ui('race', 'Race'), escapeHtml(ui(monster.Race, monster.Race || ''))),
+            infoRow(ui('element', 'Element'), escapeHtml(ui(monster.Element || 'None', monster.Element || 'None')))
         ].join('');
         return `<article class="card monster-card entity-list-card" data-key="${escapeHtml(key)}" data-search="${escapeHtml(monsterSearchText(monster))}" onclick="loadMonsterDetail(this.dataset.key)">${renderMonsterImage(monster, name)}<div class="info-list list-info">${previewInfo}</div></article>`;
     }).join('');
@@ -121,9 +124,9 @@ function loadMonsterDetail(key, fromRoute = false) {
     const basicInfo = [
         infoRow(ui('monster', 'Monster'), escapeHtml(name)),
         infoRow(ui('rarity', 'Rarity'), escapeHtml(rarityStars(monster.Rarity))),
-        infoRow(ui('race', 'Race'), escapeHtml(monster.Race || '')),
-        infoRow(ui('element', 'Element'), escapeHtml(monster.Element || 'None')),
-        infoRow(ui('growth', 'Growth'), escapeHtml(monster.Growth || ''))
+        infoRow(ui('race', 'Race'), escapeHtml(ui(monster.Race, monster.Race || ''))),
+        infoRow(ui('element', 'Element'), escapeHtml(ui(monster.Element || 'None', monster.Element || 'None'))),
+        infoRow(ui('growth', 'Growth'), escapeHtml(ui(monster.Growth, monster.Growth || '')))
     ].join('');
     const statInfo = [
         infoRow(ui('constitution', 'Constitution'), escapeHtml(stats.Constitution ?? '')),
