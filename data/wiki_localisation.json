@@ -330,7 +330,15 @@
       "joinDiscord": "加入 Discord",
       "monetization": "含广告 · 应用内购买",
       "loadingWiki": "正在加载 Wiki 数据…",
-      "language": "语言"
+      "language": "语言",
+      "lootSeriesNote": "每个条目都是可能的掉落结果，数量以 × 表示。",
+      "enemyTeamsNote": "此怪物可能出现的敌方队伍。仅在遭遇专属技能行为替代普通编号主动技能选择时显示。",
+      "enemyTeamComingSoon": "敌方队伍详情可在之后连接。",
+      "traitComingSoon": "特质详情将通过本地化资料连接。",
+      "skillComingSoon": "技能页面添加后将连接技能详情。",
+      "itemComingSoon": "道具页面添加后将连接道具详情。",
+      "equipmentComingSoon": "装备页面添加后将连接装备详情。",
+      "chestLootNote": "随机奖励从下列稀有度奖励池中抽取。"
     },
     "home": {
       "title": "Isekaimania - Overworld RPG",
@@ -504,7 +512,15 @@
       "joinDiscord": "加入 Discord",
       "monetization": "含廣告 · 應用程式內購買",
       "loadingWiki": "正在載入 Wiki 資料…",
-      "language": "語言"
+      "language": "語言",
+      "lootSeriesNote": "每個條目都是可能的掉落結果，數量以 × 表示。",
+      "enemyTeamsNote": "此怪物可能出現的敵方隊伍。僅在遭遇專屬技能行為替代一般編號主動技能選擇時顯示。",
+      "enemyTeamComingSoon": "敵方隊伍詳情可在之後連接。",
+      "traitComingSoon": "特質詳情將透過本地化資料連接。",
+      "skillComingSoon": "技能頁面新增後將連接技能詳情。",
+      "itemComingSoon": "道具頁面新增後將連接道具詳情。",
+      "equipmentComingSoon": "裝備頁面新增後將連接裝備詳情。",
+      "chestLootNote": "隨機獎勵從下列稀有度獎勵池中抽取。"
     },
     "home": {
       "title": "Isekaimania - Overworld RPG",
@@ -678,7 +694,15 @@
       "joinDiscord": "Discord に参加",
       "monetization": "広告あり・アプリ内購入あり",
       "loadingWiki": "Wiki データを読み込み中…",
-      "language": "言語"
+      "language": "言語",
+      "lootSeriesNote": "各項目はドロップ候補です。数量は × で表示します。",
+      "enemyTeamsNote": "このモンスターが出現する可能性のある敵チームです。通常の番号付きアクティブスキル選択を上書きする場合のみ、遭遇固有のスキル動作を表示します。",
+      "enemyTeamComingSoon": "敵チームの詳細ページは後で接続できます。",
+      "traitComingSoon": "特性の詳細は翻訳データを通じて接続されます。",
+      "skillComingSoon": "スキルページ追加後に詳細を接続します。",
+      "itemComingSoon": "アイテムページ追加後に詳細を接続します。",
+      "equipmentComingSoon": "装備ページ追加後に詳細を接続します。",
+      "chestLootNote": "ランダム報酬は以下のレア度別プールから選ばれます。"
     },
     "home": {
       "title": "Isekaimania - Overworld RPG",
@@ -852,7 +876,15 @@
       "joinDiscord": "Присоединиться к Discord",
       "monetization": "Есть реклама и покупки в приложении",
       "loadingWiki": "Загрузка данных Wiki…",
-      "language": "Язык"
+      "language": "Язык",
+      "lootSeriesNote": "Каждая запись — возможный результат добычи. Количество обозначается знаком ×.",
+      "enemyTeamsNote": "Возможные команды врагов с этим монстром. Особое поведение навыков показано только при замене обычного выбора пронумерованного активного навыка.",
+      "enemyTeamComingSoon": "Страницы команд врагов можно подключить позже.",
+      "traitComingSoon": "Описание черт будет подключено через данные локализации.",
+      "skillComingSoon": "Описание навыков будет подключено после добавления их страниц.",
+      "itemComingSoon": "Описание предметов будет подключено после добавления их страниц.",
+      "equipmentComingSoon": "Описание снаряжения будет подключено после добавления его страниц.",
+      "chestLootNote": "Случайные награды выбираются из указанных ниже наборов редкости."
     },
     "home": {
       "title": "Isekaimania - Overworld RPG",
