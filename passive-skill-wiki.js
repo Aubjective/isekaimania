@@ -134,6 +134,7 @@ function passiveSkillSearchText(skill) {
         skill.PassiveSkillKey,
         passiveSkillText(skill.PassiveSkillKey),
         skill.Type,
+        ui(skill.Type === 'Passive' ? 'PassiveSkill' : skill.Type, readableSkillValue(skill.Type)),
         skill.Element,
         ...(skill.Units || []).flatMap(unit => [unit.Action, unit.Value, unit.Multiplier, unit.Target, unit.AreaOfEffect]),
         ...used.characters.map(character => character.CharacterKey),
@@ -148,7 +149,7 @@ function renderPassiveSkills() {
         const name = passiveSkillText(key);
         const previewInfo = [
             infoRow(ui('passiveSkill', 'Passive Skill'), escapeHtml(name), 'entity-primary-row'),
-            infoRow(ui('type', 'Type'), escapeHtml(readableSkillValue(skill.Type) || '—')),
+            infoRow(ui('type', 'Type'), escapeHtml(ui(skill.Type === 'Passive' ? 'PassiveSkill' : skill.Type, readableSkillValue(skill.Type)) || '—')),
             infoRow(ui('element', 'Element'), escapeHtml(typeof skillTokenText === 'function' ? skillTokenText(skill.Element || 'None') : readableSkillValue(skill.Element || 'None')))
         ].join('');
         return `<article class="card passive-skill-card entity-list-card" data-key="${escapeHtml(key)}" data-search="${escapeHtml(passiveSkillSearchText(skill))}" onclick="loadPassiveSkillDetail(this.dataset.key)"><div class="info-list list-info">${previewInfo}</div></article>`;
@@ -164,7 +165,7 @@ function loadPassiveSkillDetail(key, fromRoute = false) {
     const name = passiveSkillText(key);
     const basicInfo = [
         infoRow(ui('passiveSkill', 'Passive Skill'), escapeHtml(name)),
-        infoRow(ui('type', 'Type'), escapeHtml(readableSkillValue(skill.Type) || '—')),
+        infoRow(ui('type', 'Type'), escapeHtml(ui(skill.Type === 'Passive' ? 'PassiveSkill' : skill.Type, readableSkillValue(skill.Type)) || '—')),
         infoRow(ui('element', 'Element'), escapeHtml(typeof skillTokenText === 'function' ? skillTokenText(skill.Element || 'None') : readableSkillValue(skill.Element || 'None')))
     ].join('');
 
