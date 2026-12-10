@@ -114,7 +114,7 @@ function renderEnemyTeam(team) {
         const slot = enemy[0];
         const monsterKey = enemy[1];
         const level = enemy[2];
-        const levelText = level !== null && level !== undefined && level !== '' ? `<span class="enemy-team-level">${escapeHtml(ui(`enemyLevel${level}`, level))}</span>` : '';
+        const levelText = level !== null && level !== undefined && level !== '' ? `<span class="enemy-team-level">${escapeHtml(ui(level, level))}</span>` : '';
         return `<div class="enemy-team-slot"><div class="enemy-team-slot-main"><span class="enemy-team-slot-number">${escapeHtml(enemyPositionLabel(slot))}</span>${enemyMonsterLink(monsterKey)}${levelText}</div>${enemySlotOverrides(enemy)}</div>`;
     }).join('');
 
