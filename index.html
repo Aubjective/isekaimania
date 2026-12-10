@@ -23,14 +23,18 @@
         <nav id="main-nav">
             <img src="isekaimania_official_icon.png" alt="Isekaimania - Overworld RPG" class="nav-logo">
 
-            <select id="langSelect" aria-label="Language">
-                <option value="en" selected>🇬🇧 English</option>
+            <select id="langSelect" aria-label="Language" onchange="window.location.href=this.value+window.location.hash">
+                <option value="index.html" selected>🇬🇧 English</option>
+                <option value="zh-cn.html">中文（简体）</option>
+                <option value="zh-tw.html">中文（繁體）</option>
+                <option value="ja.html">日本語</option>
+                <option value="ru.html">Русский</option>
             </select>
 
             <div class="game-info">
                 <strong>Isekaimania - Overworld RPG</strong><br>
                 AUBJECTIVE TECHNOLOGY LTD.<br>
-                Contains ads • In-app purchases
+                <span data-ui="monetization">Contains ads • In-app purchases</span>
             </div>
 
             <hr>
@@ -48,9 +52,9 @@
             <div class="menu-item" data-view="MainQuests" onclick="loadView('MainQuests')">🗺️ <span data-ui="adventureMap">Adventure Map</span></div>
             <div class="menu-item" data-view="Quests" onclick="loadView('Quests')">📜 <span data-ui="quests">Quests</span></div>
             <hr>
-            <a href="wiki-version.html" class="menu-link">📜 Version Log</a>
+            <a href="wiki-version.html" class="menu-link">📜 <span data-ui="versionLog">Version Log</span></a>
             <a href="https://play.google.com/store/apps/details?id=com.aubjective.isekaimania&hl=en" target="_blank" rel="noopener noreferrer" class="menu-link">▶️ Google Play</a>
-            <a href="https://discord.gg/AKvAd3xpb" target="_blank" rel="noopener noreferrer" class="menu-link">💬 Join Discord</a>
+            <a href="https://discord.gg/AKvAd3xpb" target="_blank" rel="noopener noreferrer" class="menu-link">💬 <span data-ui="joinDiscord">Join Discord</span></a>
         </nav>
 
         <main id="content"><h1>Loading Wiki Data...</h1></main>
