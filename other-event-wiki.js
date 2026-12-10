@@ -1,16 +1,10 @@
 // Other Events: minimal localized Where / Objective cards; no dialogue text.
 wiki.otherEventGroups=[];
 wiki.otherEventsReady=false;
-const otherEventLabels={
- en:{section:'Other Events',exchange:'Item Exchange',purchase:'Purchase',training:'Skill Training',battle:'Battle',receive:'Obtain {0}',coins:'Collect {0} Coins',choose:'Choose one',or:'OR',complete:'Complete {0}'},
- zh:{section:'其他事件',exchange:'物品交换',purchase:'购买',training:'技能学习',battle:'战斗',receive:'获得{0}',coins:'收集{0}金币',choose:'选择其一',or:'或',complete:'完成{0}'},
- 'zh-Hant':{section:'其他事件',exchange:'物品交換',purchase:'購買',training:'技能學習',battle:'戰鬥',receive:'獲得{0}',coins:'收集{0}金幣',choose:'選擇其一',or:'或',complete:'完成{0}'},
- ja:{section:'その他のイベント',exchange:'アイテム交換',purchase:'購入',training:'スキル習得',battle:'戦闘',receive:'{0}を入手',coins:'{0}コインを集める',choose:'いずれかを選択',or:'または',complete:'{0}を完了'},
- ru:{section:'Другие события',exchange:'Обмен предметов',purchase:'Покупка',training:'Обучение навыку',battle:'Бой',receive:'Получить {0}',coins:'Собрать {0} монет',choose:'Выбрать один вариант',or:'ИЛИ',complete:'Завершить {0}'}
-};
 function otherLabel(key,value){
- const dict=otherEventLabels[wiki.locale]||otherEventLabels.en;
- return (dict[key]||otherEventLabels.en[key]||'').replace('{0}',value||'');
+ const labels={section:'otherEvents',exchange:'itemExchange',purchase:'purchase',training:'skillTraining',battle:'Battle',receive:'obtain',coins:'collectCoins',or:'Or',complete:'CompleteQuestX'};
+ const label=ui(labels[key], '');
+ return key==='receive' ? escapeHtml(label)+' '+(value||'') : escapeHtml(label).replace('{0}',value||'');
 }
 function otherItem(token){
  const bits=token.split('-'),kind=bits.shift(),count=bits.pop(),key=bits.join('-');
