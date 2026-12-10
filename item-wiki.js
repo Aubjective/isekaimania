@@ -54,10 +54,46 @@ function readableItemValue(value) {
 }
 
 function renderItemUnit(unit) {
-    const values = [unit.Action, unit.Value, unit.Multiplier, unit.Duration, unit.Target, unit.AreaOfEffect]
-        .map(readableItemValue)
-        .filter(value => value !== '');
-    return values.length ? `<div class="item-unit-line">${values.map(value => escapeHtml(value)).join('<span class="item-unit-separator"> · </span>')}</div>` : '';
+    const { Action: action, Value: value, Multiplier: amount, Duration: duration } = unit;
+    const target = unit.Target ? skillTargetText(unit) : '';
+    const stat = ui(value, readableItemValue(value));
+    const format = skillStatementFormat;
+    // Item durations are source values; do not assume that they use battle seconds.
+    const time = duration == null || duration === '' ? '' : format('SetDuration', duration, '');
+    const terrain = ['Land', 'Sea', 'Forest', 'Mountain', 'Hot', 'Cold'].includes(value);
+    let line = '';
+    if (action === 'AdventureSkill' && value === 'BattleSkill') {
+        const skill = wiki.activeSkills.find(entry => Number(entry.ID) === Number(amount));
+        const name = skill ? activeSkillText(skill.ActiveSkillKey) : '#' + amount;
+        const reference = skill ? activeSkillReferenceLink(skill.ActiveSkillKey) : escapeHtml(name);
+        return `<div class="item-unit-line">${escapeHtml(ui('activeSkill', 'Active Skill'))}: ${reference}${target ? ' · ' + escapeHtml(target) : ''}${time ? ' · ' + escapeHtml(time) : ''}</div>`;
+    }
+    if (action === 'Recover') line = format('RecoverX', [amount, stat].join(' '));
+    else if (action === 'Heal') line = format('HealX', format('XHP', amount), target);
+    else if (action === 'Damage' && value === 'PhysicalAttack') line = format('DealDamageX', format('XBasedOnStat', skillDescriptionText('PhysicalDamage'), amount + '%', stat), target);
+    else if (action === 'StatusDebuff') line = format('ApplyWithStacks', stat, amount, target, time);
+    else if (action === 'Dispel') line = format('DispelX', stat, target);
+    else if (action === 'Set' && terrain) line = format('SetTravelLevelX', stat, amount);
+    else if (action === 'Set' && value === 'Merchant') line = skillDescriptionText('EncounterMerchant');
+    else if (action === 'Set') line = stat;
+    else if (action === 'Unlock' && value === 'TileData') {
+        const tile = (wiki.tileData || []).find(entry => Number(entry.ID) === Number(amount));
+        line = format('UnlockTileDataX', tile ? tileDataText(tile.TileDataKey) : '#' + amount);
+    } else if (action === 'Unlock' && value === 'TileArea') line = ui('UnlockX', 'Unlock {0}').replace('{0}', ui('TileArea', 'Area') + ' #' + amount);
+    else if (action === 'Unlock') line = format('EnableX', stat);
+    else if (['Increase', 'Decrease', 'Buff'].includes(action)) {
+        let label = stat;
+        if (value === 'Monster' || value === 'Trap') label = format('XEncounterRate', stat);
+        else if (value === 'Drop') label = skillDescriptionText('MonsterDropRate');
+        else if (value === 'Recruit') label = skillDescriptionText(action === 'Buff' ? 'RecruitSuccessChance' : 'RecruitTriggerChance');
+        else if (value === 'Energy' && action === 'Increase') label = skillDescriptionText('EnergyCapacity');
+        else if (value === 'Energy' && action === 'Buff') label = skillDescriptionText('EnergyEfficiencyBuff');
+        else if (value === 'Coin' || value === 'Experience') label = format('XGained', stat);
+        const increase = action !== 'Decrease';
+        // Preserve source magnitude without inventing units for item-specific effects.
+        line = target ? format(increase ? 'IncreaseX' : 'DecreaseX', label, amount, target, time) : format(increase ? 'IncreaseNoTargetX' : 'DecreaseNoTargetX', label, amount, time);
+    } else line = [ui(action, readableItemValue(action)), stat, amount, target, time].filter(v => v != null && v !== '').join(' · ');
+    return line ? `<div class="item-unit-line">${escapeHtml(line)}</div>` : '';
 }
 
 function renderItemDescription(item) {
@@ -135,12 +171,16 @@ function itemSearchText(item) {
         itemText(item.ItemKey),
         itemDescription(item.ItemKey),
         item.Rarity,
+        ui('Rarity' + item.Rarity, item.Rarity),
         item.Type,
+        ui(item.Type),
         item.Price,
         item.UseAt,
+        ui('UseAt' + item.UseAt, ui(item.UseAt)),
         item.CraftType,
+        ui(item.CraftType),
         ...(item.CraftMaterials || []).map(material => material.ItemKey),
-        ...(item.Units || []).flatMap(unit => [unit.Action, unit.Value, unit.Multiplier, unit.Duration, unit.Target, unit.AreaOfEffect])
+        ...(item.Units || []).flatMap(unit => [unit.Action, unit.Value, ui(unit.Value), unit.Multiplier, unit.Duration, unit.Target, unit.AreaOfEffect, unit.Action === 'AdventureSkill' && unit.Value === 'BattleSkill' ? activeSkillText(wiki.activeSkills.find(skill => Number(skill.ID) === Number(unit.Multiplier))?.ActiveSkillKey || '') : ''])
     ].filter(value => value !== undefined && value !== null).join(' ').toLowerCase();
 }
 
@@ -150,8 +190,8 @@ function renderItems() {
         const name = itemText(key);
         const previewInfo = [
             infoRow(ui('item', 'Item'), escapeHtml(name), 'entity-primary-row'),
-            infoRow(ui('rarity', 'Rarity'), escapeHtml(item.Rarity || '')),
-            infoRow(ui('type', 'Type'), escapeHtml(readableItemValue(item.Type))),
+            infoRow(ui('rarity', 'Rarity'), escapeHtml(ui('Rarity' + item.Rarity, item.Rarity || ''))),
+            infoRow(ui('type', 'Type'), escapeHtml(ui(item.Type, readableItemValue(item.Type)))),
             infoRow(ui('price', 'Price'), escapeHtml(item.Price ?? ''))
         ].join('');
         return `<article class="card item-card entity-list-card" data-key="${escapeHtml(key)}" data-search="${escapeHtml(itemSearchText(item))}" onclick="loadItemDetail(this.dataset.key)">${renderItemImage(item, name)}<div class="info-list list-info">${previewInfo}</div></article>`;
@@ -167,11 +207,11 @@ function loadItemDetail(key, fromRoute = false) {
     const name = itemText(key);
     const basicInfo = [
         infoRow(ui('item', 'Item'), escapeHtml(name)),
-        infoRow(ui('rarity', 'Rarity'), escapeHtml(item.Rarity || '')),
-        infoRow(ui('type', 'Type'), escapeHtml(readableItemValue(item.Type))),
+        infoRow(ui('rarity', 'Rarity'), escapeHtml(ui('Rarity' + item.Rarity, item.Rarity || ''))),
+        infoRow(ui('type', 'Type'), escapeHtml(ui(item.Type, readableItemValue(item.Type)))),
         infoRow(ui('price', 'Price'), escapeHtml(item.Price ?? '')),
-        infoRow(ui('useAt', 'Use At'), escapeHtml(readableItemValue(item.UseAt) || '—')),
-        infoRow(ui('craftType', 'Craft Type'), escapeHtml(item.CraftType && item.CraftType !== 'None' ? readableItemValue(item.CraftType) : '—'))
+        infoRow(ui('useAt', 'Use At'), escapeHtml(item.UseAt === 'Day' || item.UseAt === 'All' ? ui('UseAt' + item.UseAt, item.UseAt) : ui(item.UseAt, readableItemValue(item.UseAt)) || '—')),
+        infoRow(ui('craftType', 'Craft Type'), escapeHtml(item.CraftType ? ui(item.CraftType, readableItemValue(item.CraftType)) : '—'))
     ].join('');
 
     setActiveView('Items');
@@ -231,6 +271,8 @@ const itemDataPromise = (async () => {
 
     const localisationParts = await Promise.all((manifest.localisationParts || []).map(path => loadJson(path, {})));
     localisationParts.forEach(part => Object.entries(part).forEach(([key, value]) => wiki.itemLocalisation.set(key, value)));
+    await activeSkillDataPromise;
+    if (typeof tileDataPromise !== 'undefined') await tileDataPromise;
     wiki.itemsReady = true;
 
     if (wiki.ready && itemRouteInfo().section === 'items') handleHashRoute();
