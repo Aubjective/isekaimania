@@ -57,7 +57,7 @@ function renderChestLoot(chest) {
     const rows = order.map(rarity => {
         const pool = pools.find(entry => entry.Rarity === rarity) || {};
         const chance = pool.ChancePercent ?? ({ Common: 40, Rare: 30, Epic: 20, Legendary: 10 }[rarity]);
-        return `<div class="chest-loot-tier chest-loot-${rarity.toLowerCase()}"><div class="chest-loot-heading"><strong>${escapeHtml(rarity)} ${escapeHtml(chance)}%</strong></div><div class="chest-loot-rewards">${renderChestRewardList(pool.Rewards)}</div></div>`;
+        return `<div class="chest-loot-tier chest-loot-${rarity.toLowerCase()}"><div class="chest-loot-heading"><strong>${escapeHtml(ui('Rarity' + rarity, rarity))} ${escapeHtml(chance)}%</strong></div><div class="chest-loot-rewards">${renderChestRewardList(pool.Rewards)}</div></div>`;
     }).join('');
     return `<div class="card detail-section chest-loot-card"><h2>${escapeHtml(ui('loot', 'Loot'))}</h2><p class="chest-loot-note">${escapeHtml(ui('chestLootNote', 'Random rewards are selected from the rarity pools below.'))}</p><div class="chest-loot-list">${rows}</div></div>`;
 }
@@ -67,11 +67,12 @@ function chestSearchText(chest) {
         chest.ChestKey,
         chestText(chest.ChestKey),
         chest.Rarity,
+        ui('Rarity' + chest.Rarity),
         chest.ExpGain,
         chest.CoinsGain,
         chestRandomCountText(chest.RandomCount),
-        ...(chest.FixedRewards || []).flatMap(reward => [reward.Type, reward.Key, reward.Quantity]),
-        ...(chest.LootPools || []).flatMap(pool => [pool.Rarity, pool.ChancePercent, ...(pool.Rewards || []).flatMap(reward => [reward.Type, reward.Key, reward.Quantity])])
+        ...(chest.FixedRewards || []).flatMap(reward => [reward.Type, reward.Key, reward.Type === 'Item' ? itemText(reward.Key) : reward.Type === 'Equipment' ? equipmentText(reward.Key) : reward.Key, reward.Quantity]),
+        ...(chest.LootPools || []).flatMap(pool => [pool.Rarity, ui('Rarity' + pool.Rarity), pool.ChancePercent, ...(pool.Rewards || []).flatMap(reward => [reward.Type, reward.Key, reward.Type === 'Item' ? itemText(reward.Key) : reward.Type === 'Equipment' ? equipmentText(reward.Key) : reward.Key, reward.Quantity])])
     ].filter(value => value !== undefined && value !== null).join(' ').toLowerCase();
 }
 
@@ -81,7 +82,7 @@ function renderChests() {
         const name = chestText(key);
         const previewInfo = [
             infoRow(ui('chest', 'Chest'), escapeHtml(name), 'entity-primary-row'),
-            infoRow(ui('rarity', 'Rarity'), escapeHtml(chest.Rarity || '')),
+            infoRow(ui('rarity', 'Rarity'), escapeHtml(ui('Rarity' + chest.Rarity, chest.Rarity || ''))),
             infoRow(ui('randomCount', 'Random Count'), escapeHtml(chestRandomCountText(chest.RandomCount))),
             infoRow(ui('coinsGain', 'Coins Gain'), escapeHtml(chest.CoinsGain ?? 0))
         ].join('');
@@ -98,7 +99,7 @@ function loadChestDetail(key, fromRoute = false) {
     const name = chestText(key);
     const basicInfo = [
         infoRow(ui('chest', 'Chest'), escapeHtml(name)),
-        infoRow(ui('rarity', 'Rarity'), escapeHtml(chest.Rarity || '')),
+        infoRow(ui('rarity', 'Rarity'), escapeHtml(ui('Rarity' + chest.Rarity, chest.Rarity || ''))),
         infoRow(ui('expGain', 'EXP Gain'), escapeHtml(chest.ExpGain ?? 0)),
         infoRow(ui('coinsGain', 'Coins Gain'), escapeHtml(chest.CoinsGain ?? 0)),
         infoRow(ui('fixedItems', 'Fixed Items'), renderChestRewardList(chest.FixedRewards)),
@@ -162,6 +163,7 @@ const chestDataPromise = (async () => {
 
     const localisationParts = await Promise.all((manifest.localisationParts || []).map(path => loadJson(path, {})));
     localisationParts.forEach(part => Object.entries(part).forEach(([key, value]) => wiki.chestLocalisation.set(key, value)));
+    await Promise.all([itemDataPromise, equipmentDataPromise]);
     wiki.chestsReady = true;
 
     if (wiki.ready && chestRouteInfo().section === 'chests') handleHashRoute();
