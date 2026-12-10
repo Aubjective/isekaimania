@@ -53,15 +53,15 @@ function wikiQuestObjectives(group) {
                 const match = token.match(/^HaveItem-(.+)-([01])$/);
                 if (match) {
                     const item = specialEventReference(match[1]) || escapeHtml(match[1]);
-                    return match[2] === '0' ? 'Without ' + item : 'Have ' + item;
+                    return escapeHtml(ui(match[2] === '0' ? 'withoutItem' : 'haveItem')).replace('{0}', item);
                 }
-                if (token.startsWith('LevelBelow-')) return 'Below level ' + escapeHtml(token.slice('LevelBelow-'.length));
+                if (token.startsWith('LevelBelow-')) return escapeHtml(ui('belowLevel')).replace('{0}', escapeHtml(token.slice('LevelBelow-'.length)));
                 return wikiQuestCondition(token);
             }).filter(Boolean).join(' · ');
             if (text && !seen.has(text)) { seen.add(text); values.push(text); }
         }
     }
-    return values.join(group.eventConditions?.length && !(group.quests || []).length ? ' OR ' : ' · ');
+    return values.join(group.eventConditions?.length && !(group.quests || []).length ? ' ' + escapeHtml(ui('Or','OR')) + ' ' : ' · ');
 }
 function wikiQuestCard(group,kind) {
     const isGuild=kind==='guild';
@@ -124,6 +124,8 @@ function specialEventReference(key) {
         return name ? equipmentReferenceLink(value) : '';
     }
     if (typeof mainQuestName === 'function' && mainQuestName(value)) return escapeHtml(mainQuestName(value));
+    const common = ui(value);
+    if (common) return escapeHtml(common);
     const misc = wiki.specialEventMisc[value];
     if (misc) return escapeHtml(misc[wiki.locale] || misc.en || '');
     return '';
