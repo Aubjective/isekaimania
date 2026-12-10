@@ -31,7 +31,7 @@ function mainQuestReference(key) {
     if (typeof itemByKey === 'function' && itemByKey(key)) return itemReferenceLink(key);
     if (typeof chestByKey === 'function' && chestByKey(key)) return '<a href="' + routeHash('chests',key) + '">' + escapeHtml(chestText(key)) + '</a>';
     if (typeof tileAreaById === 'function' && /^\d+$/.test(String(key)) && tileAreaById(key)) return '<a href="' + routeHash('tileareas',key) + '">' + escapeHtml(ui('tileArea','Tile Area') + ' ' + key) + '</a>';
-    return escapeHtml(mainQuestName(key) || String(key).replace(/([a-z])([A-Z])/g, '$1 $2'));
+    return escapeHtml(mainQuestName(key) || ui(key) || String(key).replace(/([a-z])([A-Z])/g, '$1 $2'));
 }
 function mainQuestTokens(value) {
     if (value === null || value === undefined || value === '') return '';
@@ -49,10 +49,12 @@ function mainQuestTokens(value) {
         if (template && /\{\d+\}/.test(template)) {
             return template.replace(/\{(\d+)\}/g, (_, i) => mainQuestReference(parts[Number(i)] || ''));
         }
-        if (/^(GainEXP|GainCoin)$/.test(action)) return escapeHtml((action==='GainEXP'?'EXP':'Coins') + ': ' + Number(parts[0]||0).toLocaleString());
-        if (/^(GainEquipment|GainItem|GainChest|ReceiveQuest|CompleteQuest|HaveItem|HaveEquipment|DefeatDungeonArena|EnteredTileArea|EngagedTileData)$/.test(action)) {
+        if (/^(GainEXP|GainCoin)$/.test(action)) return escapeHtml(ui(action==='GainEXP'?'exp':'coins', action==='GainEXP'?'EXP':'Coins') + ': ' + Number(parts[0]||0).toLocaleString());
+        if (action === 'ReceiveQuest' || action === 'CompleteQuest') return escapeHtml(ui(action + 'X', action + ': {0}')).replace('{0}', mainQuestReference(parts.join('-')));
+        if (action === 'RevealArea') return escapeHtml(ui('revealArea', 'Reveal Area')) + ': ' + mainQuestReference(parts[0]);
+        if (/^(GainEquipment|GainItem|GainChest|HaveItem|HaveEquipment|DefeatDungeonArena|EnteredTileArea|EngagedTileData)$/.test(action)) {
             const quantity = /^(GainEquipment|GainItem|GainChest|HaveItem|HaveEquipment)$/.test(action) ? parts.pop() : null;
-            return escapeHtml(action.replace(/([a-z])([A-Z])/g,'$1 $2')) + ': ' + mainQuestReference(parts.join('-')) + (quantity ? ' ×' + escapeHtml(quantity) : '');
+            return escapeHtml(ui(action[0].toLowerCase() + action.slice(1), action.replace(/([a-z])([A-Z])/g,'$1 $2'))) + ': ' + mainQuestReference(parts.join('-')) + (quantity ? ' ×' + escapeHtml(quantity) : '');
         }
         return escapeHtml(action.replace(/([a-z])([A-Z])/g,'$1 $2')) + (parts.length ? ': ' + parts.map(mainQuestReference).join(' · ') : '');
     }).filter(Boolean).join('<span class="main-quest-separator"> · </span>');
