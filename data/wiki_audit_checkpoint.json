@@ -183,13 +183,19 @@
         }
       ],
       "fullVersionParity": false
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "incremental-observation-only",
+      "coverage": "Source count review: 12 numbered characters versus 11 in Wiki; ID 12 Owen Mercer is under construction and explicitly withheld by project owner. No new completed Ver Log entries; source remains 1.3.2. Other numbered category counts unchanged against December 7 baseline; no field-level parity asserted. No gameplay data synchronized.",
+      "fullVersionParity": false
     }
   ],
   "sourceCheckpoint": {
     "latestSourceVersionObserved": "1.3.2",
-    "lastScopedReviewDate": "2026-12-07",
+    "lastScopedReviewDate": "2026-12-10",
     "lastCategoryAuditBaselineDate": "2026-10-20",
-    "lastSourceReviewBeforeToday": "2026-12-06",
+    "lastSourceReviewBeforeToday": "2026-12-07",
     "lastFullyAuditedGameVersion": null,
     "lastFullySyncedGameVersion": null,
     "doNotPromoteOnPolicyEdits": true
@@ -232,10 +238,14 @@
     },
     "characters": {
       "lastVerified": "2026-12-06",
-      "sourceCount": 11,
+      "sourceCount": 12,
       "wikiCount": 11,
       "scope": "ID, key, gender, faction, role, traits, travel levels; Name/Time/Background five languages",
-      "pending": "10 zh-TW reincarnation source descriptions missing (not displayed)"
+      "pending": "10 zh-TW reincarnation source descriptions missing (not displayed); ID12 Owen Mercer under construction, explicitly withheld until confirmed ready.",
+      "lastCountReview": "2026-12-10",
+      "withheldSourceIds": [
+        12
+      ]
     },
     "jobs": {
       "lastVerified": "2026-12-06",
@@ -332,7 +342,16 @@
       "Unfinished/untested content"
     ]
   },
-  "newlyObservedNotSynced": [],
+  "newlyObservedNotSynced": [
+    {
+      "date": "2026-12-10",
+      "category": "Characters",
+      "sourceId": 12,
+      "key": "Owen Mercer",
+      "status": "under-construction",
+      "decision": "withhold until confirmed ready; not a publication gap"
+    }
+  ],
   "nextAuditProcedure": [
     "Read this checkpoint, the scope policy, the full version log and Sheets Check before querying source.",
     "Determine newest completed game Ver Log rows since prior observed version; do not reclassify old excluded rows.",
