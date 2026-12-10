@@ -135,7 +135,7 @@ function renderTileAreaPreview(area) {
 }
 
 function tileAreaSearchText(area) {
-    return [area.ID, area.Location, tileAreaLocationText(area.Location), area.Type, area.WorldLevel].filter(value => value !== null && value !== undefined).join(' ').toLowerCase();
+    return [area.ID, area.Location, tileAreaLocationText(area.Location), area.Type, ui(['Common', 'Uncommon', 'Rare'].includes(area.Type) ? 'Rarity' + area.Type : area.Type, area.Type), area.WorldLevel].filter(value => value !== null && value !== undefined).join(' ').toLowerCase();
 }
 
 function renderTileAreaList() {
@@ -144,7 +144,7 @@ function renderTileAreaList() {
         const rows = [
             infoRow(ui('tileArea', 'Tile Area'), escapeHtml(id), 'entity-primary-row'),
             infoRow(ui('location', 'Location'), tileAreaLocationDisplay(area.Location)),
-            infoRow(ui('type', 'Type'), tileAreaValue(area.Type)),
+            infoRow(ui('type', 'Type'), tileAreaValue(ui(['Common', 'Uncommon', 'Rare'].includes(area.Type) ? 'Rarity' + area.Type : area.Type, area.Type))),
             infoRow(ui('worldLevel', 'World Level'), tileAreaValue(area.WorldLevel))
         ].join('');
         return `<article class="card tile-area-card entity-list-card" data-id="${id}" data-search="${escapeHtml(tileAreaSearchText(area))}" onclick="loadTileAreaDetail(this.dataset.id)"><div class="tile-area-card-preview">${renderTileAreaPreview(area)}</div><div class="info-list list-info">${rows}</div></article>`;
@@ -161,7 +161,7 @@ function loadTileAreaDetail(id, fromRoute = false) {
     const basicInfo = [
         infoRow(ui('tileArea', 'Tile Area'), escapeHtml(area.ID)),
         infoRow(ui('location', 'Location'), tileAreaLocationDisplay(area.Location, true)),
-        infoRow(ui('type', 'Type'), tileAreaValue(area.Type)),
+        infoRow(ui('type', 'Type'), tileAreaValue(ui(['Common', 'Uncommon', 'Rare'].includes(area.Type) ? 'Rarity' + area.Type : area.Type, area.Type))),
         infoRow(ui('worldLevel', 'World Level'), tileAreaValue(area.WorldLevel))
     ].join('');
 
