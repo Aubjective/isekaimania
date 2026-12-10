@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reincarnate into monsters and explore ever-changing Isekai worlds in this offline single-player fantasy RPG.">
+    <title>Isekaimania - Overworld RPG Wiki</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="monster-wiki.css">
+    <link rel="stylesheet" href="item-wiki.css">
+    <link rel="stylesheet" href="equipment-wiki.css">
+    <link rel="stylesheet" href="chest-wiki.css">
+    <link rel="stylesheet" href="active-skill-wiki.css">
+    <link rel="stylesheet" href="passive-skill-wiki.css">
+    <link rel="stylesheet" href="tile-data-wiki.css">
+    <link rel="stylesheet" href="tile-area-wiki.css">
+    <link rel="stylesheet" href="main-quest-wiki.css">
+</head>
+<body>
+    <div id="app">
+        <div class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation">☰</div>
+
+        <nav id="main-nav">
+            <img src="isekaimania_official_icon.png" alt="Isekaimania - Overworld RPG" class="nav-logo">
+
+            <select id="langSelect" aria-label="语言" onchange="window.location.href=this.value+window.location.hash">
+                <option value="index.html">🇬🇧 English</option>
+                <option value="zh-cn.html" selected>中文（简体）</option>
+                <option value="zh-tw.html">中文（繁體）</option>
+                <option value="ja.html">日本語</option>
+                <option value="ru.html">Русский</option>
+            </select>
+
+            <div class="game-info">
+                <strong>Isekaimania - Overworld RPG</strong><br>
+                AUBJECTIVE TECHNOLOGY LTD.<br>
+                <span data-ui="monetization">含广告 · 应用内购买</span>
+            </div>
+
+            <hr>
+            <div class="menu-item" data-view="Home" onclick="loadView('Home')">🏠 <span data-ui="home">首页</span></div>
+            <div class="menu-item" data-view="Characters" onclick="loadView('Characters')">🧑 <span data-ui="characters">角色</span></div>
+            <div class="menu-item" data-view="Jobs" onclick="loadView('Jobs')">⚔️ <span data-ui="jobs">职业</span></div>
+            <div class="menu-item" data-view="Monsters" onclick="loadView('Monsters')">👾 <span data-ui="monsters">怪物</span></div>
+            <div class="menu-item" data-view="ActiveSkills" onclick="loadView('ActiveSkills')">✨ <span data-ui="activeSkills">主动技能</span></div>
+            <div class="menu-item" data-view="PassiveSkills" onclick="loadView('PassiveSkills')">🧬 <span data-ui="passiveSkills">被动技能</span></div>
+            <div class="menu-item" data-view="Items" onclick="loadView('Items')">🎒 <span data-ui="items">道具</span></div>
+            <div class="menu-item" data-view="Equipments" onclick="loadView('Equipments')">🛡️ <span data-ui="equipments">装备</span></div>
+            <div class="menu-item" data-view="Chests" onclick="loadView('Chests')">🧰 <span data-ui="chests">宝箱</span></div>
+            <div class="menu-item" data-view="TileData" onclick="loadView('TileData')">🗺️ <span data-ui="tileData">地块资料</span></div>
+            <div class="menu-item" data-view="TileAreas" onclick="loadView('TileAreas')">🧭 <span data-ui="tileAreas">地块区域</span></div>
+            <div class="menu-item" data-view="MainQuests" onclick="loadView('MainQuests')">🗺️ <span data-ui="adventureMap">冒险地图</span></div>
+            <div class="menu-item" data-view="Quests" onclick="loadView('Quests')">📜 <span data-ui="quests">任务</span></div>
+            <hr>
+            <a href="wiki-version.html" class="menu-link">📜 <span data-ui="versionLog">版本记录</span></a>
+            <a href="https://play.google.com/store/apps/details?id=com.aubjective.isekaimania&hl=zh-CN" target="_blank" rel="noopener noreferrer" class="menu-link">▶️ Google Play</a>
+            <a href="https://discord.gg/AKvAd3xpb" target="_blank" rel="noopener noreferrer" class="menu-link">💬 <span data-ui="joinDiscord">加入 Discord</span></a>
+        </nav>
+
+        <main id="content"><h1>正在加载 Wiki 数据…</h1></main>
+    </div>
+
+    <script>window.ISEKAIMANIA_LOCALE = 'zh-CN';</script>
+    <script src="app.js"></script>
+    <script src="monster-wiki.js"></script>
+    <script src="monster-enemyteams.js"></script>
+    <script src="item-wiki.js"></script>
+    <script src="equipment-wiki.js"></script>
+    <script src="chest-wiki.js"></script>
+    <script src="active-skill-wiki.js"></script>
+    <script src="passive-skill-wiki.js"></script>
+    <script src="tile-data-wiki.js"></script>
+    <script src="tile-area-wiki.js"></script>
+    <script src="main-quest-wiki.js"></script>
+    <script src="special-event-wiki.js"></script>
+    <script src="mission-wiki.js"></script>
+    <script src="other-event-wiki.js"></script>
+    <script src="quests-wiki.js"></script>
+    <script src="hash-routing.js"></script>
+</body>
+</html>
