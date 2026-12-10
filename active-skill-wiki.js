@@ -209,6 +209,7 @@ function activeSkillSearchText(skill) {
         skill.ActiveSkillKey,
         activeSkillText(skill.ActiveSkillKey),
         skill.Tier,
+        ui(skill.Tier === 'Null' ? 'None' : skill.Tier, readableSkillValue(skill.Tier)),
         skill.Element,
         skill.Cooldown,
         skill.Sprite,
@@ -225,7 +226,7 @@ function renderActiveSkills() {
         const name = activeSkillText(key);
         const previewInfo = [
             infoRow(ui('activeSkill', 'Active Skill'), escapeHtml(name), 'entity-primary-row'),
-            infoRow(ui('tier', 'Tier'), escapeHtml(readableSkillValue(skill.Tier) || '—')),
+            infoRow(ui('tier', 'Tier'), escapeHtml(ui(skill.Tier === 'Null' ? 'None' : skill.Tier, readableSkillValue(skill.Tier)) || '—')),
             infoRow(ui('element', 'Element'), escapeHtml(skillTokenText(skill.Element || 'None'))),
             infoRow(ui('cooldown', 'Cooldown'), escapeHtml(skill.Cooldown ?? '—'))
         ].join('');
@@ -242,7 +243,7 @@ function loadActiveSkillDetail(key, fromRoute = false) {
     const name = activeSkillText(key);
     const basicInfo = [
         infoRow(ui('activeSkill', 'Active Skill'), escapeHtml(name)),
-        infoRow(ui('tier', 'Tier'), escapeHtml(readableSkillValue(skill.Tier) || '—')),
+        infoRow(ui('tier', 'Tier'), escapeHtml(ui(skill.Tier === 'Null' ? 'None' : skill.Tier, readableSkillValue(skill.Tier)) || '—')),
         infoRow(ui('element', 'Element'), escapeHtml(skillTokenText(skill.Element || 'None'))),
         infoRow(ui('cooldown', 'Cooldown'), escapeHtml(skill.Cooldown ?? '—'))
     ].join('');
