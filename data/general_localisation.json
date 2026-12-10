@@ -5698,5 +5698,26 @@
     "zh-TW": "白天",
     "ja": "昼間",
     "ru": "Днём"
+  },
+  "Hero": {
+    "en": "Hero",
+    "zh-CN": "勇者",
+    "zh-TW": "勇者",
+    "ja": "勇者",
+    "ru": "Герой"
+  },
+  "HeroResidentialDemonDungeon": {
+    "en": "Hero: Residential / Demon: Dungeon",
+    "zh-CN": "勇者: 住宅区 / 魔族: 地牢",
+    "zh-TW": "勇者: 住宅區 / 魔族: 地牢",
+    "ja": "勇者: 居住区 / 魔族: ダンジョン",
+    "ru": "Герой: Жилая зона / Демон: Подземелье"
+  },
+  "DemonResidentialHeroDungeon": {
+    "en": "Demon: Residential / Hero: Dungeon",
+    "zh-CN": "魔族: 住宅区 / 勇者: 地牢",
+    "zh-TW": "魔族: 住宅區 / 勇者: 地牢",
+    "ja": "魔族: 居住区 / 勇者: ダンジョン",
+    "ru": "Демон: Жилая зона / Герой: Подземелье"
   }
 }
