@@ -1,0 +1,5618 @@
+{
+  "Engage": {
+    "en": "Engage",
+    "zh-CN": "触发",
+    "zh-TW": "觸發",
+    "ja": "発動",
+    "ru": "Активировать",
+    "es": "Activar"
+  },
+  "Move": {
+    "en": "Move",
+    "zh-CN": "移动",
+    "zh-TW": "移動",
+    "ja": "移動",
+    "ru": "Двигаться",
+    "es": "Mover"
+  },
+  "Battle": {
+    "en": "Battle",
+    "zh-CN": "战斗",
+    "zh-TW": "戰鬥",
+    "ja": "戦闘",
+    "ru": "Бой",
+    "es": "Batalla"
+  },
+  "Ambushed": {
+    "en": "Ambushed",
+    "zh-CN": "遭到埋伏",
+    "zh-TW": "遭到埋伏",
+    "ja": "奇襲された",
+    "ru": "Засада",
+    "es": "Emboscada"
+  },
+  "BossBattle": {
+    "en": "Boss Battle",
+    "zh-CN": "头目战斗",
+    "zh-TW": "頭目戰鬥",
+    "ja": "ボス戦",
+    "ru": "Бой с боссом",
+    "es": "Batalla contra jefe"
+  },
+  "RareEncounter": {
+    "en": "Rare Encounter",
+    "zh-CN": "稀有遭遇",
+    "zh-TW": "稀有遭遇",
+    "ja": "レアな遭遇",
+    "ru": "Редкая встреча",
+    "es": "Encuentro raro"
+  },
+  "RarityChest": {
+    "en": "{0} Chest",
+    "zh-CN": "{0}宝箱",
+    "zh-TW": "{0}寶箱",
+    "ja": "{0}の宝箱",
+    "ru": "Сундук: {0}",
+    "es": "Cofre de {0}"
+  },
+  "StatueOf": {
+    "en": "Statue of {0}",
+    "zh-CN": "{0}之神像",
+    "zh-TW": "{0}之神像",
+    "ja": "{0}の像",
+    "ru": "Статуя: {0}",
+    "es": "Estatua de {0}"
+  },
+  "Arena": {
+    "en": "Arena",
+    "zh-CN": "斗技场",
+    "zh-TW": "鬥技場",
+    "ja": "闘技場",
+    "ru": "Арена",
+    "es": "Arena"
+  },
+  "Items": {
+    "en": "Items",
+    "zh-CN": "物品",
+    "zh-TW": "物品",
+    "ja": "アイテム",
+    "ru": "Предметы",
+    "es": "Objetos"
+  },
+  "TakeAll": {
+    "en": "Take All",
+    "zh-CN": "全部取走",
+    "zh-TW": "全部取走",
+    "ja": "すべて取る",
+    "ru": "Забрать всё",
+    "es": "Recoger todo"
+  },
+  "ChestOpen": {
+    "en": "Open",
+    "zh-CN": "打开",
+    "zh-TW": "打開",
+    "ja": "開ける",
+    "ru": "Открыть",
+    "es": "Abrir"
+  },
+  "ShortD": {
+    "en": "D",
+    "zh-CN": "天",
+    "zh-TW": "天",
+    "ja": "日",
+    "ru": "дн.",
+    "es": "D"
+  },
+  "ShortH": {
+    "en": "h",
+    "zh-CN": "时",
+    "zh-TW": "時",
+    "ja": "時",
+    "ru": "ч",
+    "es": "h"
+  },
+  "ShortM": {
+    "en": "m",
+    "zh-CN": "分",
+    "zh-TW": "分",
+    "ja": "分",
+    "ru": "мин",
+    "es": "m"
+  },
+  "TerrainMobility": {
+    "en": "Terrain Mobility",
+    "zh-CN": "地形移动能力",
+    "zh-TW": "地形移動能力",
+    "ja": "地形移動能力",
+    "ru": "Проходимость местности",
+    "es": "Movilidad por terreno"
+  },
+  "Coordinate": {
+    "en": "Coordinate",
+    "zh-CN": "坐标",
+    "zh-TW": "座標",
+    "ja": "座標",
+    "ru": "Координаты",
+    "es": "Coordenada"
+  },
+  "DistanceShort": {
+    "en": "Dist",
+    "zh-CN": "距离",
+    "zh-TW": "距離",
+    "ja": "距離",
+    "ru": "Расст.",
+    "es": "Dist"
+  },
+  "TileArea": {
+    "en": "Area",
+    "zh-CN": "区域",
+    "zh-TW": "區域",
+    "ja": "エリア",
+    "ru": "Область",
+    "es": "Área"
+  },
+  "StructureTile": {
+    "en": "Structure",
+    "zh-CN": "建筑物",
+    "zh-TW": "建築物",
+    "ja": "建造物",
+    "ru": "Сооружение",
+    "es": "Estructura"
+  },
+  "LandTile": {
+    "en": "Land <sprite=\"IconSheet\" name=\"Land\"/>",
+    "zh-CN": "陆地<sprite=\"IconSheet\" name=\"Land\"/>",
+    "zh-TW": "陸地<sprite=\"IconSheet\" name=\"Land\"/>",
+    "ja": "陸地 <sprite=\"IconSheet\" name=\"Land\"/>",
+    "ru": "Суша <sprite=\"IconSheet\" name=\"Land\"/>",
+    "es": "Tierra <sprite=\"IconSheet\" name=\"Land\"/>"
+  },
+  "ForestTile": {
+    "en": "Forest <sprite=\"IconSheet\" name=\"Forest\"/>",
+    "zh-CN": "森林<sprite=\"IconSheet\" name=\"Forest\"/>",
+    "zh-TW": "森林<sprite=\"IconSheet\" name=\"Forest\"/>",
+    "ja": "森林 <sprite=\"IconSheet\" name=\"Forest\"/>",
+    "ru": "Лес <sprite=\"IconSheet\" name=\"Forest\"/>",
+    "es": "Bosque <sprite=\"IconSheet\" name=\"Forest\"/>"
+  },
+  "MountainTile": {
+    "en": "Mountain <sprite=\"IconSheet\" name=\"Mountain\"/>",
+    "zh-CN": "山脉<sprite=\"IconSheet\" name=\"Mountain\"/>",
+    "zh-TW": "山脈<sprite=\"IconSheet\" name=\"Mountain\"/>",
+    "ja": "山岳 <sprite=\"IconSheet\" name=\"Mountain\"/>",
+    "ru": "Горы <sprite=\"IconSheet\" name=\"Mountain\"/>",
+    "es": "Montaña <sprite=\"IconSheet\" name=\"Mountain\"/>"
+  },
+  "SeaTile": {
+    "en": "Sea <sprite=\"IconSheet\" name=\"Sea\"/>",
+    "zh-CN": "海洋<sprite=\"IconSheet\" name=\"Sea\"/>",
+    "zh-TW": "海洋<sprite=\"IconSheet\" name=\"Sea\"/>",
+    "ja": "海 <sprite=\"IconSheet\" name=\"Sea\"/>",
+    "ru": "Море <sprite=\"IconSheet\" name=\"Sea\"/>",
+    "es": "Mar <sprite=\"IconSheet\" name=\"Sea\"/>"
+  },
+  "HotTile": {
+    "en": "Hot <sprite=\"IconSheet\" name=\"Hot\"/>",
+    "zh-CN": "热带<sprite=\"IconSheet\" name=\"Hot\"/>",
+    "zh-TW": "熱帶<sprite=\"IconSheet\" name=\"Hot\"/>",
+    "ja": "高温 <sprite=\"IconSheet\" name=\"Hot\"/>",
+    "ru": "Жара <sprite=\"IconSheet\" name=\"Hot\"/>",
+    "es": "Caluroso <sprite=\"IconSheet\" name=\"Hot\"/>"
+  },
+  "ColdTile": {
+    "en": "Cold <sprite=\"IconSheet\" name=\"Cold\"/>",
+    "zh-CN": "寒带<sprite=\"IconSheet\" name=\"Cold\"/>",
+    "zh-TW": "寒帶<sprite=\"IconSheet\" name=\"Cold\"/>",
+    "ja": "低温 <sprite=\"IconSheet\" name=\"Cold\"/>",
+    "ru": "Холод <sprite=\"IconSheet\" name=\"Cold\"/>",
+    "es": "Frío <sprite=\"IconSheet\" name=\"Cold\"/>"
+  },
+  "WindyTile": {
+    "en": "Windy <sprite=\"IconSheet\" name=\"Windy\"/>",
+    "zh-CN": "风带<sprite=\"IconSheet\" name=\"Windy\"/>",
+    "zh-TW": "風帶<sprite=\"IconSheet\" name=\"Windy\"/>",
+    "ja": "強風 <sprite=\"IconSheet\" name=\"Windy\"/>",
+    "ru": "Ветер <sprite=\"IconSheet\" name=\"Windy\"/>",
+    "es": "Ventoso <sprite=\"IconSheet\" name=\"Windy\"/>"
+  },
+  "Terrain": {
+    "en": "Terrain",
+    "zh-CN": "地形",
+    "zh-TW": "地形",
+    "ja": "地形",
+    "ru": "Местность",
+    "es": "Terreno"
+  },
+  "Dungeon": {
+    "en": "Dungeon",
+    "zh-CN": "地牢",
+    "zh-TW": "地牢",
+    "ja": "ダンジョン",
+    "ru": "Подземелье",
+    "es": "Mazmorra"
+  },
+  "Residential": {
+    "en": "Residential",
+    "zh-CN": "住宅区",
+    "zh-TW": "住宅區",
+    "ja": "居住区",
+    "ru": "Жилая зона",
+    "es": "Zona residencial"
+  },
+  "XLeft": {
+    "en": "{0} Left",
+    "zh-CN": "剩下{0}",
+    "zh-TW": "剩下{0}",
+    "ja": "残り{0}",
+    "ru": "Осталось: {0}",
+    "es": "Quedan {0}"
+  },
+  "Victory": {
+    "en": "Victory",
+    "zh-CN": "胜利",
+    "zh-TW": "勝利",
+    "ja": "勝利",
+    "ru": "Победа",
+    "es": "Victoria"
+  },
+  "Defeated": {
+    "en": "Defeated",
+    "zh-CN": "失败",
+    "zh-TW": "失敗",
+    "ja": "敗北",
+    "ru": "Поражение",
+    "es": "Derrota"
+  },
+  "Play": {
+    "en": "Play",
+    "zh-CN": "开始",
+    "zh-TW": "開始",
+    "ja": "開始",
+    "ru": "Начать",
+    "es": "Jugar"
+  },
+  "Pause": {
+    "en": "Pause",
+    "zh-CN": "暂停",
+    "zh-TW": "暫停",
+    "ja": "一時停止",
+    "ru": "Пауза",
+    "es": "Pausa"
+  },
+  "TimePenalty": {
+    "en": "Time Penalty",
+    "zh-CN": "时间惩罚",
+    "zh-TW": "時間懲罰",
+    "ja": "時間ペナルティ",
+    "ru": "Штраф времени",
+    "es": "Penalización de tiempo"
+  },
+  "Clue": {
+    "en": "Clue",
+    "zh-CN": "线索",
+    "zh-TW": "線索",
+    "ja": "手がかり",
+    "ru": "Зацепка",
+    "es": "Pista"
+  },
+  "Buy": {
+    "en": "Buy",
+    "zh-CN": "购买",
+    "zh-TW": "購買",
+    "ja": "買う",
+    "ru": "Купить",
+    "es": "Comprar"
+  },
+  "Sell": {
+    "en": "Sell",
+    "zh-CN": "出售",
+    "zh-TW": "出售",
+    "ja": "売る",
+    "ru": "Продать",
+    "es": "Vender"
+  },
+  "Back": {
+    "en": "Back",
+    "zh-CN": "返回",
+    "zh-TW": "返回",
+    "ja": "戻る",
+    "ru": "Назад",
+    "es": "Volver"
+  },
+  "Cancel": {
+    "en": "Cancel",
+    "zh-CN": "取消",
+    "zh-TW": "取消",
+    "ja": "キャンセル",
+    "ru": "Отмена",
+    "es": "Cancelar"
+  },
+  "MaxStockMax": {
+    "en": "Max",
+    "zh-CN": "最大",
+    "zh-TW": "最大",
+    "ja": "最大",
+    "ru": "Макс.",
+    "es": "Máx"
+  },
+  "GeneralMerchant": {
+    "en": "Merchant",
+    "zh-CN": "商人",
+    "zh-TW": "商人",
+    "ja": "商人",
+    "ru": "Торговец",
+    "es": "Mercader"
+  },
+  "EquipmentMerchant": {
+    "en": "Equipment Merchant",
+    "zh-CN": "装备商人",
+    "zh-TW": "裝備商人",
+    "ja": "装備商人",
+    "ru": "Торговец снаряжением",
+    "es": "Mercader de equipo"
+  },
+  "WeaponMerchant": {
+    "en": "Weapon Merchant",
+    "zh-CN": "武器商人",
+    "zh-TW": "武器商人",
+    "ja": "武器商人",
+    "ru": "Торговец оружием",
+    "es": "Mercader de armas"
+  },
+  "ArmorMerchant": {
+    "en": "Armor Merchant",
+    "zh-CN": "盔甲商人",
+    "zh-TW": "盔甲商人",
+    "ja": "防具商人",
+    "ru": "Торговец бронёй",
+    "es": "Mercader de armaduras"
+  },
+  "AccessoryMerchant": {
+    "en": "Accessory Merchant",
+    "zh-CN": "配件商人",
+    "zh-TW": "配件商人",
+    "ja": "装飾品商人",
+    "ru": "Торговец аксессуарами",
+    "es": "Mercader de accesorios"
+  },
+  "ItemMerchant": {
+    "en": "Item Merchant",
+    "zh-CN": "物品商人",
+    "zh-TW": "物品商人",
+    "ja": "アイテム商人",
+    "ru": "Торговец предметами",
+    "es": "Mercader de objetos"
+  },
+  "MaterialMerchant": {
+    "en": "Material Merchant",
+    "zh-CN": "材料商人",
+    "zh-TW": "材料商人",
+    "ja": "素材商人",
+    "ru": "Торговец материалами",
+    "es": "Mercader de materiales"
+  },
+  "SkillMerchant": {
+    "en": "Skill Merchant",
+    "zh-CN": "技能商人",
+    "zh-TW": "技能商人",
+    "ja": "スキル商人",
+    "ru": "Торговец навыками",
+    "es": "Mercader de habilidades"
+  },
+  "AdventurersGuild": {
+    "en": "Adventurer's Guild",
+    "zh-CN": "冒险者公会",
+    "zh-TW": "冒險者公會",
+    "ja": "冒険者ギルド",
+    "ru": "Гильдия искателей приключений",
+    "es": "Gremio de aventureros"
+  },
+  "StorageLeft": {
+    "en": "Storage:",
+    "zh-CN": "存储：",
+    "zh-TW": "存儲：",
+    "ja": "保管：",
+    "ru": "На хранении:",
+    "es": "Almacén:"
+  },
+  "OwnedAmount": {
+    "en": "Owned:",
+    "zh-CN": "拥有：",
+    "zh-TW": "擁有：",
+    "ja": "所持：",
+    "ru": "В наличии:",
+    "es": "En posesión:"
+  },
+  "TreasuresFound": {
+    "en": "Treasures Found!",
+    "zh-CN": "找到宝藏！",
+    "zh-TW": "找到寶藏！",
+    "ja": "お宝発見！",
+    "ru": "Сокровища найдены!",
+    "es": "¡Tesoros encontrados!"
+  },
+  "CoinsFound": {
+    "en": "Coins Found!",
+    "zh-CN": "找到钱币！",
+    "zh-TW": "找到錢幣！",
+    "ja": "コイン発見！",
+    "ru": "Монеты найдены!",
+    "es": "¡Monedas encontradas!"
+  },
+  "ItemsFound": {
+    "en": "Items Found!",
+    "zh-CN": "找到物品！",
+    "zh-TW": "找到物品！",
+    "ja": "アイテム発見！",
+    "ru": "Предметы найдены!",
+    "es": "¡Objetos encontrados!"
+  },
+  "Ongoing": {
+    "en": "Ongoing",
+    "zh-CN": "正在进行",
+    "zh-TW": "正在進行",
+    "ja": "進行中",
+    "ru": "В процессе",
+    "es": "En curso"
+  },
+  "Completed": {
+    "en": "Completed",
+    "zh-CN": "完成",
+    "zh-TW": "完成",
+    "ja": "完了",
+    "ru": "Завершено",
+    "es": "Completado"
+  },
+  "Quest": {
+    "en": "Quest",
+    "zh-CN": "任务",
+    "zh-TW": "任務",
+    "ja": "クエスト",
+    "ru": "Задание",
+    "es": "Misión"
+  },
+  "AdventurerGrade": {
+    "en": "Adventurer Grade",
+    "zh-CN": "冒险者等级",
+    "zh-TW": "冒險者等級",
+    "ja": "冒険者等級",
+    "ru": "Ранг искателя приключений",
+    "es": "Rango de aventurero"
+  },
+  "Inn": {
+    "en": "Inn",
+    "zh-CN": "酒馆休息",
+    "zh-TW": "酒館休息",
+    "ja": "宿屋",
+    "ru": "Таверна",
+    "es": "Posada"
+  },
+  "GuildQuests": {
+    "en": "Guild Quests",
+    "zh-CN": "工会任务",
+    "zh-TW": "工會任務",
+    "ja": "ギルドクエスト",
+    "ru": "Задания гильдии",
+    "es": "Misiones del gremio"
+  },
+  "EditParty": {
+    "en": "Edit Party",
+    "zh-CN": "队伍替换",
+    "zh-TW": "隊伍替換",
+    "ja": "パーティー編成",
+    "ru": "Изменить группу",
+    "es": "Editar grupo"
+  },
+  "Accept": {
+    "en": "Accept",
+    "zh-CN": "接受",
+    "zh-TW": "接受",
+    "ja": "受ける",
+    "ru": "Принять",
+    "es": "Aceptar"
+  },
+  "Reject": {
+    "en": "Reject",
+    "zh-CN": "拒绝",
+    "zh-TW": "拒絕",
+    "ja": "断る",
+    "ru": "Отклонить",
+    "es": "Rechazar"
+  },
+  "GiveUp": {
+    "en": "Give Up",
+    "zh-CN": "放弃",
+    "zh-TW": "放棄",
+    "ja": "諦める",
+    "ru": "Отказаться",
+    "es": "Abandonar"
+  },
+  "XGrade": {
+    "en": "{0} Grade",
+    "zh-CN": "{0} 等级",
+    "zh-TW": "{0} 等級",
+    "ja": "{0}等級",
+    "ru": "Ранг: {0}",
+    "es": "Rango {0}"
+  },
+  "Reward": {
+    "en": "Reward",
+    "zh-CN": "奖励",
+    "zh-TW": "獎勵",
+    "ja": "報酬",
+    "ru": "Награда",
+    "es": "Recompensa"
+  },
+  "XForging": {
+    "en": "{0} Forging",
+    "zh-CN": "{0}锻造",
+    "zh-TW": "{0}鍛造",
+    "ja": "{0}の鍛造",
+    "ru": "Ковка: {0}",
+    "es": "Forja de {0}"
+  },
+  "XCrafting": {
+    "en": "{0} Crafting",
+    "zh-CN": "{0}制造",
+    "zh-TW": "{0}製造",
+    "ja": "{0}の製作",
+    "ru": "Изготовление: {0}",
+    "es": "Fabricación de {0}"
+  },
+  "Cooking": {
+    "en": "Cooking",
+    "zh-CN": "烹饪",
+    "zh-TW": "烹飪",
+    "ja": "料理",
+    "ru": "Кулинария",
+    "es": "Cocina"
+  },
+  "Weapon": {
+    "en": "Weapon",
+    "zh-CN": "武器",
+    "zh-TW": "武器",
+    "ja": "武器",
+    "ru": "Оружие",
+    "es": "Arma"
+  },
+  "Armor": {
+    "en": "Armor",
+    "zh-CN": "护甲",
+    "zh-TW": "護甲",
+    "ja": "防具",
+    "ru": "Броня",
+    "es": "Armadura"
+  },
+  "Accessory": {
+    "en": "Accessory",
+    "zh-CN": "饰品",
+    "zh-TW": "飾品",
+    "ja": "装飾品",
+    "ru": "Аксессуар",
+    "es": "Accesorio"
+  },
+  "Item": {
+    "en": "Item",
+    "zh-CN": "物品",
+    "zh-TW": "物品",
+    "ja": "アイテム",
+    "ru": "Предмет",
+    "es": "Objeto"
+  },
+  "Forge": {
+    "en": "Forge",
+    "zh-CN": "锻造",
+    "zh-TW": "鍛造",
+    "ja": "鍛造する",
+    "ru": "Выковать",
+    "es": "Forjar"
+  },
+  "Cook": {
+    "en": "Cook",
+    "zh-CN": "料理",
+    "zh-TW": "料理",
+    "ja": "調理する",
+    "ru": "Приготовить",
+    "es": "Cocinar"
+  },
+  "Craftable": {
+    "en": "Craftable",
+    "zh-CN": "可制作",
+    "zh-TW": "可製作",
+    "ja": "製作可能",
+    "ru": "Можно изготовить",
+    "es": "Fabricable"
+  },
+  "Forgeable": {
+    "en": "Forgeable",
+    "zh-CN": "可锻造",
+    "zh-TW": "可鍛造",
+    "ja": "鍛造可能",
+    "ru": "Можно выковать",
+    "es": "Forjable"
+  },
+  "Cookable": {
+    "en": "Cookable",
+    "zh-CN": "可料理",
+    "zh-TW": "可料理",
+    "ja": "調理可能",
+    "ru": "Можно приготовить",
+    "es": "Se puede cocinar"
+  },
+  "Discard": {
+    "en": "Discard",
+    "zh-CN": "丢弃",
+    "zh-TW": "丟棄",
+    "ja": "捨てる",
+    "ru": "Выбросить",
+    "es": "Descartar"
+  },
+  "Use": {
+    "en": "Use",
+    "zh-CN": "使用",
+    "zh-TW": "使用",
+    "ja": "使う",
+    "ru": "Использовать",
+    "es": "Usar"
+  },
+  "SkillX": {
+    "en": "Skill: {0}",
+    "zh-CN": "技能:{0}",
+    "zh-TW": "技能:{0}",
+    "ja": "スキル：{0}",
+    "ru": "Навык: {0}",
+    "es": "Habilidad: {0}"
+  },
+  "ReceiveQuestX": {
+    "en": "Receive Quest: {0}",
+    "zh-CN": "获得任务:{0}",
+    "zh-TW": "獲得任務:{0}",
+    "ja": "クエスト受注：{0}",
+    "ru": "Получено задание: {0}",
+    "es": "Recibir misión: {0}"
+  },
+  "CompleteQuestX": {
+    "en": "Complete Quest: {0}",
+    "zh-CN": "完成任务:{0}",
+    "zh-TW": "完成任務:{0}",
+    "ja": "クエスト完了：{0}",
+    "ru": "Завершено задание: {0}",
+    "es": "Completar misión: {0}"
+  },
+  "FightX": {
+    "en": "Fight {0}",
+    "zh-CN": "战斗:{0}",
+    "zh-TW": "戰鬥:{0}",
+    "ja": "{0}と戦う",
+    "ru": "Вступить в бой: {0}",
+    "es": "Combatir contra {0}"
+  },
+  "UnlockX": {
+    "en": "Unlock {0}",
+    "zh-CN": "解锁{0}",
+    "zh-TW": "解鎖{0}",
+    "ja": "{0}を解放",
+    "ru": "Открыть: {0}",
+    "es": "Desbloquear {0}"
+  },
+  "Release": {
+    "en": "Release",
+    "zh-CN": "释放",
+    "zh-TW": "釋放",
+    "ja": "逃がす",
+    "ru": "Отпустить",
+    "es": "Liberar"
+  },
+  "Coin": {
+    "en": "Coin",
+    "zh-CN": "钱币",
+    "zh-TW": "錢幣",
+    "ja": "コイン",
+    "ru": "Монета",
+    "es": "Moneda"
+  },
+  "QualityPoor": {
+    "en": "Poor",
+    "zh-CN": "劣质",
+    "zh-TW": "劣質",
+    "ja": "粗悪",
+    "ru": "Низкое",
+    "es": "Deficiente"
+  },
+  "QualityStandard": {
+    "en": "Standard",
+    "zh-CN": "标准",
+    "zh-TW": "標準",
+    "ja": "標準",
+    "ru": "Стандартное",
+    "es": "Estándar"
+  },
+  "QualityExcellent": {
+    "en": "Excellent",
+    "zh-CN": "精良",
+    "zh-TW": "精良",
+    "ja": "上質",
+    "ru": "Отличное",
+    "es": "Excelente"
+  },
+  "QualitySuperior": {
+    "en": "Superior",
+    "zh-CN": "卓越",
+    "zh-TW": "卓越",
+    "ja": "極上",
+    "ru": "Превосходное",
+    "es": "Superior"
+  },
+  "QualityUnique": {
+    "en": "Unique",
+    "zh-CN": "独特",
+    "zh-TW": "獨特",
+    "ja": "ユニーク",
+    "ru": "Уникальное",
+    "es": "Único"
+  },
+  "RarityCommon": {
+    "en": "Common",
+    "zh-CN": "普通",
+    "zh-TW": "普通",
+    "ja": "コモン",
+    "ru": "Обычное",
+    "es": "Común"
+  },
+  "RarityUncommon": {
+    "en": "Uncommon",
+    "zh-CN": "罕见",
+    "zh-TW": "罕見",
+    "ja": "アンコモン",
+    "ru": "Необычное",
+    "es": "Poco común"
+  },
+  "RarityRare": {
+    "en": "Rare",
+    "zh-CN": "稀有",
+    "zh-TW": "稀有",
+    "ja": "レア",
+    "ru": "Редкое",
+    "es": "Raro"
+  },
+  "RarityEpic": {
+    "en": "Epic",
+    "zh-CN": "史诗",
+    "zh-TW": "史詩",
+    "ja": "エピック",
+    "ru": "Эпическое",
+    "es": "Épico"
+  },
+  "RarityLegendary": {
+    "en": "Legendary",
+    "zh-CN": "传说",
+    "zh-TW": "傳說",
+    "ja": "レジェンダリー",
+    "ru": "Легендарное",
+    "es": "Legendario"
+  },
+  "XLevel": {
+    "en": "{0} Level",
+    "zh-CN": "{0}等级",
+    "zh-TW": "{0}等級",
+    "ja": "{0}レベル",
+    "ru": "Уровень: {0}",
+    "es": "Nivel {0}"
+  },
+  "CharacterTravel": {
+    "en": "Travel",
+    "zh-CN": "行动",
+    "zh-TW": "行動",
+    "ja": "移動",
+    "ru": "Путешествие",
+    "es": "Viajar"
+  },
+  "Remaining": {
+    "en": "Remaining",
+    "zh-CN": "剩余",
+    "zh-TW": "剩餘",
+    "ja": "残り",
+    "ru": "Остаток",
+    "es": "Restante"
+  },
+  "Retreat": {
+    "en": "Retreat",
+    "zh-CN": "撤退",
+    "zh-TW": "撤退",
+    "ja": "撤退",
+    "ru": "Отступить",
+    "es": "Retirarse"
+  },
+  "InAdventure": {
+    "en": "In Adventure",
+    "zh-CN": "探险内",
+    "zh-TW": "探險內",
+    "ja": "冒険中",
+    "ru": "В приключении",
+    "es": "En aventura"
+  },
+  "Adventure": {
+    "en": "Adventure",
+    "zh-CN": "探险",
+    "zh-TW": "探險",
+    "ja": "冒険",
+    "ru": "Приключение",
+    "es": "Aventura"
+  },
+  "Teleport": {
+    "en": "Teleport",
+    "zh-CN": "传送",
+    "zh-TW": "傳送",
+    "ja": "転移",
+    "ru": "Телепортация",
+    "es": "Teletransportarse"
+  },
+  "EachX": {
+    "en": "Each {0}",
+    "zh-CN": "每{0}",
+    "zh-TW": "每{0}",
+    "ja": "{0}ごと",
+    "ru": "За каждые {0}",
+    "es": "Cada {0}"
+  },
+  "SelectedMonster": {
+    "en": "Selected Monster",
+    "zh-CN": "选定怪物",
+    "zh-TW": "選定怪物",
+    "ja": "選択中のモンスター",
+    "ru": "Выбранный монстр",
+    "es": "Monstruo seleccionado"
+  },
+  "Hint": {
+    "en": "Hint",
+    "zh-CN": "提示",
+    "zh-TW": "提示",
+    "ja": "ヒント",
+    "ru": "Подсказка",
+    "es": "Pista"
+  },
+  "Outcome": {
+    "en": "Outcome",
+    "zh-CN": "结果",
+    "zh-TW": "結果",
+    "ja": "結果",
+    "ru": "Результат",
+    "es": "Resultado"
+  },
+  "SuccessRate": {
+    "en": "Success Rate",
+    "zh-CN": "成功率",
+    "zh-TW": "成功率",
+    "ja": "成功率",
+    "ru": "Шанс успеха",
+    "es": "Probabilidad de éxito"
+  },
+  "Trait": {
+    "en": "Trait",
+    "zh-CN": "性格",
+    "zh-TW": "性格",
+    "ja": "特性",
+    "ru": "Черта",
+    "es": "Rasgo"
+  },
+  "Resume": {
+    "en": "Resume",
+    "zh-CN": "恢复",
+    "zh-TW": "恢復",
+    "ja": "再開",
+    "ru": "Продолжить",
+    "es": "Reanudar"
+  },
+  "Gender": {
+    "en": "Gender",
+    "zh-CN": "性别",
+    "zh-TW": "性別",
+    "ja": "性別",
+    "ru": "Пол",
+    "es": "Género"
+  },
+  "Race": {
+    "en": "Race",
+    "zh-CN": "种族",
+    "zh-TW": "種族",
+    "ja": "種族",
+    "ru": "Раса",
+    "es": "Raza"
+  },
+  "Growth": {
+    "en": "Growth",
+    "zh-CN": "成长",
+    "zh-TW": "成長",
+    "ja": "成長",
+    "ru": "Рост",
+    "es": "Crecimiento"
+  },
+  "EncounterEvents": {
+    "en": "Encounter Events",
+    "zh-CN": "出现事件",
+    "zh-TW": "出現事件",
+    "ja": "遭遇イベント",
+    "ru": "События при встрече",
+    "es": "Eventos de encuentro"
+  },
+  "Claimed": {
+    "en": "Claimed",
+    "zh-CN": "已领取",
+    "zh-TW": "已領取",
+    "ja": "受取済み",
+    "ru": "Получено",
+    "es": "Reclamado"
+  },
+  "OneTime": {
+    "en": "One Time",
+    "zh-CN": "一次性",
+    "zh-TW": "一次性",
+    "ja": "一度限り",
+    "ru": "Однократно",
+    "es": "Una vez"
+  },
+  "1Win": {
+    "en": "1Win",
+    "zh-CN": "1胜",
+    "zh-TW": "1勝",
+    "ja": "1勝",
+    "ru": "1 победа",
+    "es": "1 victoria"
+  },
+  "XWins": {
+    "en": "{0} Wins",
+    "zh-CN": "{0} 胜",
+    "zh-TW": "{0} 勝",
+    "ja": "{0}勝",
+    "ru": "Победы: {0}",
+    "es": "{0} victorias"
+  },
+  "EventX": {
+    "en": "Event {0}",
+    "zh-CN": "事件 {0}",
+    "zh-TW": "事件 {0}",
+    "ja": "イベント{0}",
+    "ru": "Событие {0}",
+    "es": "Evento {0}"
+  },
+  "Opponents": {
+    "en": "Opponents",
+    "zh-CN": "对手",
+    "zh-TW": "對手",
+    "ja": "対戦相手",
+    "ru": "Противники",
+    "es": "Oponentes"
+  },
+  "FinalBattle": {
+    "en": "Final Battle",
+    "zh-CN": "最终战",
+    "zh-TW": "最終戰",
+    "ja": "最終戦",
+    "ru": "Последний бой",
+    "es": "Batalla final"
+  },
+  "BattleX": {
+    "en": "Battle {0}",
+    "zh-CN": "战斗 {0}",
+    "zh-TW": "戰鬥 {0}",
+    "ja": "戦闘{0}",
+    "ru": "Бой {0}",
+    "es": "Batalla {0}"
+  },
+  "Visit": {
+    "en": "Visit",
+    "zh-CN": "造访",
+    "zh-TW": "造訪",
+    "ja": "訪れる",
+    "ru": "Посетить",
+    "es": "Visitar"
+  },
+  "Night": {
+    "en": "Night",
+    "zh-CN": "夜晚",
+    "zh-TW": "夜晚",
+    "ja": "夜",
+    "ru": "Ночь",
+    "es": "Noche"
+  },
+  "RandomRewards": {
+    "en": "Random Rewards",
+    "zh-CN": "随机奖励",
+    "zh-TW": "隨機獎勵",
+    "ja": "ランダム報酬",
+    "ru": "Случайные награды",
+    "es": "Recompensas aleatorias"
+  },
+  "FixedRewards": {
+    "en": "Fixed Rewards",
+    "zh-CN": "固定奖励",
+    "zh-TW": "固定獎勵",
+    "ja": "固定報酬",
+    "ru": "Фиксированные награды",
+    "es": "Recompensas fijas"
+  },
+  "AreaX": {
+    "en": "Area {0}",
+    "zh-CN": "区域 {0}",
+    "zh-TW": "區域 {0}",
+    "ja": "エリア{0}",
+    "ru": "Область {0}",
+    "es": "Área {0}"
+  },
+  "UnlockPortal": {
+    "en": "Unlock Portal",
+    "zh-CN": "解锁传送门",
+    "zh-TW": "解鎖傳送門",
+    "ja": "ポータルを解放",
+    "ru": "Открыть портал",
+    "es": "Desbloquear portal"
+  },
+  "Destination": {
+    "en": "Destination",
+    "zh-CN": "目的地",
+    "zh-TW": "目的地",
+    "ja": "行き先",
+    "ru": "Место назначения",
+    "es": "Destino"
+  },
+  "SelectDestination": {
+    "en": "Select Destination",
+    "zh-CN": "选择目的地",
+    "zh-TW": "選擇目的地",
+    "ja": "行き先を選ぶ",
+    "ru": "Выбрать место назначения",
+    "es": "Seleccionar destino"
+  },
+  "CannotAfford": {
+    "en": "Cannot Afford",
+    "zh-CN": "无法承担",
+    "zh-TW": "無法承擔",
+    "ja": "資金不足",
+    "ru": "Недостаточно средств",
+    "es": "Recursos insuficientes"
+  },
+  "SpecialEvent": {
+    "en": "Special Event",
+    "zh-CN": "特殊事件",
+    "zh-TW": "特殊事件",
+    "ja": "特殊イベント",
+    "ru": "Особое событие",
+    "es": "Evento especial"
+  },
+  "UnlockJobs": {
+    "en": "Unlock Jobs",
+    "zh-CN": "解锁职业",
+    "zh-TW": "解鎖職業",
+    "ja": "ジョブを解放",
+    "ru": "Открыть профессии",
+    "es": "Desbloquear profesiones"
+  },
+  "TotalStatBoost": {
+    "en": "Total Boost",
+    "zh-CN": "总合",
+    "zh-TW": "總合",
+    "ja": "強化合計",
+    "ru": "Общее усиление",
+    "es": "Bonificación total"
+  },
+  "Unlock": {
+    "en": "Unlock",
+    "zh-CN": "解锁",
+    "zh-TW": "解鎖",
+    "ja": "解放",
+    "ru": "Открыть",
+    "es": "Desbloquear"
+  },
+  "Unlocked": {
+    "en": "Unlocked",
+    "zh-CN": "已解锁",
+    "zh-TW": "已解鎖",
+    "ja": "解放済み",
+    "ru": "Открыто",
+    "es": "Desbloqueado"
+  },
+  "CannotUnlock": {
+    "en": "Cannot Unlock",
+    "zh-CN": "不能解锁",
+    "zh-TW": "不能解鎖",
+    "ja": "解放不可",
+    "ru": "Нельзя открыть",
+    "es": "No se puede desbloquear"
+  },
+  "Character": {
+    "en": "Soul",
+    "zh-CN": "灵魂",
+    "zh-TW": "靈魂",
+    "ja": "魂",
+    "ru": "Душа",
+    "es": "Alma"
+  },
+  "Party": {
+    "en": "Party",
+    "zh-CN": "小队",
+    "zh-TW": "小隊",
+    "ja": "パーティー",
+    "ru": "Группа",
+    "es": "Grupo"
+  },
+  "Bag": {
+    "en": "Bag",
+    "zh-CN": "背包",
+    "zh-TW": "背包",
+    "ja": "バッグ",
+    "ru": "Сумка",
+    "es": "Mochila"
+  },
+  "Equipment": {
+    "en": "Equipment",
+    "zh-CN": "装备",
+    "zh-TW": "裝備",
+    "ja": "装備",
+    "ru": "Снаряжение",
+    "es": "Equipo"
+  },
+  "Material": {
+    "en": "Material",
+    "zh-CN": "材料",
+    "zh-TW": "材料",
+    "ja": "素材",
+    "ru": "Материал",
+    "es": "Material"
+  },
+  "Consumeable": {
+    "en": "Consumeable",
+    "zh-CN": "消耗物",
+    "zh-TW": "消耗物",
+    "ja": "消耗品",
+    "ru": "Расходный предмет",
+    "es": "Consumible"
+  },
+  "KeyItem": {
+    "en": "Key Item",
+    "zh-CN": "关键物",
+    "zh-TW": "關鍵物",
+    "ja": "重要アイテム",
+    "ru": "Ключевой предмет",
+    "es": "Objeto clave"
+  },
+  "SlotItem": {
+    "en": "Item",
+    "zh-CN": "物品",
+    "zh-TW": "物品",
+    "ja": "アイテム",
+    "ru": "Предмет",
+    "es": "Objeto"
+  },
+  "SlotEquipment": {
+    "en": "Equipment",
+    "zh-CN": "装备",
+    "zh-TW": "裝備",
+    "ja": "装備",
+    "ru": "Снаряжение",
+    "es": "Equipo"
+  },
+  "SlotMaterials": {
+    "en": "Materials",
+    "zh-CN": "材料",
+    "zh-TW": "材料",
+    "ja": "素材",
+    "ru": "Материалы",
+    "es": "Materiales"
+  },
+  "SlotConsumables": {
+    "en": "Consumeables",
+    "zh-CN": "消耗物",
+    "zh-TW": "消耗物",
+    "ja": "消耗品",
+    "ru": "Расходные предметы",
+    "es": "Consumibles"
+  },
+  "SlotKeyItems": {
+    "en": "Key Items",
+    "zh-CN": "关键物",
+    "zh-TW": "關鍵物",
+    "ja": "重要アイテム",
+    "ru": "Ключевые предметы",
+    "es": "Objetos clave"
+  },
+  "SkillListTitle": {
+    "en": "{0} Skills",
+    "zh-CN": "{0} 技能",
+    "zh-TW": "{0} 技能",
+    "ja": "{0}のスキル",
+    "ru": "Навыки: {0}",
+    "es": "Habilidades de {0}"
+  },
+  "EquippedActive": {
+    "en": "Equipped Active",
+    "zh-CN": "已装备的主动",
+    "zh-TW": "已裝備的主動",
+    "ja": "装備中のアクティブスキル",
+    "ru": "Активные навыки в использовании",
+    "es": "Activas equipadas"
+  },
+  "EquippedPassive": {
+    "en": "Equipped Passive",
+    "zh-CN": "已装备的被动",
+    "zh-TW": "已裝備的被動",
+    "ja": "装備中のパッシブスキル",
+    "ru": "Пассивные навыки в использовании",
+    "es": "Pasivas equipadas"
+  },
+  "Monster": {
+    "en": "Monster",
+    "zh-CN": "怪物",
+    "zh-TW": "怪物",
+    "ja": "モンスター",
+    "ru": "Монстр",
+    "es": "Monstruo"
+  },
+  "ActiveSkill": {
+    "en": "Active Skill",
+    "zh-CN": "主动技能",
+    "zh-TW": "主動技能",
+    "ja": "アクティブスキル",
+    "ru": "Активный навык",
+    "es": "Habilidad activa"
+  },
+  "PassiveSkill": {
+    "en": "Passive Skill",
+    "zh-CN": "被动技能",
+    "zh-TW": "被動技能",
+    "ja": "パッシブスキル",
+    "ru": "Пассивный навык",
+    "es": "Habilidad pasiva"
+  },
+  "Upgrades": {
+    "en": "Upgrades",
+    "zh-CN": "升级",
+    "zh-TW": "升級",
+    "ja": "強化",
+    "ru": "Улучшения",
+    "es": "Mejoras"
+  },
+  "Rank": {
+    "en": "Rank",
+    "zh-CN": "阶级",
+    "zh-TW": "階級",
+    "ja": "ランク",
+    "ru": "Ранг",
+    "es": "Rango"
+  },
+  "Fragments": {
+    "en": "Fragments",
+    "zh-CN": "碎片",
+    "zh-TW": "碎片",
+    "ja": "欠片",
+    "ru": "Фрагменты",
+    "es": "Fragmentos"
+  },
+  "DetailedStats": {
+    "en": "Detailed Stats",
+    "zh-CN": "属性详细",
+    "zh-TW": "屬性詳細",
+    "ja": "能力値詳細",
+    "ru": "Подробные характеристики",
+    "es": "Atributos detallados"
+  },
+  "MainStats": {
+    "en": "Main Stats",
+    "zh-CN": "主属性",
+    "zh-TW": "主屬性",
+    "ja": "主要能力値",
+    "ru": "Основные характеристики",
+    "es": "Atributos principales"
+  },
+  "SubStats": {
+    "en": "Sub Stats",
+    "zh-CN": "副属性",
+    "zh-TW": "副屬性",
+    "ja": "副能力値",
+    "ru": "Дополнительные характеристики",
+    "es": "Atributos secundarios"
+  },
+  "StatBreakdown": {
+    "en": "Stat Breakdown",
+    "zh-CN": "属性统计细分",
+    "zh-TW": "屬性統計細分",
+    "ja": "能力値の内訳",
+    "ru": "Разбор характеристик",
+    "es": "Desglose de atributos"
+  },
+  "HelpListTitle": {
+    "en": "Help",
+    "zh-CN": "说明列表",
+    "zh-TW": "說明列表",
+    "ja": "ヘルプ",
+    "ru": "Справка",
+    "es": "Ayuda"
+  },
+  "BattleLogTitle": {
+    "en": "Battle Logs",
+    "zh-CN": "战斗信息",
+    "zh-TW": "戰鬥信息",
+    "ja": "戦闘ログ",
+    "ru": "Журнал боя",
+    "es": "Registro de batalla"
+  },
+  "GameOverReward": {
+    "en": "Game Over Reward",
+    "zh-CN": "游戏结束奖励",
+    "zh-TW": "遊戲結束獎勵",
+    "ja": "冒険終了報酬",
+    "ru": "Награда за завершение игры",
+    "es": "Recompensa de fin de partida"
+  },
+  "MonstersDefeated": {
+    "en": "Monsters Defeated",
+    "zh-CN": "打败怪物",
+    "zh-TW": "打敗怪物",
+    "ja": "倒したモンスター",
+    "ru": "Побеждённые монстры",
+    "es": "Monstruos derrotados"
+  },
+  "CoinsConversion": {
+    "en": "Coins Conversion",
+    "zh-CN": "钱币转换",
+    "zh-TW": "錢幣轉換",
+    "ja": "コイン変換",
+    "ru": "Обмен монет",
+    "es": "Conversión de monedas"
+  },
+  "MedalMissionTitle": {
+    "en": "Medal Challenge Rewards",
+    "zh-CN": "奖章挑战奖励",
+    "zh-TW": "獎章挑戰獎勵",
+    "ja": "メダルチャレンジ報酬",
+    "ru": "Награды за медальные испытания",
+    "es": "Recompensas de desafíos de medallas"
+  },
+  "MedalMissionSpeedrunTitle": {
+    "en": "Speedrun Reward",
+    "zh-CN": "速通奖励",
+    "zh-TW": "速通獎勵",
+    "ja": "スピードラン報酬",
+    "ru": "Награда за быстрое прохождение",
+    "es": "Recompensa por velocidad"
+  },
+  "MedalMissionRareEncounterTitle": {
+    "en": "Monster Slayer Reward",
+    "zh-CN": "怪物猎手奖励",
+    "zh-TW": "怪物獵手獎勵",
+    "ja": "モンスター討伐報酬",
+    "ru": "Награда убийцы монстров",
+    "es": "Recompensa de cazamonstruos"
+  },
+  "MedalMissionEndWithCoinsTitle": {
+    "en": "Treasure Hoarder Reward",
+    "zh-CN": "寻宝者奖励",
+    "zh-TW": "尋寶者獎勵",
+    "ja": "お宝収集報酬",
+    "ru": "Награда собирателя сокровищ",
+    "es": "Recompensa de coleccionista de tesoros"
+  },
+  "MedalMissionSideQuestTitle": {
+    "en": "Adventurer Reward",
+    "zh-CN": "冒险家奖励",
+    "zh-TW": "冒險家獎勵",
+    "ja": "冒険者報酬",
+    "ru": "Награда искателя приключений",
+    "es": "Recompensa de aventurero"
+  },
+  "MedalMissionMainCharacterLevelTitle": {
+    "en": "Growth Reward",
+    "zh-CN": "成长奖励",
+    "zh-TW": "成長獎勵",
+    "ja": "成長報酬",
+    "ru": "Награда за развитие",
+    "es": "Recompensa de crecimiento"
+  },
+  "RareEncounterHelp": {
+    "en": "Defeated: {0}/{1}",
+    "zh-CN": "已击败：{0}/{1}",
+    "zh-TW": "已擊敗：{0}/{1}",
+    "ja": "討伐済み：{0}/{1}",
+    "ru": "Побеждено: {0}/{1}",
+    "es": "Derrotados: {0}/{1}"
+  },
+  "SideQuestHelp": {
+    "en": "Completed: {0}/{1} (Main Quest and Goddess Quest are not counted.)",
+    "zh-CN": "已完成：{0}/{1}（不包括主线任务及女神任务）",
+    "zh-TW": "已完成：{0}/{1}（不包括主線任務及女神任務）",
+    "ja": "完了：{0}/{1}（メインクエストと女神クエストは含まれません。）",
+    "ru": "Завершено: {0}/{1} (Основные задания и задания богини не учитываются.)",
+    "es": "Completadas: {0}/{1} (No se cuentan la misión principal ni la misión de la diosa.)"
+  },
+  "MaterialsConversion": {
+    "en": "Materials Conversion",
+    "zh-CN": "材料转换",
+    "zh-TW": "材料轉換",
+    "ja": "素材変換",
+    "ru": "Обмен материалов",
+    "es": "Conversión de materiales"
+  },
+  "XMaterialsObtained": {
+    "en": "{0} Materials Obtained",
+    "zh-CN": "获得{0}个材料",
+    "zh-TW": "獲得{0}個材料",
+    "ja": "素材を{0}個獲得",
+    "ru": "Получено материалов: {0}",
+    "es": "{0} materiales obtenidos"
+  },
+  "XDivideY": {
+    "en": "{0} Divide {1}",
+    "zh-CN": "{0} 除于 {1}",
+    "zh-TW": "{0} 除於 {1}",
+    "ja": "{0} ÷ {1}",
+    "ru": "{0} ÷ {1}",
+    "es": "{0} dividido entre {1}"
+  },
+  "BeforeXDay": {
+    "en": "Before {0}",
+    "zh-CN": "{0}之前",
+    "zh-TW": "{0}之前",
+    "ja": "{0}より前",
+    "ru": "До {0}",
+    "es": "Antes de {0}"
+  },
+  "DefeatXRareEncounters": {
+    "en": "Defeat {0} Rare Encounters",
+    "zh-CN": "击败{0}次稀有遭遇",
+    "zh-TW": "擊敗{0}次稀有遭遇",
+    "ja": "レアな遭遇で{0}回勝利",
+    "ru": "Победить в редких встречах: {0}",
+    "es": "Derrota a {0} encuentros raros"
+  },
+  "EndWithXCoins": {
+    "en": "End with {0}",
+    "zh-CN": "持有{0}通关",
+    "zh-TW": "持有{0}通關",
+    "ja": "{0}を所持してクリア",
+    "ru": "Завершить с {0}",
+    "es": "Termina con {0}"
+  },
+  "CompleteXSideQuests": {
+    "en": "Complete {0} Side Quests",
+    "zh-CN": "完成{0}个支线任务",
+    "zh-TW": "完成{0}個支線任務",
+    "ja": "サブクエストを{0}個完了",
+    "ru": "Завершить побочные задания: {0}",
+    "es": "Completa {0} misiones secundarias"
+  },
+  "ReachMainCharacterLevelX": {
+    "en": "Reach Possessed Monster Lv.{0}",
+    "zh-CN": "附身怪物达到Lv.{0}",
+    "zh-TW": "附身怪物達到Lv.{0}",
+    "ja": "憑依中のモンスターをLv.{0}にする",
+    "ru": "Достичь ур. {0} вселённого монстра",
+    "es": "Alcanza el Nv.{0} del monstruo poseído"
+  },
+  "Human": {
+    "en": "Human",
+    "zh-CN": "人类",
+    "zh-TW": "人類",
+    "ja": "人間",
+    "ru": "Человек",
+    "es": "Humano"
+  },
+  "Beast": {
+    "en": "Beast",
+    "zh-CN": "兽族",
+    "zh-TW": "獸族",
+    "ja": "獣",
+    "ru": "Зверь",
+    "es": "Bestia"
+  },
+  "Demon": {
+    "en": "Demon",
+    "zh-CN": "魔族",
+    "zh-TW": "魔族",
+    "ja": "魔族",
+    "ru": "Демон",
+    "es": "Demonio"
+  },
+  "Dragon": {
+    "en": "Dragon",
+    "zh-CN": "龙族",
+    "zh-TW": "龍族",
+    "ja": "竜",
+    "ru": "Дракон",
+    "es": "Dragón"
+  },
+  "Elf": {
+    "en": "Elf",
+    "zh-CN": "妖精族",
+    "zh-TW": "妖精族",
+    "ja": "エルフ",
+    "ru": "Эльф",
+    "es": "Elfo"
+  },
+  "Inorganic": {
+    "en": "Inorganic",
+    "zh-CN": "无机类",
+    "zh-TW": "無機類",
+    "ja": "無機物",
+    "ru": "Неорганический",
+    "es": "Inorgánico"
+  },
+  "Spirit": {
+    "en": "Spirit",
+    "zh-CN": "精灵类",
+    "zh-TW": "精靈類",
+    "ja": "精霊",
+    "ru": "Дух",
+    "es": "Espíritu"
+  },
+  "Balance": {
+    "en": "Balance",
+    "zh-CN": "平衡",
+    "zh-TW": "平衡",
+    "ja": "バランス型",
+    "ru": "Сбалансированный",
+    "es": "Equilibrado"
+  },
+  "Focus": {
+    "en": "Focus",
+    "zh-CN": "专精",
+    "zh-TW": "專精",
+    "ja": "特化型",
+    "ru": "Специализированный",
+    "es": "Especializado"
+  },
+  "Dual": {
+    "en": "Dual",
+    "zh-CN": "双修",
+    "zh-TW": "雙修",
+    "ja": "二極型",
+    "ru": "Двойной",
+    "es": "Dual"
+  },
+  "Late": {
+    "en": "Late",
+    "zh-CN": "后期",
+    "zh-TW": "後期",
+    "ja": "晩成型",
+    "ru": "Поздний",
+    "es": "Tardío"
+  },
+  "AutoGameMode": {
+    "en": "Auto",
+    "zh-CN": "自动",
+    "zh-TW": "自動",
+    "ja": "オート",
+    "ru": "Авто",
+    "es": "Automático"
+  },
+  "SemiAutoGameMode": {
+    "en": "Semi Auto",
+    "zh-CN": "半自动",
+    "zh-TW": "半自動",
+    "ja": "セミオート",
+    "ru": "Полуавто",
+    "es": "Semiautomático"
+  },
+  "ManualGameMode": {
+    "en": "Manual",
+    "zh-CN": "手动",
+    "zh-TW": "手動",
+    "ja": "手動",
+    "ru": "Вручную",
+    "es": "Manual"
+  },
+  "Recruit": {
+    "en": "Recruit",
+    "zh-CN": "招募",
+    "zh-TW": "招募",
+    "ja": "勧誘",
+    "ru": "Вербовка",
+    "es": "Reclutar"
+  },
+  "Background": {
+    "en": "Background",
+    "zh-CN": "背景",
+    "zh-TW": "背景",
+    "ja": "背景",
+    "ru": "Предыстория",
+    "es": "Historia"
+  },
+  "Reincarnation": {
+    "en": "Reincarnation",
+    "zh-CN": "转生",
+    "zh-TW": "轉生",
+    "ja": "転生",
+    "ru": "Перерождение",
+    "es": "Reencarnación"
+  },
+  "Enemies": {
+    "en": "Enemies",
+    "zh-CN": "敌人",
+    "zh-TW": "敵人",
+    "ja": "敵",
+    "ru": "Враги",
+    "es": "Enemigos"
+  },
+  "Mortalkin": {
+    "en": "Mortalkin",
+    "zh-CN": "人族",
+    "zh-TW": "人族",
+    "ja": "定命族",
+    "ru": "Смертные",
+    "es": "Mortales"
+  },
+  "Beastkin": {
+    "en": "Beastkin",
+    "zh-CN": "兽族",
+    "zh-TW": "獸族",
+    "ja": "獣族",
+    "ru": "Звериные",
+    "es": "Bestiales"
+  },
+  "Spiritkin": {
+    "en": "Spiritkin",
+    "zh-CN": "魂族",
+    "zh-TW": "魂族",
+    "ja": "魂族",
+    "ru": "Духовные",
+    "es": "Espirituales"
+  },
+  "Constructkin": {
+    "en": "Constructkin",
+    "zh-CN": "物族",
+    "zh-TW": "物族",
+    "ja": "造物族",
+    "ru": "Создания",
+    "es": "Constructos"
+  },
+  "StartAdventure": {
+    "en": "Start Adventure",
+    "zh-CN": "开始探险",
+    "zh-TW": "開始探險",
+    "ja": "冒険を始める",
+    "ru": "Начать приключение",
+    "es": "Iniciar aventura"
+  },
+  "LoadAdventure": {
+    "en": "Load Adventure",
+    "zh-CN": "继续探险",
+    "zh-TW": "繼續探險",
+    "ja": "冒険を続ける",
+    "ru": "Продолжить приключение",
+    "es": "Cargar aventura"
+  },
+  "StorageNo": {
+    "en": "Storage {0}",
+    "zh-CN": "仓库{0}",
+    "zh-TW": "倉庫{0}",
+    "ja": "倉庫{0}",
+    "ru": "Хранилище {0}",
+    "es": "Almacén {0}"
+  },
+  "UnlockXStorage": {
+    "en": "Unlock Storage {0}",
+    "zh-CN": "解锁仓库{0}",
+    "zh-TW": "解鎖倉庫{0}",
+    "ja": "倉庫{0}を解放",
+    "ru": "Открыть хранилище {0}",
+    "es": "Desbloquear almacén {0}"
+  },
+  "MonsterMain": {
+    "en": "Main",
+    "zh-CN": "主怪",
+    "zh-TW": "主怪",
+    "ja": "メイン",
+    "ru": "Главный",
+    "es": "Principal"
+  },
+  "WorldDetail": {
+    "en": "World Detail",
+    "zh-CN": "世界详情",
+    "zh-TW": "世界詳情",
+    "ja": "世界の詳細",
+    "ru": "Подробности мира",
+    "es": "Detalles del mundo"
+  },
+  "MapInfo": {
+    "en": "World Info",
+    "zh-CN": "世界信息",
+    "zh-TW": "世界訊息",
+    "ja": "世界情報",
+    "ru": "Сведения о мире",
+    "es": "Información del mundo"
+  },
+  "RewardBoost": {
+    "en": "Reward Boost",
+    "zh-CN": "奖励加成",
+    "zh-TW": "獎勵加成",
+    "ja": "報酬ボーナス",
+    "ru": "Бонус наград",
+    "es": "Bonificación de recompensas"
+  },
+  "Diamond": {
+    "en": "Diamond",
+    "zh-CN": "钻石",
+    "zh-TW": "鑽石",
+    "ja": "ダイヤ",
+    "ru": "Алмаз",
+    "es": "Diamante"
+  },
+  "Diamonds": {
+    "en": "Diamonds",
+    "zh-CN": "钻石",
+    "zh-TW": "鑽石",
+    "ja": "ダイヤ",
+    "ru": "Алмазы",
+    "es": "Diamantes"
+  },
+  "MaturityPotion": {
+    "en": "Growth Potion",
+    "zh-CN": "成长药水",
+    "zh-TW": "成長藥水",
+    "ja": "成長ポーション",
+    "ru": "Зелье роста",
+    "es": "Poción de crecimiento"
+  },
+  "MaturityPotion1": {
+    "en": "Growth Potion Small",
+    "zh-CN": "小型成长药水",
+    "zh-TW": "小型成長藥水",
+    "ja": "成長ポーション（小）",
+    "ru": "Малое зелье роста",
+    "es": "Poción de crecimiento pequeña"
+  },
+  "MaturityPotion2": {
+    "en": "Growth Potion Medium",
+    "zh-CN": "中型成长药水",
+    "zh-TW": "中型成長藥水",
+    "ja": "成長ポーション（中）",
+    "ru": "Среднее зелье роста",
+    "es": "Poción de crecimiento mediana"
+  },
+  "MaturityPotion3": {
+    "en": "Growth Potion Big",
+    "zh-CN": "大型成长药水",
+    "zh-TW": "大型成長藥水",
+    "ja": "成長ポーション（大）",
+    "ru": "Большое зелье роста",
+    "es": "Poción de crecimiento grande"
+  },
+  "CharacterTicket": {
+    "en": "Soul Ticket",
+    "zh-CN": "灵魂券",
+    "zh-TW": "靈魂券",
+    "ja": "魂チケット",
+    "ru": "Билет души",
+    "es": "Boleto de alma"
+  },
+  "MonsterTicket": {
+    "en": "Vessel Ticket",
+    "zh-CN": "躯壳券",
+    "zh-TW": "軀殼券",
+    "ja": "器チケット",
+    "ru": "Билет сосуда",
+    "es": "Boleto de recipiente"
+  },
+  "ResourcesTicket": {
+    "en": "Resources Ticket",
+    "zh-CN": "资源券",
+    "zh-TW": "資源券",
+    "ja": "資源チケット",
+    "ru": "Билет ресурсов",
+    "es": "Boleto de recursos"
+  },
+  "EquipmentTicket": {
+    "en": "Equipment Ticket",
+    "zh-CN": "装备券",
+    "zh-TW": "裝備券",
+    "ja": "装備チケット",
+    "ru": "Билет снаряжения",
+    "es": "Boleto de equipo"
+  },
+  "EventTicket": {
+    "en": "Event Ticket",
+    "zh-CN": "活动券",
+    "zh-TW": "活動券",
+    "ja": "イベントチケット",
+    "ru": "Билет события",
+    "es": "Boleto de evento"
+  },
+  "SkipTicket": {
+    "en": "Skip Ticket",
+    "zh-CN": "跳时券",
+    "zh-TW": "跳時券",
+    "ja": "スキップチケット",
+    "ru": "Билет пропуска",
+    "es": "Boleto de omisión"
+  },
+  "GachaCharacterPool": {
+    "en": "Soul Pool",
+    "zh-CN": "灵魂池",
+    "zh-TW": "靈魂池",
+    "ja": "魂プール",
+    "ru": "Пул душ",
+    "es": "Reserva de almas"
+  },
+  "GachaMonsterPool": {
+    "en": "Vessel Pool",
+    "zh-CN": "躯壳池",
+    "zh-TW": "軀殼池",
+    "ja": "器プール",
+    "ru": "Пул сосудов",
+    "es": "Reserva de recipientes"
+  },
+  "GachaResourcesPool": {
+    "en": "Resources Pool",
+    "zh-CN": "资源池",
+    "zh-TW": "資源池",
+    "ja": "資源プール",
+    "ru": "Пул ресурсов",
+    "es": "Reserva de recursos"
+  },
+  "GachaEquipmentPool": {
+    "en": "Equipment Pool",
+    "zh-CN": "装备池",
+    "zh-TW": "裝備池",
+    "ja": "装備プール",
+    "ru": "Пул снаряжения",
+    "es": "Reserva de equipo"
+  },
+  "JobCrystal": {
+    "en": "Job Crystal",
+    "zh-CN": "职业水晶",
+    "zh-TW": "職業水晶",
+    "ja": "ジョブクリスタル",
+    "ru": "Кристалл профессии",
+    "es": "Cristal de profesión"
+  },
+  "DailyDeal": {
+    "en": "Daily Deal",
+    "zh-CN": "每日特惠",
+    "zh-TW": "每日特惠",
+    "ja": "デイリーセール",
+    "ru": "Предложение дня",
+    "es": "Oferta diaria"
+  },
+  "MaterialExchange": {
+    "en": "Material Exchange",
+    "zh-CN": "材料交易",
+    "zh-TW": "材料交易",
+    "ja": "素材交換",
+    "ru": "Обмен материалов",
+    "es": "Intercambio de materiales"
+  },
+  "CurrencyTrade": {
+    "en": "Currency Trade",
+    "zh-CN": "货币兑换",
+    "zh-TW": "貨幣兌換",
+    "ja": "通貨交換",
+    "ru": "Обмен валюты",
+    "es": "Cambio de moneda"
+  },
+  "FacilityUpgrade": {
+    "en": "Facility Upgrade",
+    "zh-CN": "设施升级",
+    "zh-TW": "設施升級",
+    "ja": "施設強化",
+    "ru": "Улучшение объектов",
+    "es": "Mejora de instalaciones"
+  },
+  "SoldOut": {
+    "en": "Sold Out",
+    "zh-CN": "已售出",
+    "zh-TW": "已售出",
+    "ja": "売り切れ",
+    "ru": "Распродано",
+    "es": "Agotado"
+  },
+  "MonsterRelease": {
+    "en": "Vessel Release",
+    "zh-CN": "释放躯壳",
+    "zh-TW": "釋放軀殼",
+    "ja": "器を解放する",
+    "ru": "Освободить сосуд",
+    "es": "Liberación de recipientes"
+  },
+  "XGacha": {
+    "en": "{0} Gacha",
+    "zh-CN": "{0} 召唤",
+    "zh-TW": "{0} 召喚",
+    "ja": "{0}ガチャ",
+    "ru": "Призыв: {0}",
+    "es": "Gacha de {0}"
+  },
+  "Resources": {
+    "en": "Resources",
+    "zh-CN": "资源",
+    "zh-TW": "資源",
+    "ja": "資源",
+    "ru": "Ресурсы",
+    "es": "Recursos"
+  },
+  "Event": {
+    "en": "Event",
+    "zh-CN": "活动",
+    "zh-TW": "活動",
+    "ja": "イベント",
+    "ru": "Событие",
+    "es": "Evento"
+  },
+  "ExpiredRemoving": {
+    "en": "Expired - Removing in {0}",
+    "zh-CN": "已过期 - 将于 {0} 移除",
+    "zh-TW": "已過期 - 將於 {0} 移除",
+    "ja": "期限切れ、{0}後に削除",
+    "ru": "Срок истёк. Удаление через {0}",
+    "es": "Caducado - Se eliminará en {0}"
+  },
+  "CharacterGacha": {
+    "en": "Soul Gacha",
+    "zh-CN": "灵魂召唤",
+    "zh-TW": "靈魂召喚",
+    "ja": "魂ガチャ",
+    "ru": "Призыв душ",
+    "es": "Gacha de almas"
+  },
+  "MonsterGacha": {
+    "en": "Vessel Gacha",
+    "zh-CN": "躯壳召唤",
+    "zh-TW": "軀殼召喚",
+    "ja": "器ガチャ",
+    "ru": "Призыв сосудов",
+    "es": "Gacha de recipientes"
+  },
+  "Consumable": {
+    "en": "Consumable",
+    "zh-CN": "消耗品",
+    "zh-TW": "消耗品",
+    "ja": "消耗品",
+    "ru": "Расходный предмет",
+    "es": "Consumible"
+  },
+  "MapSlots": {
+    "en": "World Slots",
+    "zh-CN": "世界栏位",
+    "zh-TW": "世界欄位",
+    "ja": "世界枠",
+    "ru": "Ячейки миров",
+    "es": "Espacios de mundos"
+  },
+  "MapGrade": {
+    "en": "World Grade",
+    "zh-CN": "世界等级",
+    "zh-TW": "世界等級",
+    "ja": "世界等級",
+    "ru": "Ранг мира",
+    "es": "Rango del mundo"
+  },
+  "ShopRerolls": {
+    "en": "Deals Rerolls",
+    "zh-CN": "商品重置",
+    "zh-TW": "商品重置",
+    "ja": "商品更新回数",
+    "ru": "Обновления предложений",
+    "es": "Renovaciones de ofertas"
+  },
+  "StorageCompanion": {
+    "en": "Storage Companion",
+    "zh-CN": "仓库队友",
+    "zh-TW": "倉庫隊友",
+    "ja": "倉庫の仲間",
+    "ru": "Спутник в хранилище",
+    "es": "Compañero de almacén"
+  },
+  "ExpeditionSlots": {
+    "en": "ExpeditionSlots",
+    "zh-CN": "远征栏位",
+    "zh-TW": "遠征欄位",
+    "ja": "遠征枠",
+    "ru": "Ячейки экспедиций",
+    "es": "Espacios de expedición"
+  },
+  "ExpeditionBonus": {
+    "en": "Expedition Bonus",
+    "zh-CN": "远征奖励",
+    "zh-TW": "遠征獎勵",
+    "ja": "遠征ボーナス",
+    "ru": "Бонус экспедиции",
+    "es": "Bonificación de expedición"
+  },
+  "ExpeditionPowerBoost": {
+    "en": "Expedition Power Boost",
+    "zh-CN": "远征力量加成",
+    "zh-TW": "遠征力量加成",
+    "ja": "遠征力ボーナス",
+    "ru": "Усиление мощи экспедиции",
+    "es": "Bonificación de poder de expedición"
+  },
+  "AdventureItems": {
+    "en": "Adventure Items",
+    "zh-CN": "探险物品",
+    "zh-TW": "探險物品",
+    "ja": "冒険用アイテム",
+    "ru": "Предметы для приключений",
+    "es": "Objetos de aventura"
+  },
+  "XItems": {
+    "en": "{0} Items",
+    "zh-CN": "{0}个道具",
+    "zh-TW": "{0}個道具",
+    "ja": "アイテム{0}個",
+    "ru": "Предметы: {0}",
+    "es": "{0} objetos"
+  },
+  "RerollConfirm": {
+    "en": "Reroll Confirm",
+    "zh-CN": "重置确认",
+    "zh-TW": "重置確認",
+    "ja": "更新の確認",
+    "ru": "Подтверждение обновления",
+    "es": "Confirmar renovación"
+  },
+  "FullyUpgraded": {
+    "en": "Fully Upgraded",
+    "zh-CN": "已完全升级",
+    "zh-TW": "已完全升級",
+    "ja": "強化完了",
+    "ru": "Полностью улучшено",
+    "es": "Mejorado al máximo"
+  },
+  "XMaps": {
+    "en": "{0} World(s)",
+    "zh-CN": "{0} 个世界",
+    "zh-TW": "{0} 个世界",
+    "ja": "世界{0}個",
+    "ru": "Миры: {0}",
+    "es": "{0} mundo(s)"
+  },
+  "XRerolls": {
+    "en": "{0} Reroll(s)",
+    "zh-CN": "{0} 次重置",
+    "zh-TW": "{0} 次重置",
+    "ja": "更新{0}回",
+    "ru": "Обновления: {0}",
+    "es": "{0} renovación(es)"
+  },
+  "XSlots": {
+    "en": "{0} Slot(s)",
+    "zh-CN": "{0} 个栏位",
+    "zh-TW": "{0} 個欄位",
+    "ja": "枠{0}個",
+    "ru": "Ячейки: {0}",
+    "es": "{0} espacio(s)"
+  },
+  "XExchanges": {
+    "en": "{0} Exchange(s)",
+    "zh-CN": "{0} 次兑换",
+    "zh-TW": "{0} 次兌換",
+    "ja": "交換{0}回",
+    "ru": "Обмены: {0}",
+    "es": "{0} intercambio(s)"
+  },
+  "UpgradeMonster": {
+    "en": "Upgrade Vessel",
+    "zh-CN": "躯壳升阶",
+    "zh-TW": "軀殼升階",
+    "ja": "器を強化",
+    "ru": "Улучшить сосуд",
+    "es": "Mejorar recipiente"
+  },
+  "UpgradeJob": {
+    "en": "Upgrade Job",
+    "zh-CN": "职业升阶",
+    "zh-TW": "職業升階",
+    "ja": "ジョブを強化",
+    "ru": "Улучшить профессию",
+    "es": "Mejorar profesión"
+  },
+  "RepairingX": {
+    "en": "Repairing {0}",
+    "zh-CN": "修复 {0}",
+    "zh-TW": "修復 {0}",
+    "ja": "{0}を修理中",
+    "ru": "Ремонт: {0}",
+    "es": "Reparando {0}"
+  },
+  "DurabilityX": {
+    "en": "Durability - {0} / {1}",
+    "zh-CN": "耐久度 - {0} / {1}",
+    "zh-TW": "耐久度 - {0} / {1}",
+    "ja": "耐久度：{0} / {1}",
+    "ru": "Прочность: {0} / {1}",
+    "es": "Durabilidad - {0} / {1}"
+  },
+  "Expedition": {
+    "en": "Expedition",
+    "zh-CN": "远征",
+    "zh-TW": "遠征",
+    "ja": "遠征",
+    "ru": "Экспедиция",
+    "es": "Expedición"
+  },
+  "StartExpedition": {
+    "en": "Start Expedition",
+    "zh-CN": "开始远征",
+    "zh-TW": "開始遠征",
+    "ja": "遠征を開始",
+    "ru": "Начать экспедицию",
+    "es": "Iniciar expedición"
+  },
+  "MainCharacter": {
+    "en": "Main Soul",
+    "zh-CN": "主灵魂",
+    "zh-TW": "主靈魂",
+    "ja": "メインの魂",
+    "ru": "Главная душа",
+    "es": "Alma principal"
+  },
+  "Maturity": {
+    "en": "Maturity",
+    "zh-CN": "成熟度",
+    "zh-TW": "成熟度",
+    "ja": "成熟度",
+    "ru": "Зрелость",
+    "es": "Madurez"
+  },
+  "Companions": {
+    "en": "Companions",
+    "zh-CN": "队友",
+    "zh-TW": "隊友",
+    "ja": "仲間",
+    "ru": "Спутники",
+    "es": "Compañeros"
+  },
+  "Female": {
+    "en": "Female",
+    "zh-CN": "女",
+    "zh-TW": "女",
+    "ja": "女性",
+    "ru": "Женский",
+    "es": "Femenino"
+  },
+  "Male": {
+    "en": "Male",
+    "zh-CN": "男",
+    "zh-TW": "男",
+    "ja": "男性",
+    "ru": "Мужской",
+    "es": "Masculino"
+  },
+  "Recall": {
+    "en": "Recall",
+    "zh-CN": "召回",
+    "zh-TW": "召回",
+    "ja": "呼び戻す",
+    "ru": "Отозвать",
+    "es": "Retirar"
+  },
+  "ExpeditionPower": {
+    "en": "Expe. Power",
+    "zh-CN": "远征力量",
+    "zh-TW": "遠征力量",
+    "ja": "遠征力",
+    "ru": "Мощь эксп.",
+    "es": "Poder de exp."
+  },
+  "MinimumExpeditionPower": {
+    "en": "Min Expe. Power",
+    "zh-CN": "最低远征力量",
+    "zh-TW": "最低遠征力量",
+    "ja": "最低遠征力",
+    "ru": "Мин. мощь эксп.",
+    "es": "Poder mín. de exp."
+  },
+  "MaturityInfo": {
+    "en": "Maturity Info",
+    "zh-CN": "成熟度信息",
+    "zh-TW": "成熟度信息",
+    "ja": "成熟度情報",
+    "ru": "Сведения о зрелости",
+    "es": "Información de madurez"
+  },
+  "XRestriction": {
+    "en": "{0} Restriction",
+    "zh-CN": "{0}限制",
+    "zh-TW": "{0}限制",
+    "ja": "{0}の制限",
+    "ru": "Ограничение: {0}",
+    "es": "Restricción de {0}"
+  },
+  "Combatant": {
+    "en": "Combatant",
+    "zh-CN": "战斗者",
+    "zh-TW": "戰鬥者",
+    "ja": "戦闘役",
+    "ru": "Боец",
+    "es": "Combatiente"
+  },
+  "Caster": {
+    "en": "Caster",
+    "zh-CN": "施法者",
+    "zh-TW": "施法者",
+    "ja": "術師役",
+    "ru": "Заклинатель",
+    "es": "Hechicero"
+  },
+  "Guardian": {
+    "en": "Guardian",
+    "zh-CN": "守护者",
+    "zh-TW": "守護者",
+    "ja": "守護役",
+    "ru": "Страж",
+    "es": "Guardián"
+  },
+  "Preserver": {
+    "en": "Preserver",
+    "zh-CN": "维系者",
+    "zh-TW": "維繫者",
+    "ja": "維持役",
+    "ru": "Хранитель",
+    "es": "Protector"
+  },
+  "Controller": {
+    "en": "Controller",
+    "zh-CN": "控场者",
+    "zh-TW": "控場者",
+    "ja": "制御役",
+    "ru": "Контролёр",
+    "es": "Controlador"
+  },
+  "AbandonExpedition": {
+    "en": "Abandon Expedition",
+    "zh-CN": "放弃远征",
+    "zh-TW": "放棄遠征",
+    "ja": "遠征を放棄",
+    "ru": "Прервать экспедицию",
+    "es": "Abandonar expedición"
+  },
+  "UnitsAvailability": {
+    "en": "Units Availability",
+    "zh-CN": "单位可用状态",
+    "zh-TW": "單位可用狀態",
+    "ja": "ユニットの利用状況",
+    "ru": "Доступность бойцов",
+    "es": "Disponibilidad de unidades"
+  },
+  "EquipmentDurability": {
+    "en": "Equipment Durability",
+    "zh-CN": "装备耐久度",
+    "zh-TW": "裝備耐久度",
+    "ja": "装備の耐久度",
+    "ru": "Прочность снаряжения",
+    "es": "Durabilidad del equipo"
+  },
+  "RemoveExpedition": {
+    "en": "Remove Expedition",
+    "zh-CN": "移除远征",
+    "zh-TW": "移除遠征",
+    "ja": "遠征を削除",
+    "ru": "Удалить экспедицию",
+    "es": "Eliminar expedición"
+  },
+  "Success": {
+    "en": "Success",
+    "zh-CN": "成功",
+    "zh-TW": "成功",
+    "ja": "成功",
+    "ru": "Успех",
+    "es": "Éxito"
+  },
+  "Error": {
+    "en": "Error",
+    "zh-CN": "错误",
+    "zh-TW": "錯誤",
+    "ja": "エラー",
+    "ru": "Ошибка",
+    "es": "Error"
+  },
+  "SignInWithEmail": {
+    "en": "Email Sign-In",
+    "zh-CN": "邮箱登录",
+    "zh-TW": "郵箱登錄",
+    "ja": "メールでログイン",
+    "ru": "Вход по эл. почте",
+    "es": "Iniciar sesión con correo"
+  },
+  "SignUpWithEmail": {
+    "en": "Email Sign-Up",
+    "zh-CN": "邮箱注册",
+    "zh-TW": "郵箱註冊",
+    "ja": "メールで登録",
+    "ru": "Регистрация по эл. почте",
+    "es": "Registrarse con correo"
+  },
+  "SaveToCloud": {
+    "en": "Save To Cloud",
+    "zh-CN": "保存到云端",
+    "zh-TW": "保存到雲端",
+    "ja": "クラウドに保存",
+    "ru": "Сохранить в облако",
+    "es": "Guardar en la nube"
+  },
+  "LoadFromCloud": {
+    "en": "Load from Cloud",
+    "zh-CN": "从云端加载",
+    "zh-TW": "從雲端加載",
+    "ja": "クラウドから読み込む",
+    "ru": "Загрузить из облака",
+    "es": "Cargar desde la nube"
+  },
+  "LogOut": {
+    "en": "Log Out",
+    "zh-CN": "登出",
+    "zh-TW": "登出",
+    "ja": "ログアウト",
+    "ru": "Выйти",
+    "es": "Cerrar sesión"
+  },
+  "Google": {
+    "en": "Google",
+    "zh-CN": "谷歌",
+    "zh-TW": "谷歌",
+    "ja": "Google",
+    "ru": "Google",
+    "es": "Google"
+  },
+  "Facebook": {
+    "en": "Meta",
+    "zh-CN": "Meta",
+    "zh-TW": "Meta",
+    "ja": "Meta",
+    "ru": "Meta",
+    "es": "Meta"
+  },
+  "AuthError": {
+    "en": "Authentication error",
+    "zh-CN": "身份验证错误",
+    "zh-TW": "身份驗證錯誤",
+    "ja": "認証エラー",
+    "ru": "Ошибка аутентификации",
+    "es": "Error de autenticación"
+  },
+  "Sync": {
+    "en": "Sync",
+    "zh-CN": "同步",
+    "zh-TW": "同步",
+    "ja": "同期",
+    "ru": "Синхронизация",
+    "es": "Sincronizar"
+  },
+  "Reincarnate": {
+    "en": "Reincarnate",
+    "zh-CN": "转生",
+    "zh-TW": "轉生",
+    "ja": "転生する",
+    "ru": "Переродиться",
+    "es": "Reencarnar"
+  },
+  "Hub": {
+    "en": "Hub",
+    "zh-CN": "中央",
+    "zh-TW": "中央",
+    "ja": "拠点",
+    "ru": "Центр",
+    "es": "Centro"
+  },
+  "Loading": {
+    "en": "Loading...",
+    "zh-CN": "载入中...",
+    "zh-TW": "載入中...",
+    "ja": "読み込み中...",
+    "ru": "Загрузка...",
+    "es": "Cargando..."
+  },
+  "AutoSetup": {
+    "en": "Auto Setup",
+    "zh-CN": "自动设置",
+    "zh-TW": "自動設置",
+    "ja": "自動設定",
+    "ru": "Автонастройка",
+    "es": "Configuración automática"
+  },
+  "MasterVolume": {
+    "en": "Master Volume",
+    "zh-CN": "主音量",
+    "zh-TW": "主音量",
+    "ja": "全体音量",
+    "ru": "Общая громкость",
+    "es": "Volumen general"
+  },
+  "MapsReroll": {
+    "en": "Worlds Reroll",
+    "zh-CN": "世界刷新",
+    "zh-TW": "世界刷新",
+    "ja": "世界を更新",
+    "ru": "Обновить миры",
+    "es": "Renovar mundos"
+  },
+  "AdventureStat": {
+    "en": "Adventure Stat",
+    "zh-CN": "探险属性",
+    "zh-TW": "探險屬性",
+    "ja": "冒険能力値",
+    "ru": "Характеристика приключения",
+    "es": "Estadísticas de aventura"
+  },
+  "BattleItem": {
+    "en": "Battle Item",
+    "zh-CN": "战斗道具",
+    "zh-TW": "戰鬥道具",
+    "ja": "戦闘アイテム",
+    "ru": "Боевой предмет",
+    "es": "Objeto de batalla"
+  },
+  "Loots": {
+    "en": "Loots",
+    "zh-CN": "掉落",
+    "zh-TW": "掉落",
+    "ja": "戦利品",
+    "ru": "Добыча",
+    "es": "Botín"
+  },
+  "DailyCheckIn": {
+    "en": "Daily Check-In",
+    "zh-CN": "每日签到",
+    "zh-TW": "每日簽到",
+    "ja": "デイリーログイン",
+    "ru": "Ежедневный вход",
+    "es": "Registro diario"
+  },
+  "CheckIn": {
+    "en": "Check In",
+    "zh-CN": "签到",
+    "zh-TW": "簽到",
+    "ja": "ログインする",
+    "ru": "Отметиться",
+    "es": "Registrar asistencia"
+  },
+  "CheckedIn": {
+    "en": "Checked In",
+    "zh-CN": "已签到",
+    "zh-TW": "已簽到",
+    "ja": "ログイン済み",
+    "ru": "Отметка получена",
+    "es": "Asistencia registrada"
+  },
+  "DayCount": {
+    "en": "Day {0}",
+    "zh-CN": "第{0}天",
+    "zh-TW": "第{0}天",
+    "ja": "{0}日目",
+    "ru": "День {0}",
+    "es": "Día {0}"
+  },
+  "Days": {
+    "en": "Days",
+    "zh-CN": "天",
+    "zh-TW": "天",
+    "ja": "日",
+    "ru": "Дни",
+    "es": "Días"
+  },
+  "ClaimHistoryTitle": {
+    "en": "Claim History",
+    "zh-CN": "领取记录",
+    "zh-TW": "領取記錄",
+    "ja": "受取履歴",
+    "ru": "История получения",
+    "es": "Historial de recompensas"
+  },
+  "NoClaimHistoryDescr": {
+    "en": "No rewards claimed yet",
+    "zh-CN": "暂无领取记录",
+    "zh-TW": "暫無領取記錄",
+    "ja": "まだ報酬を受け取っていません",
+    "ru": "Награды ещё не получены",
+    "es": "Aún no se han reclamado recompensas"
+  },
+  "CheckInProgressText": {
+    "en": "Progress: {0}/{1} Days",
+    "zh-CN": "进度：{0}/{1} 天",
+    "zh-TW": "進度：{0}/{1} 天",
+    "ja": "進捗：{0}/{1}日",
+    "ru": "Прогресс: {0}/{1} дн.",
+    "es": "Progreso: {0}/{1} días"
+  },
+  "CheckInDayRewardTitle": {
+    "en": "Day {0} Check-In Rewards",
+    "zh-CN": "第{0}天签到奖励",
+    "zh-TW": "第{0}天簽到獎勵",
+    "ja": "{0}日目のログイン報酬",
+    "ru": "Награды за вход в день {0}",
+    "es": "Recompensas de asistencia del día {0}"
+  },
+  "Daily": {
+    "en": "Daily",
+    "zh-CN": "每日",
+    "zh-TW": "每日",
+    "ja": "デイリー",
+    "ru": "Ежедневно",
+    "es": "Diario"
+  },
+  "Weekly": {
+    "en": "Weekly",
+    "zh-CN": "每周",
+    "zh-TW": "每周",
+    "ja": "ウィークリー",
+    "ru": "Еженедельно",
+    "es": "Semanal"
+  },
+  "Monthly": {
+    "en": "Monthly",
+    "zh-CN": "每月",
+    "zh-TW": "每月",
+    "ja": "マンスリー",
+    "ru": "Ежемесячно",
+    "es": "Mensual"
+  },
+  "WatchAd": {
+    "en": "Watch Ad",
+    "zh-CN": "观看广告",
+    "zh-TW": "觀看廣告",
+    "ja": "広告を見る",
+    "ru": "Посмотреть рекламу",
+    "es": "Ver anuncio"
+  },
+  "TimeLeft": {
+    "en": "Time Left: {0}",
+    "zh-CN": "剩余时间: {0}",
+    "zh-TW": "剩餘時間: {0}",
+    "ja": "残り時間：{0}",
+    "ru": "Осталось времени: {0}",
+    "es": "Tiempo restante: {0}"
+  },
+  "WeeklyCard": {
+    "en": "Weekly Card",
+    "zh-CN": "周卡",
+    "zh-TW": "周卡",
+    "ja": "ウィークリーパス",
+    "ru": "Недельный пропуск",
+    "es": "Tarjeta semanal"
+  },
+  "MonthlyCard": {
+    "en": "MonthlyCard",
+    "zh-CN": "月卡",
+    "zh-TW": "月卡",
+    "ja": "マンスリーパス",
+    "ru": "Месячный пропуск",
+    "es": "Tarjeta mensual"
+  },
+  "HotRegion": {
+    "en": "Hot Region",
+    "zh-CN": "炎热地带",
+    "zh-TW": "炎熱地帶",
+    "ja": "高温地帯",
+    "ru": "Жаркий регион",
+    "es": "Región cálida"
+  },
+  "ColdRegion": {
+    "en": "Cold Region",
+    "zh-CN": "寒冷地带",
+    "zh-TW": "寒冷地帶",
+    "ja": "低温地帯",
+    "ru": "Холодный регион",
+    "es": "Región fría"
+  },
+  "Before": {
+    "en": "Before",
+    "zh-CN": "当前",
+    "zh-TW": "當前",
+    "ja": "変更前",
+    "ru": "До",
+    "es": "Antes"
+  },
+  "After": {
+    "en": "After",
+    "zh-CN": "变更后",
+    "zh-TW": "變更後",
+    "ja": "変更後",
+    "ru": "После",
+    "es": "Después"
+  },
+  "PositionX": {
+    "en": "Position {0}",
+    "zh-CN": "位置{0}",
+    "zh-TW": "位置{0}",
+    "ja": "位置{0}",
+    "ru": "Позиция {0}",
+    "es": "Posición {0}"
+  },
+  "CostColon": {
+    "en": "Cost:",
+    "zh-CN": "价格：",
+    "zh-TW": "價格：",
+    "ja": "費用：",
+    "ru": "Стоимость:",
+    "es": "Costo:"
+  },
+  "CheckInRewards": {
+    "en": "Check-In Rewards",
+    "zh-CN": "签到奖励",
+    "zh-TW": "簽到獎勵",
+    "ja": "ログイン報酬",
+    "ru": "Награды за вход",
+    "es": "Recompensas de asistencia"
+  },
+  "PrerequisiteJob": {
+    "en": "Prerequisite Job",
+    "zh-CN": "前置职业",
+    "zh-TW": "前置職業",
+    "ja": "前提ジョブ",
+    "ru": "Необходимая профессия",
+    "es": "Profesión requerida"
+  },
+  "Cost": {
+    "en": "Cost",
+    "zh-CN": "价格",
+    "zh-TW": "價格",
+    "ja": "費用",
+    "ru": "Стоимость",
+    "es": "Costo"
+  },
+  "NoSkill": {
+    "en": "No Skill",
+    "zh-CN": "没有技能",
+    "zh-TW": "沒有技能",
+    "ja": "スキルなし",
+    "ru": "Нет навыка",
+    "es": "Sin habilidad"
+  },
+  "Description": {
+    "en": "Description",
+    "zh-CN": "叙述",
+    "zh-TW": "叙述",
+    "ja": "説明",
+    "ru": "Описание",
+    "es": "Descripción"
+  },
+  "Effects": {
+    "en": "Effects",
+    "zh-CN": "效果",
+    "zh-TW": "敘述",
+    "ja": "効果",
+    "ru": "Эффекты",
+    "es": "Efectos"
+  },
+  "Or": {
+    "en": "Or",
+    "zh-CN": "或",
+    "zh-TW": "或",
+    "ja": "または",
+    "ru": "Или",
+    "es": "O"
+  },
+  "Equipped": {
+    "en": "Equipped",
+    "zh-CN": "已装备",
+    "zh-TW": "已裝備",
+    "ja": "装備中",
+    "ru": "Экипировано",
+    "es": "Equipado"
+  },
+  "MapSelection": {
+    "en": "World Selection",
+    "zh-CN": "选择探险世界",
+    "zh-TW": "選擇探險世界",
+    "ja": "世界選択",
+    "ru": "Выбор мира",
+    "es": "Selección de mundo"
+  },
+  "RemainingTime": {
+    "en": "Remaining Time",
+    "zh-CN": "剩余时间",
+    "zh-TW": "剩餘時間",
+    "ja": "残り時間",
+    "ru": "Оставшееся время",
+    "es": "Tiempo restante"
+  },
+  "TotalAdventureTime": {
+    "en": "Total Adventure Time",
+    "zh-CN": "总冒险时间",
+    "zh-TW": "總冒險時間",
+    "ja": "冒険時間の合計",
+    "ru": "Общее время приключения",
+    "es": "Tiempo total de aventura"
+  },
+  "MainQuest": {
+    "en": "Main Quest",
+    "zh-CN": "主线任务",
+    "zh-TW": "主線任務",
+    "ja": "メインクエスト",
+    "ru": "Основное задание",
+    "es": "Misión principal"
+  },
+  "AdventureSetup": {
+    "en": "Adventure Setup",
+    "zh-CN": "冒险设置",
+    "zh-TW": "冒險設定",
+    "ja": "冒険設定",
+    "ru": "Настройка приключения",
+    "es": "Preparación de aventura"
+  },
+  "PossibleRewards": {
+    "en": "Possible Rewards",
+    "zh-CN": "可获得奖励",
+    "zh-TW": "可獲得獎勵",
+    "ja": "獲得可能な報酬",
+    "ru": "Возможные награды",
+    "es": "Posibles recompensas"
+  },
+  "RarityLimit": {
+    "en": "Rarity Limit",
+    "zh-CN": "稀有度限制",
+    "zh-TW": "稀有度限制",
+    "ja": "レア度制限",
+    "ru": "Ограничение редкости",
+    "es": "Límite de rareza"
+  },
+  "RaceLimit": {
+    "en": "Race Limit",
+    "zh-CN": "种族限制",
+    "zh-TW": "種族限制",
+    "ja": "種族制限",
+    "ru": "Ограничение расы",
+    "es": "Límite de raza"
+  },
+  "BonusCoins": {
+    "en": "Bonus Coins",
+    "zh-CN": "额外金币",
+    "zh-TW": "额外金幣",
+    "ja": "ボーナスコイン",
+    "ru": "Дополнительные монеты",
+    "es": "Monedas adicionales"
+  },
+  "Percent": {
+    "en": "Percent",
+    "zh-CN": "百分比",
+    "zh-TW": "百分比",
+    "ja": "割合",
+    "ru": "Процент",
+    "es": "Porcentaje"
+  },
+  "XTravelLevel": {
+    "en": "{0} Travel Level",
+    "zh-CN": "{0}移动等级",
+    "zh-TW": "{0}移動等級",
+    "ja": "{0}移動レベル",
+    "ru": "Уровень перемещения: {0}",
+    "es": "Nivel de viaje por {0}"
+  },
+  "Faint": {
+    "en": "Faint",
+    "zh-CN": "昏倒",
+    "zh-TW": "昏倒",
+    "ja": "戦闘不能",
+    "ru": "Без сознания",
+    "es": "Desmayo"
+  },
+  "ExpeditionTime": {
+    "en": "Expedition Time",
+    "zh-CN": "远征时间",
+    "zh-TW": "遠徵時間",
+    "ja": "遠征時間",
+    "ru": "Время экспедиции",
+    "es": "Tiempo de expedición"
+  },
+  "Time": {
+    "en": "Time",
+    "zh-CN": "时间",
+    "zh-TW": "時間",
+    "ja": "時間",
+    "ru": "Время",
+    "es": "Tiempo"
+  },
+  "RouletteSpinLeft": {
+    "en": "Spins Left",
+    "zh-CN": "剩余转盘次数",
+    "zh-TW": "剩餘轉盤次數",
+    "ja": "残り抽選回数",
+    "ru": "Осталось вращений",
+    "es": "Giros restantes"
+  },
+  "RouletteSpinsEarned": {
+    "en": "Spins Earned",
+    "zh-CN": "已获得次数",
+    "zh-TW": "已獲得次數",
+    "ja": "獲得抽選回数",
+    "ru": "Получено вращений",
+    "es": "Giros obtenidos"
+  },
+  "RoulettePlayTimeLeft": {
+    "en": "Play Time Until Next Spin",
+    "zh-CN": "距离下次转盘还需游玩",
+    "zh-TW": "距離下次轉盤還需遊玩",
+    "ja": "次の抽選までのプレイ時間",
+    "ru": "Время игры до следующего вращения",
+    "es": "Tiempo de juego hasta el próximo giro"
+  },
+  "SingleSpin": {
+    "en": "Single Spin",
+    "zh-CN": "单次转盘",
+    "zh-TW": "單次轉盤",
+    "ja": "1回抽選",
+    "ru": "Одно вращение",
+    "es": "Un giro"
+  },
+  "MultipleSpin": {
+    "en": "Multiple Spin",
+    "zh-CN": "多次转盘",
+    "zh-TW": "多次轉盤",
+    "ja": "まとめて抽選",
+    "ru": "Несколько вращений",
+    "es": "Varios giros"
+  },
+  "RouletteRules": {
+    "en": "Roulette Rules",
+    "zh-CN": "转盘规则",
+    "zh-TW": "轉盤規則",
+    "ja": "ルーレットのルール",
+    "ru": "Правила рулетки",
+    "es": "Reglas de la ruleta"
+  },
+  "DailySpin": {
+    "en": "Daily Spins",
+    "zh-CN": "每日转盘次数",
+    "zh-TW": "每日轉盤次數",
+    "ja": "デイリー抽選回数",
+    "ru": "Ежедневные вращения",
+    "es": "Giros diarios"
+  },
+  "PlayTimeSpin": {
+    "en": "Play Time Spins",
+    "zh-CN": "游玩转盘次数",
+    "zh-TW": "遊玩轉盤次數",
+    "ja": "プレイ時間による抽選回数",
+    "ru": "Вращения за время игры",
+    "es": "Giros por tiempo de juego"
+  },
+  "GrandPrize": {
+    "en": "Grand Prize",
+    "zh-CN": "大奖",
+    "zh-TW": "大獎",
+    "ja": "大当たり",
+    "ru": "Главный приз",
+    "es": "Premio mayor"
+  },
+  "SmallPrize": {
+    "en": "Small Prize",
+    "zh-CN": "小奖",
+    "zh-TW": "小獎",
+    "ja": "小当たり",
+    "ru": "Малый приз",
+    "es": "Premio menor"
+  },
+  "EachSmallPrizeSlot": {
+    "en": "Each Small Prize Slot",
+    "zh-CN": "每个小奖槽",
+    "zh-TW": "每個小獎槽",
+    "ja": "各小当たり枠",
+    "ru": "Каждая ячейка малого приза",
+    "es": "Cada casilla de premio menor"
+  },
+  "RouletteProbability": {
+    "en": "Reward Probability",
+    "zh-CN": "奖励概率",
+    "zh-TW": "獎勵機率",
+    "ja": "報酬の当選確率",
+    "ru": "Вероятность наград",
+    "es": "Probabilidad de recompensa"
+  },
+  "RouletteTitle": {
+    "en": "Goddess's Blessing",
+    "zh-CN": "女神的赐福",
+    "zh-TW": "女神的賜福",
+    "ja": "女神の祝福",
+    "ru": "Благословение богини",
+    "es": "Bendición de la diosa"
+  },
+  "GoddessGiftTitle": {
+    "en": "Goddess Gift",
+    "zh-CN": "女神赠礼",
+    "zh-TW": "女神贈禮",
+    "ja": "女神の贈り物",
+    "ru": "Дар богини",
+    "es": "Regalo de la diosa"
+  },
+  "FindCastle": {
+    "en": "Find Castle",
+    "zh-CN": "寻找城堡",
+    "zh-TW": "尋找城堡",
+    "ja": "城を探す",
+    "ru": "Найти замок",
+    "es": "Encontrar castillo"
+  },
+  "UpdateRequired": {
+    "en": "Update Required",
+    "zh-CN": "需要更新",
+    "zh-TW": "需要更新",
+    "ja": "アップデートが必要",
+    "ru": "Требуется обновление",
+    "es": "Actualización necesaria"
+  },
+  "OkReply": {
+    "en": "OK",
+    "zh-CN": "OK",
+    "zh-TW": "OK",
+    "ja": "OK",
+    "ru": "ОК",
+    "es": "Aceptar"
+  },
+  "ForgotPassword": {
+    "en": "Forgot Password",
+    "zh-CN": "忘记密码",
+    "zh-TW": "忘記密碼",
+    "ja": "パスワードを忘れた場合",
+    "ru": "Забыли пароль",
+    "es": "Olvidé mi contraseña"
+  },
+  "PasswordReset": {
+    "en": "Password Reset",
+    "zh-CN": "重置密码",
+    "zh-TW": "重設密碼",
+    "ja": "パスワードのリセット",
+    "ru": "Сброс пароля",
+    "es": "Restablecer contraseña"
+  },
+  "Normal": {
+    "en": "Normal",
+    "zh-CN": "正常\n",
+    "zh-TW": "正常",
+    "ja": "通常",
+    "ru": "Обычный",
+    "es": "Normal"
+  },
+  "EffectiveLevel": {
+    "en": "Effective Level",
+    "zh-CN": "有效等级",
+    "zh-TW": "有效等級",
+    "ja": "実効レベル",
+    "ru": "Эффективный уровень",
+    "es": "Nivel efectivo"
+  },
+  "LevelStats": {
+    "en": "Level Stats",
+    "zh-CN": "等级属性值",
+    "zh-TW": "等級屬性值",
+    "ja": "レベル能力値",
+    "ru": "Характеристики уровня",
+    "es": "Atributos por nivel"
+  },
+  "Soul": {
+    "en": "Soul",
+    "zh-CN": "灵魂",
+    "zh-TW": "靈魂",
+    "ja": "魂",
+    "ru": "Душа",
+    "es": "Alma"
+  },
+  "Souls": {
+    "en": "Souls",
+    "zh-CN": "灵魂",
+    "zh-TW": "靈魂",
+    "ja": "魂",
+    "ru": "Души",
+    "es": "Almas"
+  },
+  "Vessel": {
+    "en": "Vessel",
+    "zh-CN": "躯壳",
+    "zh-TW": "軀殼",
+    "ja": "器",
+    "ru": "Сосуд",
+    "es": "Recipiente"
+  },
+  "Vessels": {
+    "en": "Vessels",
+    "zh-CN": "躯壳",
+    "zh-TW": "軀殼",
+    "ja": "器",
+    "ru": "Сосуды",
+    "es": "Recipientes"
+  },
+  "Bridgewright": {
+    "en": "Bridgewright",
+    "zh-CN": "桥梁工匠",
+    "zh-TW": "橋樑工匠",
+    "ja": "橋職人",
+    "ru": "Мостовой мастер",
+    "es": "Constructor de puentes"
+  },
+  "Wind Messenger": {
+    "en": "Wind Messenger",
+    "zh-CN": "风之信使",
+    "zh-TW": "風之信使",
+    "ja": "風の使者",
+    "ru": "Посланник ветра",
+    "es": "Mensajero del viento"
+  },
+  "Breezewatch Keeper": {
+    "en": "Breezewatch Keeper",
+    "zh-CN": "观风哨站守望者",
+    "zh-TW": "觀風哨站守望者",
+    "ja": "風見哨所の番人",
+    "ru": "Смотритель Ветрового дозора",
+    "es": "Vigía de la brisa"
+  },
+  "Arena Steward": {
+    "en": "Arena Steward",
+    "zh-CN": "竞技场管事",
+    "zh-TW": "競技場管事",
+    "ja": "闘技場の管理人",
+    "ru": "Распорядитель арены",
+    "es": "Encargado de la arena"
+  },
+  "Thunder Messenger": {
+    "en": "Thunder Messenger",
+    "zh-CN": "雷之信使",
+    "zh-TW": "雷之信使",
+    "ja": "雷の使者",
+    "ru": "Посланник грома",
+    "es": "Mensajero del trueno"
+  },
+  "Stormwatch Keeper": {
+    "en": "Stormwatch Keeper",
+    "zh-CN": "观雷哨站守望者",
+    "zh-TW": "觀雷哨站守望者",
+    "ja": "嵐見哨所の番人",
+    "ru": "Смотритель Грозового дозора",
+    "es": "Vigía de la tormenta"
+  },
+  "Stormwatch Engineer": {
+    "en": "Stormwatch Engineer",
+    "zh-CN": "观雷哨站工程师",
+    "zh-TW": "觀雷哨站工程師",
+    "ja": "嵐見哨所の技師",
+    "ru": "Инженер Грозового дозора",
+    "es": "Ingeniero de la tormenta"
+  },
+  "SoulGem": {
+    "en": "Soul Gem",
+    "zh-CN": "灵魂宝石",
+    "zh-TW": "靈魂寶石",
+    "ja": "魂の宝石",
+    "ru": "Самоцвет души",
+    "es": "Gema de alma"
+  },
+  "SoulGems": {
+    "en": "Soul Gems",
+    "zh-CN": "灵魂宝石",
+    "zh-TW": "靈魂寶石",
+    "ja": "魂の宝石",
+    "ru": "Самоцветы душ",
+    "es": "Gemas de alma"
+  },
+  "SmallSoulGem": {
+    "en": "Small Soul Gem",
+    "zh-CN": "小型灵魂宝石",
+    "zh-TW": "小型靈魂寶石",
+    "ja": "小さな魂の宝石",
+    "ru": "Малый самоцвет души",
+    "es": "Gema de alma pequeña"
+  },
+  "LargeSoulGem": {
+    "en": "Large Soul Gem",
+    "zh-CN": "大型灵魂宝石",
+    "zh-TW": "大型靈魂寶石",
+    "ja": "大きな魂の宝石",
+    "ru": "Большой самоцвет души",
+    "es": "Gema de alma grande"
+  },
+  "PendingSoulGems": {
+    "en": "Pending Soul Gems",
+    "zh-CN": "待结算灵魂宝石",
+    "zh-TW": "待結算靈魂寶石",
+    "ja": "未精算の魂の宝石",
+    "ru": "Неучтённые самоцветы душ",
+    "es": "Gemas de alma pendientes"
+  },
+  "ResetToken": {
+    "en": "Soul Reset Ticket",
+    "zh-CN": "魂重置券",
+    "zh-TW": "魂重置券",
+    "ja": "魂リセットチケット",
+    "ru": "Билет сброса души",
+    "es": "Boleto de reinicio de alma"
+  },
+  "MapRerollTicket": {
+    "en": "Map Reroll Ticket",
+    "zh-CN": "地图重骰券",
+    "zh-TW": "地圖重骰券",
+    "ja": "マップ更新チケット",
+    "ru": "Билет обновления карты",
+    "es": "Boleto de renovación de mapa"
+  },
+  "SoulGemHunt": {
+    "en": "Soul Gem Hunt",
+    "zh-CN": "灵魂宝石寻宝",
+    "zh-TW": "靈魂寶石尋寶",
+    "ja": "魂の宝石探し",
+    "ru": "Охота за самоцветами душ",
+    "es": "Caza de gemas de alma"
+  },
+  "Role": {
+    "en": "Role",
+    "zh-CN": "角色定位",
+    "zh-TW": "角色定位",
+    "ja": "役割",
+    "ru": "Роль",
+    "es": "Rol"
+  },
+  "RoleUpgrades": {
+    "en": "Role Upgrades",
+    "zh-CN": "角色定位升级",
+    "zh-TW": "角色定位升級",
+    "ja": "役割強化",
+    "ru": "Улучшения роли",
+    "es": "Mejoras de rol"
+  },
+  "RaceUpgrades": {
+    "en": "Race Upgrades",
+    "zh-CN": "种族升级",
+    "zh-TW": "種族升級",
+    "ja": "種族強化",
+    "ru": "Улучшения расы",
+    "es": "Mejoras de raza"
+  },
+  "SoulGemExchange": {
+    "en": "Soul Gem Exchange",
+    "zh-CN": "灵魂宝石兑换",
+    "zh-TW": "靈魂寶石兌換",
+    "ja": "魂の宝石交換",
+    "ru": "Обмен самоцветов душ",
+    "es": "Intercambio de gemas de alma"
+  },
+  "Reset": {
+    "en": "Reset",
+    "zh-CN": "重置",
+    "zh-TW": "重置",
+    "ja": "リセット",
+    "ru": "Сброс",
+    "es": "Restablecer"
+  },
+  "PhysicalPower": {
+    "en": "Physical Power",
+    "zh-CN": "物理力量",
+    "zh-TW": "物理力量",
+    "ja": "物理の力",
+    "ru": "Физическая мощь",
+    "es": "Poder físico"
+  },
+  "VictoryHeal": {
+    "en": "Victory Heal",
+    "zh-CN": "胜利恢复",
+    "zh-TW": "勝利恢復",
+    "ja": "勝利の回復",
+    "ru": "Исцеление за победу",
+    "es": "Curación tras la victoria"
+  },
+  "EliteHunter": {
+    "en": "Elite Hunter",
+    "zh-CN": "精英猎手",
+    "zh-TW": "精英獵手",
+    "ja": "エリートハンター",
+    "ru": "Охотник на элиту",
+    "es": "Cazador de élites"
+  },
+  "Finisher": {
+    "en": "Finisher",
+    "zh-CN": "终结者",
+    "zh-TW": "終結者",
+    "ja": "フィニッシャー",
+    "ru": "Добивающий",
+    "es": "Remate"
+  },
+  "BattleHardened": {
+    "en": "Battle Hardened",
+    "zh-CN": "身经百战",
+    "zh-TW": "身經百戰",
+    "ja": "百戦錬磨",
+    "ru": "Закалённый в боях",
+    "es": "Curtido en batalla"
+  },
+  "SoulGrowth": {
+    "en": "Soul Growth",
+    "zh-CN": "灵魂成长",
+    "zh-TW": "靈魂成長",
+    "ja": "魂の成長",
+    "ru": "Развитие души",
+    "es": "Crecimiento del alma"
+  },
+  "MagicPower": {
+    "en": "Magic Power",
+    "zh-CN": "魔法力量",
+    "zh-TW": "魔法力量",
+    "ja": "魔法の力",
+    "ru": "Магическая мощь",
+    "es": "Poder mágico"
+  },
+  "VictoryMana": {
+    "en": "Victory Mana",
+    "zh-CN": "胜利马纳",
+    "zh-TW": "勝利馬納",
+    "ja": "勝利のマナ",
+    "ru": "Мана за победу",
+    "es": "Maná tras la victoria"
+  },
+  "ManaBarrier": {
+    "en": "Mana Barrier",
+    "zh-CN": "马纳屏障",
+    "zh-TW": "馬納屏障",
+    "ja": "マナ障壁",
+    "ru": "Барьер маны",
+    "es": "Barrera de maná"
+  },
+  "Overcast": {
+    "en": "Overcast",
+    "zh-CN": "满溢施法",
+    "zh-TW": "滿溢施法",
+    "ja": "過剰詠唱",
+    "ru": "Избыточное колдовство",
+    "es": "Sobrecarga mágica"
+  },
+  "ArcaneReserve": {
+    "en": "Arcane Reserve",
+    "zh-CN": "奥术储备",
+    "zh-TW": "奧術儲備",
+    "ja": "秘術の蓄え",
+    "ru": "Магический резерв",
+    "es": "Reserva arcana"
+  },
+  "HealingPowerUpgrade": {
+    "en": "Healing Power",
+    "zh-CN": "治疗强化",
+    "zh-TW": "治療強化",
+    "ja": "回復強化",
+    "ru": "Сила исцеления",
+    "es": "Poder de curación"
+  },
+  "BlessingCare": {
+    "en": "Blessing Care",
+    "zh-CN": "祝福疗愈",
+    "zh-TW": "祝福療癒",
+    "ja": "祝福の癒し",
+    "ru": "Благословенное исцеление",
+    "es": "Cuidado bendito"
+  },
+  "EmergencyCare": {
+    "en": "Emergency Care",
+    "zh-CN": "紧急治疗",
+    "zh-TW": "緊急治療",
+    "ja": "緊急治療",
+    "ru": "Экстренное лечение",
+    "es": "Atención de emergencia"
+  },
+  "OverhealShield": {
+    "en": "Overheal Shield",
+    "zh-CN": "过量治疗护盾",
+    "zh-TW": "過量治療護盾",
+    "ja": "余剰回復シールド",
+    "ru": "Щит избыточного исцеления",
+    "es": "Escudo de sobrecuración"
+  },
+  "HealthyTeam": {
+    "en": "Healthy Team",
+    "zh-CN": "健康队伍",
+    "zh-TW": "健康隊伍",
+    "ja": "健やかな仲間",
+    "ru": "Здоровая группа",
+    "es": "Grupo saludable"
+  },
+  "Fortify": {
+    "en": "Fortify",
+    "zh-CN": "固守",
+    "zh-TW": "固守",
+    "ja": "堅守",
+    "ru": "Укрепление",
+    "es": "Fortificar"
+  },
+  "Bodyguard": {
+    "en": "Bodyguard",
+    "zh-CN": "护卫",
+    "zh-TW": "護衛",
+    "ja": "護衛",
+    "ru": "Телохранитель",
+    "es": "Guardaespaldas"
+  },
+  "Rally": {
+    "en": "Rally",
+    "zh-CN": "振奋",
+    "zh-TW": "振奮",
+    "ja": "鼓舞",
+    "ru": "Воодушевление",
+    "es": "Arengar"
+  },
+  "StandFirm": {
+    "en": "Stand Firm",
+    "zh-CN": "屹立不倒",
+    "zh-TW": "屹立不倒",
+    "ja": "不動",
+    "ru": "Стойкость",
+    "es": "Mantenerse firme"
+  },
+  "LastStand": {
+    "en": "Last Stand",
+    "zh-CN": "背水一战",
+    "zh-TW": "背水一戰",
+    "ja": "背水の陣",
+    "ru": "Последний рубеж",
+    "es": "Última resistencia"
+  },
+  "LongControl": {
+    "en": "Long Control",
+    "zh-CN": "持久控制",
+    "zh-TW": "持久控制",
+    "ja": "持続制御",
+    "ru": "Длительный контроль",
+    "es": "Control prolongado"
+  },
+  "WeakPoint": {
+    "en": "Weak Point",
+    "zh-CN": "弱点",
+    "zh-TW": "弱點",
+    "ja": "弱点",
+    "ru": "Слабое место",
+    "es": "Punto débil"
+  },
+  "ChainEffect": {
+    "en": "Chain Effect",
+    "zh-CN": "连锁效果",
+    "zh-TW": "連鎖效果",
+    "ja": "連鎖効果",
+    "ru": "Цепной эффект",
+    "es": "Efecto en cadena"
+  },
+  "Suppression": {
+    "en": "Suppression",
+    "zh-CN": "压制",
+    "zh-TW": "壓制",
+    "ja": "抑圧",
+    "ru": "Подавление",
+    "es": "Supresión"
+  },
+  "Delay": {
+    "en": "Delay",
+    "zh-CN": "延缓",
+    "zh-TW": "延緩",
+    "ja": "遅延",
+    "ru": "Задержка",
+    "es": "Retraso"
+  },
+  "Adaptable": {
+    "en": "Adaptable",
+    "zh-CN": "适应力",
+    "zh-TW": "適應力",
+    "ja": "適応力",
+    "ru": "Приспособляемость",
+    "es": "Adaptable"
+  },
+  "Bargain": {
+    "en": "Bargain",
+    "zh-CN": "议价",
+    "zh-TW": "議價",
+    "ja": "値切り",
+    "ru": "Торг",
+    "es": "Regateo"
+  },
+  "QuickLearner": {
+    "en": "Quick Learner",
+    "zh-CN": "快速学习",
+    "zh-TW": "快速學習",
+    "ja": "物覚えのよさ",
+    "ru": "Быстрое обучение",
+    "es": "Aprendiz rápido"
+  },
+  "AllRounder": {
+    "en": "All-Rounder",
+    "zh-CN": "全能手",
+    "zh-TW": "全能手",
+    "ja": "万能",
+    "ru": "Универсальность",
+    "es": "Polivalente"
+  },
+  "Ferocity": {
+    "en": "Ferocity",
+    "zh-CN": "凶猛",
+    "zh-TW": "兇猛",
+    "ja": "獰猛",
+    "ru": "Свирепость",
+    "es": "Ferocidad"
+  },
+  "Vigor": {
+    "en": "Vigor",
+    "zh-CN": "强健",
+    "zh-TW": "強健",
+    "ja": "頑健",
+    "ru": "Крепость",
+    "es": "Vigor"
+  },
+  "Forager": {
+    "en": "Forager",
+    "zh-CN": "采集者",
+    "zh-TW": "採集者",
+    "ja": "採集者",
+    "ru": "Собиратель",
+    "es": "Recolector"
+  },
+  "Instinct": {
+    "en": "Instinct",
+    "zh-CN": "本能",
+    "zh-TW": "本能",
+    "ja": "本能",
+    "ru": "Инстинкт",
+    "es": "Instinto"
+  },
+  "ManaFlow": {
+    "en": "Mana Flow",
+    "zh-CN": "马纳流动",
+    "zh-TW": "馬納流動",
+    "ja": "マナの流れ",
+    "ru": "Поток маны",
+    "es": "Flujo de maná"
+  },
+  "SpiritCare": {
+    "en": "Spirit Care",
+    "zh-CN": "灵疗",
+    "zh-TW": "靈療",
+    "ja": "霊的な癒し",
+    "ru": "Духовное исцеление",
+    "es": "Cuidado espiritual"
+  },
+  "ElementBond": {
+    "en": "Element Bond",
+    "zh-CN": "元素共鸣",
+    "zh-TW": "元素共鳴",
+    "ja": "元素の絆",
+    "ru": "Связь со стихией",
+    "es": "Vínculo elemental"
+  },
+  "SixthSense": {
+    "en": "Sixth Sense",
+    "zh-CN": "第六感",
+    "zh-TW": "第六感",
+    "ja": "第六感",
+    "ru": "Шестое чувство",
+    "es": "Sexto sentido"
+  },
+  "Reinforced": {
+    "en": "Reinforced",
+    "zh-CN": "强化构造",
+    "zh-TW": "強化構造",
+    "ja": "強化構造",
+    "ru": "Усиленная конструкция",
+    "es": "Reforzado"
+  },
+  "Barrier": {
+    "en": "Barrier",
+    "zh-CN": "屏障",
+    "zh-TW": "屏障",
+    "ja": "障壁",
+    "ru": "Барьер",
+    "es": "Barrera"
+  },
+  "EfficientCrafting": {
+    "en": "Efficient Crafting",
+    "zh-CN": "高效制作",
+    "zh-TW": "高效製作",
+    "ja": "効率的な製作",
+    "ru": "Эффективное изготовление",
+    "es": "Fabricación eficiente"
+  },
+  "Stability": {
+    "en": "Stability",
+    "zh-CN": "稳定性",
+    "zh-TW": "穩定性",
+    "ja": "安定性",
+    "ru": "Стабильность",
+    "es": "Estabilidad"
+  },
+  "LoginWithGoogle": {
+    "en": "Login with Google",
+    "zh-CN": "使用 Google 帐户登录",
+    "zh-TW": "使用 Google 帳戶登入",
+    "ja": "Googleでログイン",
+    "ru": "Войти через Google",
+    "es": "Iniciar sesión con Google"
+  },
+  "LoginWithApple": {
+    "en": "Login with Apple",
+    "zh-CN": "使用 Apple 帐户登录",
+    "zh-TW": "使用 Apple 帳戶登入",
+    "ja": "Appleでログイン",
+    "ru": "Войти через Apple",
+    "es": "Iniciar sesión con Apple"
+  },
+  "PickLanguage": {
+    "en": "Pick a language",
+    "zh-CN": "请选择语言",
+    "zh-TW": "請選擇語言",
+    "ja": "言語を選択",
+    "ru": "Выберите язык",
+    "es": "Elige un idioma"
+  },
+  "Skip": {
+    "en": "Skip",
+    "zh-CN": "跳过",
+    "zh-TW": "跳過",
+    "ja": "スキップ",
+    "ru": "Пропустить",
+    "es": "Omitir"
+  },
+  "Enter": {
+    "en": "Enter",
+    "zh-CN": "进入",
+    "zh-TW": "進入",
+    "ja": "入る",
+    "ru": "Войти",
+    "es": "Entrar"
+  },
+  "Take": {
+    "en": "Take",
+    "zh-CN": "获取",
+    "zh-TW": "獲取",
+    "ja": "取る",
+    "ru": "Взять",
+    "es": "Recoger"
+  },
+  "GuildMissions": {
+    "en": "Guild Missions",
+    "zh-CN": "工会任务",
+    "zh-TW": "工會任務",
+    "ja": "ギルドミッション",
+    "ru": "Миссии гильдии",
+    "es": "Misiones del gremio"
+  },
+  "Miss": {
+    "en": "Miss",
+    "zh-CN": "失誤",
+    "zh-TW": "失誤",
+    "ja": "ミス",
+    "ru": "Промах",
+    "es": "Fallo"
+  },
+  "UniqueGradeMap": {
+    "en": "Complete > {0} Grade Map: {1}/{2}",
+    "zh-CN": "完成 > {0} 级地图：{1}/{2}",
+    "zh-TW": "完成 > {0} 級地圖：{1}/{2}",
+    "ja": "{0}等級より上のマップをクリア：{1}/{2}",
+    "ru": "Пройти карту выше ранга {0}: {1}/{2}",
+    "es": "Completa un mapa de rango > {0}: {1}/{2}"
+  },
+  "Achievement": {
+    "en": "Achievement",
+    "zh-CN": "成就",
+    "zh-TW": "成就",
+    "ja": "実績",
+    "ru": "Достижение",
+    "es": "Logro"
+  },
+  "Combat": {
+    "en": "Combat",
+    "zh-CN": "战斗",
+    "zh-TW": "戰鬥",
+    "ja": "戦闘",
+    "ru": "Сражение",
+    "es": "Combate"
+  },
+  "WeeklyMissionMilestoneReward": {
+    "en": "Complete {0} Weekly Missions: {1}",
+    "zh-CN": "完成 {0} 个每周任务：{1}",
+    "zh-TW": "完成 {0} 個每週任務：{1}",
+    "ja": "ウィークリーミッションを{0}個完了：{1}",
+    "ru": "Завершить еженедельные миссии (цель: {0}): {1}",
+    "es": "Completa {0} misiones semanales: {1}"
+  },
+  "RandomGachaTickets": {
+    "en": "Random Gacha Tickets",
+    "zh-CN": "随机扭蛋券",
+    "zh-TW": "隨機扭蛋券",
+    "ja": "ランダムガチャチケット",
+    "ru": "Случайные билеты призыва",
+    "es": "Boletos de gacha aleatorios"
+  },
+  "WeeklyMission": {
+    "en": "Weekly Mission",
+    "zh-CN": "每周任务",
+    "zh-TW": "每週任務",
+    "ja": "ウィークリーミッション",
+    "ru": "Еженедельная миссия",
+    "es": "Misión semanal"
+  },
+  "Conquer": {
+    "en": "Conquer",
+    "zh-CN": "征服",
+    "zh-TW": "征服",
+    "ja": "征服",
+    "ru": "Завоевать",
+    "es": "Conquistar"
+  },
+  "Dismantle": {
+    "en": "Dismantle",
+    "zh-CN": "拆解",
+    "zh-TW": "拆解",
+    "ja": "分解",
+    "ru": "Разобрать",
+    "es": "Desmantelar"
+  },
+  "Castle": {
+    "en": "Castle",
+    "zh-CN": "城堡",
+    "zh-TW": "城堡",
+    "ja": "城",
+    "ru": "Замок",
+    "es": "Castillo"
+  },
+  "EventFormat": {
+    "en": "{0} Event",
+    "zh-CN": "{0}活动 ",
+    "zh-TW": "{0}活動",
+    "ja": "{0}イベント",
+    "ru": "Событие: {0}",
+    "es": "Evento de {0}"
+  },
+  "Purchasing": {
+    "en": "Purchasing...",
+    "zh-CN": "购买中...",
+    "zh-TW": "購買中...",
+    "ja": "購入中...",
+    "ru": "Покупка...",
+    "es": "Comprando..."
+  },
+  "LimitPurchase": {
+    "en": "Limit",
+    "zh-CN": "限购",
+    "zh-TW": "限購",
+    "ja": "購入制限",
+    "ru": "Лимит",
+    "es": "Límite"
+  },
+  "CharacterAcquireTypeStandard": {
+    "en": "Standard",
+    "zh-CN": "常规",
+    "zh-TW": "常規",
+    "ja": "通常",
+    "ru": "Обычный",
+    "es": "Estándar"
+  },
+  "CharacterAcquireTypeEvent": {
+    "en": "Event",
+    "zh-CN": "活动限定",
+    "zh-TW": "活動限定",
+    "ja": "イベント限定",
+    "ru": "Событийный",
+    "es": "Evento"
+  },
+  "Order Alliance": {
+    "en": "Order Alliance",
+    "zh-CN": "秩序联盟",
+    "zh-TW": "秩序聯盟",
+    "ja": "オーダー同盟",
+    "ru": "Альянс Порядка",
+    "es": "Alianza del Orden"
+  },
+  "TapStart": {
+    "en": "Tap anywhere to start",
+    "zh-CN": "点击开始游戏",
+    "zh-TW": "點擊開始遊戲",
+    "ja": "画面をタップして開始",
+    "ru": "Нажмите в любом месте, чтобы начать",
+    "es": "Toca cualquier parte de la pantalla para empezar"
+  },
+  "ItemsDescr": {
+    "en": "What's this on the ground? Would you like to pick it up and see what it is?",
+    "zh-CN": "地上有东西？你想捡起来看看是什么吗？",
+    "zh-TW": "地上有東西？你想撿起來看看是什麼嗎？",
+    "ja": "地面に何か落ちている。拾って、何か確かめてみる？",
+    "ru": "Что это лежит на земле? Подберёте и посмотрите?",
+    "es": "¿Qué es eso que hay en el suelo? ¿Quieres recogerlo y averiguar qué es?"
+  },
+  "ChestDescr": {
+    "en": "A {0}, just waiting to be opened. Are you curious about what's inside?\"",
+    "zh-CN": "一个{0}，正等待被开启。你想看看里面有什么吗？",
+    "zh-TW": "一個{0}，正等待被開啟。你想看看裡面有什麼嗎？",
+    "ja": "{0}が、開けられるのを待っている。中身が気になる？",
+    "ru": "Перед вами {0}, который только и ждёт, когда его откроют. Хотите узнать, что внутри?",
+    "es": "Un {0} esperando a que lo abras. ¿Sientes curiosidad por lo que hay dentro?\""
+  },
+  "TrapDescr": {
+    "en": "Oops, you encountered a {0}! What's your move to avoid its dangers?",
+    "zh-CN": "糟糕，你遇到了一个{0}！你会怎么做来躲避它的危险？",
+    "zh-TW": "糟糕，你遇到了一個{0}！你會怎麼做來躲避它的危險？",
+    "ja": "しまった、{0}だ！危険を避けるためにどうする？",
+    "ru": "Ой, впереди {0}! Как вы избежите опасности?",
+    "es": "¡Vaya, te has encontrado con una trampa: {0}! ¿Qué harás para evitar sus peligros?"
+  },
+  "StatueDescr": {
+    "en": "\"A {0} stands in solemn silence, offering blessings to those who seek. Do you wish to pay your respects and receive its boon of {1}?\"",
+    "zh-CN": "“一个{0}静静地伫立在那里，给予那些寻求祝福的人。你是否愿意表达敬意，并获得{1}的恩惠？”",
+    "zh-TW": "“一個{0}靜靜地佇立在那裡，給予那些尋求祝福的人。你是否願意表達敬意，並獲得{1}的恩惠？”",
+    "ja": "「{0}が厳かに静かにたたずみ、求める者に祝福を授けています。敬意を表し、{1}の恩恵を受けますか？」",
+    "ru": "«Перед вами {0}, в торжественной тишине дарующий благословения просящим. Хотите выразить почтение и получить дар: {1}?»",
+    "es": "\"Una figura de {0} permanece en solemne silencio, ofreciendo bendiciones a quienes las buscan. ¿Deseas presentar tus respetos y recibir su bendición de {1}?\""
+  },
+  "ResidentialDescr": {
+    "en": "We've come across the {0}. Should we explore inside and discover who or what awaits?",
+    "zh-CN": "我们遇到了{0}。要不要进去探索，看看里面有什么等待着我们？",
+    "zh-TW": "我們遇見了{0}。要不要進去探索，看看裡面有什麼在等著我們？",
+    "ja": "{0}にたどり着いた。中を探索して、誰が、何が待っているか確かめてみる？",
+    "ru": "Перед нами {0}. Заглянем внутрь и узнаем, кто или что нас ждёт?",
+    "es": "Hemos llegado a {0}. ¿Entramos a explorar y descubrir quién o qué nos espera?"
+  },
+  "DungeonDescr": {
+    "en": "Ahead lies the entrance to a {0}. Do you feel brave enough to enter and face the challenges within?",
+    "zh-CN": "前方就是一个{0}的入口。你有勇气进去面对其中的挑战吗？",
+    "zh-TW": "我們遇見了{0}。要不要進去探索，看看裡面有什麼在等著我們？",
+    "ja": "前方に{0}の入口がある。中で待つ試練に挑む勇気はある？",
+    "ru": "Впереди вход: {0}. Хватит ли вам смелости войти и принять испытания?",
+    "es": "Ante nosotros está la entrada a {0}. ¿Te atreves a entrar y afrontar los desafíos que esconde?"
+  },
+  "ArenaDescr": {
+    "en": "An arena appears before us, the {0} to be precise. Are you ready to test your mettle against the foes that await?",
+    "zh-CN": "眼前出现了一个竞技场，正是{0}。你准备好迎接等待着你的敌人了吗？",
+    "zh-TW": "眼前出現了一個競技場，正是{0}。你準備好迎接等待著你的敵人了嗎？",
+    "ja": "目の前に闘技場が現れた。その名は{0}。待ち受ける敵を相手に、自分の力を試す準備はできている？",
+    "ru": "Перед нами арена: {0}. Готовы испытать себя в бою с ожидающими врагами?",
+    "es": "Ante nosotros aparece una arena, concretamente {0}. ¿Estás listo para demostrar tu valor frente a los enemigos que te esperan?"
+  },
+  "PortalDescr": {
+    "en": "Teleport to a portal that you unlocked before.",
+    "zh-CN": "传送至你之前解锁的传送门。",
+    "zh-TW": "傳送至你之前解鎖的傳送門。",
+    "ja": "解放済みのポータルに転移します。",
+    "ru": "Телепортироваться к ранее открытому порталу.",
+    "es": "Teletranspórtate a un portal que hayas desbloqueado antes."
+  },
+  "AdventurersGuildDescr": {
+    "en": "A hub for all adventurers seeking quests and challenges. Here, you can rest and find quests as you embark on exciting adventures.",
+    "zh-CN": "所有冒险者寻找任务和挑战的中心。在这里，你可以休息并找到任务，踏上刺激的冒险旅程。",
+    "zh-TW": "所有冒險家尋找任務和挑戰的中心。在這裡，你可以休息並找到任務，踏上刺激的冒險旅程。",
+    "ja": "クエストや挑戦を求める冒険者が集う場所。休息を取り、クエストを受けて、新たな冒険に出かけられます。",
+    "ru": "Место встречи искателей приключений, ищущих задания и испытания. Здесь можно отдохнуть и найти задания для новых увлекательных приключений.",
+    "es": "Un punto de encuentro para aventureros en busca de misiones y desafíos. Aquí puedes descansar y encontrar misiones antes de emprender nuevas aventuras."
+  },
+  "MerchantDescr": {
+    "en": "Look there, a merchant has set up shop. Interested in seeing what goods are for sale?",
+    "zh-CN": "看，那边有个商人摆了摊。想看看有什么商品吗？",
+    "zh-TW": "看，那邊有個商人擺了攤。想看看有什麼商品嗎？",
+    "ja": "あそこに商人が店を開いている。どんな商品があるか見てみる？",
+    "ru": "Смотрите, торговец открыл лавку. Хотите посмотреть, что он продаёт?",
+    "es": "Mira, un mercader ha instalado su puesto. ¿Quieres ver qué tiene a la venta?"
+  },
+  "WeaponMerchantDescr": {
+    "en": "Find a wide array of weapons to suit any combat style. From swords to bows, arm yourself with the finest weapons available.",
+    "zh-CN": "这里有各种各样的武器来配合任何战斗风格。从剑到弓，应有尽有，来用最好的武器武装自己吧。",
+    "zh-TW": "這裡有各種各樣的武器來配合任何戰鬥風格。從劍到弓，應有盡有，來用最好的武器武裝自己吧。",
+    "ja": "あらゆる戦闘スタイルに合う、多彩な武器が揃っています。剣から弓まで、最高の武器で身を固めましょう。",
+    "ru": "Здесь найдётся оружие для любого стиля боя. От мечей до луков: вооружитесь лучшим из доступного.",
+    "es": "Encuentra una amplia variedad de armas para cualquier estilo de combate. Desde espadas hasta arcos, equípate con las mejores armas disponibles."
+  },
+  "ArmorMerchantDescr": {
+    "en": "Offering a selection of protective gear, from heavy plate armor to lightweight leather, to shield you from fierce attacks.",
+    "zh-CN": "提供一系列防护装备，从厚重的板甲到轻便的皮甲，保护你免受猛烈的攻击。",
+    "zh-TW": "提供一系列防護裝備，從厚重的板甲到輕便的皮甲，保護你免受猛烈的攻擊。",
+    "ja": "重厚な板金鎧から軽い革鎧まで、激しい攻撃から身を守る防具を取り揃えています。",
+    "ru": "Выбор защитного снаряжения от тяжёлых лат до лёгкой кожаной брони, способного уберечь вас от яростных атак.",
+    "es": "Ofrece una selección de equipo protector, desde armaduras de placas pesadas hasta prendas ligeras de cuero, para protegerte de ataques feroces."
+  },
+  "AccessoryMerchantDescr": {
+    "en": "Discover magical rings, amulets, and charms that enhance your abilities and provide unique benefits in your adventures.",
+    "zh-CN": "发现魔法戒指、护身符和护符，这些物品能增强你的能力，并在冒险中提供独特的好处。",
+    "zh-TW": "發現魔法戒指、護身符和護符，這些物品能增強你的能力，並在冒險中提供獨特的好處。",
+    "ja": "能力を高め、冒険で特別な効果をもたらす魔法の指輪や護符、お守りが見つかります。",
+    "ru": "Откройте для себя волшебные кольца, амулеты и талисманы, усиливающие способности и дающие особые преимущества в приключениях.",
+    "es": "Descubre anillos mágicos, amuletos y talismanes que potencian tus habilidades y ofrecen ventajas únicas durante tus aventuras."
+  },
+  "ItemMerchantDescr": {
+    "en": "Stock up on essential supplies, including healing potions and mystical scrolls, to stay prepared for any situation.",
+    "zh-CN": "备好必需的补给品，包括治疗药水和神秘卷轴，以备不时之需。",
+    "zh-TW": "備好必需的補給品，包括治療藥水和神秘捲軸，以備不時之需。",
+    "ja": "回復ポーションや不思議な巻物など、必需品を補充して、どんな状況にも備えましょう。",
+    "ru": "Запаситесь необходимым, включая лечебные зелья и мистические свитки, чтобы быть готовыми ко всему.",
+    "es": "Abastécete de suministros esenciales, como pociones curativas y pergaminos místicos, para estar preparado ante cualquier situación."
+  },
+  "SkillMerchantDescr": {
+    "en": "Learn powerful new skills and spells from a collection of tomes and scrolls, enhancing your capabilities for any quest.",
+    "zh-CN": "从一系列书籍和卷轴中学习强大的新技能和法术，提升你的能力，以应对任何任务。",
+    "zh-TW": "從一系列書籍和捲軸中學習強大的新技能和法術，提升你的能力，以應對任何任務。",
+    "ja": "書物や巻物から強力な新しいスキルと魔法を学び、どんなクエストにも対応できる力を身につけましょう。",
+    "ru": "Изучайте новые мощные навыки и заклинания по книгам и свиткам, чтобы справиться с любым заданием.",
+    "es": "Aprende nuevas y poderosas habilidades y hechizos gracias a una colección de tomos y pergaminos, y mejora tus capacidades para cualquier misión."
+  },
+  "MaterialMerchantDescr": {
+    "en": "A variety of crafting materials are available here, from common resources to rare components, ready to support your crafting needs.",
+    "zh-CN": "这里提供各种制作素材，从普通资源到稀有材料，应有尽有，满足你的制作需求。",
+    "zh-TW": "這裡提供各種製作素材，從普通資源到稀有材料，應有盡有，滿足你的製作需求。",
+    "ja": "ありふれた資源から希少な部品まで、製作に必要なさまざまな素材が手に入ります。",
+    "ru": "Здесь доступны материалы для изготовления: от обычных ресурсов до редких компонентов.",
+    "es": "Aquí encontrarás diversos materiales de fabricación, desde recursos comunes hasta componentes raros, para elaborar todo lo que necesites."
+  },
+  "EquipmentMerchantDescr": {
+    "en": "Offering a variety of equipment, from weapons and armor to useful accessories, everything you need to prepare for your journey.",
+    "zh-CN": "提供各种装备，从武器、防具到实用饰品，应有尽有，为你的旅程做好准备。",
+    "zh-TW": "提供各種裝備，從武器、防具到實用飾品，應有盡有，為你的旅程做好準備。",
+    "ja": "武器や防具、便利な装飾品まで、旅の準備に必要な装備を幅広く取り揃えています。",
+    "ru": "Здесь продаётся всё необходимое для путешествия: оружие, броня и полезные аксессуары.",
+    "es": "Ofrece una gran variedad de equipo, desde armas y armaduras hasta accesorios útiles, todo lo necesario para preparar tu viaje."
+  },
+  "SpecialEventDescr": {
+    "en": "Meet unique NPCs, take on special quests, uncover secrets, and gain exclusive rewards as you explore and gather information.",
+    "zh-CN": "遇见独特的NPC，接取特殊任务，发现秘密，并在探索中获取独家奖励和情报。",
+    "zh-TW": "遇見獨特的NPC，接取特殊任務，發現秘密，並在探索中獲取獨家獎勵和情報。",
+    "ja": "探索して情報を集めながら、個性的なNPCに出会い、特殊クエストに挑み、秘密を解き明かして限定報酬を手に入れましょう。",
+    "ru": "Исследуйте мир и собирайте сведения: встречайте необычных NPC, беритесь за особые задания, раскрывайте тайны и получайте эксклюзивные награды.",
+    "es": "Conoce personajes únicos, acepta misiones especiales, descubre secretos y consigue recompensas exclusivas mientras exploras y reúnes información."
+  },
+  "AdventurersGuildDialog": {
+    "en": "\"Welcome to the Adventure Guild! How can I help you today? \"",
+    "zh-CN": "“欢迎来到冒险者公会！今天有什么可以帮你的吗？”",
+    "zh-TW": "“歡迎來到冒險者公會！今天有什麼可以幫你的嗎？”",
+    "ja": "「冒険者ギルドへようこそ！本日はどのようなご用件ですか？」",
+    "ru": "«Добро пожаловать в гильдию искателей приключений! Чем могу помочь?»",
+    "es": "\"¡Bienvenido al gremio de aventureros! ¿En qué puedo ayudarte hoy? \""
+  },
+  "GeneralMerchantDialog": {
+    "en": "\"Welcome! Interested in seeing what goods I have for sale?\"",
+    "zh-CN": "“欢迎！想看看我有什么商品出售吗？”",
+    "zh-TW": "“歡迎！想看看我有什麼商品出售嗎？”",
+    "ja": "「いらっしゃい！売り物を見ていくかい？」",
+    "ru": "«Добро пожаловать! Хотите взглянуть на мои товары?»",
+    "es": "\"¡Bienvenido! ¿Quieres ver qué tengo a la venta?\""
+  },
+  "WeaponMerchantDialog": {
+    "en": "\"Warriors and adventurers, welcome! I've got the finest weapons you'll ever see. Ready to arm yourself?\"",
+    "zh-CN": "“战士们和冒险者们，欢迎！我这里有你见过的最好的武器。准备好武装自己了吗？”",
+    "zh-TW": "“戰士們和冒險者們，歡迎！我這裡有你見過的最好的武器。準備好武裝自己了嗎？”",
+    "ja": "「戦士も冒険者も、よく来たな！ここにあるのは、どれも最高の武器だ。装備を整えていくか？」",
+    "ru": "«Воины и искатели приключений, добро пожаловать! У меня лучшее оружие, какое вам доводилось видеть. Готовы вооружиться?»",
+    "es": "\"¡Bienvenidos, guerreros y aventureros! Tengo las mejores armas que verán en su vida. ¿Listos para armarse?\""
+  },
+  "ArmorMerchantDialog": {
+    "en": "\"Greetings, brave souls. Protection is key, and I have the armor to ensure it. Ready to fortify yourself?\"",
+    "zh-CN": "“勇敢的灵魂们，欢迎！防护至关重要，我有能确保你安全的铠甲。准备好强化自己吗？”",
+    "zh-TW": "”勇敢的靈魂們，歡迎！防護至關重要，我有能確保你安全的盔甲。準備好強化自己嗎？”",
+    "ja": "「ようこそ、勇敢なる者よ。身を守ることは肝心だ。そのための鎧がここにある。守りを固めていくか？」",
+    "ru": "«Приветствую, храбрые души. Защита превыше всего, и моя броня её обеспечит. Готовы укрепить свою оборону?»",
+    "es": "\"Saludos, valientes. La protección es fundamental, y tengo las armaduras que necesitan. ¿Listos para reforzar sus defensas?\""
+  },
+  "AccessoryMerchantDialog": {
+    "en": "\"Hello, adventurers! Looking for an edge? I've got magical rings, amulets, and charms. Interested in adding some sparkle?\"",
+    "zh-CN": "“你好，冒险者们！想要一些助力吗？我这里有魔法戒指、护身符和护符。想加些光彩吗？”",
+    "zh-TW": "“你好，冒險者們！想要一些助力嗎？我這裡有魔法戒指、護身符和護符。想加些光彩嗎？”",
+    "ja": "「こんにちは、冒険者さん！何か助けになるものをお探し？魔法の指輪や護符、お守りがあるよ。旅にちょっと輝きを加えてみない？」",
+    "ru": "«Здравствуйте, искатели приключений! Нужен козырь? У меня есть волшебные кольца, амулеты и талисманы. Добавим немного блеска?»",
+    "es": "\"¡Hola, aventureros! ¿Buscan una ventaja? Tengo anillos mágicos, amuletos y talismanes. ¿Qué tal un poco de brillo?\""
+  },
+  "ItemMerchantDialog": {
+    "en": "\"Welcome! Need supplies? I've got potions, scrolls, and all sorts of useful items. Ready to stock up?\"",
+    "zh-CN": "“欢迎！需要补给吗？我有药水、卷轴和各种有用的物品。准备好补给吗？”",
+    "zh-TW": "“歡迎！需要補給嗎？我有藥水、捲軸和各種有用的物品。準備好補給嗎？”",
+    "ja": "「いらっしゃい！補給は必要かい？ポーション、巻物、便利な道具がいろいろあるよ。買い足していくかい？」",
+    "ru": "«Добро пожаловать! Нужны припасы? У меня зелья, свитки и всевозможные полезные предметы. Пополните запасы?»",
+    "es": "\"¡Bienvenido! ¿Necesitas suministros? Tengo pociones, pergaminos y todo tipo de objetos útiles. ¿Listo para abastecerte?\""
+  },
+  "SkillMerchantDialog": {
+    "en": "\"Ah, seekers of knowledge, you've come to the right place. Ready to learn something new and extraordinary?\"",
+    "zh-CN": "“啊，知识的探索者们，你们来对地方了。准备学习一些新奇且非凡的技能吗？”",
+    "zh-TW": "“啊，知識的探索者們，你們來對地方了。準備學習一些新奇且非凡的技能嗎？”",
+    "ja": "「おお、知識を求める者よ。よいところに来た。新たな、並外れた力を学ぶ準備はできているか？」",
+    "ru": "«А, искатели знаний, вы пришли по адресу. Готовы научиться чему-нибудь новому и необыкновенному?»",
+    "es": "\"Ah, buscadores de conocimiento, han llegado al lugar indicado. ¿Listos para aprender algo nuevo y extraordinario?\""
+  },
+  "MaterialMerchantDialog": {
+    "en": "\"Welcome, adventurers! Need materials for crafting? I've got everything from common resources to rare finds. Take a look!\"",
+    "zh-CN": "“欢迎，冒险者们！需要制作素材吗？从普通资源到稀有材料，我这里应有尽有。来看看吧！”",
+    "zh-TW": "“歡迎，冒險者們！需要製作素材嗎？從普通資源到稀有材料，我這裡應有盡有。來看看吧！”",
+    "ja": "「いらっしゃい、冒険者さん！製作の素材が必要かい？ありふれた資源から珍しい掘り出し物まで、何でもあるよ。見ていって！」",
+    "ru": "«Добро пожаловать, искатели приключений! Нужны материалы для изготовления? У меня есть всё: от обычных ресурсов до редких находок. Посмотрите!»",
+    "es": "\"¡Bienvenidos, aventureros! ¿Necesitan materiales para fabricar objetos? Tengo de todo, desde recursos comunes hasta hallazgos raros. ¡Echen un vistazo!\""
+  },
+  "EquipmentMerchantDialog": {
+    "en": "\"Welcome, adventurer! From weapons and armor to useful accessories, I've got all the equipment you need for your journey. Care to take a look?\"",
+    "zh-CN": "“欢迎，冒险者！从武器、防具到实用饰品，我这里有你旅途中需要的各种装备。要来看看吗？”",
+    "zh-TW": "“歡迎，冒險者！從武器、防具到實用飾品，我這裡有你旅途中需要的各種裝備。要來看看嗎？”",
+    "ja": "「いらっしゃい、冒険者さん！武器、防具、便利な装飾品まで、旅に必要な装備は全部揃っているよ。見ていくかい？」",
+    "ru": "«Добро пожаловать, искатель приключений! От оружия и брони до полезных аксессуаров: у меня всё снаряжение для вашего путешествия. Взглянете?»",
+    "es": "\"¡Bienvenido, aventurero! Desde armas y armaduras hasta accesorios útiles, tengo todo el equipo que necesitas para tu viaje. ¿Quieres echar un vistazo?\""
+  },
+  "SMDRollDice": {
+    "en": "Roll a dice to view the outcome.",
+    "zh-CN": "掷骰以确定结果。",
+    "zh-TW": "擲骰以決定結果。",
+    "ja": "サイコロを振って結果を確認してください。",
+    "ru": "Бросьте кубик, чтобы узнать результат.",
+    "es": "Lanza un dado para conocer el resultado."
+  },
+  "SMDTransaction": {
+    "en": "Select a transaction to proceed.",
+    "zh-CN": "请选择一个交易以继续。",
+    "zh-TW": "請選擇一個交易以繼續。",
+    "ja": "取引を選んでください。",
+    "ru": "Выберите сделку, чтобы продолжить.",
+    "es": "Selecciona una transacción para continuar."
+  },
+  "SMDBuy": {
+    "en": "Select an item to buy.",
+    "zh-CN": "选择一个要购买的物品。",
+    "zh-TW": "選擇一個要購買的物品。",
+    "ja": "購入するアイテムを選んでください。",
+    "ru": "Выберите предмет для покупки.",
+    "es": "Selecciona un objeto para comprar."
+  },
+  "SMDSell": {
+    "en": "Select an item in your inventory to sell.",
+    "zh-CN": "选择你背包中的物品进行出售。",
+    "zh-TW": "選擇你背包中的物品來出售。",
+    "ja": "バッグから売るアイテムを選んでください。",
+    "ru": "Выберите предмет из инвентаря для продажи.",
+    "es": "Selecciona un objeto de tu inventario para vender."
+  },
+  "SMDResponse": {
+    "en": "Select a response.",
+    "zh-CN": "请选择一个回应。",
+    "zh-TW": "請選擇一個回應。",
+    "ja": "返答を選んでください。",
+    "ru": "Выберите ответ.",
+    "es": "Selecciona una respuesta."
+  },
+  "SMDNPC": {
+    "en": "Select an event to engage with",
+    "zh-CN": "请选择一个事件",
+    "zh-TW": "請選擇一個事件",
+    "ja": "参加するイベントを選んでください。",
+    "ru": "Выберите событие для участия.",
+    "es": "Selecciona un evento en el que participar"
+  },
+  "SMDQuest": {
+    "en": "Select a quest",
+    "zh-CN": "请选择一个任务",
+    "zh-TW": "請選擇一個任務",
+    "ja": "クエストを選んでください。",
+    "ru": "Выберите задание.",
+    "es": "Selecciona una misión"
+  },
+  "SMDDealingMethod": {
+    "en": "Select a dealing method",
+    "zh-CN": "选择处理方法",
+    "zh-TW": "選擇處理方法",
+    "ja": "対処方法を選んでください。",
+    "ru": "Выберите способ действий.",
+    "es": "Selecciona un método de intercambio"
+  },
+  "ItemsConfirmationDescr": {
+    "en": "Are you sure you want to {0} the {1} below?",
+    "zh-CN": "你确定要{0}以下{1}吗？",
+    "zh-TW": "你確定要{0}以下{1}嗎？",
+    "ja": "以下の{1}に「{0}」を実行しますか？",
+    "ru": "Выполнить действие «{0}» для следующих объектов: {1}?",
+    "es": "¿Seguro que quieres {0} el siguiente objeto: {1}?"
+  },
+  "InnRestPrompt": {
+    "en": "\"Would you like to spend {0} and {1} hours to rest here?\"",
+    "zh-CN": "“你愿意花费 {0} 和 {1} 小时在这里休息吗？”",
+    "zh-TW": "“你願意花費 {0} 和 {1} 小時在這裡休息嗎？”",
+    "ja": "「{0}と{1}時間を使って、ここで休んでいきますか？」",
+    "ru": "«Хотите отдохнуть здесь? Стоимость: {0}, время: {1} ч.»",
+    "es": "\"¿Quieres gastar {0} y {1} horas para descansar aquí?\""
+  },
+  "InnRestConfirm": {
+    "en": "\"Your room is upstair. Rest well adventurer, have a sweet dream!\"",
+    "zh-CN": "“你的房间在楼上。好好休息吧，冒险者，做个好梦！”",
+    "zh-TW": "“你的房間在樓上。好好休息吧，冒險者，做個好夢！”",
+    "ja": "「お部屋は上の階です。ゆっくり休んでくださいね、冒険者さん。よい夢を！」",
+    "ru": "«Ваша комната наверху. Отдыхайте, искатель приключений. Приятных снов!»",
+    "es": "\"Tu habitación está arriba. ¡Descansa bien, aventurero, y que tengas dulces sueños!\""
+  },
+  "YourAdvGrade": {
+    "en": "Your adventure grade is {0}-grade.",
+    "zh-CN": "你的冒险等级是 {0} 级。",
+    "zh-TW": "你的冒險等級是 {0} 級。",
+    "ja": "あなたの冒険者等級は{0}です。",
+    "ru": "Ваш ранг искателя приключений: {0}.",
+    "es": "Tu rango de aventurero es {0}."
+  },
+  "GradeUpgradeCompleteCon": {
+    "en": "Complete {0} more {1}-grade quests and spend {2} to upgrade your adventure grade.",
+    "zh-CN": "完成 {0} 个 {1} 级任务并花费 {2} 以提升你的冒险等级。",
+    "zh-TW": "完成 {0} 個 {1} 級任務並花費 {2} 來提升你的冒險等級。",
+    "ja": "{1}等級のクエストをあと{0}個完了し、{2}を支払うと、冒険者等級を上げられます。",
+    "ru": "Для повышения ранга искателя приключений завершите ещё {0} заданий ранга {1} и заплатите {2}.",
+    "es": "Completa {0} misiones más de rango {1} y gasta {2} para subir tu rango de aventurero."
+  },
+  "GradeUpgradeCostCon": {
+    "en": "You can spend {0} to upgrade to {1}-grade now.",
+    "zh-CN": "你可以花费 {0} 立即提升到 {1} 级。",
+    "zh-TW": "你可以花費 {0} 立即提升到 {1} 級。",
+    "ja": "{0}を支払うと、今すぐ{1}等級に上げられます。",
+    "ru": "Вы уже можете заплатить {0}, чтобы повысить ранг до {1}.",
+    "es": "Ya puedes gastar {0} para ascender al rango {1}."
+  },
+  "ApplyGradeUpgrade": {
+    "en": "Apply for a grade upgrade",
+    "zh-CN": "申请等级提升",
+    "zh-TW": "申請等級提升",
+    "ja": "等級昇格を申請",
+    "ru": "Подать заявку на повышение ранга",
+    "es": "Solicitar ascenso de rango"
+  },
+  "CongratsGradeUpgrade": {
+    "en": "\"Congratulations! You are now a {0}-grade adventurer. You can now take on {0}-grade quests.\"",
+    "zh-CN": "“恭喜！你现在是 {0} 级冒险者。你现在可以接受 {0} 级任务了。”",
+    "zh-TW": "“恭喜！你現在是 {0} 級冒險者。你現在可以接受 {0} 級任務了。”",
+    "ja": "「おめでとうございます！これで{0}等級の冒険者ですね。{0}等級のクエストも受けられますよ。」",
+    "ru": "«Поздравляем! Теперь ваш ранг искателя приключений: {0}. Вам доступны задания ранга {0}.»",
+    "es": "\"¡Felicidades! Ahora eres un aventurero de rango {0}. Ya puedes aceptar misiones de rango {0}.\""
+  },
+  "GuildQuestMaxAccept": {
+    "en": "You can take up to {0} guild quest at the same time.",
+    "zh-CN": "你最多可以同时接受 {0} 个公会任务。",
+    "zh-TW": "你最多可以同時接受 {0} 個公會任務。",
+    "ja": "ギルドクエストは同時に{0}個まで受けられます。",
+    "ru": "Одновременно можно принять до {0} заданий гильдии.",
+    "es": "Puedes aceptar hasta {0} misiones del gremio a la vez."
+  },
+  "RetreatFromBattle": {
+    "en": "Retreat from Battle?",
+    "zh-CN": "从战斗中撤退?",
+    "zh-TW": "從戰鬥中撤退?",
+    "ja": "戦闘から撤退しますか？",
+    "ru": "Отступить из боя?",
+    "es": "¿Retirarse de la batalla?"
+  },
+  "PartyInvitationDialog": {
+    "en": "{0} has agreed to join your party. Will you accept?",
+    "zh-CN": "{0}已同意加入你的队伍。是否接受？",
+    "zh-TW": "{0}已同意加入你的隊伍。是否接受？",
+    "ja": "{0}がパーティーへの加入に同意した。迎え入れる？",
+    "ru": "{0}: согласие вступить в вашу группу получено. Принять?",
+    "es": "{0} ha aceptado unirse a tu grupo. ¿Aceptas?"
+  },
+  "RecruitSuccessDialog": {
+    "en": "{0} has joined your party and taken position {1}!",
+    "zh-CN": "{0}已加入你的队伍，并占据了位置{1}！",
+    "zh-TW": "{0}已加入你的隊伍，並佔據了位置{1}！",
+    "ja": "{0}がパーティーに加わり、位置{1}に配置された！",
+    "ru": "{0}: вступление в группу состоялось! Занятая позиция: {1}.",
+    "es": "¡{0} se ha unido a tu grupo y ocupa la posición {1}!"
+  },
+  "PartyFullDialog": {
+    "en": "Your party is full! {0} has been sent to adventure guild.",
+    "zh-CN": "你的队伍已满！{0}已被送往冒险者公会。",
+    "zh-TW": "你的隊伍已滿！ {0}已被送往冒險者公會。",
+    "ja": "パーティーが満員です！{0}は冒険者ギルドに送られました。",
+    "ru": "Ваша группа заполнена! {0}: направление в гильдию искателей приключений.",
+    "es": "¡Tu grupo está lleno! {0} ha sido enviado al gremio de aventureros."
+  },
+  "RecruitFailureDialog": {
+    "en": "{0} lets out a mocking laugh and rejects your invitation.",
+    "zh-CN": "{0}发出一声嘲笑，拒绝了你的邀请。",
+    "zh-TW": "{0}發出一聲嘲笑，拒絕了你的邀請。",
+    "ja": "{0}はあざ笑い、誘いを断った。",
+    "ru": "{0}: в ответ на приглашение раздаётся насмешливый смех и отказ.",
+    "es": "{0} se ríe de ti y rechaza tu invitación."
+  },
+  "PartyStorageFullDialog": {
+    "en": "Your monster storage is full! {0} looks disappointed and leaves.",
+    "zh-CN": "你的仓库已满！{0}露出失望的神情后离开了。",
+    "zh-TW": "你的倉庫已滿！ {0}露出失望的神情後離開了。",
+    "ja": "モンスターの倉庫が満員です！{0}はがっかりして去っていきました。",
+    "ru": "Хранилище монстров заполнено! {0}: разочарованный уход.",
+    "es": "¡Tu almacén de monstruos está lleno! {0} se marcha con decepción."
+  },
+  "PlayerReplyToRecruitSuccess": {
+    "en": "Cool!",
+    "zh-CN": "太棒了！",
+    "zh-TW": "太棒了！",
+    "ja": "やった！",
+    "ru": "Класс!",
+    "es": "¡Genial!"
+  },
+  "PlayerReplyToPartyFull": {
+    "en": "Alright!",
+    "zh-CN": "好的！",
+    "zh-TW": "好的！",
+    "ja": "わかった！",
+    "ru": "Ладно!",
+    "es": "¡De acuerdo!"
+  },
+  "PlayerReplyToRecruitFailure": {
+    "en": "NO!",
+    "zh-CN": "不！",
+    "zh-TW": "不！",
+    "ja": "そんな！",
+    "ru": "НЕТ!",
+    "es": "¡NO!"
+  },
+  "PlayerReplyToStorageFull": {
+    "en": "Oh no... Maybe next time.",
+    "zh-CN": "唉...也许下次吧。",
+    "zh-TW": "唉...也許下次吧。",
+    "ja": "ああ...また今度かな。",
+    "ru": "О нет... Может, в следующий раз.",
+    "es": "Oh, no... Quizá la próxima vez."
+  },
+  "MonsterSwapSuccess": {
+    "en": "Monster Swap Successfully.",
+    "zh-CN": "怪物交换成功。",
+    "zh-TW": "怪物交換成功。",
+    "ja": "モンスターを入れ替えました。",
+    "ru": "Монстры успешно заменены.",
+    "es": "Intercambio de monstruos realizado correctamente."
+  },
+  "SwapWhileMainCharacterExist": {
+    "en": "The possessed monster cannot be moved to storage.",
+    "zh-CN": "附身怪物无法存入仓库。",
+    "zh-TW": "附身怪物無法存入倉庫。",
+    "ja": "憑依中のモンスターは倉庫に移せません。",
+    "ru": "Нельзя переместить вселённого монстра в хранилище.",
+    "es": "El monstruo poseído no puede trasladarse al almacén."
+  },
+  "SelectingMonsterSwap": {
+    "en": "Select Monsters To Swap.",
+    "zh-CN": "请选择要交换的怪物。",
+    "zh-TW": "請選擇要交換的怪物。",
+    "ja": "入れ替えるモンスターを選んでください。",
+    "ru": "Выберите монстров для замены.",
+    "es": "Selecciona los monstruos que quieres intercambiar."
+  },
+  "MonsterIsNullWhileSwap": {
+    "en": "Please Select Monster.",
+    "zh-CN": "请选择怪物。",
+    "zh-TW": "請選擇怪物。",
+    "ja": "モンスターを選んでください。",
+    "ru": "Выберите монстра.",
+    "es": "Selecciona un monstruo."
+  },
+  "PleaseSelectDestination": {
+    "en": "Please select a destination from the available portals below",
+    "zh-CN": "请从底下选择目的地",
+    "zh-TW": "請從底下選擇目的地",
+    "ja": "下の利用可能なポータルから、行き先を選んでください。",
+    "ru": "Выберите место назначения из доступных порталов ниже.",
+    "es": "Selecciona un destino entre los portales disponibles"
+  },
+  "SpendUnlockPortal": {
+    "en": "Spend {0} to unlock this portal.",
+    "zh-CN": "花费 {0} 解锁此传送门。",
+    "zh-TW": "花費 {0} 解鎖此傳送門。",
+    "ja": "{0}を支払うと、このポータルを解放できます。",
+    "ru": "Заплатите {0}, чтобы открыть этот портал.",
+    "es": "Gasta {0} para desbloquear este portal."
+  },
+  "CannotUnlockPortal": {
+    "en": "You need {0} to unlock this portal.",
+    "zh-CN": "你需要 {0} 才能解锁此传送门。",
+    "zh-TW": "你需要 {0} 才能解鎖此傳送門。",
+    "ja": "このポータルの解放には{0}が必要です。",
+    "ru": "Чтобы открыть этот портал, требуется {0}.",
+    "es": "Necesitas {0} para desbloquear este portal."
+  },
+  "UnlockConfirmDesc": {
+    "en": "Are you sure you want to unlock {0} for {1}?",
+    "zh-CN": "你确定要花费{1}来解锁 {0} 吗？",
+    "zh-TW": "你確定要花費{1}來解鎖 {0} 嗎？",
+    "ja": "{1}を支払って{0}を解放しますか？",
+    "ru": "Открыть «{0}» за {1}?",
+    "es": "¿Seguro que quieres desbloquear {0} por {1}?"
+  },
+  "XMaterialsConverted": {
+    "en": "{0} Materials to 1, {1} type(s) converted",
+    "zh-CN": "{0} 材料比 1、已转换了{1} 种材料",
+    "zh-TW": "{0} 材料比 1.已轉換了{1} 種材料",
+    "ja": "素材{0}個を1個に変換。変換済み：{1}種類",
+    "ru": "Обмен материалов {0} к 1. Обменено типов: {1}",
+    "es": "{0} materiales por 1, {1} tipo(s) convertidos"
+  },
+  "UnlockStorageCostDescription": {
+    "en": "Do you want to spend {0} to unlock this monster slot. Once unlocked, you can pay a cost during an adventure to summon this monster from storage into your party.",
+    "zh-CN": "要以 {0} 解锁这个怪物栏位吗？解锁后，你可以在冒险使用钱币来将该怪物从储存中召唤到你的队伍里。",
+    "zh-TW": "要以 {0} 解鎖這個怪物欄位嗎？解鎖後，你可以在冒險使用錢幣來將該怪物從儲存中召喚到你的隊伍裡。",
+    "ja": "{0}を支払って、このモンスター枠を解放しますか？解放すると、冒険中に費用を支払い、倉庫からこのモンスターをパーティーに呼び出せます。",
+    "ru": "Заплатить {0}, чтобы открыть эту ячейку монстра? После открытия во время приключения можно за плату призвать этого монстра из хранилища в группу.",
+    "es": "¿Quieres gastar {0} para desbloquear este espacio de monstruo? Una vez desbloqueado, podrás pagar un costo durante una aventura para invocar a este monstruo del almacén a tu grupo."
+  },
+  "MapInfoDescr": {
+    "en": "This is a Grade {0} adventure world with a {1}×{1} map. (Available grades for this map: {2}. Available map sizes: {3})",
+    "zh-CN": "这是一个 {0} 级的冒险世界，地图大小为 {1}×{1}(此地图可出现等级：{2}。可出现地图大小：{3})",
+    "zh-TW": "這是一個 {0} 級的冒險世界，地圖大小為 {1}×{1}(此地圖可出現等級：{2}。可出現地圖大小：{3})",
+    "ja": "{0}等級、マップサイズ{1}×{1}の冒険世界です。（このマップで出現する等級：{2}。対応マップサイズ：{3}）",
+    "ru": "Это мир приключений ранга {0} с картой {1}×{1}. (Доступные ранги этой карты: {2}. Доступные размеры: {3}.)",
+    "es": "Este es un mundo de aventura de rango {0} con un mapa de {1}×{1}. (Rangos disponibles para este mapa: {2}. Tamaños de mapa disponibles: {3})"
+  },
+  "MonsterRarityRequire": {
+    "en": "You can only select {0}-rarity vessels for reincarnation.",
+    "zh-CN": "你只能选择{0}稀有度的躯壳作为转生选项。",
+    "zh-TW": "你只能選擇{0}稀有度的軀殼作為轉生選項。",
+    "ja": "転生には、レア度が{0}の器のみ選べます。",
+    "ru": "Для перерождения можно выбрать только сосуды редкости «{0}».",
+    "es": "Solo puedes seleccionar recipientes de rareza {0} para reencarnar."
+  },
+  "MonsterRaceRequire": {
+    "en": "Only monsters of the {0} race can be brought into this adventure.",
+    "zh-CN": "只有{0}种族的怪物才能进入本次冒险。",
+    "zh-TW": "只有{0}種族的怪物才能進入這次冒險。",
+    "ja": "この冒険に連れていけるのは、{0}種族のモンスターのみです。",
+    "ru": "В это приключение можно взять только монстров расы «{0}».",
+    "es": "Solo puedes llevar monstruos de la raza {0} a esta aventura."
+  },
+  "WorldRewardBoostDescr": {
+    "en": "The final coin reward will be increased by {0}.",
+    "zh-CN": "最终钱币奖励将增加{0}。",
+    "zh-TW": "最終錢幣獎勵將增加{0}。",
+    "ja": "最終コイン報酬が{0}増加します。",
+    "ru": "Итоговая награда монетами увеличится на {0}.",
+    "es": "La recompensa final de monedas aumentará en {0}."
+  },
+  "UnlockTraitAtLevelX": {
+    "en": "Unocked at Maturity Level {0}.",
+    "zh-CN": "成熟度等级 {0} 解锁。",
+    "zh-TW": "成熟度等級 {0} 解鎖。",
+    "ja": "成熟度レベル{0}で解放されます。",
+    "ru": "Открывается на уровне зрелости {0}.",
+    "es": "Se desbloquea en el nivel de madurez {0}."
+  },
+  "CurrencyDescription": {
+    "en": "Currency used for purchases.",
+    "zh-CN": "用于购买的货币。",
+    "zh-TW": "用於購買的貨幣。",
+    "ja": "購入に使う通貨です。",
+    "ru": "Валюта для покупок.",
+    "es": "Moneda utilizada para realizar compras."
+  },
+  "MarketMPotionDescription": {
+    "en": "Increase soul maturity exp by {0}.",
+    "zh-CN": "增加灵魂成熟经验{0}。",
+    "zh-TW": "增加灵魂成熟經驗{0}。",
+    "ja": "魂の成熟度経験値を{0}増加させます。",
+    "ru": "Увеличивает опыт зрелости души на {0}.",
+    "es": "Aumenta la EXP de madurez del alma en {0}."
+  },
+  "MarketJCrystalDescription": {
+    "en": "Used to upgrade job levels of {0} rarity.",
+    "zh-CN": "用于提升{0}稀有度的职业。",
+    "zh-TW": "用於提升{0}稀有度的職業。",
+    "ja": "レア度が{0}のジョブのレベルを上げるために使います。",
+    "ru": "Используется для повышения уровня профессий редкости «{0}».",
+    "es": "Se utiliza para mejorar los niveles de profesiones de rareza {0}."
+  },
+  "MarketFragmentDescription": {
+    "en": "Collect fragments to summon and upgrade {0}.",
+    "zh-CN": "收集碎片以召唤和升级{0}。",
+    "zh-TW": "收集碎片以召喚和升級{0}。",
+    "ja": "欠片を集めて、{0}を召喚・強化できます。",
+    "ru": "Собирайте фрагменты для призыва и улучшения: {0}.",
+    "es": "Reúne fragmentos para invocar y mejorar a {0}."
+  },
+  "MarketTicketDescription": {
+    "en": "Used to perform gacha pulls from {0}.",
+    "zh-CN": "用于{0}召唤。",
+    "zh-TW": "用於{0}召喚。",
+    "ja": "{0}のガチャを引くために使います。",
+    "ru": "Используется для призывов из пула «{0}».",
+    "es": "Se utiliza para realizar tiradas de gacha de {0}."
+  },
+  "SummonConfirmation": {
+    "en": "Are you sure you want to summon this pool with {0}?",
+    "zh-CN": "你确定要使用{0}抽取此池吗？",
+    "zh-TW": "你確定要使用{0}抽取此池嗎？",
+    "ja": "{0}を使って、このプールのガチャを引きますか？",
+    "ru": "Выполнить призыв из этого пула за {0}?",
+    "es": "¿Seguro que quieres realizar una invocación de esta reserva con {0}?"
+  },
+  "UpgradeConfirmX": {
+    "en": "Are you sure you want to upgrade {0} for {1}?",
+    "zh-CN": "你确定要使用{1}升级{0}吗？",
+    "zh-TW": "你確定要使用{1}升級{0}嗎？",
+    "ja": "{1}を使って{0}を強化しますか？",
+    "ru": "Улучшить «{0}» за {1}?",
+    "es": "¿Seguro que quieres mejorar {0} por {1}?"
+  },
+  "RerollDailyConfirmation": {
+    "en": "Reroll all daily deals? ({0} rerolls remaining)",
+    "zh-CN": "重置所有每日特惠？（剩余{0}次重置机会）",
+    "zh-TW": "重置所有每日特惠？ （剩餘{0}次重置機會）",
+    "ja": "デイリーセールをすべて更新しますか？（残り更新回数：{0}回）",
+    "ru": "Обновить все предложения дня? (Осталось обновлений: {0}.)",
+    "es": "¿Renovar todas las ofertas diarias? (Quedan {0} renovaciones)"
+  },
+  "RerollDailyCostConfirmation": {
+    "en": "Reroll all daily deals for {0}? ({1} rerolls remaining)",
+    "zh-CN": "花费{0}重置所有每日特惠？ （剩余{1}次重置次数）",
+    "zh-TW": "花費{0}重置所有每日特惠？ （剩餘{1}次重置次數）",
+    "ja": "{0}を支払い、デイリーセールをすべて更新しますか？（残り更新回数：{1}回）",
+    "ru": "Обновить все предложения дня за {0}? (Осталось обновлений: {1}.)",
+    "es": "¿Renovar todas las ofertas diarias por {0}? (Quedan {1} renovaciones)"
+  },
+  "FacilityUpgradeMapsRerollDescr": {
+    "en": "Maximum number of adventure worlds reroll you can have per day (Currently {0} reroll)",
+    "zh-CN": "冒险世界刷新次数上限（当前为{0}次）",
+    "zh-TW": "冒險世界刷新次數上限（目前為{0}次）",
+    "ja": "1日に冒険世界を更新できる回数の上限（現在：{0}回）",
+    "ru": "Максимальное число обновлений миров приключений в день (сейчас: {0}).",
+    "es": "Número máximo de renovaciones de mundos de aventura al día (Actualmente {0} renovaciones)"
+  },
+  "FacilityUpgradeMapSlotsDescr": {
+    "en": "Maximum number of adventure worlds you can have (Currently {0} maps)",
+    "zh-CN": "可同时拥有的冒险世界数量上限（当前为{0}张）",
+    "zh-TW": "可同時擁有的冒險世界數量上限（目前為{0}張）",
+    "ja": "同時に保持できる冒険世界の数の上限（現在：{0}個）",
+    "ru": "Максимальное число миров приключений, доступных одновременно (сейчас: {0}).",
+    "es": "Número máximo de mundos de aventura disponibles (Actualmente {0} mapas)"
+  },
+  "FacilityUpgradeMapGradeDescr": {
+    "en": "The highest grade of adventure world that will appear daily (Currently {0} Grade)",
+    "zh-CN": "每日出现的冒险世界最高等级（当前为{0}级）",
+    "zh-TW": "每日出現的冒險世界最高等級（目前為{0}級）",
+    "ja": "毎日出現する冒険世界の最高等級（現在：{0}等級）",
+    "ru": "Наивысший ранг мира приключений, появляющегося ежедневно (сейчас: {0}).",
+    "es": "Rango máximo de los mundos de aventura que aparecen a diario (Actualmente rango {0})"
+  },
+  "FacilityUpgradeRerollDescr": {
+    "en": "Number of times you can reroll the daily shop each day (Currently {0} rerolls)",
+    "zh-CN": "每日可重置每日商店的次数（当前为{0}次）",
+    "zh-TW": "每日可重置每日商店的次數（目前為{0}次）",
+    "ja": "デイリーショップを1日に更新できる回数（現在：{0}回）",
+    "ru": "Число обновлений ежедневного магазина в день (сейчас: {0}).",
+    "es": "Número de veces que puedes renovar la tienda diaria cada día (Actualmente {0} renovaciones)"
+  },
+  "FacilityUpgradeMStorageDescr": {
+    "en": "Additional monster to bring to adventure monster storage (Currently {0} slots)",
+    "zh-CN": "可额外携带至冒险怪物仓库的怪物数量（当前为{0}个）",
+    "zh-TW": "可額外攜帶至冒險怪物倉庫的怪物數量（目前為{0}個）",
+    "ja": "冒険のモンスター倉庫に追加で連れていけるモンスター数（現在：{0}枠）",
+    "ru": "Число дополнительных монстров, которых можно взять в хранилище приключения (сейчас ячеек: {0}).",
+    "es": "Monstruos adicionales que puedes llevar al almacén de aventura (Actualmente {0} espacios)"
+  },
+  "FacilityUpgradeMExchangesDescr": {
+    "en": "Number of material exchange options available in the market (Currently {0} exchanges)",
+    "zh-CN": "市场中可用的材料兑换选项数量（当前为{0}个）",
+    "zh-TW": "市場中可用的材料兌換選項數量（目前為{0}個）",
+    "ja": "マーケットで選べる素材交換の種類（現在：{0}種類）",
+    "ru": "Число вариантов обмена материалов на рынке (сейчас: {0}).",
+    "es": "Número de opciones de intercambio de materiales disponibles en el mercado (Actualmente {0} intercambios)"
+  },
+  "FacilityUpgradeExpeditionSlotsDescr": {
+    "en": "Maximum number of expedition maps you can have (Currently {0} expeditions)",
+    "zh-CN": "可同时拥有的远征地图数量上限（当前为{0}张）",
+    "zh-TW": "可同時擁有的遠徵地圖數量上限（目前為{0}張）",
+    "ja": "同時に保持できる遠征マップの数の上限（現在：{0}個）",
+    "ru": "Максимальное число карт экспедиций, доступных одновременно (сейчас: {0}).",
+    "es": "Número máximo de mapas de expedición disponibles (Actualmente {0} expediciones)"
+  },
+  "FacilityUpgradeExpeditionBoostDescr": {
+    "en": "Bonus percentage for all expedition rewards (Currently +{0}% bonus)",
+    "zh-CN": "所有远征奖励的加成百分比（当前为+{0}%加成）",
+    "zh-TW": "所有遠徵獎勵的加成百分比（目前為+{0}%加成）",
+    "ja": "すべての遠征報酬へのボーナス率（現在：+{0}%）",
+    "ru": "Процентный бонус ко всем наградам экспедиций (сейчас: +{0}%).",
+    "es": "Bonificación porcentual de todas las recompensas de expedición (Actualmente +{0}% de bonificación)"
+  },
+  "FacilityUpgradeExpeditionPowerBoostDescr": {
+    "en": "Percentage boost to expedition power (currently +{0}%)",
+    "zh-CN": "远征力量的加成（当前 +{0}%）",
+    "zh-TW": "遠徵力量的加成（目前 +{0}%）",
+    "ja": "遠征力へのボーナス率（現在：+{0}%）",
+    "ru": "Процентное усиление мощи экспедиции (сейчас: +{0}%).",
+    "es": "Aumento porcentual del poder de expedición (actualmente +{0}%)"
+  },
+  "FacilityUpgradeAdventureItemsDescr": {
+    "en": "Allow to bring items to adventure (currently {0} types)",
+    "zh-CN": "允许携带物品进行冒险（目前有{0}种类型）",
+    "zh-TW": "允許攜帶物品進行冒險（目前有{0}種類型）",
+    "ja": "冒険に持ち込めるアイテムの種類数（現在：{0}種類）",
+    "ru": "Позволяет брать предметы в приключение (сейчас типов: {0}).",
+    "es": "Permite llevar objetos a la aventura (actualmente {0} tipos)"
+  },
+  "RepairWIthMatDescr": {
+    "en": "Repair {0} using materials?\nRequired materials will be consumed.",
+    "zh-CN": "使用材料修复{0}？\n所需材料将被消耗。",
+    "zh-TW": "使用材料修復{0}？\n所需材料將被消耗。",
+    "ja": "素材を使って{0}を修理しますか？\n必要な素材は消費されます。",
+    "ru": "Отремонтировать «{0}» с помощью материалов?\nНеобходимые материалы будут израсходованы.",
+    "es": "¿Reparar {0} con materiales?\nSe consumirán los materiales necesarios."
+  },
+  "RepairWithDupDescr": {
+    "en": "Repair {0} using duplicate equipment?\nThe duplicate will be consumed.",
+    "zh-CN": "使用重复设备修复{0}？\n重复设备将被消耗。",
+    "zh-TW": "使用重複設備修復{0}？\n重複設備將被消耗。",
+    "ja": "同じ装備を使って{0}を修理しますか？\n使った装備は消費されます。",
+    "ru": "Отремонтировать «{0}» с помощью дубликата снаряжения?\nДубликат будет израсходован.",
+    "es": "¿Reparar {0} con equipo duplicado?\nSe consumirá el duplicado."
+  },
+  "RewardsFrequencyDescr": {
+    "en": "Every {0}m get - Fragments {1}%, Equipment {2}%, Items {3}%, Nothing {4}% ",
+    "zh-CN": "每{0}分钟获得 - 碎片{1}%，装备{2}%，物品{3}%，无{4}% ",
+    "zh-TW": "每{0}分鐘獲得 - 碎片{1}%，裝備{2}%，物品{3}%，無{4}%",
+    "ja": "{0}分ごとの獲得確率：欠片{1}%、装備{2}%、アイテム{3}%、なし{4}%",
+    "ru": "Каждые {0} мин: фрагменты {1}%, снаряжение {2}%, предметы {3}%, ничего {4}%",
+    "es": "Cada {0}m obtienes - Fragmentos {1}%, Equipo {2}%, Objetos {3}%, Nada {4}% "
+  },
+  "CurrenciesFrequencyDescr": {
+    "en": "Every {0}m get",
+    "zh-CN": "每{0}分钟获得",
+    "zh-TW": "每{0}分鐘獲得",
+    "ja": "{0}分ごとに獲得",
+    "ru": "Получение каждые {0} мин",
+    "es": "Cada {0}m obtienes"
+  },
+  "StartExpedtionConfirm": {
+    "en": "Start this expedition now? All units you assign will be unavailable for other adventures until it’s finished.",
+    "zh-CN": "现在开始这次远征吗？你指派的所有单位在远征结束前都无法参与其他冒险。",
+    "zh-TW": "現在開始這次遠徵嗎？你指派的所有單位在遠徵結束前都無法參與其他冒險。",
+    "ja": "今すぐこの遠征を開始しますか？派遣したユニットは、遠征が終わるまでほかの冒険に参加できません。",
+    "ru": "Начать эту экспедицию? Все назначенные бойцы будут недоступны для других приключений до её завершения.",
+    "es": "¿Iniciar esta expedición ahora? Las unidades asignadas no estarán disponibles para otras aventuras hasta que termine."
+  },
+  "MaturityJobEquipRequirement": {
+    "en": "Can equip {0} jobs for adventure.",
+    "zh-CN": "可装备{0}职业进入探险",
+    "zh-TW": "可裝備{0}職業進入探險",
+    "ja": "冒険ではジョブを{0}個装備できます。",
+    "ru": "В приключении можно использовать профессий: {0}.",
+    "es": "Puedes equipar {0} profesiones para la aventura."
+  },
+  "AbandonAdventureConfirm": {
+    "en": "Are you sure you want to give up this adventure? The world will remain until you complete it, reroll, or the daily reset occurs.",
+    "zh-CN": "确定要放弃这次冒险吗？该世界将保留，直到你完成冒险、重新刷新，或每日重置后才会消失。",
+    "zh-TW": "確定要放棄這次冒險嗎？该世界將保留，直到你完成冒險、重新刷新，或每日重置後才會消失。",
+    "ja": "この冒険を諦めますか？世界は、クリア、更新、または日次リセットまで残ります。",
+    "ru": "Отказаться от этого приключения? Мир сохранится до его завершения, обновления или ежедневного сброса.",
+    "es": "¿Seguro que quieres abandonar esta aventura? El mundo permanecerá hasta que lo completes, lo renueves o se produzca el reinicio diario."
+  },
+  "AbandonExpeditionConfirm": {
+    "en": "Are you sure you want to abandon this expedition? You will lose all coin and diamond gains, but keep other rewards.",
+    "zh-CN": "确定要放弃这次探险吗？你将失去所有金币和钻石收益，但会保留其他奖励。",
+    "zh-TW": "確定要放棄這次探險嗎？你將失去所有金幣和鑽石收益，但會保留其他獎勵。",
+    "ja": "この遠征を放棄しますか？獲得したコインとダイヤはすべて失われますが、ほかの報酬は残ります。",
+    "ru": "Прервать эту экспедицию? Вы потеряете все полученные монеты и алмазы, но сохраните остальные награды.",
+    "es": "¿Seguro que quieres abandonar esta expedición? Perderás todas las monedas y diamantes obtenidos, pero conservarás las demás recompensas."
+  },
+  "ExpeditionDescr": {
+    "en": "Send a team to expedition for rewards",
+    "zh-CN": "派遣队伍进行远征以获取奖励",
+    "zh-TW": "派遣隊伍進行遠徵以獲取獎勵",
+    "ja": "パーティーを遠征に派遣して、報酬を獲得します。",
+    "ru": "Отправьте группу в экспедицию за наградами.",
+    "es": "Envía un grupo de expedición para obtener recompensas"
+  },
+  "UnitsAvailabilityDescr": {
+    "en": "Assigned souls and monsters will be unavailable for other adventures and expeditions.",
+    "zh-CN": "已派遣的灵魂和怪物将无法参与其他冒险或远征。",
+    "zh-TW": "已派遣的靈魂和怪物將無法參與其他冒險或遠徵。",
+    "ja": "派遣中の魂とモンスターは、ほかの冒険や遠征に参加できません。",
+    "ru": "Назначенные души и монстры будут недоступны для других приключений и экспедиций.",
+    "es": "Las almas y los monstruos asignados no estarán disponibles para otras aventuras y expediciones."
+  },
+  "ExpeditionPowerDescr": {
+    "en": "Expedition power affects reward frequency, the higher the power, the more frequent the rewards",
+    "zh-CN": "院长力量会影响奖励获取频率，战力越高，奖励越频繁",
+    "zh-TW": "院長力量會影響獎勵獲取頻率，戰力越高，獎勵越頻繁",
+    "ja": "遠征力は報酬の獲得頻度に影響します。遠征力が高いほど、より頻繁に報酬を得られます。",
+    "ru": "Мощь экспедиции влияет на частоту наград: чем выше мощь, тем чаще награды.",
+    "es": "El poder de expedición determina la frecuencia de las recompensas, cuanto mayor sea el poder, más frecuentes serán las recompensas"
+  },
+  "EquipmentDurabilityDescr": {
+    "en": "Equipped equipment will have durability -1. If durability = [0], it needs to be repaired to bring again",
+    "zh-CN": "已装备的装备耐久度将减少 1。若耐久度为 [0]，需修复后才能再次携带",
+    "zh-TW": "已裝備的裝備耐久度將減少 1。若耐久度為 [0]，需修復後才能再攜帶",
+    "ja": "装備中の装備は耐久度が1減少します。耐久度が[0]になると、修理するまで再び持ち込めません。",
+    "ru": "Прочность используемого снаряжения снизится на 1. При прочности [0] его нужно отремонтировать, чтобы взять снова.",
+    "es": "El equipo equipado perderá durabilidad -1. Si la durabilidad = [0], tendrás que repararlo para volver a llevarlo"
+  },
+  "RemoveExpeditionConfirm": {
+    "en": "Are you sure you want to remove this expedition map? You won’t be able to recover it after removed.",
+    "zh-CN": "确定要移除此远征地图吗？移除后将无法恢复。",
+    "zh-TW": "確定要移除此遠徵地圖嗎？移除後將無法恢復。",
+    "ja": "この遠征マップを削除しますか？削除すると元に戻せません。",
+    "ru": "Удалить эту карту экспедиции? После удаления её нельзя восстановить.",
+    "es": "¿Seguro que quieres eliminar este mapa de expedición? No podrás recuperarlo una vez eliminado."
+  },
+  "CloudSaveSuccess": {
+    "en": "Cloud save completed successfully!",
+    "zh-CN": "云端存档保存成功！",
+    "zh-TW": "雲端存檔保存成功！",
+    "ja": "クラウドに保存しました！",
+    "ru": "Сохранение в облако завершено!",
+    "es": "¡Guardado en la nube completado correctamente!"
+  },
+  "CloudLoadSuccess": {
+    "en": "Cloud data loaded successfully!",
+    "zh-CN": "云端数据加载成功！",
+    "zh-TW": "雲端資料載入成功！",
+    "ja": "クラウドデータを読み込みました！",
+    "ru": "Данные из облака загружены!",
+    "es": "¡Datos de la nube cargados correctamente!"
+  },
+  "CloudLoadFailed": {
+    "en": "Failed to load cloud data. Please contact aubjective2020@gmail.com for help.",
+    "zh-CN": "云端数据加载失败，请联系 aubjective2020@gmail.com\n 获取帮助。",
+    "zh-TW": "雲端資料載入失敗，請聯絡 aubjective2020@gmail.com\n 獲取協助。",
+    "ja": "クラウドデータを読み込めませんでした。aubjective2020@gmail.comまでお問い合わせください。",
+    "ru": "Не удалось загрузить данные из облака. Обратитесь за помощью: aubjective2020@gmail.com.",
+    "es": "No se pudieron cargar los datos de la nube. Contacta con aubjective2020@gmail.com para obtener ayuda."
+  },
+  "LogoutCaution": {
+    "en": "Are you sure you want to log out? Your local data will cleared.",
+    "zh-CN": "确定要退出登录吗？你的本地数据将被清除。",
+    "zh-TW": "確定要登出登入嗎？你的本地資料將被清除。",
+    "ja": "ログアウトしますか？端末内のデータは削除されます。",
+    "ru": "Выйти? Локальные данные будут удалены.",
+    "es": "¿Seguro que quieres cerrar sesión? Se borrarán tus datos locales."
+  },
+  "LogoutSuccess": {
+    "en": "Successfully logged out.",
+    "zh-CN": "已成功退出登录。",
+    "zh-TW": "已成功登出登入。",
+    "ja": "ログアウトしました。",
+    "ru": "Вы успешно вышли.",
+    "es": "Sesión cerrada correctamente."
+  },
+  "CloudLoadCaution": {
+    "en": "Loading from cloud will overwrite your local progress. Are you sure?",
+    "zh-CN": "从云端加载将覆盖你的本地进度，确定继续吗？",
+    "zh-TW": "從雲端載入將覆蓋你的本地進度，確定​​繼續嗎？",
+    "ja": "クラウドから読み込むと、端末内の進行状況が上書きされます。続行しますか？",
+    "ru": "Загрузка из облака заменит ваш локальный прогресс. Продолжить?",
+    "es": "Cargar desde la nube sobrescribirá tu progreso local. ¿Estás seguro?"
+  },
+  "CloudSaveCooldownX": {
+    "en": "Save available in: {0}",
+    "zh-CN": "储存数据可用于：{0}",
+    "zh-TW": "儲存資料可用於：{0}",
+    "ja": "保存可能まで：{0}",
+    "ru": "Сохранение будет доступно через: {0}",
+    "es": "Guardado disponible en: {0}"
+  },
+  "CloudLoadCooldownX": {
+    "en": "Load available in: {0}",
+    "zh-CN": "载入数据可用于：{0}",
+    "zh-TW": "載入資料可用於：{0}",
+    "ja": "読み込み可能まで：{0}",
+    "ru": "Загрузка будет доступна через: {0}",
+    "es": "Carga disponible en: {0}"
+  },
+  "SpecialSignInNotImplemented": {
+    "en": "{0} Sign-In is not yet available.",
+    "zh-CN": "{0} 登录功能尚未开放。",
+    "zh-TW": "{0} 登入功能尚未開放。",
+    "ja": "{0}でのログインはまだ利用できません。",
+    "ru": "Вход через {0} пока недоступен.",
+    "es": "El inicio de sesión con {0} aún no está disponible."
+  },
+  "SpecialSignInFailed": {
+    "en": "{0} Sign-In failed. Please try again.",
+    "zh-CN": "{0} 登录失败，请重试。",
+    "zh-TW": "{0} 登入失敗，請重試。",
+    "ja": "{0}でのログインに失敗しました。もう一度お試しください。",
+    "ru": "Не удалось войти через {0}. Попробуйте ещё раз.",
+    "es": "No se pudo iniciar sesión con {0}. Inténtalo de nuevo."
+  },
+  "EmailAlreadyInUse": {
+    "en": "This email is already registered.",
+    "zh-CN": "该邮箱已被注册。",
+    "zh-TW": "該郵箱已被註冊。",
+    "ja": "このメールアドレスはすでに登録されています。",
+    "ru": "Этот адрес эл. почты уже зарегистрирован.",
+    "es": "Este correo ya está registrado."
+  },
+  "NetworkError": {
+    "en": "Network error. Please check your connection.",
+    "zh-CN": "网络错误，请检查你的网络连接。",
+    "zh-TW": "網路錯誤，請檢查你的網路連線。",
+    "ja": "ネットワークエラーです。接続を確認してください。",
+    "ru": "Ошибка сети. Проверьте соединение.",
+    "es": "Error de red. Comprueba tu conexión."
+  },
+  "TooManyRequests": {
+    "en": "Too many attempts. Please try again later.",
+    "zh-CN": "尝试次数过多，请稍后再试。",
+    "zh-TW": "嘗試次數過多，請稍後再試。",
+    "ja": "試行回数が多すぎます。しばらくしてから再度お試しください。",
+    "ru": "Слишком много попыток. Попробуйте позже.",
+    "es": "Demasiados intentos. Inténtalo más tarde."
+  },
+  "OperationNotAllowed": {
+    "en": "This operation is not allowed. Please contact support.",
+    "zh-CN": "此操作不被允许，请联系客户支持。",
+    "zh-TW": "此操作不被允許，請聯絡客戶支援。",
+    "ja": "この操作は許可されていません。サポートまでお問い合わせください。",
+    "ru": "Эта операция запрещена. Обратитесь в поддержку.",
+    "es": "Esta operación no está permitida. Contacta con el servicio de asistencia."
+  },
+  "InvalidCredential": {
+    "en": "Invalid credentials. Please try again.",
+    "zh-CN": "凭证无效，请重新尝试。",
+    "zh-TW": "憑證無效，請重新嘗試。",
+    "ja": "認証情報が無効です。もう一度お試しください。",
+    "ru": "Неверные данные для входа. Попробуйте ещё раз.",
+    "es": "Credenciales no válidas. Inténtalo de nuevo."
+  },
+  "HintSkipEvent": {
+    "en": "Sometimes you may want to skip encounters to save time and energy.",
+    "zh-CN": "有时跳过遭遇以节省时间和精力才是明智的选择。",
+    "zh-TW": "有時跳過遭遇以節省時間和精力才是明智的選擇。",
+    "ja": "遭遇をスキップして、時間とエネルギーを節約するのも一つの手です。",
+    "ru": "Иногда стоит пропустить встречу, чтобы сберечь время и энергию.",
+    "es": "A veces conviene omitir encuentros para ahorrar tiempo y energía."
+  },
+  "HintDungeonArenaTimeEnergy": {
+    "en": "Energy and time are consumed only when entering a dungeon or arena, not per encounter.",
+    "zh-CN": "精力和时间仅在进入地下城或竞技场时消耗，而非每次遭遇都消耗。",
+    "zh-TW": "精力和時間僅在進入地下城或競技場時消耗，而非每次遭遇都消耗。",
+    "ja": "エネルギーと時間は、ダンジョンや闘技場に入るときだけ消費します。遭遇ごとには消費しません。",
+    "ru": "Энергия и время расходуются только при входе в подземелье или на арену, а не при каждой встрече.",
+    "es": "La energía y el tiempo solo se consumen al entrar en una mazmorra o arena, no en cada encuentro."
+  },
+  "HintKeyItemUnique": {
+    "en": "You may only possess one key item per type.",
+    "zh-CN": "相同类型的关键物品你只能拥有一件。",
+    "zh-TW": "相同類型的關鍵物品你只能擁有一件。",
+    "ja": "重要アイテムは、各種類につき1個だけ所持できます。",
+    "ru": "Можно иметь только один ключевой предмет каждого типа.",
+    "es": "Solo puedes poseer un objeto clave de cada tipo."
+  },
+  "HintJobPointGet": {
+    "en": "You gain {0} job points whenever your possessed monster's level reaches a multiple of {1}.",
+    "zh-CN": "每当你的附身怪物等级达到{1}的倍数时，你将获得{0}点职业点数。",
+    "zh-TW": "每當你的附身怪物等級達到{1}的倍數時，你將獲得{0}點職業點數。",
+    "ja": "憑依中のモンスターのレベルが{1}の倍数に達するたびに、ジョブポイントを{0}獲得します。",
+    "ru": "Когда уровень вселённого монстра достигает числа, кратного {1}, вы получаете {0} очков профессии.",
+    "es": "Obtienes {0} puntos de profesión cada vez que el nivel de tu monstruo poseído alcanza un múltiplo de {1}."
+  },
+  "HintHPBetweenBattles": {
+    "en": "Monster HP carries between battles, but leveling up fully restores HP.",
+    "zh-CN": "怪物的生命值会保留到下一场战斗，但升级时会完全恢复。",
+    "zh-TW": "怪物的生命值會保留到下一場戰鬥，但升級時會完全恢復。",
+    "ja": "モンスターの体力は次の戦闘に引き継がれますが、レベルアップすると全回復します。",
+    "ru": "ХП монстров сохраняются между боями, но повышение уровня полностью их восстанавливает.",
+    "es": "Los PV de los monstruos se mantienen entre batallas, pero al subir de nivel se recuperan por completo."
+  },
+  "HintPortalTravel": {
+    "en": "Unlock Portals to cross the world quickly and save valuable Adventure Time.",
+    "zh-CN": "解锁传送门可以快速穿越世界，并节省宝贵的冒险时间。",
+    "zh-TW": "解鎖傳送門可以快速穿越世界，並節省寶貴的冒險時間。",
+    "ja": "ポータルを解放すれば、世界を素早く移動し、貴重な冒険時間を節約できます。",
+    "ru": "Открывайте порталы, чтобы быстро пересекать мир и экономить ценное время приключения.",
+    "es": "Desbloquea portales para cruzar el mundo rápidamente y ahorrar tiempo de aventura."
+  },
+  "HintSoulGemSecure": {
+    "en": "Soul Gems found during an Adventure become permanent only after a successful clear.",
+    "zh-CN": "冒险中找到的灵魂宝石，只有成功通关后才会永久获得。",
+    "zh-TW": "冒險中找到的靈魂寶石，只有成功通關後才會永久獲得。",
+    "ja": "冒険で見つけた魂の宝石は、クリアに成功して初めて永久に獲得できます。",
+    "ru": "Самоцветы душ, найденные в приключении, остаются навсегда только после успешного прохождения.",
+    "es": "Las gemas de alma encontradas durante una aventura solo se conservan tras completarla con éxito."
+  },
+  "HintPartyExperience": {
+    "en": "All monsters in your Adventure party gain EXP after battle, including reserves.",
+    "zh-CN": "战斗胜利后，探险队伍中的所有怪物都会获得经验，包括候补。",
+    "zh-TW": "戰鬥勝利後，探險隊伍中的所有怪物都會獲得經驗，包括候補。",
+    "ja": "戦闘後、控えを含めた冒険パーティーの全モンスターが経験値を獲得します。",
+    "ru": "После боя опыт получают все монстры группы приключения, включая резервных.",
+    "es": "Todos los monstruos de tu grupo de aventura obtienen EXP tras la batalla, incluidos los de reserva."
+  },
+  "HintTravelLevelKeyItem": {
+    "en": "Some key items increase Travel Levels, letting you enter new terrain.",
+    "zh-CN": "部分关键物品可提升移动等级，让你进入新的地形。",
+    "zh-TW": "部分關鍵物品可提升移動等級，讓你進入新的地形。",
+    "ja": "一部の重要アイテムは移動レベルを上げ、新たな地形に入れるようにします。",
+    "ru": "Некоторые ключевые предметы повышают уровень перемещения, открывая доступ к новой местности.",
+    "es": "Algunos objetos clave aumentan los niveles de viaje, permitiéndote acceder a nuevos terrenos."
+  },
+  "HintMaterialCarryOut": {
+    "en": "Sell unused materials and buy the ones you want to make the most of your carry-out limit.",
+    "zh-CN": "卖掉不需要的材料，再买入想要的材料，充分利用带出冒险的上限。",
+    "zh-TW": "賣掉不需要的材料，再買入想要的材料，充分利用帶出冒險的上限。",
+    "ja": "不要な素材を売って欲しい素材を買えば、持ち帰り上限を有効に使えます。",
+    "ru": "Продавайте ненужные материалы и покупайте нужные, чтобы использовать лимит выноса с максимальной пользой.",
+    "es": "Vende los materiales que no uses y compra los que necesites para aprovechar al máximo tu límite de transporte."
+  },
+  "HintMedalChallenge": {
+    "en": "Check the icon beside Adventure Time for special challenges that improve your Adventure rewards.",
+    "zh-CN": "查看冒险时间旁的图标，完成特殊挑战可获得更好的冒险奖励。",
+    "zh-TW": "查看冒險時間旁的圖示，完成特殊挑戰可獲得更好的冒險獎勵。",
+    "ja": "冒険時間の横のアイコンで特殊チャレンジを確認しましょう。達成すると冒険報酬が増えます。",
+    "ru": "Проверьте значок рядом со временем приключения: особые испытания улучшат ваши награды.",
+    "es": "Consulta el icono junto al tiempo de aventura para ver desafíos especiales que mejoran tus recompensas de aventura."
+  },
+  "HintMonsterDefeatPenalty": {
+    "en": "Lose Adventure Time for each undefeated monster. Higher rarity means a greater penalty.",
+    "zh-CN": "每只未击败的怪物都会扣除冒险时间。稀有度越高，惩罚越重。",
+    "zh-TW": "每隻未擊敗的怪物都會扣除冒險時間。稀有度越高，懲罰越重。",
+    "ja": "倒していないモンスター1体につき、冒険時間が減ります。レア度が高いほど、ペナルティも大きくなります。",
+    "ru": "За каждого непобеждённого монстра теряется время приключения. Чем выше редкость, тем больше штраф.",
+    "es": "Pierdes tiempo de aventura por cada monstruo no derrotado. Cuanto mayor sea su rareza, mayor será la penalización."
+  },
+  "CheckInRewardProgressDescr": {
+    "en": "Check in regularly to unlock greater rewards as your total check-ins increase.",
+    "zh-CN": "持续签到可解锁更丰厚的奖励，累计签到次数越多，奖励越丰富。",
+    "zh-TW": "持續簽到可解鎖更豐厚的獎勵，累積簽到次數越多，獎勵越豐富。",
+    "ja": "こまめにログインしましょう。累計ログイン回数が増えるほど、より豪華な報酬が解放されます。",
+    "ru": "Регулярно отмечайтесь, чтобы открывать более ценные награды по мере роста общего числа входов.",
+    "es": "Registra tu asistencia con regularidad para desbloquear mejores recompensas a medida que aumente el total de asistencias."
+  },
+  "GameOverExtensionTitle": {
+    "en": "Adventure Time is Running Out!",
+    "zh-CN": "探险时间即将结束！",
+    "zh-TW": "探險時間即將結束！",
+    "ja": "冒険時間が残りわずか！",
+    "ru": "Время приключения заканчивается!",
+    "es": "¡Se acaba el tiempo de aventura!"
+  },
+  "GameOverExtensionDescription": {
+    "en": "Your adventure time has reached 1 day or less. Watch an ad to extend by +1 day?",
+    "zh-CN": "你的探险时间剩余时间不足1天。观看广告可延长 +1 天。",
+    "zh-TW": "你的探險時間剩餘時間不足1天。觀看廣告可延長 +1 天。",
+    "ja": "冒険時間が残り1日以下になりました。広告を見て1日延長しますか？",
+    "ru": "Осталось не более одного дня приключения. Посмотреть рекламу, чтобы добавить 1 день?",
+    "es": "Te queda 1 día de aventura o menos. ¿Ver un anuncio para ampliarlo en +1 día?"
+  },
+  "RemainingExtensions": {
+    "en": "Remaining extensions: {0}/{1}",
+    "zh-CN": "今日剩余次数：{0}/{1}",
+    "zh-TW": "今日剩餘次數：{0}/{1}",
+    "ja": "残り延長回数：{0}/{1}",
+    "ru": "Осталось продлений: {0}/{1}",
+    "es": "Ampliaciones restantes: {0}/{1}"
+  },
+  "RemainingAdsToday": {
+    "en": "Remaining Ads Today: {0}/{1}",
+    "zh-CN": "今日可观看广告次数：{0}/{1}",
+    "zh-TW": "今日觀看廣告次數：{0}/{1}",
+    "ja": "今日の残り広告回数：{0}/{1}",
+    "ru": "Осталось просмотров рекламы сегодня: {0}/{1}",
+    "es": "Anuncios restantes hoy: {0}/{1}"
+  },
+  "RemainingAds": {
+    "en": "Ads Remaining: {0}/{1}",
+    "zh-CN": "剩余广告次数：{0}/{1}",
+    "zh-TW": "剩餘廣告次數：{0}/{1}",
+    "ja": "残り広告回数：{0}/{1}",
+    "ru": "Осталось просмотров рекламы: {0}/{1}",
+    "es": "Anuncios restantes: {0}/{1}"
+  },
+  "ExpeditionTimeReductionTitle": {
+    "en": "Expedition Time Reduction",
+    "zh-CN": "减少远征时长",
+    "zh-TW": "減少遠徵時長",
+    "ja": "遠征時間の短縮",
+    "ru": "Сокращение времени экспедиции",
+    "es": "Reducción del tiempo de expedición"
+  },
+  "ExpeditionTimeReductionDescription": {
+    "en": "Are you sure you want to watch an ad to reduce the remaining expedition time by {0}%?",
+    "zh-CN": "你确定要观看广告以减少剩余的远征时长 {0}% 吗？",
+    "zh-TW": "你確定要觀看廣告以減少剩餘的遠徵時長 {0}% 嗎？",
+    "ja": "広告を見て、遠征の残り時間を{0}%短縮しますか？",
+    "ru": "Посмотреть рекламу, чтобы сократить оставшееся время экспедиции на {0}%?",
+    "es": "¿Seguro que quieres ver un anuncio para reducir el tiempo restante de expedición en un {0}%?"
+  },
+  "DailyAdsDescription": {
+    "en": "Watch an ad to receive: {0}",
+    "zh-CN": "观看广告可获得：{0}",
+    "zh-TW": "觀看廣告可取得：{0}",
+    "ja": "広告を見て獲得：{0}",
+    "ru": "Посмотрите рекламу, чтобы получить: {0}",
+    "es": "Mira un anuncio para recibir: {0}"
+  },
+  "WatchAdForRewards": {
+    "en": "Watch Ad for Rewards",
+    "zh-CN": "观看广告领取奖励",
+    "zh-TW": "觀看廣告領取獎勵",
+    "ja": "広告を見て報酬を獲得",
+    "ru": "Посмотреть рекламу за награды",
+    "es": "Ver anuncio para obtener recompensas"
+  },
+  "DailyLimitReached": {
+    "en": "Daily Limit Reached",
+    "zh-CN": "今日次数已用完",
+    "zh-TW": "今日次數已用完",
+    "ja": "本日の上限に到達",
+    "ru": "Дневной лимит достигнут",
+    "es": "Límite diario alcanzado"
+  },
+  "SelectMonsterToEquip": {
+    "en": "Select a monster to equip {0}.",
+    "zh-CN": "选择一个怪物来装备{0}。",
+    "zh-TW": "選擇一個怪物來裝備{0}。",
+    "ja": "{0}を装備するモンスターを選んでください。",
+    "ru": "Выберите монстра, которому дать «{0}».",
+    "es": "Selecciona un monstruo para equipar {0}."
+  },
+  "ClaimHistoryRetention": {
+    "en": "History records will be retained for up to {0} months.",
+    "zh-CN": "记录仅会保留{0}个月。",
+    "zh-TW": "記錄僅會保留{0}個月。",
+    "ja": "履歴は最大{0}か月間保存されます。",
+    "ru": "История хранится до {0} мес.",
+    "es": "El historial se conservará durante un máximo de {0} meses."
+  },
+  "AutoRefreshIn": {
+    "en": "Auto Refresh In {0}",
+    "zh-CN": "自动刷新在 {0}",
+    "zh-TW": "自動刷新在{0}",
+    "ja": "{0}後に自動更新",
+    "ru": "Автообновление через {0}",
+    "es": "Renovación automática en {0}"
+  },
+  "UnlockJobStatTip": {
+    "en": "Unlock this job during an adventure to increase this stat for your possessed monster.",
+    "zh-CN": "在冒险中解锁此职业，可提升附身怪物的此项属性。",
+    "zh-TW": "在冒險中解鎖此職業，可提升附身怪物的此項屬性。",
+    "ja": "冒険中にこのジョブを解放すると、憑依中のモンスターのこの能力値が上がります。",
+    "ru": "Откройте эту профессию в приключении, чтобы повысить этот показатель вселённого монстра.",
+    "es": "Desbloquea esta profesión durante una aventura para aumentar este atributo de tu monstruo poseído."
+  },
+  "ItemWithNoMaterials": {
+    "en": "Item with no crafting materials",
+    "zh-CN": "不含任何制作材料的物品",
+    "zh-TW": "不含任何製作材料的物品",
+    "ja": "製作素材を含まないアイテム",
+    "ru": "Предмет без материалов для изготовления",
+    "es": "Objeto sin materiales de fabricación"
+  },
+  "GainCoinsInstead": {
+    "en": "Gain coins instead",
+    "zh-CN": "取而代之获得金币",
+    "zh-TW": "取而代之獲得金幣",
+    "ja": "代わりにコインを獲得",
+    "ru": "Получить монеты вместо этого",
+    "es": "Obtener monedas en su lugar"
+  },
+  "SkipTicketDescription": {
+    "en": "Reduces an ongoing expedition by 1 hour",
+    "zh-CN": "将正在进行的探险缩短 1 小时",
+    "zh-TW": "將正在進行的探險縮短 1 小時",
+    "ja": "進行中の遠征を1時間短縮します。",
+    "ru": "Сокращает текущую экспедицию на 1 час.",
+    "es": "Reduce una expedición en curso en 1 hora"
+  },
+  "SkipTicketConfirmTitle": {
+    "en": "Use Skip Ticket?",
+    "zh-CN": "使用跳时券？",
+    "zh-TW": "使用跳時券？",
+    "ja": "スキップチケットを使いますか？",
+    "ru": "Использовать билет пропуска?",
+    "es": "¿Usar boleto de omisión?"
+  },
+  "SkipTicketConfirmDescription": {
+    "en": "Use 1 Skip Ticket to reduce this expedition by {0}.",
+    "zh-CN": "使用 1 张跳时券可将本次探险缩短 {0} 小时。",
+    "zh-TW": "使用 1 張跳時券可將本次探險縮短 {0} 小時。",
+    "ja": "スキップチケット1枚で、この遠征を{0}短縮します。",
+    "ru": "Используйте 1 билет пропуска, чтобы сократить эту экспедицию на {0}.",
+    "es": "Usa 1 boleto de omisión para reducir esta expedición en {0}."
+  },
+  "XNotEnough": {
+    "en": "You do not have enough {0}.",
+    "zh-CN": "您没有足够的{0}。",
+    "zh-TW": "您沒有足夠的{0}。",
+    "ja": "{0}が足りません。",
+    "ru": "Недостаточно: {0}.",
+    "es": "No tienes suficiente cantidad de {0}."
+  },
+  "RouletteDailySpinDesc": {
+    "en": "Receive {0} free spins every day at 00:00 UTC.",
+    "zh-CN": "每天 UTC 00:00 可获得 {0} 次免费转盘。",
+    "zh-TW": "每天 UTC 00:00 可獲得 {0} 次免費轉盤。",
+    "ja": "毎日UTC 00:00に、無料の抽選回数を{0}回獲得します。",
+    "ru": "Каждый день в 00:00 UTC вы получаете бесплатные вращения: {0}.",
+    "es": "Recibe {0} giros gratis cada día a las 00:00 UTC."
+  },
+  "RoulettePlayTimeSpinDesc": {
+    "en": "Receive 1 spin for every {0} hours of online play time. Up to {1} spins can be earned per day.",
+    "zh-CN": "每在线游玩 {0} 小时，可获得 1 次转盘机会，每日最多可获得 {1} 次。",
+    "zh-TW": "每在線遊玩 {0} 小時，可獲得 1 次轉盤機會，每日最多可獲得 {1} 次。",
+    "ja": "オンラインで{0}時間プレイするごとに、抽選回数を1回獲得します。1日につき最大{1}回まで獲得できます。",
+    "ru": "За каждые {0} ч игры онлайн вы получаете 1 вращение. Дневной предел полученных вращений: {1}.",
+    "es": "Recibe 1 giro por cada {0} horas de juego en línea. Puedes obtener hasta {1} giros al día."
+  },
+  "RouletteGrandPrizeDesc": {
+    "en": "Grand Prize Chance: {0}%. Each grand prize can only be claimed once per day.",
+    "zh-CN": "大奖出现概率为 {0}%，每个大奖每天只能获得一次。",
+    "zh-TW": "大獎出現機率為 {0}%，每個大獎每天只能獲得一次。",
+    "ja": "大当たりの確率：{0}%。各大当たりは、1日に1回だけ受け取れます。",
+    "ru": "Шанс главного приза: {0}%. Каждый главный приз можно получить только один раз в день.",
+    "es": "Probabilidad del premio mayor: {0}%. Cada premio mayor solo se puede reclamar una vez al día."
+  },
+  "RevealCastlePrompt": {
+    "en": "Do you want to spend {0} to reveal the castle area on your map?",
+    "zh-CN": "是否要花费 {0} 来显示地图上的城堡区域？",
+    "zh-TW": "是否要花費 {0} 來顯示地圖上的城堡區域？",
+    "ja": "{0}を支払って、マップ上の城のエリアを明らかにしますか？",
+    "ru": "Заплатить {0}, чтобы показать область замка на карте?",
+    "es": "¿Quieres gastar {0} para revelar la zona del castillo en tu mapa?"
+  },
+  "CastelRevealed": {
+    "en": "The castle area has been revealed on your map!",
+    "zh-CN": "地图上的城堡区域已显示！",
+    "zh-TW": "地圖上的城堡區域已顯示！",
+    "ja": "マップ上の城のエリアが明らかになりました！",
+    "ru": "Область замка показана на карте!",
+    "es": "¡Se ha revelado la zona del castillo en tu mapa!"
+  },
+  "StartTutorial": {
+    "en": "Start Tutorial",
+    "zh-CN": "开始教程",
+    "zh-TW": "開始教學",
+    "ja": "チュートリアルを開始",
+    "ru": "Начать обучение",
+    "es": "Iniciar tutorial"
+  },
+  "StartTutorialConfirm": {
+    "en": "Are you sure you want to start the tutorial? Your current progress will not be affected.",
+    "zh-CN": "确定要进入教程吗？当前游戏进度不会受到影响。",
+    "zh-TW": "確定要進入教學嗎？目前遊戲進度不會受到影響。",
+    "ja": "チュートリアルを開始しますか？現在の進行状況には影響しません。",
+    "ru": "Начать обучение? Ваш текущий прогресс не изменится.",
+    "es": "¿Seguro que quieres iniciar el tutorial? Tu progreso actual no se verá afectado."
+  },
+  "CanTravelEnter": {
+    "en": "Can enter only if your {0} Travel Level is above {1}.",
+    "zh-CN": "需要 {0} 移动等级高于 {1} 才能进入。",
+    "zh-TW": "需要 {0} 移動等級高於 {1} 才能進入。",
+    "ja": "{0}移動レベルが{1}より高い場合のみ入れます。",
+    "ru": "Для входа уровень перемещения «{0}» должен быть выше {1}.",
+    "es": "Solo puedes entrar si tu nivel de viaje por {0} es superior a {1}."
+  },
+  "PleaseUpdate": {
+    "en": "Please update the game to the latest version",
+    "zh-CN": "请将游戏更新至最新版本",
+    "zh-TW": "請將遊戲更新至最新版本",
+    "ja": "ゲームを最新バージョンに更新してください。",
+    "ru": "Обновите игру до последней версии.",
+    "es": "Actualiza el juego a la última versión"
+  },
+  "RewardsResetIn": {
+    "en": "Rewards reset in {0}",
+    "zh-CN": "奖励将在 {0} 后重置",
+    "zh-TW": "獎勵將在 {0} 後重置",
+    "ja": "報酬リセットまで：{0}",
+    "ru": "Сброс наград через {0}",
+    "es": "Las recompensas se reinician en {0}"
+  },
+  "GoddessGiftMessage": {
+    "en": "A reward is waiting for you!",
+    "zh-CN": "有一份奖励正在等待你领取！",
+    "zh-TW": "有一份獎勵正在等待你領取！",
+    "ja": "あなたへの報酬が待っています！",
+    "ru": "Вас ждёт награда!",
+    "es": "¡Te espera una recompensa!"
+  },
+  "PasswordResetEmailSent": {
+    "en": "Password reset email sent. Please check your inbox and spam or junk folder.",
+    "zh-CN": "密码重置邮件已发送。请检查您的收件箱以及垃圾邮件文件夹。",
+    "zh-TW": "密碼重設郵件已傳送。請檢查您的收件匣以及垃圾郵件資料夾。",
+    "ja": "パスワードリセット用のメールを送信しました。受信箱と迷惑メールフォルダを確認してください。",
+    "ru": "Письмо для сброса пароля отправлено. Проверьте входящие и папку спама.",
+    "es": "Se ha enviado el correo para restablecer tu contraseña. Revisa tu bandeja de entrada y la carpeta de correo no deseado."
+  },
+  "PasswordResetError": {
+    "en": "An error occurred: [{0}]. Please email aubjective2020@gmail.com for a manual password reset if the issue persists.",
+    "zh-CN": "发生错误：[{0}]。如果问题仍然存在，请发送电子邮件至 aubjective2020@gmail.com 申请手动重置密码。",
+    "zh-TW": "發生錯誤：[{0}]。如果問題仍然存在，請傳送電子郵件至 aubjective2020@gmail.com 申請手動重設密碼。",
+    "ja": "エラーが発生しました：[{0}]。問題が続く場合は、aubjective2020@gmail.comにメールでパスワードの手動リセットをご依頼ください。",
+    "ru": "Произошла ошибка: [{0}]. Если проблема не исчезнет, напишите на aubjective2020@gmail.com для ручного сброса пароля.",
+    "es": "Se produjo un error: [{0}]. Si el problema persiste, escribe a aubjective2020@gmail.com para restablecer tu contraseña manualmente."
+  },
+  "GrowthBalanceRule": {
+    "en": "Balance growth adds +{0} to {1}, {2}, {3} and {4} each level.",
+    "zh-CN": "平衡成长：每级使 {1}、{2}、{3} 和 {4} 各增加 +{0}。",
+    "zh-TW": "平衡成長：每級使 {1}、{2}、{3} 和 {4} 各增加 +{0}。",
+    "ja": "バランス型の成長では、レベルごとに{1}、{2}、{3}、{4}がそれぞれ+{0}されます。",
+    "ru": "Сбалансированный рост: каждый уровень показатели «{1}», «{2}», «{3}» и «{4}» получают по +{0}.",
+    "es": "El crecimiento equilibrado añade +{0} a {1}, {2}, {3} y {4} por nivel."
+  },
+  "GrowthFocusRule": {
+    "en": "Focus growth adds +{0} to this monster's strongest base stat ({1}) and +{2} to the other stats each level.",
+    "zh-CN": "专精成长：每级使该怪物基础数值最高的属性（{1}）增加 +{0}，其他属性各增加 +{2}。",
+    "zh-TW": "專精成長：每等級使此怪物基礎數值最高的屬性（{1}）增加 +{0}，其他屬性各增加 +{2}。",
+    "ja": "特化型の成長では、レベルごとに基本値が最も高い能力値（{1}）が+{0}され、ほかの能力値がそれぞれ+{2}されます。",
+    "ru": "Специализированный рост: каждый уровень самый высокий базовый показатель этого монстра ({1}) получает +{0}, а остальные по +{2}.",
+    "es": "El crecimiento especializado añade +{0} al atributo base más alto de este monstruo ({1}) y +{2} a los demás atributos por nivel."
+  },
+  "GrowthDualRule": {
+    "en": "Dual growth adds +{0} to this monster's two strongest base stats ({1}) and +{2} to the other stats each level.",
+    "zh-CN": "双修成长：每级使该怪物基础数值最高的两项属性（{1}）各增加 +{0}，其他属性各增加 +{2}。",
+    "zh-TW": "雙修成長：每等級使此怪物基礎數值最高的兩項屬性（{1}）各增加 +{0}，其他屬性各增加 +{2}。",
+    "ja": "二極型の成長では、レベルごとに基本値が最も高い2つの能力値（{1}）がそれぞれ+{0}され、ほかの能力値がそれぞれ+{2}されます。",
+    "ru": "Двойной рост: каждый уровень два самых высоких базовых показателя этого монстра ({1}) получают по +{0}, а остальные по +{2}.",
+    "es": "El crecimiento dual añade +{0} a los dos atributos base más altos de este monstruo ({1}) y +{2} a los demás atributos por nivel."
+  },
+  "GrowthLateRule": {
+    "en": "Late growth adds +1 to all stats on normal levels, then a larger +{0} bonus every {1} effective levels.",
+    "zh-CN": "后期成长：普通等级时所有属性 +1，每达到 {1} 个有效等级时，再获得较高的 +{0} 加成。",
+    "zh-TW": "後期成長：普通等級時所有屬性 +1，每達到 {1} 個有效等級時，再獲得較高的 +{0} 加成。",
+    "ja": "晩成型の成長では、通常のレベルで全能力値が+1され、実効レベル{1}ごとに、さらに大きな+{0}のボーナスを得ます。",
+    "ru": "Поздний рост: на обычных уровнях все характеристики получают +1, а каждые {1} эффективных уровней даётся более крупный бонус +{0}.",
+    "es": "El crecimiento tardío añade +1 a todos los atributos en los niveles normales, y una bonificación mayor de +{0} cada {1} niveles efectivos."
+  },
+  "GrowthGainNote": {
+    "en": "Gain values show how each stat increases when this growth type levels up.",
+    "zh-CN": "成长数值显示该成长类型升级时，各项属性的提升幅度。",
+    "zh-TW": "成長數值顯示此成長類型升級時，各項屬性的提升幅度。",
+    "ja": "成長値は、この成長タイプでレベルアップしたときの各能力値の上昇量を示します。",
+    "ru": "Значения роста показывают, насколько увеличивается каждая характеристика при повышении уровня с этим типом роста.",
+    "es": "Los valores de aumento muestran cuánto crece cada atributo al subir de nivel con este tipo de crecimiento."
+  },
+  "GrowthUpgradeEffectiveLevelRule": {
+    "en": "Each upgrade rank counts as +{0} effective levels for stat growth.",
+    "zh-CN": "每个强化阶级在属性成长计算中视为 +{0} 个有效等级。",
+    "zh-TW": "每個強化階級在屬性成長運算中視為 +{0} 個有效等級。",
+    "ja": "能力値の成長計算では、強化ランク1段階を実効レベル+{0}として扱います。",
+    "ru": "Каждый ранг улучшения считается как +{0} эффективных уровней при расчёте роста характеристик.",
+    "es": "Cada rango de mejora cuenta como +{0} niveles efectivos para el crecimiento de atributos."
+  },
+  "GrowthPreviewIncludesUpgrades": {
+    "en": "Preview stats include this monster's current upgrade rank.",
+    "zh-CN": "预览属性已包含该怪物当前的强化阶级。",
+    "zh-TW": "預覽屬性已包含該怪物目前的強化階級。",
+    "ja": "プレビューの能力値には、このモンスターの現在の強化ランクが含まれています。",
+    "ru": "Предварительные характеристики учитывают текущий ранг улучшения этого монстра.",
+    "es": "La vista previa de atributos incluye el rango de mejora actual de este monstruo."
+  },
+  "ConfirmExitAdventureOutcome": {
+    "en": "You still have unclaimed rewards. Leave anyway?",
+    "zh-CN": "你还有未领取的奖励，确定要离开吗？",
+    "zh-TW": "你還有未領取的獎勵，確定要離開嗎？",
+    "ja": "未受取の報酬があります。それでも退出しますか？",
+    "ru": "У вас есть неполученные награды. Всё равно выйти?",
+    "es": "Aún tienes recompensas sin reclamar. ¿Salir de todos modos?"
+  },
+  "GoogleAccountAlreadyExists": {
+    "en": "This Google email already has an account. Loading it will replace your local save data. Do you want to load this account?",
+    "zh-CN": "此 Google 邮箱已关联账号。加载后将覆盖当前本地存档，是否继续？",
+    "zh-TW": "此 Google 電子郵件已關聯帳號。載入後將覆蓋目前的本機存檔，是否繼續？",
+    "ja": "このGoogleメールアドレスには、すでにアカウントがあります。読み込むと端末内のセーブデータが置き換わります。このアカウントを読み込みますか？",
+    "ru": "Для этого адреса Google уже есть аккаунт. Его загрузка заменит локальные сохранения. Загрузить этот аккаунт?",
+    "es": "Este correo de Google ya tiene una cuenta. Al cargarla se reemplazarán tus datos guardados locales. ¿Quieres cargar esta cuenta?"
+  },
+  "GoogleAccountNotFound": {
+    "en": "No account was found for this Google email. Do you want to register a new account with it?",
+    "zh-CN": "未找到与此 Google 邮箱关联的账号。是否使用此邮箱注册新账号？",
+    "zh-TW": "找不到與此 Google 電子郵件關聯的帳號。是否使用此電子郵件註冊新帳號?",
+    "ja": "このGoogleメールアドレスに対応するアカウントがありません。このアドレスで新しいアカウントを登録しますか？",
+    "ru": "Аккаунт для этого адреса Google не найден. Зарегистрировать новый аккаунт с этим адресом?",
+    "es": "No se encontró ninguna cuenta asociada a este correo de Google. ¿Quieres registrar una cuenta nueva con él?"
+  },
+  "NoAvailableEXMaps": {
+    "en": "No Expedition Maps available. Win an adventure to get an Expedition Map.",
+    "zh-CN": "暂无可用的远征地图。成功完成一次冒险即可获得远征地图。",
+    "zh-TW": "暫無可用的遠征地圖。成功完成一次冒險即可獲得遠征地圖。",
+    "ja": "利用可能な遠征マップがありません。冒険をクリアすると、遠征マップを獲得できます。",
+    "ru": "Нет доступных карт экспедиций. Победите в приключении, чтобы получить карту экспедиции.",
+    "es": "No hay mapas de expedición disponibles. Completa una aventura con éxito para obtener uno."
+  },
+  "SaveWorldTimeOut": {
+    "en": "Complete Your Mandate Before Time Runs Out!",
+    "zh-CN": "在时间耗尽前完成你的使命！",
+    "zh-TW": "在時間耗盡前完成你的使命！",
+    "ja": "時間切れになる前に使命を果たそう！",
+    "ru": "Исполните поручение, пока время не истекло!",
+    "es": "¡Cumple tu mandato antes de que se acabe el tiempo!"
+  },
+  "CloudSyncConflict": {
+    "en": "The cloud data has newer progress than your local data. Choose Save to overwrite the cloud with your current local data, or Load to replace your local data with the newer cloud progress.",
+    "zh-CN": "云端存档的进度比本地存档更新。选择“保存”会用当前本地进度覆盖云端存档；选择“加载”则会用较新的云端进度替换本地存档。",
+    "zh-TW": "雲端存檔的進度比本地存檔更新。選擇「儲存」會用目前的本地進度覆蓋雲端存檔；選擇「載入」則會用較新的雲端進度取代本地存檔。",
+    "ja": "クラウドの進行状況が端末内のデータより新しくなっています。「クラウドに保存」を選ぶと現在の端末内データでクラウドを上書きし、「クラウドから読み込む」を選ぶと端末内データが新しいクラウドデータに置き換わります。",
+    "ru": "Прогресс в облаке новее локального. Выберите «Сохранить в облако», чтобы заменить облачные данные текущими локальными, или «Загрузить из облака», чтобы заменить локальные данные более новым облачным прогрессом.",
+    "es": "Los datos de la nube contienen un progreso más reciente que tus datos locales. Elige Guardar para sobrescribir la nube con tus datos locales actuales, o Cargar para reemplazar tus datos locales con el progreso más reciente de la nube."
+  },
+  "ConfirmExitDungeonArena": {
+    "en": "You still have unfinished events in this {0}. Are you sure you want to leave?\n",
+    "zh-CN": "这个{0}中还有未完成的事件。确定要离开吗?",
+    "zh-TW": "這個{0}中還有未完成的事件。確定要離開嗎？",
+    "ja": "この{0}には未完了のイベントがあります。退出しますか？\n",
+    "ru": "Здесь ещё есть незавершённые события ({0}). Выйти?\n",
+    "es": "Aún tienes eventos sin terminar en {0}. ¿Seguro que quieres salir?\n"
+  },
+  "CompleteToUnlock": {
+    "en": "Complete this map to unlock {0}",
+    "zh-CN": "完成此地图以解锁 {0}",
+    "zh-TW": "完成此地圖以解鎖 {0}",
+    "ja": "このマップをクリアして{0}を解放",
+    "ru": "Пройдите эту карту, чтобы открыть: {0}",
+    "es": "Completa este mapa para desbloquear {0}"
+  },
+  "MapUnlocked": {
+    "en": "{0} has been unlocked",
+    "zh-CN": "{0} 已解锁",
+    "zh-TW": "{0} 已解鎖",
+    "ja": "{0}を解放しました",
+    "ru": "Открыто: {0}",
+    "es": "Se ha desbloqueado {0}"
+  },
+  "SmallSoulGemDescr": {
+    "en": "A Small Soul Gem worth {0} Soul Gem(s).",
+    "zh-CN": "小型灵魂宝石，价值 {0} 个灵魂宝石。",
+    "zh-TW": "小型靈魂寶石，價值 {0} 個靈魂寶石。",
+    "ja": "魂の宝石{0}個分の価値がある、小さな魂の宝石です。",
+    "ru": "Малый самоцвет души. Ценность в самоцветах душ: {0}.",
+    "es": "Una gema de alma pequeña con un valor de {0} gema(s) de alma."
+  },
+  "LargeSoulGemDescr": {
+    "en": "A Large Soul Gem worth {0} Soul Gem(s).",
+    "zh-CN": "大型灵魂宝石，价值 {0} 个灵魂宝石。",
+    "zh-TW": "大型靈魂寶石，價值 {0} 個靈魂寶石。",
+    "ja": "魂の宝石{0}個分の価値がある、大きな魂の宝石です。",
+    "ru": "Большой самоцвет души. Ценность в самоцветах душ: {0}.",
+    "es": "Una gema de alma grande con un valor de {0} gema(s) de alma."
+  },
+  "PendingSoulGemsDescr": {
+    "en": "Pending Soul Gems become permanent after a successful Adventure and are lost if the Adventure fails.",
+    "zh-CN": "待结算灵魂宝石会在冒险成功后永久获得；若冒险失败，则会全部失去。",
+    "zh-TW": "待結算靈魂寶石會在冒險成功後永久獲得；若冒險失敗，則會全部失去。",
+    "ja": "未精算の魂の宝石は、冒険をクリアすると永久に獲得できます。冒険に失敗すると失われます。",
+    "ru": "Неучтённые самоцветы душ остаются навсегда после успешного приключения и теряются при неудаче.",
+    "es": "Las gemas de alma pendientes se conservan tras completar una aventura con éxito y se pierden si la aventura fracasa."
+  },
+  "SoulGemPickup": {
+    "en": "Found {0}. Added to Pending Soul Gems.",
+    "zh-CN": "发现了{0}，已加入待结算灵魂宝石。",
+    "zh-TW": "發現了{0}，已加入待結算靈魂寶石。",
+    "ja": "{0}を発見。未精算の魂の宝石に追加しました。",
+    "ru": "Найдено: {0}. Добавлено к неучтённым самоцветам душ.",
+    "es": "Has encontrado {0}. Se ha añadido a las gemas de alma pendientes."
+  },
+  "SoulGemsSecured": {
+    "en": "Adventure complete. Obtained {0} Soul Gems.",
+    "zh-CN": "冒险完成，获得 {0} 个灵魂宝石。",
+    "zh-TW": "冒險完成，獲得 {0} 個靈魂寶石。",
+    "ja": "冒険完了。魂の宝石を{0}個獲得しました。",
+    "ru": "Приключение завершено. Получено самоцветов душ: {0}.",
+    "es": "Aventura completada. Has obtenido {0} gemas de alma."
+  },
+  "SoulGemsLost": {
+    "en": "Adventure failed. Lost {0} Pending Soul Gems.",
+    "zh-CN": "冒险失败，失去 {0} 个待结算灵魂宝石。",
+    "zh-TW": "冒險失敗，失去 {0} 個待結算靈魂寶石。",
+    "ja": "冒険失敗。未精算の魂の宝石を{0}個失いました。",
+    "ru": "Приключение провалено. Потеряно неучтённых самоцветов душ: {0}.",
+    "es": "Aventura fallida. Has perdido {0} gemas de alma pendientes."
+  },
+  "SoulGemMapValue": {
+    "en": "Soul Gem value found: {0}/{1}",
+    "zh-CN": "已发现的灵魂宝石价值：{0}/{1}",
+    "zh-TW": "已發現的靈魂寶石價值：{0}/{1}",
+    "ja": "発見した魂の宝石の価値：{0}/{1}",
+    "ru": "Найденная ценность самоцветов душ: {0}/{1}",
+    "es": "Valor de gemas de alma encontrado: {0}/{1}"
+  },
+  "NotEnoughSoulGems": {
+    "en": "Not enough Soul Gems.",
+    "zh-CN": "灵魂宝石不足。",
+    "zh-TW": "靈魂寶石不足。",
+    "ja": "魂の宝石が足りません。",
+    "ru": "Недостаточно самоцветов душ.",
+    "es": "No tienes suficientes gemas de alma."
+  },
+  "SoulGemUpgradeConfirm": {
+    "en": "Spend {0} Soul Gems to upgrade {1} to Level {2}?",
+    "zh-CN": "消耗 {0} 个灵魂宝石，将{1}升级至等级 {2}？",
+    "zh-TW": "消耗 {0} 個靈魂寶石，將{1}升級至等級 {2}？",
+    "ja": "魂の宝石{0}個を使って、{1}をレベル{2}に強化しますか？",
+    "ru": "Потратить самоцветы душ ({0}), чтобы улучшить «{1}» до уровня {2}?",
+    "es": "¿Gastar {0} gemas de alma para mejorar {1} al nivel {2}?"
+  },
+  "SoulGemExchangeConfirm": {
+    "en": "Exchange {0} Soul Gems for {1} {2}?",
+    "zh-CN": "是否用 {0} 个灵魂宝石兑换 {1} 张{2}？",
+    "zh-TW": "是否用 {0} 個靈魂寶石兌換 {1} 張{2}？",
+    "ja": "魂の宝石{0}個を、{2}{1}個と交換しますか？",
+    "ru": "Обменять самоцветы душ ({0}) на «{2}» в количестве {1}?",
+    "es": "¿Intercambiar {0} gemas de alma por {1} {2}?"
+  },
+  "ResetUpgradeConfirm": {
+    "en": "Use {0} Reset Ticket to reset {1}? {2} Soul Gems spent on this tree will be refunded.",
+    "zh-CN": "是否消耗 {0} 张重置券来重置{1}？该升级树消耗的{2}灵魂宝石将被返还。",
+    "zh-TW": "是否消耗 {0} 張重置券來重置{1}？該升級樹消耗的{2}靈魂寶石將被返還。",
+    "ja": "リセットチケット{0}枚を使って、{1}をリセットしますか？このツリーに使った魂の宝石{2}個が返還されます。",
+    "ru": "Использовать билеты сброса ({0}), чтобы сбросить «{1}»? Потраченные на это дерево самоцветы душ ({2}) будут возвращены.",
+    "es": "¿Usar {0} boleto(s) de reinicio para restablecer {1}? Se devolverán {2} gemas de alma gastadas en este árbol."
+  },
+  "PhysicalPowerUpgradeDescr": {
+    "en": "Increases the possessed monster's Physical Attack by {0}.",
+    "zh-CN": "附身怪物的物理攻击力增加 {0}。",
+    "zh-TW": "附身怪物的物理攻擊力增加 {0}。",
+    "ja": "憑依中のモンスターの物理攻撃力を{0}増加させます。",
+    "ru": "Повышает Физическую атаку вселённого монстра на {0}.",
+    "es": "Aumenta el ataque físico del monstruo poseído en {0}."
+  },
+  "VictoryHealUpgradeDescr": {
+    "en": "After the possessed monster defeats enemies with an action, recover {0}% Max HP. Trigger limit per action: {1}.",
+    "zh-CN": "附身怪物通过一次行动击败敌人后，恢复 {0}% 最大生命值。每次行动触发上限：{1} 次。",
+    "zh-TW": "附身怪物透過一次行動擊敗敵人後，恢復 {0}% 最大生命值。每次行動觸發上限：{1} 次。",
+    "ja": "憑依中のモンスターが行動で敵を倒すと、体力最大値の{0}%を回復します。行動1回あたりの発動上限：{1}回。",
+    "ru": "После победы вселённого монстра над врагами за одно действие восстанавливает {0}% от максимума ХП. Предел срабатываний за действие: {1}.",
+    "es": "Cuando el monstruo poseído derrota enemigos con una acción, recupera un {0}% de sus PV máximos. Límite de activaciones por acción: {1}."
+  },
+  "EliteHunterUpgradeDescr": {
+    "en": "During Rare Encounter and Boss battles, the possessed monster gains {0}% Damage Amplification.",
+    "zh-CN": "在稀有遭遇和头目战斗中，附身怪物获得 {0}% 伤害增幅。",
+    "zh-TW": "在稀有遭遇和頭目戰鬥中，附身怪物獲得 {0}% 傷害增幅。",
+    "ja": "レアな遭遇とボス戦で、憑依中のモンスターのダメージ増幅率が{0}%増加します。",
+    "ru": "В редких встречах и боях с боссами вселённый монстр получает {0}% Усиления урона.",
+    "es": "Durante encuentros raros y batallas contra jefes, el monstruo poseído obtiene un {0}% de amplificación de daño."
+  },
+  "FinisherUpgradeDescr": {
+    "en": "When the possessed monster damages an enemy below {1}% HP, it gains {0}% Damage Amplification for that action.",
+    "zh-CN": "附身怪物对生命值低于 {1}% 的敌人造成伤害时，该次行动获得 {0}% 伤害增幅。",
+    "zh-TW": "附身怪物對生命值低於 {1}% 的敵人造成傷害時，該次行動獲得 {0}% 傷害增幅。",
+    "ja": "憑依中のモンスターが体力{1}%未満の敵にダメージを与えると、その行動のダメージ増幅率が{0}%増加します。",
+    "ru": "Когда вселённый монстр наносит урон врагу с ХП ниже {1}%, он получает {0}% Усиления урона для этого действия.",
+    "es": "Cuando el monstruo poseído inflige daño a un enemigo con menos del {1}% de PV, obtiene un {0}% de amplificación de daño para esa acción."
+  },
+  "BattleHardenedUpgradeDescr": {
+    "en": "After losing a battle, the possessed monster recovers to {0}% Max HP instead of {1} HP.",
+    "zh-CN": "战斗失败后，附身怪物恢复至 {0}% 最大生命值，而非 {1} 点生命值。",
+    "zh-TW": "戰鬥失敗後，附身怪物恢復至 {0}% 最大生命值，而非 {1} 點生命值。",
+    "ja": "戦闘敗北後、憑依中のモンスターの体力を、{1}ではなく体力最大値の{0}%まで回復します。",
+    "ru": "После поражения в бою ХП вселённого монстра восстанавливаются до {0}% от максимума вместо {1} ХП.",
+    "es": "Tras perder una batalla, el monstruo poseído recupera un {0}% de sus PV máximos en lugar de {1} PV."
+  },
+  "SoulGrowthUpgradeDescr": {
+    "en": "Increases Soul Maturity EXP gained through Adventures and Expeditions by {0}%.",
+    "zh-CN": "通过冒险与远征获得的灵魂成熟经验增加 {0}%。",
+    "zh-TW": "透過冒險與遠徵獲得的靈魂成熟經驗增加 {0}%。",
+    "ja": "冒険と遠征で獲得する魂の成熟度経験値が{0}%増加します。",
+    "ru": "Повышает получаемый в приключениях и экспедициях опыт зрелости души на {0}%.",
+    "es": "Aumenta en un {0}% la EXP de madurez del alma obtenida en aventuras y expediciones."
+  },
+  "MagicPowerUpgradeDescr": {
+    "en": "Increases the possessed monster's Magical Attack by {0}.",
+    "zh-CN": "附身怪物的魔法攻击力增加 {0}。",
+    "zh-TW": "附身怪物的魔法攻擊力增加 {0}。",
+    "ja": "憑依中のモンスターの魔法攻撃力を{0}増加させます。",
+    "ru": "Повышает Магическую атаку вселённого монстра на {0}.",
+    "es": "Aumenta el ataque mágico del monstruo poseído en {0}."
+  },
+  "VictoryManaUpgradeDescr": {
+    "en": "After the possessed monster defeats enemies with an action, recover {0} Mana. Trigger limit per action: {1}.",
+    "zh-CN": "附身怪物通过一次行动击败敌人后，恢复 {0} 马纳值。每次行动触发上限：{1} 次。",
+    "zh-TW": "附身怪物透過一次行動擊敗敵人後，恢復 {0} 馬納值。每次行動觸發上限：{1} 次。",
+    "ja": "憑依中のモンスターが行動で敵を倒すと、マナを{0}回復します。行動1回あたりの発動上限：{1}回。",
+    "ru": "После победы вселённого монстра над врагами за одно действие восстанавливает {0} маны. Предел срабатываний за действие: {1}.",
+    "es": "Cuando el monstruo poseído derrota enemigos con una acción, recupera {0} de maná. Límite de activaciones por acción: {1}."
+  },
+  "ManaBarrierUpgradeDescr": {
+    "en": "After spending at least {1} Mana in a single action, gain a Shield equal to {0}% Max HP. Cooldown: {2} seconds.",
+    "zh-CN": "一次行动消耗至少 {1} 点马纳值后，获得相当于 {0}% 最大生命值的护盾。冷却时间：{2} 秒。",
+    "zh-TW": "一次行動消耗至少 {1} 點馬納值後，獲得相當於 {0}% 最大生命值的護盾。冷卻時間：{2} 秒。",
+    "ja": "1回の行動でマナを{1}以上消費すると、体力最大値の{0}%に相当するシールドを得ます。クールダウン：{2}秒。",
+    "ru": "После расхода не менее {1} маны за одно действие даёт щит в размере {0}% от максимума ХП. Перезарядка: {2} с.",
+    "es": "Tras gastar al menos {1} de maná en una sola acción, obtiene un escudo equivalente al {0}% de sus PV máximos. Tiempo de reutilización: {2} segundos."
+  },
+  "OvercastUpgradeDescr": {
+    "en": "When the possessed monster uses a magical Skill at full Mana, it gains {0}% Damage Amplification for that action.",
+    "zh-CN": "附身怪物在马纳值全满时使用魔法技能，该次行动获得 {0}% 伤害增幅。",
+    "zh-TW": "附身怪物在馬納值全滿時使用魔法技能，該次行動獲得 {0}% 傷害增幅。",
+    "ja": "憑依中のモンスターがマナ満タンで魔法スキルを使うと、その行動のダメージ増幅率が{0}%増加します。",
+    "ru": "Когда вселённый монстр применяет магический навык при полной мане, он получает {0}% Усиления урона для этого действия.",
+    "es": "Cuando el monstruo poseído usa una habilidad mágica con el maná al máximo, obtiene un {0}% de amplificación de daño para esa acción."
+  },
+  "ArcaneReserveUpgradeDescr": {
+    "en": "At the start of battle, the possessed monster gains {0} Mana.",
+    "zh-CN": "战斗开始时，附身怪物获得 {0} 马纳值。",
+    "zh-TW": "戰鬥開始時，附身怪物獲得 {0} 馬納值。",
+    "ja": "戦闘開始時、憑依中のモンスターがマナを{0}得ます。",
+    "ru": "В начале боя вселённый монстр получает {0} маны.",
+    "es": "Al inicio de la batalla, el monstruo poseído obtiene {0} de maná."
+  },
+  "HealingPowerUpgradeDescr": {
+    "en": "Increases the possessed monster's Healing Power by {0}%.",
+    "zh-CN": "附身怪物的治疗率增加 {0}%。",
+    "zh-TW": "附身怪物的治療率增加 {0}%。",
+    "ja": "憑依中のモンスターの与回復倍率を{0}%増加させます。",
+    "ru": "Повышает Силу исцеления вселённого монстра на {0}%.",
+    "es": "Aumenta el poder de curación del monstruo poseído en un {0}%."
+  },
+  "BlessingCareUpgradeDescr": {
+    "en": "When the possessed monster applies a Buff to another monster, that target recovers {0}% Max HP. Trigger limit per target per action: {1}. Cooldown per target: {2} seconds.",
+    "zh-CN": "附身怪物为其他怪物施加增益时，使目标恢复 {0}% 最大生命值。每个目标每次行动触发上限：{1} 次。每个目标的冷却时间：{2} 秒。",
+    "zh-TW": "附身怪物為其他怪物施加增益時，使目標恢復 {0}% 最大生命值。每個目標每次行動觸發上限：{1} 次。每個目標的冷卻時間：{2} 秒。",
+    "ja": "憑依中のモンスターがほかのモンスターにバフを付与すると、対象の体力最大値の{0}%を回復します。行動1回・対象1体あたりの発動上限：{1}回。対象ごとのクールダウン：{2}秒。",
+    "ru": "Когда вселённый монстр накладывает бафф на другого монстра, цель восстанавливает {0}% от максимума ХП. Предел срабатываний на цель за действие: {1}. Перезарядка для каждой цели: {2} с.",
+    "es": "Cuando el monstruo poseído aplica un efecto beneficioso a otro monstruo, ese objetivo recupera un {0}% de sus PV máximos. Límite de activaciones por objetivo y acción: {1}. Tiempo de reutilización por objetivo: {2} segundos."
+  },
+  "EmergencyCareUpgradeDescr": {
+    "en": "When any enemy is defeated, heal the lowest-HP party monster for {0}% Max HP. Trigger limit per action: {1}.",
+    "zh-CN": "任意敌人被击败时，使生命值最低的队伍怪物恢复 {0}% 最大生命值。每次行动触发上限：{1} 次。",
+    "zh-TW": "任意敵人被擊敗時，使生命值最低的隊伍怪物恢復 {0}% 最大生命值。每次行動觸發上限：{1} 次。",
+    "ja": "敵が倒れると、パーティーで体力が最も低いモンスターが体力最大値の{0}%を回復します。行動1回あたりの発動上限：{1}回。",
+    "ru": "При победе над любым врагом исцеляет монстра группы с наименьшими ХП на {0}% от максимума ХП. Предел срабатываний за действие: {1}.",
+    "es": "Cuando se derrota a cualquier enemigo, cura al monstruo del grupo con menos PV en un {0}% de sus PV máximos. Límite de activaciones por acción: {1}."
+  },
+  "OverhealShieldUpgradeDescr": {
+    "en": "Converts {0}% of excess healing from the possessed monster into a Shield on the healed monster.",
+    "zh-CN": "将附身怪物产生的过量治疗中的 {0}% 转化为被治疗怪物的护盾。",
+    "zh-TW": "將附身怪物產生的過量治療中的 {0}% 轉化為被治療怪物的護盾。",
+    "ja": "憑依中のモンスターによる余剰回復の{0}%を、回復されたモンスターのシールドに変換します。",
+    "ru": "Преобразует {0}% избыточного исцеления от вселённого монстра в щит на исцелённом монстре.",
+    "es": "Convierte un {0}% de la curación excedente del monstruo poseído en un escudo para el monstruo curado."
+  },
+  "HealthyTeamUpgradeDescr": {
+    "en": "Other party monsters with at least {1}% HP gain {0}% Damage Amplification.",
+    "zh-CN": "其他生命值不低于 {1}% 的队伍怪物获得 {0}% 伤害增幅。",
+    "zh-TW": "其他生命值不低於 {1}% 的隊伍怪物獲得 {0}% 傷害增幅。",
+    "ja": "体力が{1}%以上あるほかのパーティーモンスターのダメージ増幅率が{0}%増加します。",
+    "ru": "Другие монстры группы с ХП не ниже {1}% получают {0}% Усиления урона.",
+    "es": "Los demás monstruos del grupo con al menos un {1}% de PV obtienen un {0}% de amplificación de daño."
+  },
+  "FortifyUpgradeDescr": {
+    "en": "Increases the possessed monster's Damage Mitigation by {0}%.",
+    "zh-CN": "附身怪物的伤害减轻增加 {0}%。",
+    "zh-TW": "附身怪物的傷害減輕增加 {0}%。",
+    "ja": "憑依中のモンスターのダメージ軽減率を{0}%増加させます。",
+    "ru": "Повышает Снижение урона вселённого монстра на {0}%.",
+    "es": "Aumenta la mitigación de daño del monstruo poseído en un {0}%."
+  },
+  "BodyguardUpgradeDescr": {
+    "en": "While the possessed monster is above {1}% HP, it redirects {0}% of damage taken by other party monsters to itself. Redirected damage cannot reduce it below {2} HP.",
+    "zh-CN": "附身怪物的生命值高于 {1}% 时，将其他队伍怪物所受伤害的 {0}% 转移给自身。转移伤害无法使其生命值降至 {2} 以下。",
+    "zh-TW": "附身怪物的生命值高於 {1}% 時，將其他隊伍怪物所受傷害的 {0}% 轉移給自身。轉移傷害無法使其生命值降至 {2} 以下。",
+    "ja": "憑依中のモンスターの体力が{1}%より高いとき、ほかのパーティーモンスターが受けるダメージの{0}%を引き受けます。引き受けたダメージでは、体力が{2}未満になりません。",
+    "ru": "Пока ХП вселённого монстра выше {1}%, он принимает на себя {0}% урона других монстров группы. Перенаправленный урон не может снизить его ХП ниже {2}.",
+    "es": "Mientras el monstruo poseído tenga más del {1}% de PV, recibe un {0}% del daño que sufrirían los demás monstruos del grupo. El daño redirigido no puede reducir sus PV por debajo de {2}."
+  },
+  "RallyUpgradeDescr": {
+    "en": "While the possessed monster is below {0}% HP, other party monsters gain {1}% Damage Amplification.",
+    "zh-CN": "当附身怪物的生命值低于 {0}% 时，其他队伍怪物获得 {1}% 伤害增幅。",
+    "zh-TW": "當附身怪物的生命值低於 {0}% 時，其他隊伍怪物獲得 {1}% 傷害增幅。",
+    "ja": "憑依中のモンスターの体力が{0}%未満のとき、ほかのパーティーモンスターのダメージ増幅率が{1}%増加します。",
+    "ru": "Пока ХП вселённого монстра ниже {0}%, другие монстры группы получают {1}% Усиления урона.",
+    "es": "Mientras el monstruo poseído tenga menos del {0}% de PV, los demás monstruos del grupo obtienen un {1}% de amplificación de daño."
+  },
+  "StandFirmUpgradeDescr": {
+    "en": "After losing at least {1}% Max HP within {2} seconds, recover {0}% Max HP. Cooldown: {3} seconds.",
+    "zh-CN": "在 {2} 秒内损失至少 {1}% 最大生命值后，恢复 {0}% 最大生命值。冷却时间：{3} 秒。",
+    "zh-TW": "在 {2} 秒內損失至少 {1}% 最大生命值後，恢復 {0}% 最大生命值。冷卻時間：{3} 秒。",
+    "ja": "{2}秒以内に体力最大値の{1}%以上を失うと、体力最大値の{0}%を回復します。クールダウン：{3}秒。",
+    "ru": "После потери не менее {1}% от максимума ХП за {2} с восстанавливает {0}% от максимума ХП. Перезарядка: {3} с.",
+    "es": "Tras perder al menos un {1}% de sus PV máximos en {2} segundos, recupera un {0}% de sus PV máximos. Tiempo de reutilización: {3} segundos."
+  },
+  "LastStandUpgradeDescr": {
+    "en": "When the possessed monster is the only living ally, it gains {0}% Damage Amplification and {0}% Damage Mitigation.",
+    "zh-CN": "附身怪物成为唯一存活的友方怪物时，获得 {0}% 伤害增幅与 {0}% 伤害减轻。",
+    "zh-TW": "附身怪物成為唯一存活的友方怪物時，獲得 {0}% 傷害增幅與 {0}% 傷害減輕。",
+    "ja": "憑依中のモンスターが唯一生存している味方になると、ダメージ増幅率とダメージ軽減率がそれぞれ{0}%増加します。",
+    "ru": "Когда вселённый монстр остаётся единственным живым союзником, он получает {0}% Усиления урона и {0}% Снижения урона.",
+    "es": "Cuando el monstruo poseído es el único aliado con vida, obtiene un {0}% de amplificación de daño y un {0}% de mitigación de daño."
+  },
+  "LongControlUpgradeDescr": {
+    "en": "Increases the duration of Debuffs and Status Debuffs applied by the possessed monster by {0}%.",
+    "zh-CN": "附身怪物施加的减益与异常状态持续时间增加 {0}%。",
+    "zh-TW": "附身怪物施加的減益與異常狀態持續時間增加 {0}%。",
+    "ja": "憑依中のモンスターが付与するデバフと状態異常の持続時間を{0}%延ばします。",
+    "ru": "Повышает длительность дебаффов и отрицательных состояний, накладываемых вселённым монстром, на {0}%.",
+    "es": "Aumenta en un {0}% la duración de los efectos perjudiciales y las alteraciones de estado perjudiciales aplicados por el monstruo poseído."
+  },
+  "WeakPointUpgradeDescr": {
+    "en": "Other party monsters gain {0}% Damage Amplification when damaging an enemy affected by the possessed monster's Debuff or Status Debuff.",
+    "zh-CN": "其他队伍怪物攻击受到附身怪物减益或异常状态影响的敌人时，获得 {0}% 伤害增幅。",
+    "zh-TW": "其他隊伍怪物攻擊受到附身怪物減益或異常狀態影響的敵人時，獲得 {0}% 傷害增幅。",
+    "ja": "憑依中のモンスターが付与したデバフか状態異常の影響を受けている敵にダメージを与えるとき、ほかのパーティーモンスターのダメージ増幅率が{0}%増加します。",
+    "ru": "Другие монстры группы получают {0}% Усиления урона при атаке врага под дебаффом или отрицательным состоянием от вселённого монстра.",
+    "es": "Los demás monstruos del grupo obtienen un {0}% de amplificación de daño al dañar a un enemigo afectado por un efecto perjudicial o una alteración de estado perjudicial del monstruo poseído."
+  },
+  "ChainEffectUpgradeDescr": {
+    "en": "A single-target Debuff or Status Debuff applied by the possessed monster has a {0}% chance to copy to up to {1} other enemy target(s).",
+    "zh-CN": "附身怪物施加的单体减益或异常状态有 {0}% 几率复制到最多 {1} 名其他敌人。",
+    "zh-TW": "附身怪物施加的單體減益或異常狀態有 {0}% 機率複製到最多 {1} 名其他敵人。",
+    "ja": "憑依中のモンスターが付与した単体デバフか状態異常が、{0}%の確率で最大{1}体のほかの敵にも複製されます。",
+    "ru": "Одиночный дебафф или отрицательное состояние от вселённого монстра с вероятностью {0}% копируется на других врагов, до {1} целей.",
+    "es": "Un efecto perjudicial o una alteración de estado perjudicial de objetivo único aplicado por el monstruo poseído tiene un {0}% de probabilidad de propagarse a hasta {1} objetivo(s) enemigo(s) adicionales."
+  },
+  "SuppressionUpgradeDescr": {
+    "en": "Enemies affected by the possessed monster's Debuff or Status Debuff have {0}% lower Damage Amplification. Multiple effects do not stack this reduction.",
+    "zh-CN": "受到附身怪物减益或异常状态影响的敌人，其伤害增幅降低 {0}%。多个效果不会叠加此减幅。",
+    "zh-TW": "受到附身怪物減益或異常狀態影響的敵人，其傷害增幅降低 {0}%。多個效果不會疊加此減幅。",
+    "ja": "憑依中のモンスターが付与したデバフか状態異常の影響を受けている敵のダメージ増幅率が{0}%低下します。複数の効果によるこの低下は重複しません。",
+    "ru": "У врагов под дебаффом или отрицательным состоянием от вселённого монстра Усиление урона снижается на {0}%. Несколько эффектов не складывают это снижение.",
+    "es": "Los enemigos afectados por un efecto perjudicial o una alteración de estado perjudicial del monstruo poseído tienen un {0}% menos de amplificación de daño. Esta reducción no se acumula con varios efectos."
+  },
+  "DelayUpgradeDescr": {
+    "en": "When the possessed monster applies a Debuff or Status Debuff, the enemy loses {0} Mana. Cooldown: {1} seconds.",
+    "zh-CN": "附身怪物施加减益或异常状态时，使敌人失去 {0} 马纳值。冷却时间：{1} 秒。",
+    "zh-TW": "附身怪物施加減益或異常狀態時，使敵人失去 {0} 馬納值。冷卻時間：{1} 秒。",
+    "ja": "憑依中のモンスターがデバフか状態異常を付与すると、敵のマナが{0}減少します。クールダウン：{1}秒。",
+    "ru": "При наложении дебаффа или отрицательного состояния вселённым монстром враг теряет {0} маны. Перезарядка: {1} с.",
+    "es": "Cuando el monstruo poseído aplica un efecto perjudicial o una alteración de estado perjudicial, el enemigo pierde {0} de maná. Tiempo de reutilización: {1} segundos."
+  },
+  "AdaptableUpgradeDescr": {
+    "en": "Increases the possessed monster's Damage Amplification and Healing Affinity by {0}%.",
+    "zh-CN": "附身怪物的伤害增幅与回复率增加 {0}%。",
+    "zh-TW": "附身怪物的傷害增幅與回覆率增加 {0}%。",
+    "ja": "憑依中のモンスターのダメージ増幅率と被回復倍率をそれぞれ{0}%増加させます。",
+    "ru": "Повышает Усиление урона и Эффективность получаемого исцеления вселённого монстра на {0}%.",
+    "es": "Aumenta la amplificación de daño y la afinidad de curación del monstruo poseído en un {0}%."
+  },
+  "BargainUpgradeDescr": {
+    "en": "Reduces merchant purchase prices in the Adventure world by {0}%. Selling prices are unchanged.",
+    "zh-CN": "冒险世界中的商人购买价格降低 {0}%。出售价格不变。",
+    "zh-TW": "冒險世界中的商人購買價格降低 {0}%。出售價格不變。",
+    "ja": "冒険世界での商人からの購入価格を{0}%下げます。売却価格は変わりません。",
+    "ru": "Снижает цены покупки у торговцев в мире приключения на {0}%. Цены продажи не меняются.",
+    "es": "Reduce los precios de compra de los mercaderes del mundo de aventura en un {0}%. Los precios de venta no cambian."
+  },
+  "QuickLearnerUpgradeDescr": {
+    "en": "Increases the possessed monster's Experience Boost by {0}%.",
+    "zh-CN": "附身怪物的经验加成增加 {0}%。",
+    "zh-TW": "附身怪物的經驗加成增加 {0}%。",
+    "ja": "憑依中のモンスターの経験値ボーナスを{0}%増加させます。",
+    "ru": "Повышает бонус опыта вселённого монстра на {0}%.",
+    "es": "Aumenta la bonificación de experiencia del monstruo poseído en un {0}%."
+  },
+  "AllRounderUpgradeDescr": {
+    "en": "Adds {0} percentage points to all party-stat checks in trap encounters.",
+    "zh-CN": "陷阱遭遇中的所有队伍属性检定增加 {0} 个百分点。",
+    "zh-TW": "陷阱遭遇中的所有隊伍屬性檢定增加 {0} 個百分點。",
+    "ja": "罠との遭遇時、パーティーのすべての能力値判定に{0}パーセントポイント加算します。",
+    "ru": "Добавляет {0} процентных пунктов ко всем проверкам характеристик группы при встрече с ловушкой.",
+    "es": "Añade {0} puntos porcentuales a todas las pruebas de atributos del grupo en encuentros con trampas."
+  },
+  "FerocityUpgradeDescr": {
+    "en": "Increases the possessed monster's Damage Amplification by {0}%.",
+    "zh-CN": "附身怪物的伤害增幅增加 {0}%。",
+    "zh-TW": "附身怪物的傷害增幅增加 {0}%。",
+    "ja": "憑依中のモンスターのダメージ増幅率を{0}%増加させます。",
+    "ru": "Повышает Усиление урона вселённого монстра на {0}%.",
+    "es": "Aumenta la amplificación de daño del monstruo poseído en un {0}%."
+  },
+  "VigorUpgradeDescr": {
+    "en": "Increases the possessed monster's Max HP by {0}%.",
+    "zh-CN": "附身怪物的最大生命值增加 {0}%。",
+    "zh-TW": "附身怪物的最大生命值增加 {0}%。",
+    "ja": "憑依中のモンスターの体力最大値を{0}%増加させます。",
+    "ru": "Повышает Максимум ХП вселённого монстра на {0}%.",
+    "es": "Aumenta los PV máximos del monstruo poseído en un {0}%."
+  },
+  "ForagerUpgradeDescr": {
+    "en": "Terrain Loots have a {0}% chance to grant {1} additional material(s) from the same Loot pool.",
+    "zh-CN": "地形战利品有 {0}% 几率额外获得 {1} 份来自相同战利品池的材料。",
+    "zh-TW": "地形戰利品有 {0}% 機率額外獲得 {1} 份來自相同戰利品池的材料。",
+    "ja": "地形の戦利品から、{0}%の確率で同じ戦利品プールの素材を追加で{1}個獲得します。",
+    "ru": "Добыча местности с вероятностью {0}% даёт дополнительные материалы ({1}) из того же пула добычи.",
+    "es": "El botín del terreno tiene un {0}% de probabilidad de otorgar {1} material(es) adicional(es) de la misma reserva de botín."
+  },
+  "InstinctUpgradeDescr": {
+    "en": "Adds {0} percentage points when choosing Strength or Agility in a trap encounter.",
+    "zh-CN": "陷阱遭遇中选择力量或敏捷时增加 {0} 个百分点。",
+    "zh-TW": "陷阱遭遇中選擇力量或敏捷時增加 {0} 個百分點。",
+    "ja": "罠との遭遇で筋力または敏捷を選ぶと、{0}パーセントポイント加算します。",
+    "ru": "Добавляет {0} процентных пунктов при выборе Силы или Ловкости во встрече с ловушкой.",
+    "es": "Añade {0} puntos porcentuales al elegir fuerza o agilidad en un encuentro con trampas."
+  },
+  "ManaFlowUpgradeDescr": {
+    "en": "Increases the possessed monster's Mana Generation Speed by {0}%.",
+    "zh-CN": "附身怪物的马纳恢复速度增加 {0}%。",
+    "zh-TW": "附身怪物的馬納恢復速度增加 {0}%。",
+    "ja": "憑依中のモンスターのマナ回復速度を{0}%増加させます。",
+    "ru": "Повышает Скорость восстановления маны вселённого монстра на {0}%.",
+    "es": "Aumenta la velocidad de generación de maná del monstruo poseído en un {0}%."
+  },
+  "SpiritCareUpgradeDescr": {
+    "en": "Increases the possessed monster's Healing Affinity by {0}%.",
+    "zh-CN": "附身怪物的回复率增加 {0}%。",
+    "zh-TW": "附身怪物的回覆率增加 {0}%。",
+    "ja": "憑依中のモンスターの被回復倍率を{0}%増加させます。",
+    "ru": "Повышает Эффективность получаемого исцеления вселённого монстра на {0}%.",
+    "es": "Aumenta la afinidad de curación del monstruo poseído en un {0}%."
+  },
+  "ElementBondUpgradeDescr": {
+    "en": "Increases all Element Affinities of the possessed monster by {0}%.",
+    "zh-CN": "附身怪物的所有元素亲和增加 {0}%。",
+    "zh-TW": "附身怪物的所有元素親和增加 {0}%。",
+    "ja": "憑依中のモンスターの全元素親和性を{0}%増加させます。",
+    "ru": "Повышает все стихийные сродства вселённого монстра на {0}%.",
+    "es": "Aumenta todas las afinidades elementales del monstruo poseído en un {0}%."
+  },
+  "SixthSenseUpgradeDescr": {
+    "en": "Adds {0} percentage points when choosing Intelligence in a trap encounter. At Level {1}, Prayer failure is reduced by {2} die result(s).",
+    "zh-CN": "陷阱遭遇中选择智力时增加 {0} 个百分点。达到等级 {1} 后，祈祷失败范围减少 {2} 个骰面结果。",
+    "zh-TW": "陷阱遭遇中選擇智力時增加 {0} 個百分點。達到等級 {1} 後，祈禱失敗範圍減少 {2} 個骰面結果。",
+    "ja": "罠との遭遇で知力を選ぶと、{0}パーセントポイント加算します。レベル{1}では、祈りが失敗する出目の数が{2}個減ります。",
+    "ru": "Добавляет {0} процентных пунктов при выборе Интеллекта во встрече с ловушкой. На уровне {1} число результатов кубика, при которых молитва неудачна, уменьшается на {2}.",
+    "es": "Añade {0} puntos porcentuales al elegir inteligencia en un encuentro con trampas. En el nivel {1}, se reduce el fallo de la oración en {2} resultado(s) del dado."
+  },
+  "ReinforcedUpgradeDescr": {
+    "en": "Increases the possessed monster's Physical Defense and Magical Defense by {0}%.",
+    "zh-CN": "附身怪物的物理防御力与魔法防御力增加 {0}%。",
+    "zh-TW": "附身怪物的物理防禦力與魔法防禦力增加 {0}%。",
+    "ja": "憑依中のモンスターの物理防御力と魔法防御力をそれぞれ{0}%増加させます。",
+    "ru": "Повышает Физическую и Магическую защиту вселённого монстра на {0}%.",
+    "es": "Aumenta la defensa física y la defensa mágica del monstruo poseído en un {0}%."
+  },
+  "BarrierUpgradeDescr": {
+    "en": "Increases Shields generated and received by the possessed monster by {0}%.",
+    "zh-CN": "附身怪物生成与获得的护盾增加 {0}%。",
+    "zh-TW": "附身怪物生成與獲得的護盾增加 {0}%。",
+    "ja": "憑依中のモンスターが生成・獲得するシールドを{0}%増加させます。",
+    "ru": "Увеличивает создаваемые и получаемые вселённым монстром щиты на {0}%.",
+    "es": "Aumenta los escudos generados y recibidos por el monstruo poseído en un {0}%."
+  },
+  "EfficientCraftingUpgradeDescr": {
+    "en": "Reduces Coin costs for Crafting and Forging in Adventures by {0}%. Required materials and Cooking costs are unchanged.",
+    "zh-CN": "冒险中的制作与锻造金币费用降低 {0}%。所需材料与烹饪费用不变。",
+    "zh-TW": "冒險中的製作與鍛造金幣費用降低 {0}%。所需材料與烹飪費用不變。",
+    "ja": "冒険中の製作と鍛造に必要なコインを{0}%減らします。必要素材と調理費用は変わりません。",
+    "ru": "Снижает стоимость изготовления и ковки в приключениях в монетах на {0}%. Необходимые материалы и стоимость приготовления еды не меняются.",
+    "es": "Reduce el costo en monedas de fabricación y forja durante las aventuras en un {0}%. Los materiales necesarios y los costos de cocina no cambian."
+  },
+  "StabilityUpgradeDescr": {
+    "en": "Increases the possessed monster's Status Resistance by {0}%.",
+    "zh-CN": "附身怪物的状态抗性增加 {0}%。",
+    "zh-TW": "附身怪物的狀態抗性增加 {0}%。",
+    "ja": "憑依中のモンスターの状態異常耐性を{0}%増加させます。",
+    "ru": "Повышает Сопротивление состояниям вселённого монстра на {0}%.",
+    "es": "Aumenta la resistencia a estados alterados del monstruo poseído en un {0}%."
+  },
+  "ResetTokenDescr": {
+    "en": "Use {0} Soul Reset Ticket to reset a Soul Gem upgrade tree and refund {1}% of the Soul Gems spent.",
+    "zh-CN": "消耗 {0} 张重置券，重置灵魂宝石升级树并返还已消耗灵魂宝石的 {1}%。",
+    "zh-TW": "消耗 {0} 張重置券，重置靈魂寶石升級樹並返還已消耗靈魂寶石的 {1}%。",
+    "ja": "魂リセットチケット{0}枚を使い、魂の宝石の強化ツリーをリセットして、使用した魂の宝石の{1}%を返還します。",
+    "ru": "Используйте билеты сброса души ({0}), чтобы сбросить дерево улучшений за самоцветы душ и вернуть {1}% потраченных самоцветов.",
+    "es": "Usa {0} boleto(s) de reinicio de alma para restablecer un árbol de mejoras de gemas de alma y recuperar el {1}% de las gemas gastadas."
+  },
+  "MapRerollTicketDescr": {
+    "en": "Consumes 1 ticket to reroll all unstarted maps at an unlocked grade of your choice. Active adventures are kept.",
+    "zh-CN": "消耗 1 张重骰券，重骰所选已解锁等级的所有未开始地图。进行中的冒险不受影响。",
+    "zh-TW": "消耗 1 張重骰券，重骰所選已解鎖等級的所有未開始地圖。進行中的冒險不受影響。",
+    "ja": "チケット1枚を消費し、選んだ解放済み等級の未開始マップをすべて更新します。進行中の冒険は残ります。",
+    "ru": "Расходует 1 билет, чтобы обновить все неначатые карты выбранного открытого ранга. Текущие приключения сохраняются.",
+    "es": "Consume 1 boleto para renovar todos los mapas sin iniciar de un rango desbloqueado que elijas. Se conservan las aventuras activas."
+  },
+  "UpgradeValueProgress": {
+    "en": "{0} → {1}",
+    "zh-CN": "{0} → {1}",
+    "zh-TW": "{0} → {1}",
+    "ja": "{0} → {1}",
+    "ru": "{0} → {1}",
+    "es": "{0} → {1}"
+  },
+  "SpecialEffectDescr": {
+    "en": "Special effect with unique properties. Check the item details for more information.",
+    "zh-CN": "具有独特特性的特殊效果。请查看物品详情以了解更多信息。",
+    "zh-TW": "具有獨特特性的特殊效果。請查看物品詳情以瞭解更多資訊。",
+    "ja": "独自の特性を持つ特殊効果。詳しくはアイテムの詳細を確認してください。",
+    "ru": "Особый эффект с уникальными свойствами. Подробности смотрите в описании предмета.",
+    "es": "Efecto especial con propiedades únicas. Consulta los detalles del objeto para más información."
+  },
+  "BattleItemPrepared": {
+    "en": "Brought {0} to battle",
+    "zh-CN": "携带 {0} 进入战斗",
+    "zh-TW": "攜帶 {0} 進入戰鬥",
+    "ja": "{0}を戦闘に持ち込みました",
+    "ru": "Взято в бой: {0}",
+    "es": "Has llevado {0} a la batalla"
+  },
+  "IAPValidationFailed": {
+    "en": "Purchase validation failed. Please try again through the official store.",
+    "zh-CN": "购买验证失败。请通过官方商店重试。",
+    "zh-TW": "購買驗證失敗。請透過官方商店重試。",
+    "ja": "購入の検証に失敗しました。公式ストアからもう一度お試しください。",
+    "ru": "Не удалось подтвердить покупку. Повторите попытку через официальный магазин.",
+    "es": "No se pudo validar la compra. Inténtalo de nuevo a través de la tienda oficial."
+  },
+  "AntiCheatGoddessIAPLocked": {
+    "en": "Goddess of Reincarnation: I found a false tribute among your purchases. This soul is sealed. If this is a mistake, contact {0}.",
+    "zh-CN": "转生女神：我在你的购买记录中发现了虚假的贡品。此灵魂已被封印。如有误判，请联系 {0}。",
+    "zh-TW": "轉生女神：我在你的購買紀錄中發現了虛假的貢品。此靈魂已被封印。如有誤判，請聯絡 {0}。",
+    "ja": "転生の女神：あなたの購入の中に、偽りの供物を見つけました。この魂は封印します。誤判定の場合は、{0}までお問い合わせください。",
+    "ru": "Богиня перерождения: Среди ваших покупок я нашла ложное подношение. Эта душа запечатана. Если это ошибка, свяжитесь с {0}.",
+    "es": "Diosa de la reencarnación: He encontrado una ofrenda falsa entre tus compras. Esta alma queda sellada. Si se trata de un error, contacta con {0}."
+  },
+  "MapRerollChooseOption": {
+    "en": "Random reroll, or use 1 Map Reroll Ticket to choose an unlocked Grade. (x{0})",
+    "zh-CN": "随机重骰，或消耗 1 张重骰券选择已解锁的地图等级。（x{0}）",
+    "zh-TW": "隨機重骰，或消耗 1 張重骰券選擇已解鎖的地圖等級。（x{0}）",
+    "ja": "ランダムに更新するか、マップ更新チケット1枚で解放済みの等級を選びます。（x{0}）",
+    "ru": "Обновите случайно или используйте 1 билет обновления карты, чтобы выбрать открытый ранг. (x{0})",
+    "es": "Renovación aleatoria, o usa 1 boleto de renovación de mapa para elegir un rango desbloqueado. (x{0})"
+  },
+  "FindInArea": {
+    "en": "Find {0} in area {1}.",
+    "zh-CN": "在区域{1}找到{0}。",
+    "zh-TW": "在區域{1}找到{0}。",
+    "ja": "エリア{1}で{0}を見つける。",
+    "ru": "Найдите «{0}» в области {1}.",
+    "es": "Encuentra {0} en el área {1}."
+  }
+}
