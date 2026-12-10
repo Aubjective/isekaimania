@@ -27,7 +27,19 @@ async function loadGzipJson(path, fallback) {
 
 function enemyTeamText(key) {
     const row = wiki.enemyTeamLocalisation.get(key) || {};
-    return row[wiki.locale] || row.en || key;
+    if (row[wiki.locale]) return row[wiki.locale];
+    if (wiki.locale === 'en') return row.en || key;
+    const team = wiki.enemyTeams.find(entry => entry[1] === key);
+    const members = Array.isArray(team?.[2]) ? team[2].map(enemy => enemy[1]).filter(Boolean) : [];
+    const first = members[0];
+    // Only derive titles for verified single-species generic teams, not named encounters.
+    if (first && members.every(member => member === first) &&
+        (key === first || key === `${members.length} ${first}` ||
+         (key === '2 Slimes' && first === 'Slime' && members.length === 2))) {
+        const name = monsterText(first);
+        return key === first ? name : `${members.length} ${name}`;
+    }
+    return row.en || key;
 }
 
 function monsterByKey(key) {
