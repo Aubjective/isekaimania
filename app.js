@@ -58,7 +58,7 @@ function jobLink(jobKey) {
 function renderTravelLevel(travel = {}) {
     return ['Land', 'Forest', 'Mountain', 'Sea', 'Hot', 'Cold']
         .filter(key => travel[key] !== undefined)
-        .map(key => `<span class="travel-ref" data-travel-key="${escapeHtml(key)}">${escapeHtml(key)}-${escapeHtml(travel[key])}</span>`)
+        .map(key => `<span class="travel-ref" data-travel-key="${escapeHtml(key)}">${escapeHtml(ui(key, key))}-${escapeHtml(travel[key])}</span>`)
         .join('<span class="travel-separator"> · </span>');
 }
 function renderCharacterImage(character, name, detail = false) {
@@ -138,7 +138,7 @@ function renderHome() {
 
 function characterSearchText(character) {
     const key = character.CharacterKey;
-    return [key, characterText(key, 'Name'), character.Gender, character.Faction, character.Role, character.TraitKey1, character.TraitKey2, character.TraitKey3, characterText(key, 'Time'), characterText(key, 'Background')].filter(Boolean).join(' ').toLowerCase();
+    return [key, characterText(key, 'Name'), character.Gender, ui(character.Gender), character.Faction, ui(character.Faction), character.Role, ui(character.Role), character.TraitKey1, character.TraitKey2, character.TraitKey3, characterText(key, 'Time'), characterText(key, 'Background')].filter(Boolean).join(' ').toLowerCase();
 }
 function renderCharacters() {
     const cards = wiki.characters.map(character => {
@@ -146,9 +146,9 @@ function renderCharacters() {
         const name = characterText(key, 'Name');
         const previewInfo = [
             infoRow(ui('character', 'Character'), escapeHtml(name), 'entity-primary-row'),
-            infoRow(ui('gender', 'Gender'), escapeHtml(character.Gender || '')),
-            infoRow(ui('faction', 'Faction'), escapeHtml(character.Faction || '')),
-            infoRow(ui('role', 'Role'), escapeHtml(character.Role || ''))
+            infoRow(ui('gender', 'Gender'), escapeHtml(ui(character.Gender, character.Gender || ''))),
+            infoRow(ui('faction', 'Faction'), escapeHtml(ui(character.Faction, character.Faction || ''))),
+            infoRow(ui('role', 'Role'), escapeHtml(ui(character.Role, character.Role || '')))
         ].join('');
         return `<article class="card character-card entity-list-card" data-key="${escapeHtml(key)}" data-search="${escapeHtml(characterSearchText(character))}" onclick="loadCharacterDetail(this.dataset.key)">${renderCharacterImage(character, name)}<div class="info-list list-info">${previewInfo}</div></article>`;
     }).join('');
@@ -164,9 +164,9 @@ function loadCharacterDetail(key, fromRoute = false) {
     const background = characterText(key, 'Background');
     const basicInfo = [
         infoRow(ui('character', 'Character'), escapeHtml(name)),
-        infoRow(ui('gender', 'Gender'), escapeHtml(character.Gender || '')),
-        infoRow(ui('faction', 'Faction'), escapeHtml(character.Faction || '')),
-        infoRow(ui('role', 'Role'), escapeHtml(character.Role || '')),
+        infoRow(ui('gender', 'Gender'), escapeHtml(ui(character.Gender, character.Gender || ''))),
+        infoRow(ui('faction', 'Faction'), escapeHtml(ui(character.Faction, character.Faction || ''))),
+        infoRow(ui('role', 'Role'), escapeHtml(ui(character.Role, character.Role || ''))),
         infoRow(ui('trait1', 'Trait 1'), traitLink(character.TraitKey1)),
         infoRow(ui('trait2', 'Trait 2'), traitLink(character.TraitKey2)),
         infoRow(ui('trait3', 'Trait 3'), traitLink(character.TraitKey3)),
