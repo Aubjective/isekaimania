@@ -207,5 +207,24 @@
       "Cold": 0
     },
     "SpriteKey": "Cindy Becker"
+  },
+  {
+    "ID": 12,
+    "CharacterKey": "Owen Mercer",
+    "Gender": "Male",
+    "Faction": "Hero",
+    "Role": "Combatant",
+    "TraitKey1": "Muscular",
+    "TraitKey2": "Impulsive",
+    "TraitKey3": "Grinder",
+    "TravelLevel": {
+      "Land": 2,
+      "Forest": 0,
+      "Mountain": 0,
+      "Sea": 1,
+      "Hot": 0,
+      "Cold": 0
+    },
+    "SpriteKey": "Owen Mercer"
   }
 ]
