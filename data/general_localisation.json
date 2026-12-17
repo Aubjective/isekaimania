@@ -5620,118 +5620,135 @@
     "zh-CN": "最低",
     "zh-TW": "最低",
     "ja": "最低",
-    "ru": "Минимальный"
+    "ru": "Минимальный",
+    "es": "Mínimo"
   },
   "Median": {
     "en": "Median",
     "zh-CN": "中间",
     "zh-TW": "中間",
     "ja": "中間",
-    "ru": "Срединный"
+    "ru": "Срединный",
+    "es": "Medio"
   },
   "Maximum": {
     "en": "Maximum",
     "zh-CN": "最高",
     "zh-TW": "最高",
     "ja": "最高",
-    "ru": "Максимальный"
+    "ru": "Максимальный",
+    "es": "Máximo"
   },
   "Random": {
     "en": "Random",
     "zh-CN": "随机",
     "zh-TW": "隨機",
     "ja": "ランダム",
-    "ru": "Случайный"
+    "ru": "Случайный",
+    "es": "Aleatorio"
   },
   "Elite": {
     "en": "Elite",
     "zh-CN": "精英",
     "zh-TW": "精英",
     "ja": "エリート",
-    "ru": "Элитный"
+    "ru": "Элитный",
+    "es": "Élite"
   },
   "Boss": {
     "en": "Boss",
     "zh-CN": "首领",
     "zh-TW": "首領",
     "ja": "ボス",
-    "ru": "Босс"
+    "ru": "Босс",
+    "es": "Jefe"
   },
   "Low": {
     "en": "Low",
     "zh-CN": "低阶",
     "zh-TW": "低階",
     "ja": "初級",
-    "ru": "Низкий"
+    "ru": "Низкий",
+    "es": "Bajo"
   },
   "Medium": {
     "en": "Medium",
     "zh-CN": "中阶",
     "zh-TW": "中階",
     "ja": "中級",
-    "ru": "Средний"
+    "ru": "Средний",
+    "es": "Medio"
   },
   "High": {
     "en": "High",
     "zh-CN": "高阶",
     "zh-TW": "高階",
     "ja": "上級",
-    "ru": "Высокий"
+    "ru": "Высокий",
+    "es": "Alto"
   },
   "Master": {
     "en": "Master",
     "zh-CN": "大师",
     "zh-TW": "大師",
     "ja": "達人",
-    "ru": "Мастер"
+    "ru": "Мастер",
+    "es": "Maestro"
   },
   "UseAtAll": {
     "en": "All",
     "zh-CN": "全天",
     "zh-TW": "全天",
     "ja": "終日",
-    "ru": "В любое время"
+    "ru": "В любое время",
+    "es": "Todos"
   },
   "UseAtDay": {
     "en": "Day",
     "zh-CN": "白天",
     "zh-TW": "白天",
     "ja": "昼間",
-    "ru": "Днём"
+    "ru": "Днём",
+    "es": "Día"
   },
   "Hero": {
     "en": "Hero",
     "zh-CN": "勇者",
     "zh-TW": "勇者",
     "ja": "勇者",
-    "ru": "Герой"
+    "ru": "Герой",
+    "es": "Héroe"
   },
   "HeroResidentialDemonDungeon": {
     "en": "Hero: Residential / Demon: Dungeon",
     "zh-CN": "勇者: 住宅区 / 魔族: 地牢",
     "zh-TW": "勇者: 住宅區 / 魔族: 地牢",
     "ja": "勇者: 居住区 / 魔族: ダンジョン",
-    "ru": "Герой: Жилая зона / Демон: Подземелье"
+    "ru": "Герой: Жилая зона / Демон: Подземелье",
+    "es": "Héroe: residencial / demonio: mazmorra"
   },
   "DemonResidentialHeroDungeon": {
     "en": "Demon: Residential / Hero: Dungeon",
     "zh-CN": "魔族: 住宅区 / 勇者: 地牢",
     "zh-TW": "魔族: 住宅區 / 勇者: 地牢",
     "ja": "魔族: 居住区 / 勇者: ダンジョン",
-    "ru": "Демон: Жилая зона / Герой: Подземелье"
+    "ru": "Демон: Жилая зона / Герой: Подземелье",
+    "es": "Demonio: residencial / héroe: mazmorra"
   },
   "Start": {
     "en": "Start",
     "zh-CN": "起始",
     "zh-TW": "起始",
     "ja": "開始",
-    "ru": "Начало"
+    "ru": "Начало",
+    "es": "Inicio"
   },
   "WorldLevel": {
     "en": "World Level",
     "zh-CN": "世界等级",
     "zh-TW": "世界等級",
     "ja": "世界レベル",
-    "ru": "Уровень мира"
+    "ru": "Уровень мира",
+    "es": "Nivel del mundo"
   }
 }

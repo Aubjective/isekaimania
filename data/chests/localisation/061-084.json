@@ -5,7 +5,8 @@
       "zh-CN": "哥布林咒印秘藏",
       "zh-TW": "哥布林咒印秘藏",
       "ja": "ゴブリン呪術の秘蔵",
-      "ru": "Колдовской тайник гоблинов"
+      "ru": "Колдовской тайник гоблинов",
+      "es": "Alijo de maleficios goblins"
     }
   },
   "WarSpoilsCache": {
@@ -14,7 +15,8 @@
       "zh-CN": "战利品储备",
       "zh-TW": "戰利品儲備",
       "ja": "戦利品の貯蔵",
-      "ru": "Тайник военных трофеев"
+      "ru": "Тайник военных трофеев",
+      "es": "Alijo de botín de guerra"
     }
   },
   "OrcsRavagedSpoils": {
@@ -23,7 +25,8 @@
       "zh-CN": "兽人劫掠物资",
       "zh-TW": "獸人劫掠物資",
       "ja": "オークの略奪品",
-      "ru": "Награбленное орками"
+      "ru": "Награбленное орками",
+      "es": "Botín devastado de los orcos"
     }
   },
   "VampiresTreasure": {
@@ -32,7 +35,8 @@
       "zh-CN": "吸血鬼宝藏",
       "zh-TW": "吸血鬼寶藏",
       "ja": "吸血鬼の財宝",
-      "ru": "Сокровища вампиров"
+      "ru": "Сокровища вампиров",
+      "es": "Tesoro de los vampiros"
     }
   },
   "SmugglerCache": {
@@ -41,7 +45,8 @@
       "zh-CN": "走私者宝箱",
       "zh-TW": "走私者寶箱",
       "ja": "密輸業者の秘蔵",
-      "ru": "Тайник контрабандиста"
+      "ru": "Тайник контрабандиста",
+      "es": "Alijo de contrabandistas"
     }
   },
   "BootyCache": {
@@ -50,7 +55,8 @@
       "zh-CN": "海盗分赃箱",
       "zh-TW": "海盜分贓物箱",
       "ja": "海賊の戦利品貯蔵",
-      "ru": "Тайник пиратской добычи"
+      "ru": "Тайник пиратской добычи",
+      "es": "Alijo de botín"
     }
   },
   "CaptainTreasureChest": {
@@ -59,7 +65,8 @@
       "zh-CN": "船长宝藏箱",
       "zh-TW": "船長寶藏箱",
       "ja": "船長の宝箱",
-      "ru": "Сундук сокровищ капитана"
+      "ru": "Сундук сокровищ капитана",
+      "es": "Cofre del tesoro del capitán"
     }
   },
   "PearlTrove": {
@@ -68,7 +75,8 @@
       "zh-CN": "珍珠秘库",
       "zh-TW": "珍珠秘庫",
       "ja": "真珠の宝庫",
-      "ru": "Жемчужная сокровищница"
+      "ru": "Жемчужная сокровищница",
+      "es": "Tesoro de perlas"
     }
   },
   "PearlHoard": {
@@ -77,7 +85,8 @@
       "zh-CN": "珍珠聚宝盆",
       "zh-TW": "珍珠聚寶盆",
       "ja": "真珠の財宝",
-      "ru": "Жемчужные сокровища"
+      "ru": "Жемчужные сокровища",
+      "es": "Gran tesoro de perlas"
     }
   },
   "CoralTrove": {
@@ -86,7 +95,8 @@
       "zh-CN": "珊瑚珍宝",
       "zh-TW": "珊瑚珍寶",
       "ja": "サンゴの宝庫",
-      "ru": "Коралловая сокровищница"
+      "ru": "Коралловая сокровищница",
+      "es": "Tesoro de coral"
     }
   },
   "SirenReliquary": {
@@ -95,7 +105,8 @@
       "zh-CN": "塞壬圣物匣",
       "zh-TW": "塞壬聖物匣",
       "ja": "セイレーンの聖遺物匣",
-      "ru": "Реликварий сирены"
+      "ru": "Реликварий сирены",
+      "es": "Relicario de sirena"
     }
   },
   "VoidRemnan": {
@@ -104,7 +115,8 @@
       "zh-CN": "虚空藏箱",
       "zh-TW": "虛空藏箱",
       "ja": "虚空の残滓",
-      "ru": "Осколок пустоты"
+      "ru": "Осколок пустоты",
+      "es": "Vestigio del vacío"
     }
   },
   "VolcanicChest": {
@@ -113,7 +125,8 @@
       "zh-CN": "火山秘藏",
       "zh-TW": "火山秘藏",
       "ja": "火山の財宝",
-      "ru": "Вулканические сокровища"
+      "ru": "Вулканические сокровища",
+      "es": "Tesoro volcánico"
     }
   },
   "GlacialChest": {
@@ -122,7 +135,8 @@
       "zh-CN": "冰川秘藏",
       "zh-TW": "冰川秘藏",
       "ja": "氷河の財宝",
-      "ru": "Ледниковые сокровища"
+      "ru": "Ледниковые сокровища",
+      "es": "Tesoro glacial"
     }
   },
   "VerdantChest": {
@@ -131,7 +145,8 @@
       "zh-CN": "翠绿秘藏",
       "zh-TW": "翠綠秘藏",
       "ja": "緑の財宝",
-      "ru": "Сокровища природы"
+      "ru": "Сокровища природы",
+      "es": "Tesoro de la naturaleza"
     }
   },
   "StoneheartChest": {
@@ -140,7 +155,8 @@
       "zh-CN": "石心秘藏",
       "zh-TW": "石心秘藏",
       "ja": "石の心の財宝",
-      "ru": "Сокровища каменного сердца"
+      "ru": "Сокровища каменного сердца",
+      "es": "Tesoro del corazón de piedra"
     }
   },
   "HeartwoodCache": {
@@ -156,7 +172,8 @@
       "zh-CN": "风暴宝箱",
       "zh-TW": "風暴寶箱",
       "ja": "嵐の宝箱",
-      "ru": "Сундук бури"
+      "ru": "Сундук бури",
+      "es": "Cofre de la tempestad"
     }
   },
   "FulminantChest": {
@@ -165,7 +182,8 @@
       "zh-CN": "雷霆宝箱",
       "zh-TW": "雷霆寶箱",
       "ja": "雷霆の宝箱",
-      "ru": "Сундук грома"
+      "ru": "Сундук грома",
+      "es": "Cofre fulminante"
     }
   },
   "GalecrestChampionChest": {
@@ -174,7 +192,8 @@
       "zh-CN": "风冠冠军宝箱",
       "zh-TW": "風冠冠軍寶箱",
       "ja": "風冠闘技場の王者の宝箱",
-      "ru": "Сундук чемпиона Ветрогребня"
+      "ru": "Сундук чемпиона Ветрогребня",
+      "es": "Cofre del campeón de la cresta del vendaval"
     }
   },
   "StormgridCoreCache": {
@@ -183,7 +202,8 @@
       "zh-CN": "雷网核心秘藏",
       "zh-TW": "雷網核心秘藏",
       "ja": "嵐網の中核の秘蔵",
-      "ru": "Тайник ядра Грозовой сети"
+      "ru": "Тайник ядра Грозовой сети",
+      "es": "Alijo del núcleo de la red de tormenta"
     }
   },
   "SoulbindingCache": {
@@ -192,7 +212,8 @@
       "zh-CN": "缚魂秘藏",
       "zh-TW": "縛魂秘藏",
       "ja": "魂縛りの秘蔵",
-      "ru": "Тайник скованных душ"
+      "ru": "Тайник скованных душ",
+      "es": "Alijo del vínculo de almas"
     }
   },
   "FreightSupplyCache": {
@@ -201,7 +222,8 @@
       "zh-CN": "货运补给箱",
       "zh-TW": "貨運補給箱",
       "ja": "貨物の補給箱",
-      "ru": "Грузовой тайник"
+      "ru": "Грузовой тайник",
+      "es": "Alijo de suministros de carga"
     }
   },
   "HealerDepartureSupplies": {
@@ -210,7 +232,8 @@
       "zh-CN": "医师的临行补给",
       "zh-TW": "醫師的臨行補給",
       "ja": "治療師の旅立ち支度",
-      "ru": "Дорожные припасы целительницы"
+      "ru": "Дорожные припасы целительницы",
+      "es": "Suministros de partida del sanador"
     }
   }
 }

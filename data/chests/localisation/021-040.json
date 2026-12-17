@@ -5,7 +5,8 @@
       "zh-CN": "史诗物资匣",
       "zh-TW": "史詩物資匣",
       "ja": "エピック物資小箱",
-      "ru": "Футляр припасов эпического ранга"
+      "ru": "Футляр припасов эпического ранга",
+      "es": "Estuche de suministros épicos"
     }
   },
   "ExpertSupplyChest2": {
@@ -14,7 +15,8 @@
       "zh-CN": "史诗物资箱",
       "zh-TW": "史詩物資箱",
       "ja": "エピック物資木箱",
-      "ru": "Ящик припасов эпического ранга"
+      "ru": "Ящик припасов эпического ранга",
+      "es": "Caja de suministros épicos"
     }
   },
   "ExpertSupplyChest3": {
@@ -23,7 +25,8 @@
       "zh-CN": "史诗物资柜",
       "zh-TW": "史詩物資櫃",
       "ja": "エピック物資大箱",
-      "ru": "Ларь припасов эпического ранга"
+      "ru": "Ларь припасов эпического ранга",
+      "es": "Baúl de suministros épicos"
     }
   },
   "ExpertSupplyChest4": {
@@ -32,7 +35,8 @@
       "zh-CN": "史诗物资宝匣",
       "zh-TW": "史詩物資寶匣",
       "ja": "エピック物資宝匣",
-      "ru": "Ларец припасов эпического ранга"
+      "ru": "Ларец припасов эпического ранга",
+      "es": "Cofre de suministros épicos"
     }
   },
   "MasterSupplyChest1": {
@@ -41,7 +45,8 @@
       "zh-CN": "巅峰物资匣",
       "zh-TW": "巔峰物資匣",
       "ja": "マスター物資小箱",
-      "ru": "Футляр припасов высшего ранга"
+      "ru": "Футляр припасов высшего ранга",
+      "es": "Estuche de suministros maestros"
     }
   },
   "MasterSupplyChest2": {
@@ -50,7 +55,8 @@
       "zh-CN": "巅峰物资箱",
       "zh-TW": "巔峰物資箱",
       "ja": "マスター物資木箱",
-      "ru": "Ящик припасов высшего ранга"
+      "ru": "Ящик припасов высшего ранга",
+      "es": "Caja de suministros maestros"
     }
   },
   "FireUtilityCrate1": {
@@ -59,7 +65,8 @@
       "zh-CN": "火元素宝箱",
       "zh-TW": "火元素寶箱",
       "ja": "火の道具木箱",
-      "ru": "Ящик предметов огня"
+      "ru": "Ящик предметов огня",
+      "es": "Caja de útiles de fuego"
     }
   },
   "FireUtilityCrate2": {
@@ -68,7 +75,8 @@
       "zh-CN": "火元素宝匣",
       "zh-TW": "火元素寶箱",
       "ja": "火の道具宝匣",
-      "ru": "Ларец предметов огня"
+      "ru": "Ларец предметов огня",
+      "es": "Cofre de útiles de fuego"
     }
   },
   "WindUtilityCrate1": {
@@ -77,7 +85,8 @@
       "zh-CN": "风元素宝箱",
       "zh-TW": "風元素寶箱",
       "ja": "風の道具木箱",
-      "ru": "Ящик предметов ветра"
+      "ru": "Ящик предметов ветра",
+      "es": "Caja de útiles de viento"
     }
   },
   "WindUtilityCrate2": {
@@ -86,7 +95,8 @@
       "zh-CN": "风元素宝匣",
       "zh-TW": "風元素寶箱",
       "ja": "風の道具宝匣",
-      "ru": "Ларец предметов ветра"
+      "ru": "Ларец предметов ветра",
+      "es": "Cofre de útiles de viento"
     }
   },
   "NatureUtilityCrate1": {
@@ -95,7 +105,8 @@
       "zh-CN": "木元素宝箱",
       "zh-TW": "木元素寶箱",
       "ja": "自然の道具木箱",
-      "ru": "Ящик предметов природы"
+      "ru": "Ящик предметов природы",
+      "es": "Caja de útiles de naturaleza"
     }
   },
   "NatureUtilityCrate2": {
@@ -104,7 +115,8 @@
       "zh-CN": "木元素宝匣",
       "zh-TW": "木元素寶箱",
       "ja": "自然の道具宝匣",
-      "ru": "Ларец предметов природы"
+      "ru": "Ларец предметов природы",
+      "es": "Cofre de útiles de naturaleza"
     }
   },
   "ThunderUtilityCrate1": {
@@ -113,7 +125,8 @@
       "zh-CN": "雷元素宝箱",
       "zh-TW": "雷元素寶箱",
       "ja": "雷の道具木箱",
-      "ru": "Ящик предметов молнии"
+      "ru": "Ящик предметов молнии",
+      "es": "Caja de útiles de trueno"
     }
   },
   "ThunderUtilityCrate2": {
@@ -122,7 +135,8 @@
       "zh-CN": "雷元素宝匣",
       "zh-TW": "雷元素寶匣",
       "ja": "雷の道具宝匣",
-      "ru": "Ларец предметов молнии"
+      "ru": "Ларец предметов молнии",
+      "es": "Cofre de útiles de trueno"
     }
   },
   "WaterUtilityCrate1": {
@@ -131,7 +145,8 @@
       "zh-CN": "水元素宝箱",
       "zh-TW": "水元素寶箱",
       "ja": "水の道具木箱",
-      "ru": "Ящик предметов воды"
+      "ru": "Ящик предметов воды",
+      "es": "Caja de útiles de agua"
     }
   },
   "WaterUtilityCrate2": {
@@ -140,7 +155,8 @@
       "zh-CN": "水元素宝匣",
       "zh-TW": "水元素寶箱",
       "ja": "水の道具宝匣",
-      "ru": "Ларец предметов воды"
+      "ru": "Ларец предметов воды",
+      "es": "Cofre de útiles de agua"
     }
   },
   "EarthUtilityCrate1": {
@@ -149,7 +165,8 @@
       "zh-CN": "地元素宝箱",
       "zh-TW": "地元素寶箱",
       "ja": "土の道具木箱",
-      "ru": "Ящик предметов земли"
+      "ru": "Ящик предметов земли",
+      "es": "Caja de útiles de tierra"
     }
   },
   "EarthUtilityCrate2": {
@@ -158,7 +175,8 @@
       "zh-CN": "地元素宝匣",
       "zh-TW": "地元素寶箱",
       "ja": "土の道具宝匣",
-      "ru": "Ларец предметов земли"
+      "ru": "Ларец предметов земли",
+      "es": "Cofre de útiles de tierra"
     }
   },
   "LightUtilityCrate1": {
@@ -167,7 +185,8 @@
       "zh-CN": "光元素宝箱",
       "zh-TW": "光元素寶箱",
       "ja": "光の道具木箱",
-      "ru": "Ящик предметов света"
+      "ru": "Ящик предметов света",
+      "es": "Caja de útiles de luz"
     }
   },
   "LightUtilityCrate2": {
@@ -176,7 +195,8 @@
       "zh-CN": "光元素宝匣",
       "zh-TW": "光元素寶箱",
       "ja": "光の道具宝匣",
-      "ru": "Ларец предметов света"
+      "ru": "Ларец предметов света",
+      "es": "Cofre de útiles de luz"
     }
   }
 }

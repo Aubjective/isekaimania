@@ -5,7 +5,8 @@
       "zh-CN": "树精松林",
       "zh-TW": "樹精松林",
       "ja": "ドライアドの松林",
-      "ru": "Сосновая роща дриад"
+      "ru": "Сосновая роща дриад",
+      "es": "Pinar de la dríade"
     }
   },
   "EnragedCockatriceHighGround": {
@@ -14,7 +15,8 @@
       "zh-CN": "暴怒巨型蛇鸡兽高地",
       "zh-TW": "暴怒巨型蛇雞獸高地",
       "ja": "怒れるコカトリスの高台",
-      "ru": "Высота разъярённого кокатриса"
+      "ru": "Высота разъярённого кокатриса",
+      "es": "Alturas de la cocatriz enfurecida"
     }
   },
   "OldGarrisonRoad": {
@@ -23,7 +25,8 @@
       "zh-CN": "旧要塞路",
       "zh-TW": "舊要塞路",
       "ja": "旧守備路",
-      "ru": "Дорога старого гарнизона"
+      "ru": "Дорога старого гарнизона",
+      "es": "Camino de la antigua guarnición"
     }
   },
   "OldGarrisonDungeon": {
@@ -32,7 +35,8 @@
       "zh-CN": "旧要塞库房",
       "zh-TW": "舊要塞庫房",
       "ja": "旧守備庫",
-      "ru": "Хранилище старого гарнизона"
+      "ru": "Хранилище старого гарнизона",
+      "es": "Cámara de la antigua guarnición"
     }
   },
   "Alarm Tower": {
@@ -41,7 +45,8 @@
       "zh-CN": "警报塔",
       "zh-TW": "警報塔",
       "ja": "警報塔",
-      "ru": "Сигнальная башня"
+      "ru": "Сигнальная башня",
+      "es": "Torre de alarma"
     }
   },
   "OldWaystation": {
@@ -50,7 +55,8 @@
       "zh-CN": "旧驿站",
       "zh-TW": "舊驛站",
       "ja": "古い中継所",
-      "ru": "Старая почтовая станция"
+      "ru": "Старая почтовая станция",
+      "es": "Antiguo puesto de descanso"
     }
   },
   "OldFreightTunnel": {
@@ -59,7 +65,8 @@
       "zh-CN": "旧货运地道",
       "zh-TW": "舊貨運地道",
       "ja": "旧貨物地下道",
-      "ru": "Старый грузовой туннель"
+      "ru": "Старый грузовой туннель",
+      "es": "Antiguo túnel de transporte"
     }
   }
 }

@@ -5,14 +5,16 @@
       "zh-CN": "蜡烛",
       "zh-TW": "蠟燭",
       "ja": "ろうそく",
-      "ru": "Свеча"
+      "ru": "Свеча",
+      "es": "Vela"
     },
     "Description": {
       "en": "A wax stick with a wick, used for light. (Only useable at night)",
       "zh-CN": "带烛芯的蜡条，用于照明。(只有夜晚可使用）",
       "zh-TW": "帶有燭芯的蠟條，用於照明。(只有夜晚可使用）",
       "ja": "芯の入った蝋の棒。明かりとして使う。（夜のみ使用可能）",
-      "ru": "Восковая палочка с фитилём для освещения. (Можно использовать только ночью.)"
+      "ru": "Восковая палочка с фитилём для освещения. (Можно использовать только ночью.)",
+      "es": "Una barra de cera con mecha utilizada para iluminar. (Solo se puede usar de noche)"
     }
   },
   "Oil Lamp": {
@@ -21,14 +23,16 @@
       "zh-CN": "油灯",
       "zh-TW": "油燈",
       "ja": "オイルランプ",
-      "ru": "Масляная лампа"
+      "ru": "Масляная лампа",
+      "es": "Lámpara de aceite"
     },
     "Description": {
       "en": "A small lamp fueled by oil, providing a steady flame. (Only useable at night)",
       "zh-CN": "以油为燃料的小灯，提供稳定火光。(只有夜晚可使用）",
       "zh-TW": "以油為燃料的小燈，提供穩定火光。(只有夜晚可使用）",
       "ja": "油を燃料にする小さなランプ。安定した炎を灯す。（夜のみ使用可能）",
-      "ru": "Небольшая лампа на масле с устойчивым пламенем. (Можно использовать только ночью.)"
+      "ru": "Небольшая лампа на масле с устойчивым пламенем. (Можно использовать только ночью.)",
+      "es": "Una pequeña lámpara alimentada con aceite que proporciona una llama constante. (Solo se puede usar de noche)"
     }
   },
   "Repellent Pouch": {
@@ -37,14 +41,16 @@
       "zh-CN": "驱逐袋",
       "zh-TW": "驅逐袋",
       "ja": "忌避の袋",
-      "ru": "Мешочек отпугивания"
+      "ru": "Мешочек отпугивания",
+      "es": "Bolsa repelente"
     },
     "Description": {
       "en": "A pouch filled with a special powder that repels beasts.",
       "zh-CN": "装有驱逐野兽的特殊粉末的袋子。",
       "zh-TW": "裝有驅逐野獸的特殊粉末的袋子。",
       "ja": "獣を遠ざける特殊な粉が入った袋。",
-      "ru": "Мешочек с особым порошком, отпугивающим зверей."
+      "ru": "Мешочек с особым порошком, отпугивающим зверей.",
+      "es": "Una bolsa llena de un polvo especial que repele a las bestias."
     }
   },
   "Lure Pouch": {
@@ -53,14 +59,16 @@
       "zh-CN": "吸引袋",
       "zh-TW": "吸引袋",
       "ja": "誘引の袋",
-      "ru": "Мешочек приманивания"
+      "ru": "Мешочек приманивания",
+      "es": "Bolsa atrayente"
     },
     "Description": {
       "en": "A pouch filled with a special powder that lures beasts.",
       "zh-CN": "装有吸引野兽的特殊粉末的袋子。",
       "zh-TW": "裝有吸引野獸的特殊粉末的袋子。",
       "ja": "獣をおびき寄せる特殊な粉が入った袋。",
-      "ru": "Мешочек с особым порошком, приманивающим зверей."
+      "ru": "Мешочек с особым порошком, приманивающим зверей.",
+      "es": "Una bolsa llena de un polvo especial que atrae a las bestias."
     }
   },
   "Molotov Cocktail": {
@@ -69,14 +77,16 @@
       "zh-CN": "燃烧瓶",
       "zh-TW": "燃燒瓶",
       "ja": "火炎瓶",
-      "ru": "Коктейль Молотова"
+      "ru": "Коктейль Молотова",
+      "es": "Cóctel molotov"
     },
     "Description": {
       "en": "A homemade explosive that ignites on impact.",
       "zh-CN": "自制炸弹。",
       "zh-TW": "自製炸彈。",
       "ja": "衝撃で発火する自家製の爆発物。",
-      "ru": "Самодельное взрывное устройство, загорающееся при ударе."
+      "ru": "Самодельное взрывное устройство, загорающееся при ударе.",
+      "es": "Un explosivo casero que se incendia al impactar."
     }
   },
   "Poison Mushroom Bomb": {
@@ -85,14 +95,16 @@
       "zh-CN": "毒蘑菇炸弹",
       "zh-TW": "毒菇炸彈",
       "ja": "毒キノコ爆弾",
-      "ru": "Бомба из ядовитых грибов"
+      "ru": "Бомба из ядовитых грибов",
+      "es": "Bomba de hongo venenoso"
     },
     "Description": {
       "en": "A bomb that releases toxic spores.",
       "zh-CN": "释放有毒孢子的炸弹。",
       "zh-TW": "釋放有毒孢子的炸彈。",
       "ja": "有毒な胞子を放つ爆弾。",
-      "ru": "Бомба, выпускающая ядовитые споры."
+      "ru": "Бомба, выпускающая ядовитые споры.",
+      "es": "Una bomba que libera esporas tóxicas."
     }
   },
   "Poison Flower Bomb": {
@@ -101,14 +113,16 @@
       "zh-CN": "毒花炸弹",
       "zh-TW": "毒花炸彈",
       "ja": "毒花爆弾",
-      "ru": "Бомба из ядовитых цветов"
+      "ru": "Бомба из ядовитых цветов",
+      "es": "Bomba de flor venenosa"
     },
     "Description": {
       "en": "A potent bomb infused with deadly flower toxins.",
       "zh-CN": "注入致命花毒的强效炸弹。",
       "zh-TW": "注入致命花毒的強效炸彈。",
       "ja": "致死性の花の毒を込めた強力な爆弾。",
-      "ru": "Мощная бомба со смертоносными цветочными токсинами."
+      "ru": "Мощная бомба со смертоносными цветочными токсинами.",
+      "es": "Una potente bomba impregnada de toxinas florales mortales."
     }
   },
   "Poison Sting Bomb": {
@@ -117,14 +131,16 @@
       "zh-CN": "毒刺炸弹",
       "zh-TW": "毒刺炸彈",
       "ja": "毒針爆弾",
-      "ru": "Бомба ядовитого жала"
+      "ru": "Бомба ядовитого жала",
+      "es": "Bomba de aguijón venenoso"
     },
     "Description": {
       "en": "A throwable bomb filled with scorpion venom.",
       "zh-CN": "装满蝎毒的可投掷炸弹。",
       "zh-TW": "裝滿蠍毒的可投擲炸彈。",
       "ja": "サソリの毒を詰めた投擲用の爆弾。",
-      "ru": "Метательная бомба, наполненная ядом скорпиона."
+      "ru": "Метательная бомба, наполненная ядом скорпиона.",
+      "es": "Una bomba arrojadiza llena de veneno de escorpión."
     }
   },
   "Stinky Mushroom Bomb": {
@@ -133,14 +149,16 @@
       "zh-CN": "臭蘑菇炸弹",
       "zh-TW": "臭蘑菇炸彈",
       "ja": "臭いキノコ爆弾",
-      "ru": "Бомба из вонючих грибов"
+      "ru": "Бомба из вонючих грибов",
+      "es": "Bomba de hongo apestoso"
     },
     "Description": {
       "en": "A pungent bomb that releases a foul odor.",
       "zh-CN": "散发刺鼻恶臭的蘑菇炸弹。",
       "zh-TW": "散發刺鼻惡臭的蘑菇炸彈。",
       "ja": "鼻をつく悪臭を放つ爆弾。",
-      "ru": "Бомба, испускающая резкий неприятный запах."
+      "ru": "Бомба, испускающая резкий неприятный запах.",
+      "es": "Una bomba de olor intenso que libera un hedor desagradable."
     }
   },
   "Monster Snack": {
@@ -149,14 +167,16 @@
       "zh-CN": "怪物零食",
       "zh-TW": "怪獸零食",
       "ja": "モンスターのおやつ",
-      "ru": "Лакомство для монстров"
+      "ru": "Лакомство для монстров",
+      "es": "Bocadillo para monstruos"
     },
     "Description": {
       "en": "Increases recruit trigger chance for 12 hours.",
       "zh-CN": "在12小时内提高招募触发率。",
       "zh-TW": "在12小時內提高招募觸發率。",
       "ja": "12時間、勧誘が発生する確率を高める。",
-      "ru": "На 12 ч повышает вероятность начала вербовки."
+      "ru": "На 12 ч повышает вероятность начала вербовки.",
+      "es": "Aumenta la probabilidad de activar el reclutamiento durante 12 horas."
     }
   },
   "Monster Snack EX": {
@@ -165,14 +185,16 @@
       "zh-CN": "大号怪物零食",
       "zh-TW": "大怪物零食",
       "ja": "モンスターのおやつEX",
-      "ru": "Лакомство для монстров EX"
+      "ru": "Лакомство для монстров EX",
+      "es": "Bocadillo para monstruos EX"
     },
     "Description": {
       "en": "Greatly increases recruit trigger chance for 12 hours.",
       "zh-CN": "在12小时内大幅提高招募触发率。",
       "zh-TW": "在12小時內大幅提高招募觸發率。",
       "ja": "12時間、勧誘が発生する確率を大きく高める。",
-      "ru": "На 12 ч значительно повышает вероятность начала вербовки."
+      "ru": "На 12 ч значительно повышает вероятность начала вербовки.",
+      "es": "Aumenta considerablemente la probabilidad de activar el reclutamiento durante 12 horas."
     }
   },
   "Charm Powder": {
@@ -181,14 +203,16 @@
       "zh-CN": "魅力粉末",
       "zh-TW": "魅力粉末",
       "ja": "魅惑の粉",
-      "ru": "Порошок очарования"
+      "ru": "Порошок очарования",
+      "es": "Polvo de encanto"
     },
     "Description": {
       "en": "Use in battle on a monster to increase its recruit success chance.",
       "zh-CN": "在战斗中对一只怪物使用，提高其招募成功率。",
       "zh-TW": "在戰鬥中對一隻怪物使用，提高其招募成功率。",
       "ja": "戦闘中にモンスターに使うと、勧誘成功率を高める。",
-      "ru": "Примените в бою к монстру, чтобы повысить шанс успешной вербовки."
+      "ru": "Примените в бою к монстру, чтобы повысить шанс успешной вербовки.",
+      "es": "Úsalo sobre un monstruo en batalla para aumentar la probabilidad de reclutarlo con éxito."
     }
   },
   "Charm Powder EX": {
@@ -197,14 +221,16 @@
       "zh-CN": "大号魅力粉末",
       "zh-TW": "大號魅力粉末",
       "ja": "魅惑の粉EX",
-      "ru": "Порошок очарования EX"
+      "ru": "Порошок очарования EX",
+      "es": "Polvo de encanto EX"
     },
     "Description": {
       "en": "Use in battle on a monster to greatly increase its recruit success chance.",
       "zh-CN": "在战斗中对一只怪物使用，大幅提高其招募成功率。",
       "zh-TW": "在戰鬥中對一隻怪物使用，大幅提高其招募成功率。",
       "ja": "戦闘中にモンスターに使うと、勧誘成功率を大きく高める。",
-      "ru": "Примените в бою к монстру, чтобы значительно повысить шанс успешной вербовки."
+      "ru": "Примените в бою к монстру, чтобы значительно повысить шанс успешной вербовки.",
+      "es": "Úsalo sobre un monstruo en batalla para aumentar considerablemente la probabilidad de reclutarlo con éxito."
     }
   },
   "Horn Of Endurance": {
@@ -213,14 +239,16 @@
       "zh-CN": "坚韧之角",
       "zh-TW": "堅韌之角",
       "ja": "忍耐の角笛",
-      "ru": "Рог выносливости"
+      "ru": "Рог выносливости",
+      "es": "Cuerno de resistencia"
     },
     "Description": {
       "en": "An epic horn that reduces energy consumption during travel and increases the chance of encountering monsters.",
       "zh-CN": "一支能减少旅行体力消耗并提高怪物遭遇率的史诗级号角。",
       "zh-TW": "一支能減少旅行體力消耗並提高怪物遭遇率的史詩級號角。",
       "ja": "移動中のエネルギー消費を減らし、モンスターとの遭遇率を高めるエピックの角笛。",
-      "ru": "Эпический рог, снижающий расход энергии в путешествии и повышающий шанс встреч с монстрами."
+      "ru": "Эпический рог, снижающий расход энергии в путешествии и повышающий шанс встреч с монстрами.",
+      "es": "Un cuerno épico que reduce el consumo de energía durante los viajes y aumenta la probabilidad de encontrar monstruos."
     }
   },
   "Horn Of Swiftness": {
@@ -229,14 +257,16 @@
       "zh-CN": "迅捷之角",
       "zh-TW": "迅捷之角",
       "ja": "迅速の角笛",
-      "ru": "Рог проворства"
+      "ru": "Рог проворства",
+      "es": "Cuerno de rapidez"
     },
     "Description": {
       "en": "An epic horn that buffs movement speed during travel and increases the chance of encountering monsters.",
       "zh-CN": "一支能提升旅行移动速度并增加怪物遭遇率的史诗级号角。",
       "zh-TW": "一支能提升旅行移動速度並增加怪物遭遇率的史詩級號角。",
       "ja": "移動中の速度を高め、モンスターとの遭遇率を増加させるエピックの角笛。",
-      "ru": "Эпический рог, повышающий скорость путешествия и шанс встреч с монстрами."
+      "ru": "Эпический рог, повышающий скорость путешествия и шанс встреч с монстрами.",
+      "es": "Un cuerno épico que aumenta la velocidad de movimiento durante los viajes y la probabilidad de encontrar monstruos."
     }
   },
   "Cooking Pot": {
@@ -245,14 +275,16 @@
       "zh-CN": "烹饪锅",
       "zh-TW": "烹飪鍋",
       "ja": "料理鍋",
-      "ru": "Котелок"
+      "ru": "Котелок",
+      "es": "Olla de cocina"
     },
     "Description": {
       "en": "A key item for cooking food.",
       "zh-CN": "用于烹饪食物的关键道具。",
       "zh-TW": "用於烹飪食物的關鍵道具。",
       "ja": "調理に使う重要アイテム。",
-      "ru": "Ключевой предмет для приготовления пищи."
+      "ru": "Ключевой предмет для приготовления пищи.",
+      "es": "Un objeto clave para cocinar alimentos."
     }
   },
   "Tool Box": {
@@ -261,14 +293,16 @@
       "zh-CN": "工具箱",
       "zh-TW": "工具箱",
       "ja": "工具箱",
-      "ru": "Ящик инструментов"
+      "ru": "Ящик инструментов",
+      "es": "Caja de herramientas"
     },
     "Description": {
       "en": "A key item used to unlock crafting.",
       "zh-CN": "解锁合成能力的关键道具。",
       "zh-TW": "解鎖合成能力的關鍵道具。",
       "ja": "製作を解放する重要アイテム。",
-      "ru": "Ключевой предмет, открывающий изготовление."
+      "ru": "Ключевой предмет, открывающий изготовление.",
+      "es": "Un objeto clave utilizado para desbloquear la fabricación."
     }
   },
   "Portable Work Bench": {
@@ -277,14 +311,16 @@
       "zh-CN": "工作台",
       "zh-TW": "工作台",
       "ja": "携帯作業台",
-      "ru": "Переносной верстак"
+      "ru": "Переносной верстак",
+      "es": "Banco de trabajo portátil"
     },
     "Description": {
       "en": "A key item used for crafting.",
       "zh-CN": "用于合成的关键道具。",
       "zh-TW": "用於合成的關鍵道具。",
       "ja": "製作に使う重要アイテム。",
-      "ru": "Ключевой предмет для изготовления."
+      "ru": "Ключевой предмет для изготовления.",
+      "es": "Un objeto clave utilizado para fabricar objetos."
     }
   },
   "Rune Anvil": {
@@ -293,14 +329,16 @@
       "zh-CN": "符文铁砧",
       "zh-TW": "符文鐵砧",
       "ja": "ルーンの金床",
-      "ru": "Рунная наковальня"
+      "ru": "Рунная наковальня",
+      "es": "Yunque rúnico"
     },
     "Description": {
       "en": "A key item used for forging.",
       "zh-CN": "用于锻造的关键道具。",
       "zh-TW": "用於鍛造的關鍵道具。",
       "ja": "鍛造に使う重要アイテム。",
-      "ru": "Ключевой предмет для ковки."
+      "ru": "Ключевой предмет для ковки.",
+      "es": "Un objeto clave utilizado para la forja."
     }
   },
   "Wagon": {
@@ -309,14 +347,16 @@
       "zh-CN": "货运车",
       "zh-TW": "貨運車",
       "ja": "荷車",
-      "ru": "Повозка"
+      "ru": "Повозка",
+      "es": "Carro"
     },
     "Description": {
       "en": "A sturdy vehicle used to transport goods over long distances.",
       "zh-CN": "用于长途运输货物的坚固车厢。",
       "zh-TW": "用於長途運輸貨物的堅固車廂。",
       "ja": "長距離にわたって荷物を運ぶための丈夫な車。",
-      "ru": "Прочное транспортное средство для перевозки грузов на большие расстояния."
+      "ru": "Прочное транспортное средство для перевозки грузов на большие расстояния.",
+      "es": "Un vehículo resistente utilizado para transportar mercancías a grandes distancias."
     }
   },
   "Trained Horse": {
@@ -325,14 +365,16 @@
       "zh-CN": "受训马匹",
       "zh-TW": "受訓馬匹",
       "ja": "訓練された馬",
-      "ru": "Обученная лошадь"
+      "ru": "Обученная лошадь",
+      "es": "Caballo entrenado"
     },
     "Description": {
       "en": "A reliable steed trained for swift land travel.",
       "zh-CN": "一只为了陆地长途旅行而经过专门训练的可靠坐骑。",
       "zh-TW": "一隻為了陸地長途旅行而經過專門訓練的可靠坐騎。",
       "ja": "陸地で素早く移動するために訓練された、頼りになる乗り物。",
-      "ru": "Надёжная лошадь, обученная быстрому перемещению по суше."
+      "ru": "Надёжная лошадь, обученная быстрому перемещению по суше.",
+      "es": "Una montura fiable entrenada para viajar rápidamente por tierra."
     }
   },
   "Trained Camel": {
@@ -341,14 +383,16 @@
       "zh-CN": "受训骆驼",
       "zh-TW": "受訓駱駝",
       "ja": "訓練されたラクダ",
-      "ru": "Обученный верблюд"
+      "ru": "Обученный верблюд",
+      "es": "Camello entrenado"
     },
     "Description": {
       "en": "A sturdy companion trained to endure long journeys across harsh desert sands.",
       "zh-CN": "一只经过专业训练，专门用于沙漠旅行的可靠骆驼。",
       "zh-TW": "一隻經過專業訓練，專門用於沙漠旅行的可靠駱駝。",
       "ja": "過酷な砂漠を長く旅できるよう訓練された、丈夫な仲間。",
-      "ru": "Крепкий спутник, обученный переносить долгие переходы по суровым пескам пустыни."
+      "ru": "Крепкий спутник, обученный переносить долгие переходы по суровым пескам пустыни.",
+      "es": "Un compañero resistente entrenado para soportar largos viajes por las duras arenas del desierto."
     }
   },
   "Trained Wolves": {
@@ -357,14 +401,16 @@
       "zh-CN": "受训狼群",
       "zh-TW": "受訓狼群",
       "ja": "訓練された狼たち",
-      "ru": "Обученные волки"
+      "ru": "Обученные волки",
+      "es": "Lobos entrenados"
     },
     "Description": {
       "en": "Disciplined wolves bred to navigate deep snow and frozen landscapes.",
       "zh-CN": "一群经过专业训练，专门用于雪地穿行的狼群。",
       "zh-TW": "一群經過專業訓練，專門用於雪地穿梭的狼群。",
       "ja": "深い雪や凍った地形を進むために育てられた、統率の取れた狼たち。",
-      "ru": "Дисциплинированные волки, выведенные для передвижения по глубокому снегу и замёрзшей местности."
+      "ru": "Дисциплинированные волки, выведенные для передвижения по глубокому снегу и замёрзшей местности.",
+      "es": "Lobos disciplinados criados para desplazarse por nieve profunda y paisajes helados."
     }
   },
   "Horse Carriage": {
@@ -373,14 +419,16 @@
       "zh-CN": "马车",
       "zh-TW": "馬車",
       "ja": "馬車",
-      "ru": "Конная карета"
+      "ru": "Конная карета",
+      "es": "Carruaje de caballos"
     },
     "Description": {
       "en": "A sturdy wooden carriage pulled by horses, designed for efficient travel on roads.",
       "zh-CN": "一辆由马匹拉动的坚固木车，专为道路上的高效旅行而设计。",
       "zh-TW": "一輛由馬匹拉動的堅固木車，專為道路上的高效旅行而設計。",
       "ja": "馬が引く丈夫な木製の車。道を効率よく進むために作られている。",
-      "ru": "Прочная деревянная карета, запряжённая лошадьми, для эффективного движения по дорогам."
+      "ru": "Прочная деревянная карета, запряжённая лошадьми, для эффективного движения по дорогам.",
+      "es": "Un carruaje resistente de madera tirado por caballos, diseñado para viajar eficazmente por caminos."
     }
   },
   "Camel Cart": {
@@ -389,14 +437,16 @@
       "zh-CN": "骆驼车",
       "zh-TW": "駱駝車",
       "ja": "ラクダ車",
-      "ru": "Верблюжья повозка"
+      "ru": "Верблюжья повозка",
+      "es": "Carro de camellos"
     },
     "Description": {
       "en": "A reinforced cart built for desert treks, allowing for easier transport over shifting sands.",
       "zh-CN": "为沙漠长途跋涉而打造的加固推车，让在流沙上的运输变得更加轻松。",
       "zh-TW": "為沙漠長途跋涉而打造的加固推車，讓在流沙上的運輸變得更加輕鬆。",
       "ja": "砂漠の長旅向けに補強された車。移ろう砂の上での運搬を楽にする。",
-      "ru": "Усиленная повозка для пустынных переходов, облегчающая перевозку по подвижным пескам."
+      "ru": "Усиленная повозка для пустынных переходов, облегчающая перевозку по подвижным пескам.",
+      "es": "Un carro reforzado para travesías por el desierto, que facilita el transporte sobre arenas cambiantes."
     }
   }
 }

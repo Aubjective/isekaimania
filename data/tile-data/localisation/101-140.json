@@ -5,7 +5,8 @@
       "zh-CN": "阿文托拉自由港",
       "zh-TW": "阿文托拉自由港",
       "ja": "アヴェントラ自由港",
-      "ru": "Вольный порт Авентора"
+      "ru": "Вольный порт Авентора",
+      "es": "Aventora Freeport"
     }
   },
   "PirateLandA": {
@@ -14,7 +15,8 @@
       "zh-CN": "海盗草地",
       "zh-TW": "海盜草地",
       "ja": "海賊草地",
-      "ru": "Пиратский луг"
+      "ru": "Пиратский луг",
+      "es": "Pradera pirata"
     }
   },
   "PirateMountain": {
@@ -23,7 +25,8 @@
       "zh-CN": "海盗山",
       "zh-TW": "海盜山",
       "ja": "海賊の山",
-      "ru": "Пиратская гора"
+      "ru": "Пиратская гора",
+      "es": "Montaña pirata"
     }
   },
   "PirateSeashore": {
@@ -32,7 +35,8 @@
       "zh-CN": "海盗海岸",
       "zh-TW": "海盜海岸",
       "ja": "海賊海岸",
-      "ru": "Пиратский берег"
+      "ru": "Пиратский берег",
+      "es": "Costa pirata"
     }
   },
   "PiratesHideout": {
@@ -41,7 +45,8 @@
       "zh-CN": "海盗藏身处",
       "zh-TW": "海盜藏身處",
       "ja": "海賊の隠れ家",
-      "ru": "Пиратское убежище"
+      "ru": "Пиратское убежище",
+      "es": "Escondite pirata"
     }
   },
   "InfamousPirateShip": {
@@ -50,7 +55,8 @@
       "zh-CN": "海盗船",
       "zh-TW": "海盜船",
       "ja": "海賊船",
-      "ru": "Пиратский корабль"
+      "ru": "Пиратский корабль",
+      "es": "Barco pirata"
     }
   },
   "ForestSakura": {
@@ -59,7 +65,8 @@
       "zh-CN": "樱花森林",
       "zh-TW": "櫻花森林",
       "ja": "桜の森",
-      "ru": "Лес сакуры"
+      "ru": "Лес сакуры",
+      "es": "Bosque de sakura"
     }
   },
   "PearlSanctum": {
@@ -68,7 +75,8 @@
       "zh-CN": "珍珠圣域",
       "zh-TW": "珍珠聖域",
       "ja": "真珠の聖域",
-      "ru": "Жемчужное святилище"
+      "ru": "Жемчужное святилище",
+      "es": "Santuario de perlas"
     }
   },
   "CoralTidepool": {
@@ -77,7 +85,8 @@
       "zh-CN": "珊瑚潮池",
       "zh-TW": "珊瑚潮池",
       "ja": "サンゴの潮だまり",
-      "ru": "Коралловый приливный бассейн"
+      "ru": "Коралловый приливный бассейн",
+      "es": "Poza de marea coralina"
     }
   },
   "WizardAcademy": {
@@ -86,7 +95,8 @@
       "zh-CN": "魔法学院",
       "zh-TW": "魔法學院",
       "ja": "魔法学園",
-      "ru": "Академия волшебства"
+      "ru": "Академия волшебства",
+      "es": "Academia de magos"
     }
   },
   "VoidMansion": {
@@ -95,7 +105,8 @@
       "zh-CN": "虚空宅邸",
       "zh-TW": "虛空宅邸",
       "ja": "虚空の館",
-      "ru": "Особняк пустоты"
+      "ru": "Особняк пустоты",
+      "es": "Mansión del vacío"
     }
   },
   "BreedingHouse": {
@@ -104,7 +115,8 @@
       "zh-CN": "繁育屋",
       "zh-TW": "繁殖屋",
       "ja": "繁育小屋",
-      "ru": "Дом разведения"
+      "ru": "Дом разведения",
+      "es": "Criadero"
     }
   },
   "GoldSlimeHideoutSeashore": {
@@ -113,7 +125,8 @@
       "zh-CN": "黄金史莱姆藏身处",
       "zh-TW": "黃金史萊姆藏身處",
       "ja": "ゴールドスライムの隠れ家",
-      "ru": "Убежище золотых слаймов"
+      "ru": "Убежище золотых слаймов",
+      "es": "Escondite de slimes dorados"
     }
   },
   "GoldSlimeHideoutDesertLand": {
@@ -122,7 +135,8 @@
       "zh-CN": "黄金史莱姆藏身处",
       "zh-TW": "黃金史萊姆藏身處",
       "ja": "ゴールドスライムの隠れ家",
-      "ru": "Убежище золотых слаймов"
+      "ru": "Убежище золотых слаймов",
+      "es": "Escondite de slimes dorados"
     }
   },
   "GoldSlimeHideoutSeashoreBlue": {
@@ -131,7 +145,8 @@
       "zh-CN": "黄金史莱姆藏身处",
       "zh-TW": "黃金史萊姆藏身處",
       "ja": "ゴールドスライムの隠れ家",
-      "ru": "Убежище золотых слаймов"
+      "ru": "Убежище золотых слаймов",
+      "es": "Escondite de slimes dorados"
     }
   },
   "GoldSlimeHideoutSea": {
@@ -140,7 +155,8 @@
       "zh-CN": "黄金史莱姆藏身处",
       "zh-TW": "黃金史萊姆藏身處",
       "ja": "ゴールドスライムの隠れ家",
-      "ru": "Убежище золотых слаймов"
+      "ru": "Убежище золотых слаймов",
+      "es": "Escondite de slimes dorados"
     }
   },
   "EXPSlimeHideoutGrassLandA": {
@@ -149,7 +165,8 @@
       "zh-CN": "经验史莱姆藏身处",
       "zh-TW": "經驗史萊姆藏身處",
       "ja": "経験値スライムの隠れ家",
-      "ru": "Убежище слаймов опыта"
+      "ru": "Убежище слаймов опыта",
+      "es": "Escondite de slimes de EXP"
     }
   },
   "EXPSlimeHideoutMudLand": {
@@ -158,7 +175,8 @@
       "zh-CN": "经验史莱姆藏身处",
       "zh-TW": "經驗史萊姆藏身處",
       "ja": "経験値スライムの隠れ家",
-      "ru": "Убежище слаймов опыта"
+      "ru": "Убежище слаймов опыта",
+      "es": "Escondite de slimes de EXP"
     }
   },
   "EXPSlimeHideoutSeashoreGreenHigh": {
@@ -167,7 +185,8 @@
       "zh-CN": "经验史莱姆藏身处",
       "zh-TW": "經驗史萊姆藏身處",
       "ja": "経験値スライムの隠れ家",
-      "ru": "Убежище слаймов опыта"
+      "ru": "Убежище слаймов опыта",
+      "es": "Escondite de slimes de EXP"
     }
   },
   "ExpSlimeHideoutDeepSea": {
@@ -176,7 +195,8 @@
       "zh-CN": "经验史莱姆藏身处",
       "zh-TW": "經驗史萊姆藏身處",
       "ja": "経験値スライムの隠れ家",
-      "ru": "Убежище слаймов опыта"
+      "ru": "Убежище слаймов опыта",
+      "es": "Escondite de slimes de EXP"
     }
   },
   "MetalSlimeHideoutBurningLand": {
@@ -185,7 +205,8 @@
       "zh-CN": "金属史莱姆藏身处",
       "zh-TW": "金屬史萊姆藏身處",
       "ja": "メタルスライムの隠れ家",
-      "ru": "Убежище металлических слаймов"
+      "ru": "Убежище металлических слаймов",
+      "es": "Escondite de slimes metálicos"
     }
   },
   "MetalSlimeHideoutGrassLandB": {
@@ -194,7 +215,8 @@
       "zh-CN": "金属史莱姆藏身处",
       "zh-TW": "金屬史萊姆藏身處",
       "ja": "メタルスライムの隠れ家",
-      "ru": "Убежище металлических слаймов"
+      "ru": "Убежище металлических слаймов",
+      "es": "Escondite de slimes metálicos"
     }
   },
   "MetalSlimeHideoutSeashore": {
@@ -203,7 +225,8 @@
       "zh-CN": "金属史莱姆藏身处",
       "zh-TW": "金屬史萊姆藏身處",
       "ja": "メタルスライムの隠れ家",
-      "ru": "Убежище металлических слаймов"
+      "ru": "Убежище металлических слаймов",
+      "es": "Escondite de slimes metálicos"
     }
   },
   "MetalSlimeHideoutSnowLand": {
@@ -212,7 +235,8 @@
       "zh-CN": "金属史莱姆藏身处",
       "zh-TW": "金屬史萊姆藏身處",
       "ja": "メタルスライムの隠れ家",
-      "ru": "Убежище металлических слаймов"
+      "ru": "Убежище металлических слаймов",
+      "es": "Escondite de slimes metálicos"
     }
   },
   "BonusSlimeHideoutDarkLand": {
@@ -221,7 +245,8 @@
       "zh-CN": "特殊史莱姆藏身处",
       "zh-TW": "特殊史萊姆藏身處",
       "ja": "ボーナススライムの隠れ家",
-      "ru": "Убежище бонусных слаймов"
+      "ru": "Убежище бонусных слаймов",
+      "es": "Escondite de slimes de bonificación"
     }
   },
   "BonusSlimeHideoutSeashorePink": {
@@ -230,7 +255,8 @@
       "zh-CN": "特殊史莱姆藏身处",
       "zh-TW": "特殊史萊姆藏身處",
       "ja": "ボーナススライムの隠れ家",
-      "ru": "Убежище бонусных слаймов"
+      "ru": "Убежище бонусных слаймов",
+      "es": "Escondite de slimes de bonificación"
     }
   },
   "MimicSeashore": {
@@ -239,7 +265,8 @@
       "zh-CN": "伪怪海滩",
       "zh-TW": "偽怪海灘",
       "ja": "ミミック海岸",
-      "ru": "Побережье мимиков"
+      "ru": "Побережье мимиков",
+      "es": "Costa de imitadores"
     }
   },
   "SalamanderNest": {
@@ -248,7 +275,8 @@
       "zh-CN": "火蜥蜴巢穴",
       "zh-TW": "火蜥蜴巢穴",
       "ja": "サラマンダーの巣",
-      "ru": "Гнездо саламандр"
+      "ru": "Гнездо саламандр",
+      "es": "Nido de salamandras"
     }
   },
   "FireGolemDungeon": {
@@ -257,7 +285,8 @@
       "zh-CN": "伊格尼斯火山口",
       "zh-TW": "伊格尼斯火山口",
       "ja": "イグニスの火口",
-      "ru": "Кальдера Игнис"
+      "ru": "Кальдера Игнис",
+      "es": "Caldera Ignis"
     }
   },
   "IceGolemDungeon": {
@@ -266,7 +295,8 @@
       "zh-CN": "冰川秘库",
       "zh-TW": "冰川秘庫",
       "ja": "氷河の秘庫",
-      "ru": "Ледниковое хранилище"
+      "ru": "Ледниковое хранилище",
+      "es": "Cámara Glacial"
     }
   },
   "NatureGolemDungeon": {
@@ -275,7 +305,8 @@
       "zh-CN": "觉醒林地",
       "zh-TW": "覺醒林地",
       "ja": "目覚めた林",
-      "ru": "Пробуждённая роща"
+      "ru": "Пробуждённая роща",
+      "es": "Arboleda despertada"
     }
   },
   "EarthGolemDungeon": {
@@ -291,7 +322,8 @@
       "zh-CN": "辉光圣所",
       "zh-TW": "輝光聖所",
       "ja": "輝きの聖所",
-      "ru": "Святилище сияния"
+      "ru": "Святилище сияния",
+      "es": "Santuario del resplandor"
     }
   },
   "DarkGolemDungeon": {
@@ -300,7 +332,8 @@
       "zh-CN": "暗影骨窟",
       "zh-TW": "暗影骨窟",
       "ja": "影の納骨堂",
-      "ru": "Костница теней"
+      "ru": "Костница теней",
+      "es": "Osario de las sombras"
     }
   },
   "HeartwoodSanctum": {
@@ -309,7 +342,8 @@
       "zh-CN": "心木静林",
       "zh-TW": "心木靜林",
       "ja": "心木の聖域",
-      "ru": "Святилище сердцевинного дерева"
+      "ru": "Святилище сердцевинного дерева",
+      "es": "Santuario del duramen"
     }
   },
   "BuriedSurveyCircle": {
@@ -318,7 +352,8 @@
       "zh-CN": "地下测地环",
       "zh-TW": "地下測地環",
       "ja": "地中の測地環",
-      "ru": "Погребённый геодезический круг"
+      "ru": "Погребённый геодезический круг",
+      "es": "Círculo topográfico enterrado"
     }
   },
   "GalecrestArena": {
@@ -327,7 +362,8 @@
       "zh-CN": "风冠竞技场",
       "zh-TW": "風冠競技場",
       "ja": "風冠闘技場",
-      "ru": "Арена Ветрогребня"
+      "ru": "Арена Ветрогребня",
+      "es": "Arena de Galecrest"
     }
   },
   "WindGolemDungeon": {
@@ -336,7 +372,8 @@
       "zh-CN": "风暴秘库",
       "zh-TW": "風暴秘庫",
       "ja": "嵐の秘庫",
-      "ru": "Хранилище бури"
+      "ru": "Хранилище бури",
+      "es": "Cámara de la tempestad"
     }
   },
   "StormgridVault": {
@@ -345,7 +382,8 @@
       "zh-CN": "雷网秘库",
       "zh-TW": "雷網秘庫",
       "ja": "嵐網の秘庫",
-      "ru": "Хранилище Грозовой сети"
+      "ru": "Хранилище Грозовой сети",
+      "es": "Cámara de Stormgrid"
     }
   },
   "ThunderGolemDungeon": {
@@ -354,7 +392,8 @@
       "zh-CN": "雷霆秘库",
       "zh-TW": "雷霆秘庫",
       "ja": "雷霆の秘庫",
-      "ru": "Хранилище грома"
+      "ru": "Хранилище грома",
+      "es": "Cámara fulminante"
     }
   }
 }

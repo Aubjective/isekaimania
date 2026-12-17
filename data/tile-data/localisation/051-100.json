@@ -5,7 +5,8 @@
       "zh-CN": "元素草地",
       "zh-TW": "元素草地",
       "ja": "元素草地",
-      "ru": "Стихийный луг"
+      "ru": "Стихийный луг",
+      "es": "Pradera elemental"
     }
   },
   "ElementalForest": {
@@ -14,7 +15,8 @@
       "zh-CN": "元素森林",
       "zh-TW": "元素森林",
       "ja": "元素の森",
-      "ru": "Стихийный лес"
+      "ru": "Стихийный лес",
+      "es": "Bosque elemental"
     }
   },
   "ElementalMountain": {
@@ -23,7 +25,8 @@
       "zh-CN": "元素山",
       "zh-TW": "元素山",
       "ja": "元素の山",
-      "ru": "Стихийная гора"
+      "ru": "Стихийная гора",
+      "es": "Montaña elemental"
     }
   },
   "ElementalSeashore": {
@@ -32,7 +35,8 @@
       "zh-CN": "元素海岸",
       "zh-TW": "元素海岸",
       "ja": "元素海岸",
-      "ru": "Стихийный берег"
+      "ru": "Стихийный берег",
+      "es": "Costa elemental"
     }
   },
   "ElementalSea": {
@@ -41,7 +45,8 @@
       "zh-CN": "元素之海",
       "zh-TW": "元素之海",
       "ja": "元素の海",
-      "ru": "Стихийное море"
+      "ru": "Стихийное море",
+      "es": "Mar elemental"
     }
   },
   "ElementalDeepSea": {
@@ -50,7 +55,8 @@
       "zh-CN": "元素深海",
       "zh-TW": "元素深海",
       "ja": "元素の深海",
-      "ru": "Стихийные морские глубины"
+      "ru": "Стихийные морские глубины",
+      "es": "Mar profundo elemental"
     }
   },
   "UnstableElementalLand": {
@@ -59,7 +65,8 @@
       "zh-CN": "不稳定元素地",
       "zh-TW": "不穩定元素地",
       "ja": "不安定な元素の地",
-      "ru": "Земля нестабильных стихий"
+      "ru": "Земля нестабильных стихий",
+      "es": "Tierra elemental inestable"
     }
   },
   "ArcaneCavern": {
@@ -68,7 +75,8 @@
       "zh-CN": "奥术洞穴",
       "zh-TW": "奧術洞穴",
       "ja": "秘術の洞窟",
-      "ru": "Магическая пещера"
+      "ru": "Магическая пещера",
+      "es": "Caverna arcana"
     }
   },
   "GemstoneCavern": {
@@ -77,7 +85,8 @@
       "zh-CN": "宝石洞穴",
       "zh-TW": "寶石洞穴",
       "ja": "宝石の洞窟",
-      "ru": "Самоцветная пещера"
+      "ru": "Самоцветная пещера",
+      "es": "Caverna de gemas"
     }
   },
   "CinderTower": {
@@ -86,7 +95,8 @@
       "zh-CN": "余烬塔",
       "zh-TW": "餘燼塔",
       "ja": "残り火の塔",
-      "ru": "Башня углей"
+      "ru": "Башня углей",
+      "es": "Cinder Tower"
     }
   },
   "FireSeashoreNormal": {
@@ -95,7 +105,8 @@
       "zh-CN": "火焰海岸",
       "zh-TW": "火焰海岸",
       "ja": "火の海岸",
-      "ru": "Огненный берег"
+      "ru": "Огненный берег",
+      "es": "Costa de fuego"
     }
   },
   "FireBurningLandNormal": {
@@ -104,7 +115,8 @@
       "zh-CN": "燃烧之地",
       "zh-TW": "燃燒之地",
       "ja": "燃える大地",
-      "ru": "Горящая земля"
+      "ru": "Горящая земля",
+      "es": "Tierra ardiente"
     }
   },
   "FireBurningForestNormal": {
@@ -113,7 +125,8 @@
       "zh-CN": "燃烧森林",
       "zh-TW": "燃燒森林",
       "ja": "燃える森",
-      "ru": "Горящий лес"
+      "ru": "Горящий лес",
+      "es": "Bosque ardiente"
     }
   },
   "FireMountainHotNormal": {
@@ -122,7 +135,8 @@
       "zh-CN": "火焰山",
       "zh-TW": "火焰山",
       "ja": "火の山",
-      "ru": "Огненная гора"
+      "ru": "Огненная гора",
+      "es": "Montaña de fuego"
     }
   },
   "WinterRefuge": {
@@ -131,7 +145,8 @@
       "zh-CN": "凛冬避难所",
       "zh-TW": "凜冬避難所",
       "ja": "冬の避難所",
-      "ru": "Зимнее убежище"
+      "ru": "Зимнее убежище",
+      "es": "Winter Refuge"
     }
   },
   "WaterSeashoreBlueNormal": {
@@ -140,7 +155,8 @@
       "zh-CN": "水之海岸",
       "zh-TW": "水之海岸",
       "ja": "水の海岸",
-      "ru": "Водный берег"
+      "ru": "Водный берег",
+      "es": "Costa de agua"
     }
   },
   "WaterSnowLandNormal": {
@@ -149,7 +165,8 @@
       "zh-CN": "融雪之地",
       "zh-TW": "融雪之地",
       "ja": "雪解けの大地",
-      "ru": "Земля снеготаяния"
+      "ru": "Земля снеготаяния",
+      "es": "Tierra del deshielo"
     }
   },
   "WaterForestSnowNormal": {
@@ -158,7 +175,8 @@
       "zh-CN": "融雪森林",
       "zh-TW": "融雪森林",
       "ja": "雪解けの森",
-      "ru": "Лес снеготаяния"
+      "ru": "Лес снеготаяния",
+      "es": "Bosque del deshielo"
     }
   },
   "WaterMountainIceNormal": {
@@ -167,7 +185,8 @@
       "zh-CN": "冰水山",
       "zh-TW": "冰水山",
       "ja": "氷水の山",
-      "ru": "Гора ледяной воды"
+      "ru": "Гора ледяной воды",
+      "es": "Montaña de aguas heladas"
     }
   },
   "RootHaven": {
@@ -176,7 +195,8 @@
       "zh-CN": "根源庇护所",
       "zh-TW": "根源庇護所",
       "ja": "根の隠れ里",
-      "ru": "Приют корней"
+      "ru": "Приют корней",
+      "es": "Root Haven"
     }
   },
   "NatureSeashoreGreenNormal": {
@@ -185,7 +205,8 @@
       "zh-CN": "自然海岸",
       "zh-TW": "自然海岸",
       "ja": "自然の海岸",
-      "ru": "Берег природы"
+      "ru": "Берег природы",
+      "es": "Costa de naturaleza"
     }
   },
   "NatureGrassLandCNormal": {
@@ -194,7 +215,8 @@
       "zh-CN": "自然草地",
       "zh-TW": "自然草地",
       "ja": "自然の草地",
-      "ru": "Луг природы"
+      "ru": "Луг природы",
+      "es": "Pradera de naturaleza"
     }
   },
   "NatureMudLandNormal": {
@@ -203,7 +225,8 @@
       "zh-CN": "泥泞沼泽",
       "zh-TW": "泥濘沼澤",
       "ja": "ぬかるみの沼",
-      "ru": "Грязная топь"
+      "ru": "Грязная топь",
+      "es": "Pantano fangoso"
     }
   },
   "NatureForestPineNormal": {
@@ -212,7 +235,8 @@
       "zh-CN": "松木森林",
       "zh-TW": "松木森林",
       "ja": "松林",
-      "ru": "Сосновый лес"
+      "ru": "Сосновый лес",
+      "es": "Pinar"
     }
   },
   "NatureForestTropicalNormal": {
@@ -221,7 +245,8 @@
       "zh-CN": "热带森林",
       "zh-TW": "熱帶森林",
       "ja": "熱帯の森",
-      "ru": "Тропический лес"
+      "ru": "Тропический лес",
+      "es": "Bosque tropical"
     }
   },
   "Breezewatch": {
@@ -230,7 +255,8 @@
       "zh-CN": "观风哨站",
       "zh-TW": "觀風哨站",
       "ja": "風見哨所",
-      "ru": "Ветровой дозор"
+      "ru": "Ветровой дозор",
+      "es": "Breezewatch"
     }
   },
   "WindSeashoreGreenNormal": {
@@ -239,7 +265,8 @@
       "zh-CN": "风之海岸",
       "zh-TW": "風之海岸",
       "ja": "風の海岸",
-      "ru": "Берег ветра"
+      "ru": "Берег ветра",
+      "es": "Costa de viento"
     }
   },
   "WindGrassSeashoreGreenHighNormal": {
@@ -248,7 +275,8 @@
       "zh-CN": "风吹草原",
       "zh-TW": "風吹草原",
       "ja": "風吹く草原",
-      "ru": "Ветреный луг"
+      "ru": "Ветреный луг",
+      "es": "Pradera ventosa"
     }
   },
   "WindForestNormal": {
@@ -257,7 +285,8 @@
       "zh-CN": "风之森林",
       "zh-TW": "風之森林",
       "ja": "風の森",
-      "ru": "Лес ветра"
+      "ru": "Лес ветра",
+      "es": "Bosque de viento"
     }
   },
   "WindMountainNormal": {
@@ -266,7 +295,8 @@
       "zh-CN": "风之山",
       "zh-TW": "風之山",
       "ja": "風の山",
-      "ru": "Гора ветра"
+      "ru": "Гора ветра",
+      "es": "Montaña de viento"
     }
   },
   "StormwatchPost": {
@@ -275,7 +305,8 @@
       "zh-CN": "观雷哨站",
       "zh-TW": "觀雷哨站",
       "ja": "嵐見哨所",
-      "ru": "Грозовой дозор"
+      "ru": "Грозовой дозор",
+      "es": "Stormwatch Post"
     }
   },
   "ThunderSeashoreNormal": {
@@ -284,7 +315,8 @@
       "zh-CN": "雷之海岸",
       "zh-TW": "雷之海岸",
       "ja": "雷の海岸",
-      "ru": "Берег грома"
+      "ru": "Берег грома",
+      "es": "Costa de trueno"
     }
   },
   "ThunderSeashoreHighNormal": {
@@ -293,7 +325,8 @@
       "zh-CN": "高雷海岸",
       "zh-TW": "高雷海岸",
       "ja": "高雷の海岸",
-      "ru": "Берег высокого грома"
+      "ru": "Берег высокого грома",
+      "es": "Costa alta de trueno"
     }
   },
   "ThunderForestShortNormal": {
@@ -302,7 +335,8 @@
       "zh-CN": "雷之森林",
       "zh-TW": "雷之森林",
       "ja": "雷の森",
-      "ru": "Лес грома"
+      "ru": "Лес грома",
+      "es": "Bosque de trueno"
     }
   },
   "ThunderMountainBrownNormal": {
@@ -311,7 +345,8 @@
       "zh-CN": "雷之山",
       "zh-TW": "雷之山",
       "ja": "雷の山",
-      "ru": "Гора грома"
+      "ru": "Гора грома",
+      "es": "Montaña de trueno"
     }
   },
   "Sandhold": {
@@ -320,7 +355,8 @@
       "zh-CN": "沙砾堡",
       "zh-TW": "沙礫堡",
       "ja": "砂砦",
-      "ru": "Песчаная твердыня"
+      "ru": "Песчаная твердыня",
+      "es": "Sandhold"
     }
   },
   "EarthSeashoreNormal": {
@@ -329,7 +365,8 @@
       "zh-CN": "沙漠海岸",
       "zh-TW": "沙漠海岸",
       "ja": "砂漠海岸",
-      "ru": "Пустынный берег"
+      "ru": "Пустынный берег",
+      "es": "Costa desértica"
     }
   },
   "EarthDesertLandNormal": {
@@ -338,7 +375,8 @@
       "zh-CN": "沙漠平原",
       "zh-TW": "沙漠平原",
       "ja": "砂漠平原",
-      "ru": "Пустынные равнины"
+      "ru": "Пустынные равнины",
+      "es": "Llanuras desérticas"
     }
   },
   "EarthForestTropicalNormal": {
@@ -347,7 +385,8 @@
       "zh-CN": "沙漠森林",
       "zh-TW": "沙漠森林",
       "ja": "砂漠の熱帯林",
-      "ru": "Тропический лес пустыни"
+      "ru": "Тропический лес пустыни",
+      "es": "Bosque tropical del desierto"
     }
   },
   "EarthForestCactusNormal": {
@@ -356,7 +395,8 @@
       "zh-CN": "仙人掌林",
       "zh-TW": "仙人掌林",
       "ja": "サボテンの森",
-      "ru": "Кактусовый лес"
+      "ru": "Кактусовый лес",
+      "es": "Bosque de cactus"
     }
   },
   "EarthMountainDesertNormal": {
@@ -365,7 +405,8 @@
       "zh-CN": "沙漠山",
       "zh-TW": "沙漠山",
       "ja": "砂漠の山",
-      "ru": "Пустынная гора"
+      "ru": "Пустынная гора",
+      "es": "Montaña desértica"
     }
   },
   "TwilightRest": {
@@ -374,7 +415,8 @@
       "zh-CN": "暮光栖地",
       "zh-TW": "暮光棲地",
       "ja": "黄昏の休息地",
-      "ru": "Сумеречный приют"
+      "ru": "Сумеречный приют",
+      "es": "Twilight Rest"
     }
   },
   "LightSeashorePinkNormal": {
@@ -383,7 +425,8 @@
       "zh-CN": "光之海岸",
       "zh-TW": "光之海岸",
       "ja": "光の海岸",
-      "ru": "Берег света"
+      "ru": "Берег света",
+      "es": "Costa de luz"
     }
   },
   "LightGrassLandANormal": {
@@ -392,7 +435,8 @@
       "zh-CN": "光之草地",
       "zh-TW": "光之草地",
       "ja": "光の草地",
-      "ru": "Луг света"
+      "ru": "Луг света",
+      "es": "Pradera de luz"
     }
   },
   "LightSeashorePinkHighGroundNormal": {
@@ -401,7 +445,8 @@
       "zh-CN": "高雷海岸",
       "zh-TW": "高雷海岸",
       "ja": "高光の海岸",
-      "ru": "Берег высокого света"
+      "ru": "Берег высокого света",
+      "es": "Costa alta de luz"
     }
   },
   "LightMountainWhiteNormal": {
@@ -410,7 +455,8 @@
       "zh-CN": "光之山",
       "zh-TW": "光之山",
       "ja": "光の山",
-      "ru": "Гора света"
+      "ru": "Гора света",
+      "es": "Montaña de luz"
     }
   },
   "DarkSeashoreRedNormal": {
@@ -419,7 +465,8 @@
       "zh-CN": "暗之海岸",
       "zh-TW": "暗之海岸",
       "ja": "闇の海岸",
-      "ru": "Берег тьмы"
+      "ru": "Берег тьмы",
+      "es": "Costa de oscuridad"
     }
   },
   "DarkDarkLandNormal": {
@@ -428,7 +475,8 @@
       "zh-CN": "黑暗之地",
       "zh-TW": "黑暗之地",
       "ja": "闇の大地",
-      "ru": "Земля тьмы"
+      "ru": "Земля тьмы",
+      "es": "Tierra oscura"
     }
   },
   "DarkForestDeadNormal": {
@@ -437,7 +485,8 @@
       "zh-CN": "枯死森林",
       "zh-TW": "枯死森林",
       "ja": "枯れた森",
-      "ru": "Мёртвый лес"
+      "ru": "Мёртвый лес",
+      "es": "Bosque muerto"
     }
   },
   "DarkMountainDarkNormal": {
@@ -446,7 +495,8 @@
       "zh-CN": "暗之山",
       "zh-TW": "暗之山",
       "ja": "闇の山",
-      "ru": "Гора тьмы"
+      "ru": "Гора тьмы",
+      "es": "Montaña oscura"
     }
   }
 }

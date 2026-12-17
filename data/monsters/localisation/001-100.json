@@ -4,699 +4,799 @@
     "zh-CN": "城镇男孩",
     "zh-TW": "城鎮男孩",
     "ja": "町の少年",
-    "ru": "Городской мальчик"
+    "ru": "Городской мальчик",
+    "es": "Chico del pueblo"
   },
   "Town Girl": {
     "en": "Town Girl",
     "zh-CN": "城镇女孩",
     "zh-TW": "城鎮女孩",
     "ja": "町の少女",
-    "ru": "Городская девочка"
+    "ru": "Городская девочка",
+    "es": "Chica del pueblo"
   },
   "Slime": {
     "en": "Slime",
     "zh-CN": "史莱姆",
     "zh-TW": "史萊姆",
     "ja": "スライム",
-    "ru": "Слайм"
+    "ru": "Слайм",
+    "es": "Slime"
   },
   "Slimera": {
     "en": "Slimera",
     "zh-CN": "中史莱姆",
     "zh-TW": "中史萊姆",
     "ja": "スライムラ",
-    "ru": "Слаймера"
+    "ru": "Слаймера",
+    "es": "Slimera"
   },
   "Slimega": {
     "en": "Slimega",
     "zh-CN": "大史莱姆",
     "zh-TW": "大史萊姆",
     "ja": "スライムガ",
-    "ru": "Слаймега"
+    "ru": "Слаймега",
+    "es": "Slimega"
   },
   "Fire Slime": {
     "en": "Fire Slime",
     "zh-CN": "史莱姆火",
     "zh-TW": "史萊姆火",
     "ja": "火のスライム",
-    "ru": "Слайм огня"
+    "ru": "Слайм огня",
+    "es": "Slime de fuego"
   },
   "Fire Slimera": {
     "en": "Fire Slimera",
     "zh-CN": "中史莱姆火",
     "zh-TW": "中史萊姆火",
     "ja": "火のスライムラ",
-    "ru": "Слаймера огня"
+    "ru": "Слаймера огня",
+    "es": "Slimera de fuego"
   },
   "Fire Slimega": {
     "en": "Fire Slimega",
     "zh-CN": "大史莱姆火",
     "zh-TW": "大史萊姆火",
     "ja": "火のスライムガ",
-    "ru": "Слаймега огня"
+    "ru": "Слаймега огня",
+    "es": "Slimega de fuego"
   },
   "Wind Slime": {
     "en": "Wind Slime",
     "zh-CN": "史莱姆风",
     "zh-TW": "史萊姆風",
     "ja": "風のスライム",
-    "ru": "Слайм ветра"
+    "ru": "Слайм ветра",
+    "es": "Slime de viento"
   },
   "Wind Slimera": {
     "en": "Wind Slimera",
     "zh-CN": "中史莱姆风",
     "zh-TW": "中史萊姆風",
     "ja": "風のスライムラ",
-    "ru": "Слаймера ветра"
+    "ru": "Слаймера ветра",
+    "es": "Slimera de viento"
   },
   "Wind Slimega": {
     "en": "Wind Slimega",
     "zh-CN": "大史莱姆风",
     "zh-TW": "大史萊姆風",
     "ja": "風のスライムガ",
-    "ru": "Слаймега ветра"
+    "ru": "Слаймега ветра",
+    "es": "Slimega de viento"
   },
   "Nature Slime": {
     "en": "Nature Slime",
     "zh-CN": "小史莱姆木",
     "zh-TW": "小史萊姆木",
     "ja": "自然のスライム",
-    "ru": "Слайм природы"
+    "ru": "Слайм природы",
+    "es": "Slime de naturaleza"
   },
   "Nature Slimera": {
     "en": "Nature Slimera",
     "zh-CN": "大史莱姆木",
     "zh-TW": "大史萊姆木",
     "ja": "自然のスライムラ",
-    "ru": "Слаймера природы"
+    "ru": "Слаймера природы",
+    "es": "Slimera de naturaleza"
   },
   "Nature Slimega": {
     "en": "Nature Slimega",
     "zh-CN": "中史莱姆木",
     "zh-TW": "中史萊姆木",
     "ja": "自然のスライムガ",
-    "ru": "Слаймега природы"
+    "ru": "Слаймега природы",
+    "es": "Slimega de naturaleza"
   },
   "Thunder Slime": {
     "en": "Thunder Slime",
     "zh-CN": "史莱姆雷",
     "zh-TW": "史萊姆雷",
     "ja": "雷のスライム",
-    "ru": "Слайм молнии"
+    "ru": "Слайм молнии",
+    "es": "Slime de trueno"
   },
   "Thunder Slimera": {
     "en": "Thunder Slimera",
     "zh-CN": "中史莱姆雷",
     "zh-TW": "中史萊姆雷",
     "ja": "雷のスライムラ",
-    "ru": "Слаймера молнии"
+    "ru": "Слаймера молнии",
+    "es": "Slimera de trueno"
   },
   "Thunder Slimega": {
     "en": "Thunder Slimega",
     "zh-CN": "大史莱姆雷",
     "zh-TW": "大史萊姆雷",
     "ja": "雷のスライムガ",
-    "ru": "Слаймега молнии"
+    "ru": "Слаймега молнии",
+    "es": "Slimega de trueno"
   },
   "Water Slime": {
     "en": "Water Slime",
     "zh-CN": "史莱姆水",
     "zh-TW": "史萊姆水",
     "ja": "水のスライム",
-    "ru": "Слайм воды"
+    "ru": "Слайм воды",
+    "es": "Slime de agua"
   },
   "Water Slimera": {
     "en": "Water Slimera",
     "zh-CN": "中史莱姆水",
     "zh-TW": "中史萊姆水",
     "ja": "水のスライムラ",
-    "ru": "Слаймера воды"
+    "ru": "Слаймера воды",
+    "es": "Slimera de agua"
   },
   "Water Slimega": {
     "en": "Water Slimega",
     "zh-CN": "大史莱姆水",
     "zh-TW": "大史萊姆水",
     "ja": "水のスライムガ",
-    "ru": "Слаймега воды"
+    "ru": "Слаймега воды",
+    "es": "Slimega de agua"
   },
   "Ice Slime": {
     "en": "Ice Slime",
     "zh-CN": "史莱姆冰",
     "zh-TW": "史萊姆冰",
     "ja": "氷のスライム",
-    "ru": "Слайм льда"
+    "ru": "Слайм льда",
+    "es": "Slime de hielo"
   },
   "Ice Slimera": {
     "en": "Ice Slimera",
     "zh-CN": "中史莱姆冰",
     "zh-TW": "中史萊姆冰",
     "ja": "氷のスライムラ",
-    "ru": "Слаймера льда"
+    "ru": "Слаймера льда",
+    "es": "Slimera de hielo"
   },
   "Ice Slimega": {
     "en": "Ice Slimega",
     "zh-CN": "大史莱姆冰",
     "zh-TW": "大史萊姆冰",
     "ja": "氷のスライムガ",
-    "ru": "Слаймега льда"
+    "ru": "Слаймега льда",
+    "es": "Slimega de hielo"
   },
   "Earth Slime": {
     "en": "Earth Slime",
     "zh-CN": "史莱姆地",
     "zh-TW": "史萊姆地",
     "ja": "土のスライム",
-    "ru": "Слайм земли"
+    "ru": "Слайм земли",
+    "es": "Slime de tierra"
   },
   "Earth Slimera": {
     "en": "Earth Slimera",
     "zh-CN": "中史莱姆地",
     "zh-TW": "中史萊姆地",
     "ja": "土のスライムラ",
-    "ru": "Слаймера земли"
+    "ru": "Слаймера земли",
+    "es": "Slimera de tierra"
   },
   "Earth Slimega": {
     "en": "Earth Slimega",
     "zh-CN": "大史莱姆地",
     "zh-TW": "大史萊姆地",
     "ja": "土のスライムガ",
-    "ru": "Слаймега земли"
+    "ru": "Слаймега земли",
+    "es": "Slimega de tierra"
   },
   "Light Slime": {
     "en": "Light Slime",
     "zh-CN": "史莱姆光",
     "zh-TW": "史萊姆光",
     "ja": "光のスライム",
-    "ru": "Слайм света"
+    "ru": "Слайм света",
+    "es": "Slime de luz"
   },
   "Light Slimera": {
     "en": "Light Slimera",
     "zh-CN": "中史莱姆光",
     "zh-TW": "中史萊姆光",
     "ja": "光のスライムラ",
-    "ru": "Слаймера света"
+    "ru": "Слаймера света",
+    "es": "Slimera de luz"
   },
   "Light Slimega": {
     "en": "Light Slimega",
     "zh-CN": "大史莱姆光",
     "zh-TW": "大史萊姆光",
     "ja": "光のスライムガ",
-    "ru": "Слаймега света"
+    "ru": "Слаймега света",
+    "es": "Slimega de luz"
   },
   "Dark Slime": {
     "en": "Dark Slime",
     "zh-CN": "史莱姆暗",
     "zh-TW": "史萊姆暗",
     "ja": "闇のスライム",
-    "ru": "Слайм тьмы"
+    "ru": "Слайм тьмы",
+    "es": "Slime de oscuridad"
   },
   "Dark Slimera": {
     "en": "Dark Slimera",
     "zh-CN": "中史莱姆暗",
     "zh-TW": "中史萊姆暗",
     "ja": "闇のスライムラ",
-    "ru": "Слаймера тьмы"
+    "ru": "Слаймера тьмы",
+    "es": "Slimera de oscuridad"
   },
   "Dark Slimega": {
     "en": "Dark Slimega",
     "zh-CN": "大史莱姆暗",
     "zh-TW": "大史萊姆暗",
     "ja": "闇のスライムガ",
-    "ru": "Слаймега тьмы"
+    "ru": "Слаймега тьмы",
+    "es": "Slimega de oscuridad"
   },
   "Slime Attacker": {
     "en": "Slime Attacker",
     "zh-CN": "史莱姆攻击者",
     "zh-TW": "史萊姆攻擊者",
     "ja": "スライムアタッカー",
-    "ru": "Слайм-боец"
+    "ru": "Слайм-боец",
+    "es": "Slime atacante"
   },
   "Slime Caster": {
     "en": "Slime Caster",
     "zh-CN": "史莱姆施法者",
     "zh-TW": "史萊姆施法者",
     "ja": "スライムキャスター",
-    "ru": "Слайм-заклинатель"
+    "ru": "Слайм-заклинатель",
+    "es": "Slime hechicero"
   },
   "Slime Healer": {
     "en": "Slime Healer",
     "zh-CN": "史莱姆回复者",
     "zh-TW": "史萊姆回覆者",
     "ja": "スライムヒーラー",
-    "ru": "Слайм-целитель"
+    "ru": "Слайм-целитель",
+    "es": "Slime sanador"
   },
   "Slime Buffer": {
     "en": "Slime Buffer",
     "zh-CN": "史莱姆增益者",
     "zh-TW": "史萊姆增益者",
     "ja": "スライム強化役",
-    "ru": "Слайм усиления"
+    "ru": "Слайм усиления",
+    "es": "Slime potenciador"
   },
   "Slime Debuffer": {
     "en": "Slime Debuffer",
     "zh-CN": "史莱姆减益者",
     "zh-TW": "史萊姆減益者",
     "ja": "スライム弱体役",
-    "ru": "Слайм ослабления"
+    "ru": "Слайм ослабления",
+    "es": "Slime debilitador"
   },
   "Slime Defender": {
     "en": "Slime Defender",
     "zh-CN": "史莱姆防守者",
     "zh-TW": "史萊姆防守者",
     "ja": "スライムディフェンダー",
-    "ru": "Слайм-защитник"
+    "ru": "Слайм-защитник",
+    "es": "Slime defensor"
   },
   "Slime Berserker": {
     "en": "Slime Berserker",
     "zh-CN": "史莱姆狂战士",
     "zh-TW": "史萊姆狂戰士",
     "ja": "スライムバーサーカー",
-    "ru": "Слайм-берсерк"
+    "ru": "Слайм-берсерк",
+    "es": "Slime berserker"
   },
   "Slime Golem Blue": {
     "en": "Slime Golem Blue",
     "zh-CN": "史莱姆魔像蓝",
     "zh-TW": "史萊姆魔像藍",
     "ja": "青のスライムゴーレム",
-    "ru": "Синий слайм-голем"
+    "ru": "Синий слайм-голем",
+    "es": "Gólem slime azul"
   },
   "Slime Golem Red": {
     "en": "Slime Golem Red",
     "zh-CN": "史莱姆魔像红",
     "zh-TW": "史萊姆魔像紅",
     "ja": "赤のスライムゴーレム",
-    "ru": "Красный слайм-голем"
+    "ru": "Красный слайм-голем",
+    "es": "Gólem slime rojo"
   },
   "Fake King Slime": {
     "en": "Fake King Slime",
     "zh-CN": "伪史莱姆王",
     "zh-TW": "偽史萊姆王",
     "ja": "偽キングスライム",
-    "ru": "Лже-король слаймов"
+    "ru": "Лже-король слаймов",
+    "es": "Falso rey slime"
   },
   "King Slime": {
     "en": "King Slime",
     "zh-CN": "史莱姆王",
     "zh-TW": "史萊姆王",
     "ja": "キングスライム",
-    "ru": "Король слаймов"
+    "ru": "Король слаймов",
+    "es": "Rey slime"
   },
   "Gold Slime": {
     "en": "Gold Slime",
     "zh-CN": "黄金史莱姆",
     "zh-TW": "黃金史萊姆",
     "ja": "ゴールドスライム",
-    "ru": "Золотой слайм"
+    "ru": "Золотой слайм",
+    "es": "Slime dorado"
   },
   "EXP Slime": {
     "en": "EXP Slime",
     "zh-CN": "经验值史莱姆",
     "zh-TW": "經驗值史萊姆",
     "ja": "経験値スライム",
-    "ru": "Слайм опыта"
+    "ru": "Слайм опыта",
+    "es": "Slime de EXP"
   },
   "Metal Slime": {
     "en": "Metal Slime",
     "zh-CN": "金属史莱姆",
     "zh-TW": "金屬史萊姆",
     "ja": "メタルスライム",
-    "ru": "Металлический слайм"
+    "ru": "Металлический слайм",
+    "es": "Slime metálico"
   },
   "Rabbit Archer": {
     "en": "Rabbit Archer",
     "zh-CN": "兔子射手",
     "zh-TW": "兔子射手",
     "ja": "ウサギの射手",
-    "ru": "Кролик-лучник"
+    "ru": "Кролик-лучник",
+    "es": "Conejo arquero"
   },
   "Rabbit Bandit": {
     "en": "Rabbit Bandit",
     "zh-CN": "兔子盜賊",
     "zh-TW": "兔子盜賊",
     "ja": "ウサギの盗賊",
-    "ru": "Кролик-разбойник"
+    "ru": "Кролик-разбойник",
+    "es": "Conejo bandido"
   },
   "Rabbit Knight": {
     "en": "Rabbit Knight",
     "zh-CN": "兔子骑士",
     "zh-TW": "兔子騎士",
     "ja": "ウサギの騎士",
-    "ru": "Кролик-рыцарь"
+    "ru": "Кролик-рыцарь",
+    "es": "Conejo caballero"
   },
   "Rabbit Wizard": {
     "en": "Rabbit Wizard",
     "zh-CN": "兔子巫師",
     "zh-TW": "兔子巫師",
     "ja": "ウサギの魔法使い",
-    "ru": "Кролик-волшебник"
+    "ru": "Кролик-волшебник",
+    "es": "Conejo mago"
   },
   "Squirrel Knight": {
     "en": "Squirrel Knight",
     "zh-CN": "松鼠骑士",
     "zh-TW": "松鼠騎士",
     "ja": "リスの騎士",
-    "ru": "Белка-рыцарь"
+    "ru": "Белка-рыцарь",
+    "es": "Ardilla caballera"
   },
   "Squirrel Defender": {
     "en": "Squirrel Defender",
     "zh-CN": "松鼠守卫",
     "zh-TW": "松鼠守衛",
     "ja": "リスの守護者",
-    "ru": "Белка-защитник"
+    "ru": "Белка-защитник",
+    "es": "Ardilla defensora"
   },
   "Fire Elemental": {
     "en": "Fire Elemental",
     "zh-CN": "火元素",
     "zh-TW": "火元素",
     "ja": "火の精霊",
-    "ru": "Элементаль огня"
+    "ru": "Элементаль огня",
+    "es": "Elemental de fuego"
   },
   "Wind Elemental": {
     "en": "Wind Elemental",
     "zh-CN": "风元素",
     "zh-TW": "風元素",
     "ja": "風の精霊",
-    "ru": "Элементаль ветра"
+    "ru": "Элементаль ветра",
+    "es": "Elemental de viento"
   },
   "Nature Elemental": {
     "en": "Nature Elemental",
     "zh-CN": "木元素",
     "zh-TW": "木元素",
     "ja": "自然の精霊",
-    "ru": "Элементаль природы"
+    "ru": "Элементаль природы",
+    "es": "Elemental de naturaleza"
   },
   "Thunder Elemental": {
     "en": "Thunder Elemental",
     "zh-CN": "雷元素",
     "zh-TW": "雷元素",
     "ja": "雷の精霊",
-    "ru": "Элементаль молнии"
+    "ru": "Элементаль молнии",
+    "es": "Elemental de trueno"
   },
   "Ice Elemental": {
     "en": "Ice Elemental",
     "zh-CN": "冰元素",
     "zh-TW": "冰元素",
     "ja": "氷の精霊",
-    "ru": "Элементаль льда"
+    "ru": "Элементаль льда",
+    "es": "Elemental de hielo"
   },
   "Earth Elemental": {
     "en": "Earth Elemental",
     "zh-CN": "地元素",
     "zh-TW": "地元素",
     "ja": "土の精霊",
-    "ru": "Элементаль земли"
+    "ru": "Элементаль земли",
+    "es": "Elemental de tierra"
   },
   "Light Elemental": {
     "en": "Light Elemental",
     "zh-CN": "光元素",
     "zh-TW": "光元素",
     "ja": "光の精霊",
-    "ru": "Элементаль света"
+    "ru": "Элементаль света",
+    "es": "Elemental de luz"
   },
   "Dark Elemental": {
     "en": "Dark Elemental",
     "zh-CN": "暗元素",
     "zh-TW": "暗元素",
     "ja": "闇の精霊",
-    "ru": "Элементаль тьмы"
+    "ru": "Элементаль тьмы",
+    "es": "Elemental de oscuridad"
   },
   "Arcane Orb Fire": {
     "en": "Arcane Orb Fire",
     "zh-CN": "奥术火宝珠",
     "zh-TW": "奧術火寶珠",
     "ja": "火の秘術オーブ",
-    "ru": "Магическая сфера огня"
+    "ru": "Магическая сфера огня",
+    "es": "Orbe arcano de fuego"
   },
   "Arcane Orb Wind": {
     "en": "Arcane Orb Wind",
     "zh-CN": "奥术风宝珠",
     "zh-TW": "奧術風寶珠",
     "ja": "風の秘術オーブ",
-    "ru": "Магическая сфера ветра"
+    "ru": "Магическая сфера ветра",
+    "es": "Orbe arcano de viento"
   },
   "Arcane Orb Nature": {
     "en": "Arcane Orb Nature",
     "zh-CN": "奥术木宝珠",
     "zh-TW": "奧術木寶珠",
     "ja": "自然の秘術オーブ",
-    "ru": "Магическая сфера природы"
+    "ru": "Магическая сфера природы",
+    "es": "Orbe arcano de naturaleza"
   },
   "Arcane Orb Thunder": {
     "en": "Arcane Orb Thunder",
     "zh-CN": "奥术 雷宝珠",
     "zh-TW": "奧術 雷寶珠",
     "ja": "雷の秘術オーブ",
-    "ru": "Магическая сфера молнии"
+    "ru": "Магическая сфера молнии",
+    "es": "Orbe arcano de trueno"
   },
   "Arcane Orb Water": {
     "en": "Arcane Orb Water",
     "zh-CN": "奥术水宝珠",
     "zh-TW": "奧術水寶珠",
     "ja": "水の秘術オーブ",
-    "ru": "Магическая сфера воды"
+    "ru": "Магическая сфера воды",
+    "es": "Orbe arcano de agua"
   },
   "Arcane Orb Earth": {
     "en": "Arcane Orb Earth",
     "zh-CN": "奥术地宝珠",
     "zh-TW": "奧術地寶珠",
     "ja": "土の秘術オーブ",
-    "ru": "Магическая сфера земли"
+    "ru": "Магическая сфера земли",
+    "es": "Orbe arcano de tierra"
   },
   "Arcane Orb Light": {
     "en": "Arcane Orb Light",
     "zh-CN": "奥术光宝珠",
     "zh-TW": "奧術光寶珠",
     "ja": "光の秘術オーブ",
-    "ru": "Магическая сфера света"
+    "ru": "Магическая сфера света",
+    "es": "Orbe arcano de luz"
   },
   "Arcane Orb Dark": {
     "en": "Arcane Orb Dark",
     "zh-CN": "奥术暗宝珠",
     "zh-TW": "奧術暗寶珠",
     "ja": "闇の秘術オーブ",
-    "ru": "Магическая сфера тьмы"
+    "ru": "Магическая сфера тьмы",
+    "es": "Orbe arcano de oscuridad"
   },
   "Arcane Crystal": {
     "en": "Arcane Crystal",
     "zh-CN": "奥术水晶",
     "zh-TW": "奧術水晶",
     "ja": "秘術の結晶",
-    "ru": "Магический кристалл"
+    "ru": "Магический кристалл",
+    "es": "Cristal arcano"
   },
   "Rune Arcane Crystal": {
     "en": "Rune Arcane Crystal",
     "zh-CN": "符文奥术水晶",
     "zh-TW": "符文奧術水晶",
     "ja": "ルーン入り秘術の結晶",
-    "ru": "Рунный магический кристалл"
+    "ru": "Рунный магический кристалл",
+    "es": "Cristal arcano rúnico"
   },
   "Fire Gemstone": {
     "en": "Fire Gemstone",
     "zh-CN": "火宝石",
     "zh-TW": "火寶石",
     "ja": "火の宝石",
-    "ru": "Самоцвет огня"
+    "ru": "Самоцвет огня",
+    "es": "Gema de fuego"
   },
   "Wind Gemstone": {
     "en": "Wind Gemstone",
     "zh-CN": "风宝石",
     "zh-TW": "風寶石",
     "ja": "風の宝石",
-    "ru": "Самоцвет ветра"
+    "ru": "Самоцвет ветра",
+    "es": "Gema de viento"
   },
   "Nature Gemstone": {
     "en": "Nature Gemstone",
     "zh-CN": "木宝石",
     "zh-TW": "木寶石",
     "ja": "自然の宝石",
-    "ru": "Самоцвет природы"
+    "ru": "Самоцвет природы",
+    "es": "Gema de naturaleza"
   },
   "Thunder Gemstone": {
     "en": "Thunder Gemstone",
     "zh-CN": "雷宝石",
     "zh-TW": "雷寶石",
     "ja": "雷の宝石",
-    "ru": "Самоцвет молнии"
+    "ru": "Самоцвет молнии",
+    "es": "Gema de trueno"
   },
   "Water Gemstone": {
     "en": "Water Gemstone",
     "zh-CN": "水宝石",
     "zh-TW": "水寶石",
     "ja": "水の宝石",
-    "ru": "Самоцвет воды"
+    "ru": "Самоцвет воды",
+    "es": "Gema de agua"
   },
   "Earth Gemstone": {
     "en": "Earth Gemstone",
     "zh-CN": "地宝石",
     "zh-TW": "地寶石",
     "ja": "土の宝石",
-    "ru": "Самоцвет земли"
+    "ru": "Самоцвет земли",
+    "es": "Gema de tierra"
   },
   "Light Gemstone": {
     "en": "Light Gemstone",
     "zh-CN": "光宝石",
     "zh-TW": "光寶石",
     "ja": "光の宝石",
-    "ru": "Самоцвет света"
+    "ru": "Самоцвет света",
+    "es": "Gema de luz"
   },
   "Dark Gemstone": {
     "en": "Dark Gemstone",
     "zh-CN": "暗宝石",
     "zh-TW": "暗寶石",
     "ja": "闇の宝石",
-    "ru": "Самоцвет тьмы"
+    "ru": "Самоцвет тьмы",
+    "es": "Gema de oscuridad"
   },
   "Elemental Gemstone Golem": {
     "en": "Elemental Gemstone Golem",
     "zh-CN": "元素宝石魔像",
     "zh-TW": "元素寶石魔像",
     "ja": "元素宝石ゴーレム",
-    "ru": "Голем стихийных самоцветов"
+    "ru": "Голем стихийных самоцветов",
+    "es": "Gólem de gemas elementales"
   },
   "Goblin Grunt": {
     "en": "Goblin Grunt",
     "zh-CN": "哥布林小兵",
     "zh-TW": "哥布林小兵",
     "ja": "ゴブリン兵",
-    "ru": "Гоблин-солдат"
+    "ru": "Гоблин-солдат",
+    "es": "Goblin soldado"
   },
   "Goblin Archer": {
     "en": "Goblin Archer",
     "zh-CN": "哥布林射手",
     "zh-TW": "哥布林射手",
     "ja": "ゴブリンの射手",
-    "ru": "Гоблин-лучник"
+    "ru": "Гоблин-лучник",
+    "es": "Goblin arquero"
   },
   "Goblin Mage": {
     "en": "Goblin Mage",
     "zh-CN": "哥布林法师",
     "zh-TW": "哥布林法師",
     "ja": "ゴブリン術師",
-    "ru": "Гоблин-маг"
+    "ru": "Гоблин-маг",
+    "es": "Goblin mago"
   },
   "Goblin Raider": {
     "en": "Goblin Raider",
     "zh-CN": "哥布林突袭者",
     "zh-TW": "哥布林突襲者",
     "ja": "ゴブリン襲撃者",
-    "ru": "Гоблин-налётчик"
+    "ru": "Гоблин-налётчик",
+    "es": "Goblin saqueador"
   },
   "Goblin Defender": {
     "en": "Goblin Defender",
     "zh-CN": "哥布林盾兵",
     "zh-TW": "哥布林盾兵",
     "ja": "ゴブリン盾兵",
-    "ru": "Гоблин-защитник"
+    "ru": "Гоблин-защитник",
+    "es": "Goblin defensor"
   },
   "Goblin Ravager": {
     "en": "Goblin Ravager",
     "zh-CN": "哥布林掠夺者",
     "zh-TW": "哥布林掠奪者",
     "ja": "ゴブリン略奪者",
-    "ru": "Гоблин-разоритель"
+    "ru": "Гоблин-разоритель",
+    "es": "Goblin devastador"
   },
   "Goblin Flag Bearer": {
     "en": "Goblin Flag Bearer",
     "zh-CN": "哥布林旗手",
     "zh-TW": "哥布林旗手",
     "ja": "ゴブリン旗手",
-    "ru": "Гоблин-знаменосец"
+    "ru": "Гоблин-знаменосец",
+    "es": "Goblin abanderado"
   },
   "Goblin Direwolf Rider": {
     "en": "Goblin Direwolf Rider",
     "zh-CN": "哥布林恐狼骑手",
     "zh-TW": "哥布林恐狼騎手",
     "ja": "ゴブリンのダイアウルフ騎手",
-    "ru": "Гоблин-наездник лютоволка"
+    "ru": "Гоблин-наездник лютоволка",
+    "es": "Goblin jinete de lobo huargo"
   },
   "Goblin Sorcerer": {
     "en": "Goblin Sorcerer",
     "zh-CN": "哥布林巫师",
     "zh-TW": "哥布林巫師",
     "ja": "ゴブリン魔導師",
-    "ru": "Гоблин-чародей"
+    "ru": "Гоблин-чародей",
+    "es": "Goblin hechicero"
   },
   "Goblin Enforcer": {
     "en": "Goblin Enforcer",
     "zh-CN": "哥布林执行者",
     "zh-TW": "哥布林執行者",
     "ja": "ゴブリン執行者",
-    "ru": "Гоблин-исполнитель"
+    "ru": "Гоблин-исполнитель",
+    "es": "Goblin ejecutor"
   },
   "Gunblin Swiftshot": {
     "en": "Gunblin Swiftshot",
     "zh-CN": "枪布林神射手",
     "zh-TW": "槍布林神射手",
     "ja": "ガンブリン速射手",
-    "ru": "Ганблин-скорострел"
+    "ru": "Ганблин-скорострел",
+    "es": "Gunblin tirador veloz"
   },
   "Gunblin Skyrunner": {
     "en": "Gunblin Skyrunner",
     "zh-CN": "枪布林空行者",
     "zh-TW": "槍布林空行者",
     "ja": "ガンブリン空走者",
-    "ru": "Ганблин-небоход"
+    "ru": "Ганблин-небоход",
+    "es": "Gunblin aéreo"
   },
   "Gunblin Trickshot": {
     "en": "Gunblin Trickshot",
     "zh-CN": "枪布林花式射手",
     "zh-TW": "槍布林花式射手",
     "ja": "ガンブリン曲芸射手",
-    "ru": "Ганблин-трюкач"
+    "ru": "Ганблин-трюкач",
+    "es": "Gunblin tirador acrobático"
   },
   "Mecha Goblin": {
     "en": "Mecha Goblin",
     "zh-CN": "机械 哥布林",
     "zh-TW": "機械 哥布林",
     "ja": "メカゴブリン",
-    "ru": "Механический гоблин"
+    "ru": "Механический гоблин",
+    "es": "Goblin mecánico"
   },
   "Orc Warrior": {
     "en": "Orc Warrior",
     "zh-CN": "欧克战士",
     "zh-TW": "歐克戰士",
     "ja": "オーク戦士",
-    "ru": "Орк-воин"
+    "ru": "Орк-воин",
+    "es": "Orco guerrero"
   },
   "Orc Archer": {
     "en": "Orc Archer",
     "zh-CN": "欧克射手",
     "zh-TW": "歐克射手",
     "ja": "オークの射手",
-    "ru": "Орк-лучник"
+    "ru": "Орк-лучник",
+    "es": "Orco arquero"
   },
   "Orc Axe Wielder": {
     "en": "Orc Axe Wielder",
     "zh-CN": "欧克斧手",
     "zh-TW": "歐克斧手",
     "ja": "オーク斧兵",
-    "ru": "Орк с топором"
+    "ru": "Орк с топором",
+    "es": "Orco hachero"
   },
   "Orc Warlock": {
     "en": "Orc Warlock",
     "zh-CN": "欧克术士",
     "zh-TW": "歐克術士",
     "ja": "オーク呪術師",
-    "ru": "Орк-колдун"
+    "ru": "Орк-колдун",
+    "es": "Orco brujo"
   },
   "Orc War Drummer": {
     "en": "Orc War Drummer",
     "zh-CN": "欧克战鼓手",
     "zh-TW": "歐克戰鼓手",
     "ja": "オークの戦鼓手",
-    "ru": "Орк с боевым барабаном"
+    "ru": "Орк с боевым барабаном",
+    "es": "Orco tamborilero de guerra"
   },
   "Orc Commander": {
     "en": "Orc Commander",
     "zh-CN": "兽人指挥官",
     "zh-TW": "獸人指揮官",
     "ja": "オーク指揮官",
-    "ru": "Орк-командир"
+    "ru": "Орк-командир",
+    "es": "Orco comandante"
   },
   "Kingdom Swordsman": {
     "en": "Kingdom Swordsman",
     "zh-CN": "王国剑士",
     "zh-TW": "王國劍士",
     "ja": "王国剣士",
-    "ru": "Королевский мечник"
+    "ru": "Королевский мечник",
+    "es": "Espadachín del reino"
   }
 }

@@ -5,7 +5,8 @@
       "zh-CN": "暗元素宝箱",
       "zh-TW": "暗元素寶箱",
       "ja": "闇の道具木箱",
-      "ru": "Ящик предметов тьмы"
+      "ru": "Ящик предметов тьмы",
+      "es": "Caja de útiles de oscuridad"
     }
   },
   "DarkUtilityCrate2": {
@@ -14,7 +15,8 @@
       "zh-CN": "暗元素宝匣",
       "zh-TW": "暗元素寶箱",
       "ja": "闇の道具宝匣",
-      "ru": "Ларец предметов тьмы"
+      "ru": "Ларец предметов тьмы",
+      "es": "Cofre de útiles de oscuridad"
     }
   },
   "SeaSupplyChest1": {
@@ -23,7 +25,8 @@
       "zh-CN": "近海物资匣",
       "zh-TW": "近海物資匣",
       "ja": "海の物資小箱",
-      "ru": "Футляр морских припасов"
+      "ru": "Футляр морских припасов",
+      "es": "Estuche de suministros marinos"
     }
   },
   "SeaSupplyChest2": {
@@ -32,7 +35,8 @@
       "zh-CN": "近海物资箱",
       "zh-TW": "近海物資箱",
       "ja": "海の物資木箱",
-      "ru": "Ящик морских припасов"
+      "ru": "Ящик морских припасов",
+      "es": "Caja de suministros marinos"
     }
   },
   "DeepSeaSupplyChest1": {
@@ -41,7 +45,8 @@
       "zh-CN": "深海物资匣",
       "zh-TW": "深海物資匣",
       "ja": "深海の物資小箱",
-      "ru": "Футляр глубоководных припасов"
+      "ru": "Футляр глубоководных припасов",
+      "es": "Estuche de suministros abisales"
     }
   },
   "DeepSeaSupplyChest2": {
@@ -50,7 +55,8 @@
       "zh-CN": "深海物资箱",
       "zh-TW": "深海物資箱",
       "ja": "深海の物資木箱",
-      "ru": "Ящик глубоководных припасов"
+      "ru": "Ящик глубоководных припасов",
+      "es": "Caja de suministros abisales"
     }
   },
   "MudHiddenChest": {
@@ -59,7 +65,8 @@
       "zh-CN": "沼地隐藏宝箱",
       "zh-TW": "沼地隱藏寶箱",
       "ja": "泥に隠れた宝箱",
-      "ru": "Сундук, скрытый в грязи"
+      "ru": "Сундук, скрытый в грязи",
+      "es": "Cofre oculto en el barro"
     }
   },
   "SakuraUtilityCrate": {
@@ -68,7 +75,8 @@
       "zh-CN": "樱花林宝箱",
       "zh-TW": "櫻花林寶箱",
       "ja": "桜の道具木箱",
-      "ru": "Ящик предметов сакуры"
+      "ru": "Ящик предметов сакуры",
+      "es": "Caja de útiles de sakura"
     }
   },
   "WhereIsCastleChest": {
@@ -77,7 +85,8 @@
       "zh-CN": "遗失古堡宝箱",
       "zh-TW": "遺失古堡寶箱",
       "ja": "失われた城の宝箱",
-      "ru": "Сундук потерянного замка"
+      "ru": "Сундук потерянного замка",
+      "es": "Cofre del castillo perdido"
     }
   },
   "MysteriousOneEyeChest": {
@@ -86,7 +95,8 @@
       "zh-CN": "神秘独眼宝箱",
       "zh-TW": "神秘獨眼寶箱",
       "ja": "謎の一つ目の宝箱",
-      "ru": "Сундук таинственного одноглазого"
+      "ru": "Сундук таинственного одноглазого",
+      "es": "Cofre del misterioso ojo único"
     }
   },
   "TheVampWarningChest": {
@@ -95,7 +105,8 @@
       "zh-CN": "吸血鬼迷之宝箱",
       "zh-TW": "吸血鬼迷之寶箱",
       "ja": "謎の吸血鬼の宝箱",
-      "ru": "Таинственный сундук вампира"
+      "ru": "Таинственный сундук вампира",
+      "es": "Cofre del vampiro misterioso"
     }
   },
   "KingdomResearchSecrect1": {
@@ -104,7 +115,8 @@
       "zh-CN": "王国秘研隐匣",
       "zh-TW": "王國秘研隱匣",
       "ja": "王国研究所の隠し宝箱",
-      "ru": "Скрытый сундук королевской лаборатории"
+      "ru": "Скрытый сундук королевской лаборатории",
+      "es": "Cofre oculto de investigación del reino"
     }
   },
   "KingdomResearchSecrect2": {
@@ -113,7 +125,8 @@
       "zh-CN": "王国秘研宝箱",
       "zh-TW": "王國秘研寶箱",
       "ja": "王国研究所の秘密の宝箱",
-      "ru": "Тайный сундук королевской лаборатории"
+      "ru": "Тайный сундук королевской лаборатории",
+      "es": "Cofre secreto de investigación del reino"
     }
   },
   "KingSlimeVault": {
@@ -122,7 +135,8 @@
       "zh-CN": "史莱姆王宝箱",
       "zh-TW": "史萊姆王寶箱",
       "ja": "キングスライムの宝庫",
-      "ru": "Хранилище короля слаймов"
+      "ru": "Хранилище короля слаймов",
+      "es": "Bóveda del rey slime"
     }
   },
   "FakeKingSlimeVault": {
@@ -131,7 +145,8 @@
       "zh-CN": "伪史莱姆王宝箱",
       "zh-TW": "偽史萊姆王寶箱",
       "ja": "偽キングスライムの宝庫",
-      "ru": "Хранилище лже-короля слаймов"
+      "ru": "Хранилище лже-короля слаймов",
+      "es": "Bóveda del falso rey slime"
     }
   },
   "ArcanePowerDiscovery": {
@@ -140,7 +155,8 @@
       "zh-CN": "奥术能量宝物",
       "zh-TW": "奧術能量寶物",
       "ja": "秘術の力の発見",
-      "ru": "Находка магической силы"
+      "ru": "Находка магической силы",
+      "es": "Hallazgo de poder arcano"
     }
   },
   "GemCache": {
@@ -149,7 +165,8 @@
       "zh-CN": "宝石秘藏",
       "zh-TW": "寶石秘藏",
       "ja": "宝石の秘蔵",
-      "ru": "Тайник самоцветов"
+      "ru": "Тайник самоцветов",
+      "es": "Alijo de gemas"
     }
   },
   "PrismaticGemHoard": {
@@ -158,7 +175,8 @@
       "zh-CN": "棱光宝石秘藏",
       "zh-TW": "棱光寶石秘藏",
       "ja": "虹色宝石の財宝",
-      "ru": "Сокровища радужных самоцветов"
+      "ru": "Сокровища радужных самоцветов",
+      "es": "Tesoro de gemas prismáticas"
     }
   },
   "PlunderStash": {
@@ -167,7 +185,8 @@
       "zh-CN": "掠夺者私藏",
       "zh-TW": "掠奪者私藏",
       "ja": "略奪品の隠し場所",
-      "ru": "Тайник награбленного"
+      "ru": "Тайник награбленного",
+      "es": "Alijo de saqueo"
     }
   },
   "GoblinSupplyCache": {
@@ -176,7 +195,8 @@
       "zh-CN": "哥布林物资补给",
       "zh-TW": "哥布林物資補給",
       "ja": "ゴブリンの物資貯蔵",
-      "ru": "Тайник припасов гоблинов"
+      "ru": "Тайник припасов гоблинов",
+      "es": "Alijo de suministros goblins"
     }
   }
 }

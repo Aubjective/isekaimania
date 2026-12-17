@@ -5,14 +5,16 @@
       "zh-CN": "银盔",
       "zh-TW": "銀盔",
       "ja": "銀の兜",
-      "ru": "Серебряный шлем"
+      "ru": "Серебряный шлем",
+      "es": "Yelmo de plata"
     },
     "Description": {
       "en": "A silver helm, a base equipment for elemental equipment forging.",
       "zh-CN": "一顶银盔，可作为元素装备锻造的基础装备。",
       "zh-TW": "一頂銀盔，可作為元素裝備鍛造的基礎裝備。",
       "ja": "銀の兜。元素装備の鍛造に使うベースとなる。",
-      "ru": "Серебряный шлем, основа для ковки стихийного снаряжения."
+      "ru": "Серебряный шлем, основа для ковки стихийного снаряжения.",
+      "es": "Un yelmo de plata, equipo base para la forja de equipo elemental."
     }
   },
   "Gold Helm": {
@@ -21,14 +23,16 @@
       "zh-CN": "金盔",
       "zh-TW": "金盔",
       "ja": "金の兜",
-      "ru": "Золотой шлем"
+      "ru": "Золотой шлем",
+      "es": "Yelmo de oro"
     },
     "Description": {
       "en": "A reliable gold helm, can be sold for high price.",
       "zh-CN": "一顶可靠的黄金头盔，可高价出售。",
       "zh-TW": "一頂可靠的黃金頭盔，可以高價出售。",
       "ja": "頼りになる金の兜。高値で売れる。",
-      "ru": "Надёжный золотой шлем. Можно дорого продать."
+      "ru": "Надёжный золотой шлем. Можно дорого продать.",
+      "es": "Un yelmo fiable de oro, que puede venderse a un precio elevado."
     }
   },
   "Platinum Helm": {
@@ -37,14 +41,16 @@
       "zh-CN": "铂金盔",
       "zh-TW": "鉑金盔",
       "ja": "プラチナの兜",
-      "ru": "Платиновый шлем"
+      "ru": "Платиновый шлем",
+      "es": "Yelmo de platino"
     },
     "Description": {
       "en": "A reliable platinum helm, built to guard the head from devastating strikes.",
       "zh-CN": "一顶可靠的铂金头盔，可防御毁灭性打击。",
       "zh-TW": "一頂可靠的鉑金頭盔，可防禦毀滅性打擊。",
       "ja": "頼りになるプラチナの兜。強烈な一撃から頭を守るために作られている。",
-      "ru": "Надёжный платиновый шлем, защищающий голову от сокрушительных ударов."
+      "ru": "Надёжный платиновый шлем, защищающий голову от сокрушительных ударов.",
+      "es": "Un yelmo fiable de platino, diseñado para proteger la cabeza de golpes devastadores."
     }
   },
   "Iron Bracer": {
@@ -53,14 +59,16 @@
       "zh-CN": "铁护腕",
       "zh-TW": "鐵護腕",
       "ja": "鉄の腕甲",
-      "ru": "Железные наручи"
+      "ru": "Железные наручи",
+      "es": "Brazal de hierro"
     },
     "Description": {
       "en": "An iron bracer.",
       "zh-CN": "一副铁护腕。",
       "zh-TW": "一副鐵護腕。",
       "ja": "鉄の腕甲。",
-      "ru": "Железные наручи."
+      "ru": "Железные наручи.",
+      "es": "Un brazal de hierro."
     }
   },
   "Copper Bracer": {
@@ -69,14 +77,16 @@
       "zh-CN": "铜护腕",
       "zh-TW": "銅護腕",
       "ja": "銅の腕甲",
-      "ru": "Медные наручи"
+      "ru": "Медные наручи",
+      "es": "Brazal de cobre"
     },
     "Description": {
       "en": "A copper bracer.",
       "zh-CN": "一副铜护腕。",
       "zh-TW": "一副銅護腕。",
       "ja": "銅の腕甲。",
-      "ru": "Медные наручи."
+      "ru": "Медные наручи.",
+      "es": "Un brazal de cobre."
     }
   },
   "Silver Bracer": {
@@ -85,14 +95,16 @@
       "zh-CN": "银护腕",
       "zh-TW": "銀護腕",
       "ja": "銀の腕甲",
-      "ru": "Серебряные наручи"
+      "ru": "Серебряные наручи",
+      "es": "Brazal de plata"
     },
     "Description": {
       "en": "A silver bracer, a base equipment for elemental equipment forging.",
       "zh-CN": "一副银护腕，可作为元素装备锻造的基础装备。",
       "zh-TW": "一副銀護腕，可作為元素裝備鍛造的基礎裝備。",
       "ja": "銀の腕甲。元素装備の鍛造に使うベースとなる。",
-      "ru": "Серебряные наручи, основа для ковки стихийного снаряжения."
+      "ru": "Серебряные наручи, основа для ковки стихийного снаряжения.",
+      "es": "Un brazal de plata, equipo base para la forja de equipo elemental."
     }
   },
   "Gold Bracer": {
@@ -101,14 +113,16 @@
       "zh-CN": "金护腕",
       "zh-TW": "金護腕",
       "ja": "金の腕甲",
-      "ru": "Золотые наручи"
+      "ru": "Золотые наручи",
+      "es": "Brazal de oro"
     },
     "Description": {
       "en": "Durable gold bracers, can be sold for high price.",
       "zh-CN": "一副耐用的黄金护腕，可高价出售。",
       "zh-TW": "一副耐用的黃金護腕，可以高價出售。",
       "ja": "丈夫な金の腕甲。高値で売れる。",
-      "ru": "Прочные золотые наручи. Можно дорого продать."
+      "ru": "Прочные золотые наручи. Можно дорого продать.",
+      "es": "Brazales resistentes de oro, que pueden venderse a un precio elevado."
     }
   },
   "Platinum Bracer": {
@@ -117,14 +131,16 @@
       "zh-CN": "铂金护腕",
       "zh-TW": "鉑金護腕",
       "ja": "プラチナの腕甲",
-      "ru": "Платиновые наручи"
+      "ru": "Платиновые наручи",
+      "es": "Brazal de platino"
     },
     "Description": {
       "en": "Durable platinum bracers, designed to shield the forearms.",
       "zh-CN": "一副耐用的铂金护腕，设计用于保护前臂。",
       "zh-TW": "一副耐用的鉑金護腕，設計用於保護前臂。",
       "ja": "丈夫なプラチナの腕甲。前腕を守るために作られている。",
-      "ru": "Прочные платиновые наручи для защиты предплечий."
+      "ru": "Прочные платиновые наручи для защиты предплечий.",
+      "es": "Brazales resistentes de platino, diseñados para proteger los antebrazos."
     }
   },
   "Copper Might Pendant": {
@@ -133,14 +149,16 @@
       "zh-CN": "铜之力量吊坠",
       "zh-TW": "銅之力量吊墜",
       "ja": "銅の剛力ペンダント",
-      "ru": "Медный кулон силы"
+      "ru": "Медный кулон силы",
+      "es": "Colgante de poder de cobre"
     },
     "Description": {
       "en": "A pendant forged from copper that strengthens the wearer's strength.",
       "zh-CN": "由铜制成的吊坠，能够增强佩戴者的力量。",
       "zh-TW": "由銅製成的吊墜，能夠增強佩戴者的力量。",
       "ja": "銅製のペンダント。装着者の筋力を高める。",
-      "ru": "Медный кулон, повышающий Силу владельца."
+      "ru": "Медный кулон, повышающий Силу владельца.",
+      "es": "Un colgante forjado en cobre que aumenta la fuerza de quien lo lleva."
     }
   },
   "Copper Swiftness Pendant": {
@@ -149,14 +167,16 @@
       "zh-CN": "铜之迅捷吊坠",
       "zh-TW": "銅之迅捷吊墜",
       "ja": "銅の迅速ペンダント",
-      "ru": "Медный кулон проворства"
+      "ru": "Медный кулон проворства",
+      "es": "Colgante de rapidez de cobre"
     },
     "Description": {
       "en": "A pendant forged from copper that strengthens the wearer's agility.",
       "zh-CN": "由铜制成的吊坠，能够增强佩戴者的敏捷。",
       "zh-TW": "由銅製成的吊墜，能夠增強佩戴者的敏捷。",
       "ja": "銅製のペンダント。装着者の敏捷を高める。",
-      "ru": "Медный кулон, повышающий Ловкость владельца."
+      "ru": "Медный кулон, повышающий Ловкость владельца.",
+      "es": "Un colgante forjado en cobre que aumenta la agilidad de quien lo lleva."
     }
   },
   "Copper Insight Pendant": {
@@ -165,14 +185,16 @@
       "zh-CN": "铜之智慧吊坠",
       "zh-TW": "銅之智慧吊墜",
       "ja": "銅の洞察ペンダント",
-      "ru": "Медный кулон проницательности"
+      "ru": "Медный кулон проницательности",
+      "es": "Colgante de perspicacia de cobre"
     },
     "Description": {
       "en": "A pendant forged from copper that strengthens the wearer's intelligence.",
       "zh-CN": "由铜制成的吊坠，能够增强佩戴者的智力。",
       "zh-TW": "由銅製成的吊墜，能夠增強佩戴者的智力。",
       "ja": "銅製のペンダント。装着者の知力を高める。",
-      "ru": "Медный кулон, повышающий Интеллект владельца."
+      "ru": "Медный кулон, повышающий Интеллект владельца.",
+      "es": "Un colgante forjado en cobre que aumenta la inteligencia de quien lo lleva."
     }
   },
   "Copper Vigor Pendant": {
@@ -181,14 +203,16 @@
       "zh-CN": "银之体力吊坠",
       "zh-TW": "銀之體力吊墜",
       "ja": "銅の活力ペンダント",
-      "ru": "Медный кулон крепости"
+      "ru": "Медный кулон крепости",
+      "es": "Colgante de vigor de cobre"
     },
     "Description": {
       "en": "A pendant forged from copper that strengthens the wearer's constitution.",
       "zh-CN": "由铜制成的吊坠，能够增强佩戴者的体质。",
       "zh-TW": "由銅製成的吊墜，能夠增強佩戴者的體質。",
       "ja": "銅製のペンダント。装着者の体質を高める。",
-      "ru": "Медный кулон, повышающий Телосложение владельца."
+      "ru": "Медный кулон, повышающий Телосложение владельца.",
+      "es": "Un colgante forjado en cobre que aumenta la constitución de quien lo lleva."
     }
   },
   "Silver Might Pendant": {
@@ -197,14 +221,16 @@
       "zh-CN": "银之力量吊坠",
       "zh-TW": "銀之力量吊墜",
       "ja": "銀の剛力ペンダント",
-      "ru": "Серебряный кулон силы"
+      "ru": "Серебряный кулон силы",
+      "es": "Colgante de poder de plata"
     },
     "Description": {
       "en": "A pendant forged from silver that strengthens the wearer's strength.",
       "zh-CN": "由银制成的吊坠，能够增强佩戴者的力量。",
       "zh-TW": "由銀製成的吊墜，能夠增強佩戴者的力量。",
       "ja": "銀製のペンダント。装着者の筋力を高める。",
-      "ru": "Серебряный кулон, повышающий Силу владельца."
+      "ru": "Серебряный кулон, повышающий Силу владельца.",
+      "es": "Un colgante forjado en plata que aumenta la fuerza de quien lo lleva."
     }
   },
   "Silver Swiftness Pendant": {
@@ -213,14 +239,16 @@
       "zh-CN": "银之迅捷吊坠",
       "zh-TW": "銀之迅捷吊墜",
       "ja": "銀の迅速ペンダント",
-      "ru": "Серебряный кулон проворства"
+      "ru": "Серебряный кулон проворства",
+      "es": "Colgante de rapidez de plata"
     },
     "Description": {
       "en": "A pendant forged from silver that strengthens the wearer's agility.",
       "zh-CN": "由银制成的吊坠，能够增强佩戴者的敏捷。",
       "zh-TW": "由銀製成的吊墜，能夠增強佩戴者的敏捷。",
       "ja": "銀製のペンダント。装着者の敏捷を高める。",
-      "ru": "Серебряный кулон, повышающий Ловкость владельца."
+      "ru": "Серебряный кулон, повышающий Ловкость владельца.",
+      "es": "Un colgante forjado en plata que aumenta la agilidad de quien lo lleva."
     }
   },
   "Silver Insight Pendant": {
@@ -229,14 +257,16 @@
       "zh-CN": "银之智慧吊坠",
       "zh-TW": "銀之智慧吊墜",
       "ja": "銀の洞察ペンダント",
-      "ru": "Серебряный кулон проницательности"
+      "ru": "Серебряный кулон проницательности",
+      "es": "Colgante de perspicacia de plata"
     },
     "Description": {
       "en": "A pendant forged from silver that strengthens the wearer's intelligence.",
       "zh-CN": "由银制成的吊坠，能够增强佩戴者的智力。",
       "zh-TW": "由銀製成的吊墜，能夠增強佩戴者的智力。",
       "ja": "銀製のペンダント。装着者の知力を高める。",
-      "ru": "Серебряный кулон, повышающий Интеллект владельца."
+      "ru": "Серебряный кулон, повышающий Интеллект владельца.",
+      "es": "Un colgante forjado en plata que aumenta la inteligencia de quien lo lleva."
     }
   },
   "Silver Vigor Pendant": {
@@ -245,14 +275,16 @@
       "zh-CN": "银之体力吊坠",
       "zh-TW": "銀之體力吊墜",
       "ja": "銀の活力ペンダント",
-      "ru": "Серебряный кулон крепости"
+      "ru": "Серебряный кулон крепости",
+      "es": "Colgante de vigor de plata"
     },
     "Description": {
       "en": "A pendant forged from silver that strengthens the wearer's constitution.",
       "zh-CN": "由银制成的吊坠，能够增强佩戴者的体质。",
       "zh-TW": "由銀製成的吊墜，能夠增強佩戴者的體質。",
       "ja": "銀製のペンダント。装着者の体質を高める。",
-      "ru": "Серебряный кулон, повышающий Телосложение владельца."
+      "ru": "Серебряный кулон, повышающий Телосложение владельца.",
+      "es": "Un colgante forjado en plata que aumenta la constitución de quien lo lleva."
     }
   },
   "Gold Might Pendant": {
@@ -261,14 +293,16 @@
       "zh-CN": "金之力量吊坠",
       "zh-TW": "金之力量吊墜",
       "ja": "金の剛力ペンダント",
-      "ru": "Золотой кулон силы"
+      "ru": "Золотой кулон силы",
+      "es": "Colgante de poder de oro"
     },
     "Description": {
       "en": "A pendant forged from gold that strengthens the wearer's strength.",
       "zh-CN": "由金制成的吊坠，能够增强佩戴者的力量。",
       "zh-TW": "由金製成的吊墜，能夠增強佩戴者的力量。",
       "ja": "金製のペンダント。装着者の筋力を高める。",
-      "ru": "Золотой кулон, повышающий Силу владельца."
+      "ru": "Золотой кулон, повышающий Силу владельца.",
+      "es": "Un colgante forjado en oro que aumenta la fuerza de quien lo lleva."
     }
   },
   "Gold Swiftness Pendant": {
@@ -277,14 +311,16 @@
       "zh-CN": "金之迅捷吊坠",
       "zh-TW": "金之迅捷吊墜",
       "ja": "金の迅速ペンダント",
-      "ru": "Золотой кулон проворства"
+      "ru": "Золотой кулон проворства",
+      "es": "Colgante de rapidez de oro"
     },
     "Description": {
       "en": "A pendant forged from gold that strengthens the wearer's agility.",
       "zh-CN": "由金制成的吊坠，能够增强佩戴者的敏捷。",
       "zh-TW": "由金製成的吊墜，能夠增強佩戴者的敏捷。",
       "ja": "金製のペンダント。装着者の敏捷を高める。",
-      "ru": "Золотой кулон, повышающий Ловкость владельца."
+      "ru": "Золотой кулон, повышающий Ловкость владельца.",
+      "es": "Un colgante forjado en oro que aumenta la agilidad de quien lo lleva."
     }
   },
   "Gold Insight Pendant": {
@@ -293,14 +329,16 @@
       "zh-CN": "金之智慧吊坠",
       "zh-TW": "金之智慧吊墜",
       "ja": "金の洞察ペンダント",
-      "ru": "Золотой кулон проницательности"
+      "ru": "Золотой кулон проницательности",
+      "es": "Colgante de perspicacia de oro"
     },
     "Description": {
       "en": "A pendant forged from gold that strengthens the wearer's intelligence.",
       "zh-CN": "由金制成的吊坠，能够增强佩戴者的智力。",
       "zh-TW": "由金製成的吊墜，能夠增強佩戴者的智力。",
       "ja": "金製のペンダント。装着者の知力を高める。",
-      "ru": "Золотой кулон, повышающий Интеллект владельца."
+      "ru": "Золотой кулон, повышающий Интеллект владельца.",
+      "es": "Un colgante forjado en oro que aumenta la inteligencia de quien lo lleva."
     }
   },
   "Gold Vigor Pendant": {
@@ -309,14 +347,16 @@
       "zh-CN": "金之体力吊坠",
       "zh-TW": "金之體力吊墜",
       "ja": "金の活力ペンダント",
-      "ru": "Золотой кулон крепости"
+      "ru": "Золотой кулон крепости",
+      "es": "Colgante de vigor de oro"
     },
     "Description": {
       "en": "A pendant forged from gold that strengthens the wearer's constitution.",
       "zh-CN": "由金制成的吊坠，能够增强佩戴者的体质。",
       "zh-TW": "由金製成的吊墜，能夠增強佩戴者的體質。",
       "ja": "金製のペンダント。装着者の体質を高める。",
-      "ru": "Золотой кулон, повышающий Телосложение владельца."
+      "ru": "Золотой кулон, повышающий Телосложение владельца.",
+      "es": "Un colgante forjado en oro que aumenta la constitución de quien lo lleva."
     }
   },
   "Fira Sword": {
@@ -325,14 +365,16 @@
       "zh-CN": "烈火之剑",
       "zh-TW": "烈火之劍",
       "ja": "ファイラの剣",
-      "ru": "Меч Файра"
+      "ru": "Меч Файра",
+      "es": "Espada Fira"
     },
     "Description": {
       "en": "A sword imbued with fire power.",
       "zh-CN": "蕴含火元素的剑。",
       "zh-TW": "蘊含火元素的劍。",
       "ja": "火の力を宿した剣。",
-      "ru": "Меч, наполненный силой огня."
+      "ru": "Меч, наполненный силой огня.",
+      "es": "Una espada imbuida del poder del fuego."
     }
   },
   "Fira Axe": {
@@ -341,14 +383,16 @@
       "zh-CN": "烈火之斧",
       "zh-TW": "烈火之斧",
       "ja": "ファイラの斧",
-      "ru": "Топор Файра"
+      "ru": "Топор Файра",
+      "es": "Hacha Fira"
     },
     "Description": {
       "en": "An axe imbued with fire power.",
       "zh-CN": "蕴含火元素的斧。",
       "zh-TW": "蘊含火元素的斧頭。",
       "ja": "火の力を宿した斧。",
-      "ru": "Топор, наполненный силой огня."
+      "ru": "Топор, наполненный силой огня.",
+      "es": "Una hacha imbuida del poder del fuego."
     }
   },
   "Aerora Bow": {
@@ -357,14 +401,16 @@
       "zh-CN": "疾风之弓",
       "zh-TW": "疾風之弓",
       "ja": "エアロラの弓",
-      "ru": "Лук Аэрора"
+      "ru": "Лук Аэрора",
+      "es": "Arco Aerora"
     },
     "Description": {
       "en": "A bow imbued with wind power.",
       "zh-CN": "蕴含风元素的弓。",
       "zh-TW": "蘊含風元素的弓。",
       "ja": "風の力を宿した弓。",
-      "ru": "Лук, наполненный силой ветра."
+      "ru": "Лук, наполненный силой ветра.",
+      "es": "Un arco imbuido del poder del viento."
     }
   },
   "Aerora Dagger": {
@@ -373,14 +419,16 @@
       "zh-CN": "疾风之匕",
       "zh-TW": "疾風之匕",
       "ja": "エアロラの短剣",
-      "ru": "Кинжал Аэрора"
+      "ru": "Кинжал Аэрора",
+      "es": "Daga Aerora"
     },
     "Description": {
       "en": "A dagger imbued with wind power.",
       "zh-CN": "蕴含风元素的匕首。",
       "zh-TW": "蘊含風元素的匕首。",
       "ja": "風の力を宿した短剣。",
-      "ru": "Кинжал, наполненный силой ветра."
+      "ru": "Кинжал, наполненный силой ветра.",
+      "es": "Una daga imbuida del poder del viento."
     }
   },
   "Verdara Bow": {
@@ -389,14 +437,16 @@
       "zh-CN": "菁木之弓",
       "zh-TW": "菁木之弓",
       "ja": "ヴェルダラの弓",
-      "ru": "Лук Вердара"
+      "ru": "Лук Вердара",
+      "es": "Arco Verdara"
     },
     "Description": {
       "en": "A bow imbued with nature power.",
       "zh-CN": "蕴含自然元素的弓。",
       "zh-TW": "蘊含自然元素的弓。",
       "ja": "自然の力を宿した弓。",
-      "ru": "Лук, наполненный силой природы."
+      "ru": "Лук, наполненный силой природы.",
+      "es": "Un arco imbuido del poder de la naturaleza."
     }
   },
   "Verdara Wand": {
@@ -405,14 +455,16 @@
       "zh-CN": "菁木魔杖",
       "zh-TW": "菁木魔杖",
       "ja": "ヴェルダラのワンド",
-      "ru": "Палочка Вердара"
+      "ru": "Палочка Вердара",
+      "es": "Varita Verdara"
     },
     "Description": {
       "en": "A wand imbued with nature power.",
       "zh-CN": "蕴含自然元素的魔杖。",
       "zh-TW": "蘊含自然元素的魔杖。",
       "ja": "自然の力を宿したワンド。",
-      "ru": "Палочка, наполненная силой природы."
+      "ru": "Палочка, наполненная силой природы.",
+      "es": "Una varita imbuida del poder de la naturaleza."
     }
   },
   "Thundara Sword": {
@@ -421,14 +473,16 @@
       "zh-CN": "雷霆之剑",
       "zh-TW": "雷霆之劍",
       "ja": "サンダラの剣",
-      "ru": "Меч Тандара"
+      "ru": "Меч Тандара",
+      "es": "Espada Thundara"
     },
     "Description": {
       "en": "A sword imbued with thunder power.",
       "zh-CN": "蕴含雷元素的剑。",
       "zh-TW": "蘊含雷元素的劍。",
       "ja": "雷の力を宿した剣。",
-      "ru": "Меч, наполненный силой молнии."
+      "ru": "Меч, наполненный силой молнии.",
+      "es": "Una espada imbuida del poder del trueno."
     }
   },
   "Thundara Wand": {
@@ -437,14 +491,16 @@
       "zh-CN": "雷霆魔杖",
       "zh-TW": "雷霆魔杖",
       "ja": "サンダラのワンド",
-      "ru": "Палочка Тандара"
+      "ru": "Палочка Тандара",
+      "es": "Varita Thundara"
     },
     "Description": {
       "en": "A wand imbued with thunder power.",
       "zh-CN": "蕴含雷元素的魔杖。",
       "zh-TW": "蘊含雷元素的魔杖。",
       "ja": "雷の力を宿したワンド。",
-      "ru": "Палочка, наполненная силой молнии."
+      "ru": "Палочка, наполненная силой молнии.",
+      "es": "Una varita imbuida del poder del trueno."
     }
   },
   "Aquara Dagger": {
@@ -453,14 +509,16 @@
       "zh-CN": "水灵之匕",
       "zh-TW": "水靈之匕",
       "ja": "アクアラの短剣",
-      "ru": "Кинжал Аквара"
+      "ru": "Кинжал Аквара",
+      "es": "Daga Aquara"
     },
     "Description": {
       "en": "A dagger imbued with water power.",
       "zh-CN": "蕴含水元素的匕首。",
       "zh-TW": "蘊含水元素的匕首。",
       "ja": "水の力を宿した短剣。",
-      "ru": "Кинжал, наполненный силой воды."
+      "ru": "Кинжал, наполненный силой воды.",
+      "es": "Una daga imbuida del poder del agua."
     }
   },
   "Aquara Staff": {
@@ -469,14 +527,16 @@
       "zh-CN": "水灵之杖",
       "zh-TW": "水靈之杖",
       "ja": "アクアラの杖",
-      "ru": "Посох Аквара"
+      "ru": "Посох Аквара",
+      "es": "Bastón Aquara"
     },
     "Description": {
       "en": "A staff imbued with water power.",
       "zh-CN": "蕴含水元素的法杖。",
       "zh-TW": "蘊含水元素的法杖。",
       "ja": "水の力を宿した杖。",
-      "ru": "Посох, наполненный силой воды."
+      "ru": "Посох, наполненный силой воды.",
+      "es": "Un bastón imbuido del poder del agua."
     }
   },
   "Terra Staff": {
@@ -485,14 +545,16 @@
       "zh-CN": "大地之杖",
       "zh-TW": "大地之杖",
       "ja": "テラの杖",
-      "ru": "Посох Терра"
+      "ru": "Посох Терра",
+      "es": "Bastón Terra"
     },
     "Description": {
       "en": "A staff imbued with earth power. Its vibrations reveal hidden fault lines.",
       "zh-CN": "蕴含大地之力的法杖，其震动能揭示隐藏的断层。",
       "zh-TW": "蘊含大地之力的法杖，其震動能揭示隱藏的斷層。",
       "ja": "大地の力を宿した杖。その振動が隠された断層を明らかにする。",
-      "ru": "Посох, наполненный силой земли. Его вибрации выявляют скрытые разломы."
+      "ru": "Посох, наполненный силой земли. Его вибрации выявляют скрытые разломы.",
+      "es": "Un bastón imbuido del poder de la tierra. Sus vibraciones revelan fallas ocultas."
     }
   },
   "Terra Axe": {
@@ -501,14 +563,16 @@
       "zh-CN": "大地之斧",
       "zh-TW": "大地之斧",
       "ja": "テラの斧",
-      "ru": "Топор Терра"
+      "ru": "Топор Терра",
+      "es": "Hacha Terra"
     },
     "Description": {
       "en": "An axe imbued with earth power.",
       "zh-CN": "蕴含地元素的斧。",
       "zh-TW": "蘊含地元素的斧。",
       "ja": "土の力を宿した斧。",
-      "ru": "Топор, наполненный силой земли."
+      "ru": "Топор, наполненный силой земли.",
+      "es": "Una hacha imbuida del poder de la tierra."
     }
   },
   "Solara Staff": {
@@ -517,14 +581,16 @@
       "zh-CN": "闪光之杖",
       "zh-TW": "閃光之杖",
       "ja": "ソララの杖",
-      "ru": "Посох Солара"
+      "ru": "Посох Солара",
+      "es": "Bastón Solara"
     },
     "Description": {
       "en": "A staff imbued with light power.",
       "zh-CN": "蕴含光元素的法杖。",
       "zh-TW": "蘊含光元素的法杖。",
       "ja": "光の力を宿した杖。",
-      "ru": "Посох, наполненный силой света."
+      "ru": "Посох, наполненный силой света.",
+      "es": "Un bastón imbuido del poder de la luz."
     }
   },
   "Solara Dagger": {
@@ -533,14 +599,16 @@
       "zh-CN": "闪光之匕",
       "zh-TW": "閃光之匕",
       "ja": "ソララの短剣",
-      "ru": "Кинжал Солара"
+      "ru": "Кинжал Солара",
+      "es": "Daga Solara"
     },
     "Description": {
       "en": "A dagger imbued with light power.",
       "zh-CN": "蕴含光元素的匕首。",
       "zh-TW": "蘊含光元素的匕首。",
       "ja": "光の力を宿した短剣。",
-      "ru": "Кинжал, наполненный силой света."
+      "ru": "Кинжал, наполненный силой света.",
+      "es": "Una daga imbuida del poder de la luz."
     }
   },
   "Umbra Sword": {
@@ -549,14 +617,16 @@
       "zh-CN": "暗影之剑",
       "zh-TW": "暗影之劍",
       "ja": "アンブラの剣",
-      "ru": "Меч Умбра"
+      "ru": "Меч Умбра",
+      "es": "Espada Umbra"
     },
     "Description": {
       "en": "A sword imbued with dark power.",
       "zh-CN": "蕴含暗元素的剑。",
       "zh-TW": "蘊含暗元素的劍。",
       "ja": "闇の力を宿した剣。",
-      "ru": "Меч, наполненный силой тьмы."
+      "ru": "Меч, наполненный силой тьмы.",
+      "es": "Una espada imbuida del poder de la oscuridad."
     }
   },
   "Umbra Wand": {
@@ -565,14 +635,16 @@
       "zh-CN": "暗影魔杖",
       "zh-TW": "暗影魔杖",
       "ja": "アンブラのワンド",
-      "ru": "Палочка Умбра"
+      "ru": "Палочка Умбра",
+      "es": "Varita Umbra"
     },
     "Description": {
       "en": "A wand imbued with dark power.",
       "zh-CN": "蕴含暗元素的魔杖。",
       "zh-TW": "蘊含暗元素的魔杖。",
       "ja": "闇の力を宿したワンド。",
-      "ru": "Палочка, наполненная силой тьмы."
+      "ru": "Палочка, наполненная силой тьмы.",
+      "es": "Una varita imbuida del poder de la oscuridad."
     }
   },
   "Fira Armor": {
@@ -581,14 +653,16 @@
       "zh-CN": "烈火铠甲",
       "zh-TW": "烈火鎧甲",
       "ja": "ファイラの鎧",
-      "ru": "Броня Файра"
+      "ru": "Броня Файра",
+      "es": "Armadura Fira"
     },
     "Description": {
       "en": "An armor that provides physical and magical defenses while granting fire resistance.",
       "zh-CN": "提供物理与魔法防御，并同时赋予火属性抗性的护甲。",
       "zh-TW": "提供物理與魔法防禦，並同時賦予火屬性抗性的護甲。",
       "ja": "物理防御力と魔法防御力に加え、火耐性を与える鎧。",
-      "ru": "Броня, обеспечивающая физическую и магическую защиту, а также сопротивление огню."
+      "ru": "Броня, обеспечивающая физическую и магическую защиту, а также сопротивление огню.",
+      "es": "Una armadura que proporciona defensa física y mágica, además de resistencia al fuego."
     }
   },
   "Aquara Armor": {
@@ -597,14 +671,16 @@
       "zh-CN": "水灵铠甲",
       "zh-TW": "水靈鎧甲",
       "ja": "アクアラの鎧",
-      "ru": "Броня Аквара"
+      "ru": "Броня Аквара",
+      "es": "Armadura Aquara"
     },
     "Description": {
       "en": "An armor that provides physical and magical defenses while granting water resistance.",
       "zh-CN": "提供物理与魔法防御，并同时赋予水属性抗性的护甲。",
       "zh-TW": "提供物理與魔法防禦，並同時賦予水屬性抗性的護甲。",
       "ja": "物理防御力と魔法防御力に加え、水耐性を与える鎧。",
-      "ru": "Броня, обеспечивающая физическую и магическую защиту, а также сопротивление воде."
+      "ru": "Броня, обеспечивающая физическую и магическую защиту, а также сопротивление воде.",
+      "es": "Una armadura que proporciona defensa física y mágica, además de resistencia al agua."
     }
   },
   "Aerora Armor": {
@@ -613,14 +689,16 @@
       "zh-CN": "疾风铠甲",
       "zh-TW": "疾風鎧甲",
       "ja": "エアロラの鎧",
-      "ru": "Броня Аэрора"
+      "ru": "Броня Аэрора",
+      "es": "Armadura Aerora"
     },
     "Description": {
       "en": "An armor that provides physical and magical defenses while granting wind resistance.",
       "zh-CN": "提供物理与魔法防御，并同时赋予风属性抗性的护甲。",
       "zh-TW": "提供物理與魔法防禦，並同時賦予風屬性抗性的護甲。",
       "ja": "物理防御力と魔法防御力に加え、風耐性を与える鎧。",
-      "ru": "Броня, обеспечивающая физическую и магическую защиту, а также сопротивление ветру."
+      "ru": "Броня, обеспечивающая физическую и магическую защиту, а также сопротивление ветру.",
+      "es": "Una armadura que proporciona defensa física y mágica, además de resistencia al viento."
     }
   },
   "Terra Armor": {
@@ -629,14 +707,16 @@
       "zh-CN": "大地铠甲",
       "zh-TW": "大地鎧甲",
       "ja": "テラの鎧",
-      "ru": "Броня Терра"
+      "ru": "Броня Терра",
+      "es": "Armadura Terra"
     },
     "Description": {
       "en": "An armor that provides physical and magical defenses while granting earth resistance.",
       "zh-CN": "提供物理与魔法防御，并同时赋予地属性抗性的护甲。",
       "zh-TW": "提供物理與魔法防禦，並同時賦予地屬性抗性的護甲。",
       "ja": "物理防御力と魔法防御力に加え、土耐性を与える鎧。",
-      "ru": "Броня, обеспечивающая физическую и магическую защиту, а также сопротивление земле."
+      "ru": "Броня, обеспечивающая физическую и магическую защиту, а также сопротивление земле.",
+      "es": "Una armadura que proporciona defensa física y mágica, además de resistencia a la tierra."
     }
   },
   "Verdara Armor": {
@@ -645,14 +725,16 @@
       "zh-CN": "菁木铠甲",
       "zh-TW": "菁木鎧甲",
       "ja": "ヴェルダラの鎧",
-      "ru": "Броня Вердара"
+      "ru": "Броня Вердара",
+      "es": "Armadura Verdara"
     },
     "Description": {
       "en": "An armor that provides physical and magical defenses while granting nature resistance.",
       "zh-CN": "提供物理与魔法防御，并同时赋予自然属性抗性的护甲。",
       "zh-TW": "提供物理與魔法防禦，並同時賦予自然屬性抗性的護甲。",
       "ja": "物理防御力と魔法防御力に加え、自然耐性を与える鎧。",
-      "ru": "Броня, обеспечивающая физическую и магическую защиту, а также сопротивление природе."
+      "ru": "Броня, обеспечивающая физическую и магическую защиту, а также сопротивление природе.",
+      "es": "Una armadura que proporciona defensa física y mágica, además de resistencia a la naturaleza."
     }
   },
   "Thundara Armor": {
@@ -661,14 +743,16 @@
       "zh-CN": "雷霆铠甲",
       "zh-TW": "雷霆鎧甲",
       "ja": "サンダラの鎧",
-      "ru": "Броня Тандара"
+      "ru": "Броня Тандара",
+      "es": "Armadura Thundara"
     },
     "Description": {
       "en": "An armor that provides physical and magical defenses while granting thunder resistance.",
       "zh-CN": "提供物理与魔法防御，并同时赋予雷属性抗性的护甲。",
       "zh-TW": "提供物理與魔法防禦，並同時賦予雷屬性抗性的護甲。",
       "ja": "物理防御力と魔法防御力に加え、雷耐性を与える鎧。",
-      "ru": "Броня, обеспечивающая физическую и магическую защиту, а также сопротивление молнии."
+      "ru": "Броня, обеспечивающая физическую и магическую защиту, а также сопротивление молнии.",
+      "es": "Una armadura que proporciona defensa física y mágica, además de resistencia al trueno."
     }
   },
   "Solara Armor": {
@@ -677,14 +761,16 @@
       "zh-CN": "闪光铠甲",
       "zh-TW": "閃光鎧甲",
       "ja": "ソララの鎧",
-      "ru": "Броня Солара"
+      "ru": "Броня Солара",
+      "es": "Armadura Solara"
     },
     "Description": {
       "en": "An armor that provides physical and magical defenses while granting light resistance.",
       "zh-CN": "提供物理与魔法防御，并同时赋予光属性抗性的护甲。",
       "zh-TW": "提供物理與魔法防禦，並同時賦予光屬性抗性的護甲。",
       "ja": "物理防御力と魔法防御力に加え、光耐性を与える鎧。",
-      "ru": "Броня, обеспечивающая физическую и магическую защиту, а также сопротивление свету."
+      "ru": "Броня, обеспечивающая физическую и магическую защиту, а также сопротивление свету.",
+      "es": "Una armadura que proporciona defensa física y mágica, además de resistencia a la luz."
     }
   },
   "Umbra Armor": {
@@ -693,14 +779,16 @@
       "zh-CN": "暗影铠甲",
       "zh-TW": "暗影鎧甲",
       "ja": "アンブラの鎧",
-      "ru": "Броня Умбра"
+      "ru": "Броня Умбра",
+      "es": "Armadura Umbra"
     },
     "Description": {
       "en": "An armor that provides physical and magical defenses while granting dark resistance.",
       "zh-CN": "提供物理与魔法防御，并同时赋予暗属性抗性的护甲。",
       "zh-TW": "提供物理與魔法防禦，並同時賦予暗屬性抗性的護甲。",
       "ja": "物理防御力と魔法防御力に加え、闇耐性を与える鎧。",
-      "ru": "Броня, обеспечивающая физическую и магическую защиту, а также сопротивление тьме."
+      "ru": "Броня, обеспечивающая физическую и магическую защиту, а также сопротивление тьме.",
+      "es": "Una armadura que proporciona defensa física y mágica, además de resistencia a la oscuridad."
     }
   },
   "Ring Of Fire": {
@@ -709,14 +797,16 @@
       "zh-CN": "火之戒",
       "zh-TW": "火之戒",
       "ja": "火の指輪",
-      "ru": "Кольцо огня"
+      "ru": "Кольцо огня",
+      "es": "Anillo de fuego"
     },
     "Description": {
       "en": "Increases the wearer's affinity for fire and boosts fire resistance.",
       "zh-CN": "提升佩戴者的火之亲和力并增强火抗性。",
       "zh-TW": "提升配戴者的火之親和力並增強火抗性。",
       "ja": "装着者の火親和性と火耐性を高める。",
-      "ru": "Повышает сродство владельца к огню и сопротивление этой стихии."
+      "ru": "Повышает сродство владельца к огню и сопротивление этой стихии.",
+      "es": "Aumenta la afinidad al fuego de quien lo lleva y mejora su resistencia al fuego."
     }
   },
   "Ring Of Wind": {
@@ -725,14 +815,16 @@
       "zh-CN": "风之戒",
       "zh-TW": "風之戒",
       "ja": "風の指輪",
-      "ru": "Кольцо ветра"
+      "ru": "Кольцо ветра",
+      "es": "Anillo de viento"
     },
     "Description": {
       "en": "Increases the wearer's affinity for wind and boosts wind resistance.",
       "zh-CN": "提升佩戴者的风之之亲和力并增强风之抗性。",
       "zh-TW": "提升配戴者的風之親和力並增強風之抗性。",
       "ja": "装着者の風親和性と風耐性を高める。",
-      "ru": "Повышает сродство владельца к ветру и сопротивление этой стихии."
+      "ru": "Повышает сродство владельца к ветру и сопротивление этой стихии.",
+      "es": "Aumenta la afinidad al viento de quien lo lleva y mejora su resistencia al viento."
     }
   },
   "Ring Of Nature": {
@@ -741,14 +833,16 @@
       "zh-CN": "木之戒",
       "zh-TW": "木之戒",
       "ja": "自然の指輪",
-      "ru": "Кольцо природы"
+      "ru": "Кольцо природы",
+      "es": "Anillo de naturaleza"
     },
     "Description": {
       "en": "Increases the wearer's affinity for nature and boosts nature resistance.",
       "zh-CN": "提升佩戴者的木之亲和力并增强木抗性。",
       "zh-TW": "提升配戴者的木之親和力並增強木抗性。",
       "ja": "装着者の自然親和性と自然耐性を高める。",
-      "ru": "Повышает сродство владельца к природе и сопротивление этой стихии."
+      "ru": "Повышает сродство владельца к природе и сопротивление этой стихии.",
+      "es": "Aumenta la afinidad a la naturaleza de quien lo lleva y mejora su resistencia a la naturaleza."
     }
   },
   "Ring Of Thunder": {
@@ -757,14 +851,16 @@
       "zh-CN": "雷之戒",
       "zh-TW": "雷之戒",
       "ja": "雷の指輪",
-      "ru": "Кольцо молнии"
+      "ru": "Кольцо молнии",
+      "es": "Anillo de trueno"
     },
     "Description": {
       "en": "Increases the wearer's affinity for thunder and boosts thunder resistance.",
       "zh-CN": "提升佩戴者的雷之亲和力并增强雷抗性。",
       "zh-TW": "提升配戴者的雷之親和力並增強雷抗性。",
       "ja": "装着者の雷親和性と雷耐性を高める。",
-      "ru": "Повышает сродство владельца к молнии и сопротивление этой стихии."
+      "ru": "Повышает сродство владельца к молнии и сопротивление этой стихии.",
+      "es": "Aumenta la afinidad al trueno de quien lo lleva y mejora su resistencia al trueno."
     }
   },
   "Ring Of Water": {
@@ -773,14 +869,16 @@
       "zh-CN": "水之戒",
       "zh-TW": "水之戒",
       "ja": "水の指輪",
-      "ru": "Кольцо воды"
+      "ru": "Кольцо воды",
+      "es": "Anillo de agua"
     },
     "Description": {
       "en": "Increases the wearer's affinity for water and boosts water resistance.",
       "zh-CN": "提升佩戴者的水之亲和力并增强水抗性。",
       "zh-TW": "提升配戴者的水之親和力並增強水抗性。",
       "ja": "装着者の水親和性と水耐性を高める。",
-      "ru": "Повышает сродство владельца к воде и сопротивление этой стихии."
+      "ru": "Повышает сродство владельца к воде и сопротивление этой стихии.",
+      "es": "Aumenta la afinidad al agua de quien lo lleva y mejora su resistencia al agua."
     }
   },
   "Ring Of Earth": {
@@ -789,14 +887,16 @@
       "zh-CN": "地之戒",
       "zh-TW": "地之戒",
       "ja": "土の指輪",
-      "ru": "Кольцо земли"
+      "ru": "Кольцо земли",
+      "es": "Anillo de tierra"
     },
     "Description": {
       "en": "Increases the wearer's affinity for earth and boosts earth resistance.",
       "zh-CN": "提升佩戴者的地之亲和力并增强地抗性。",
       "zh-TW": "提升配戴者的地之親和力並增強地抗性。",
       "ja": "装着者の土親和性と土耐性を高める。",
-      "ru": "Повышает сродство владельца к земле и сопротивление этой стихии."
+      "ru": "Повышает сродство владельца к земле и сопротивление этой стихии.",
+      "es": "Aumenta la afinidad a la tierra de quien lo lleva y mejora su resistencia a la tierra."
     }
   }
 }

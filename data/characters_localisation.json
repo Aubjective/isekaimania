@@ -28,6 +28,12 @@
       "Time": "Япония: 2019 год (1-й год Рэйва)",
       "Background": "Исида Рэн был дисциплинированным старшеклассником из Токио. Его знали за усердие и аналитическое мышление, а не врождённую гениальность. Он справлялся с неопределённостью благодаря подготовке и часто полагался на привычные предположения даже в незнакомых обстоятельствах. 9 сентября 2019 года, после тайфуна Факсай, внезапно началась гроза. Считая место безопасным, он укрылся под металлической крышей у дороги. Молния ударила в расположенные рядом сооружения, и электрический разряд мгновенно убил его.",
       "Reincarnation": "После удара молнии при защите одноклассника Исида пробуждается в мистическом мире древней магии и забытых цивилизаций. Переродившись с сохранённым умом, он становится странствующим учёным, раскрывающим тайны и расшифровывающим реликвии. Опасности он встречает с неколебимой логикой и мужеством."
+    },
+    "es": {
+      "Name": "Ishida Ren",
+      "Time": "Japón - 2019 (Reiwa 1)",
+      "Background": "Ishida Ren era un estudiante de secundaria disciplinado de Tokio, conocido por su diligencia y capacidad de análisis más que por su brillantez innata. Se apoyaba en la preparación para afrontar la incertidumbre, y solía confiar en sus ideas preconcebidas incluso en situaciones desconocidas. El 9 de septiembre de 2019, tras el tifón Faxai, se refugió bajo un techo metálico junto a la carretera durante una tormenta repentina, convencido de que era seguro. Un rayo alcanzó una instalación cercana y lo electrocutó al instante.",
+      "Reincarnation": "Tras recibir el impacto de un rayo mientras protegía a un compañero de clase, Ishida despierta en un mundo místico de magia ancestral y civilizaciones olvidadas. Renacido con su intelecto intacto, se convierte en un erudito errante que descubre secretos, descifra reliquias y afronta peligros con una lógica y un valor inquebrantables."
     }
   },
   "Chun Li": {
@@ -59,6 +65,12 @@
       "Time": "Китай: 1853 год н. э. (династия Цин, 3-й год Сяньфэн)",
       "Background": "Ли Чунь родилась в семье мастеров боевых искусств в Фошане, провинция Гуандун. С детства она изучала южное кунг-фу и ценила сдержанность и нравственность. В 1853 году, когда тайпинские повстанцы напали на соседние деревни, ей приказали задержать их, чтобы мирные жители успели эвакуироваться. Зная, что помощь может не прийти, она решила держать позицию одна, пока превосходящие силы не одолели её.",
       "Reincarnation": "Пожертвовав собой ради защиты учителя от вторгшихся солдат, Ли Чунь пробуждается в мире, где боевая ци течёт словно живой свет. Переродившись воином-монахом и стражем, она совершенствует боевой дух медитацией и движением, направляя силу на бой, исцеление и защиту."
+    },
+    "es": {
+      "Name": "Chun Li",
+      "Time": "China - 1853 d. C. (dinastía Qing, Xianfeng 3)",
+      "Background": "Chun Li nació en una familia de artistas marciales de Foshan, Guangdong, y practicó kung-fu del sur desde niña. Valoraba la moderación y la rectitud moral. En 1853, durante una incursión de la rebelión Taiping en aldeas cercanas, recibió la orden de retrasar a los rebeldes para permitir la evacuación de los civiles. Consciente de que los refuerzos eran inciertos, decidió mantener su posición en solitario hasta verse superada.",
+      "Reincarnation": "Tras sacrificarse para defender a su maestro de los soldados invasores, Chun Li despierta en un reino donde el chi marcial fluye como luz viva. Renacida como una monja guerrera protectora, perfecciona su espíritu de combate mediante la meditación y el movimiento, canalizando su fuerza no solo para luchar, sino también para curar y proteger."
     }
   },
   "Serena Valen": {
@@ -90,6 +102,12 @@
       "Time": "Англия: 1388 год н. э. (поздняя эпоха Плантагенетов)",
       "Background": "Серена Вален была рыцарем на севере Англии во время англо-шотландских пограничных войн. Обученная командованию и обороне укреплений, она ценила порядок и ответственность. В 1388 году, после битвы при Оттерберне, шотландские войска напали на пограничные крепости. Серена организовала упорядоченную эвакуацию и осталась, чтобы убедиться в отходе всех подразделений. Когда она координировала заключительное отступление, ворота обрушились.",
       "Reincarnation": "Пав при защите последней крепости своего королевства, Серена пробуждается в божественном мире небесным рыцарем. Теперь её броня наполнена сияющим светом. Здесь она ведёт людей клинком и сердцем, поддерживая справедливость и защищая тех, кто не может защитить себя."
+    },
+    "es": {
+      "Name": "Serena Valen",
+      "Time": "Inglaterra - 1388 d. C. (periodo tardío de los Plantagenet)",
+      "Background": "Serena Valen era una caballera al servicio del norte de Inglaterra durante las guerras fronterizas angloescocesas. Formada en el mando y la defensa de fortificaciones, valoraba el orden y la responsabilidad. En 1388, tras la batalla de Otterburn, las fuerzas escocesas atacaron fortalezas fronterizas. Serena organizó una evacuación ordenada y permaneció atrás, asegurándose de que todas las unidades se retiraran antes de coordinar la retirada final cuando la puerta se derrumbó.",
+      "Reincarnation": "Tras caer en combate mientras defendía la última fortaleza de su reino, Serena despierta en un reino divino, renacida como una caballera celestial cuya armadura está ahora imbuida de luz radiante. En este nuevo mundo, guía a los demás no solo con su espada, sino también con su corazón, defendiendo la justicia y protegiendo a quienes no pueden defenderse."
     }
   },
   "Selina Valen": {
@@ -121,6 +139,12 @@
       "Time": "Англия: 1388 год н. э. (поздняя эпоха Плантагенетов)",
       "Background": "Селина Вален сражалась вместе с сестрой в тех же пограничных походах. Страстная и импульсивная, она предпочитала быстрые удары дисциплине строя. Во время отступления после Оттерберна она без приказа погналась за отходящим вражеским отрядом. Он оказался приманкой. Селина погибла в засаде до прихода помощи.",
       "Reincarnation": "Погибнув, заслонив сестру от смертельного удара, Селина пробуждается в мистическом мире, где пламя повинуется её воле. Она перерождается огнерождённым рыцарем и вкладывает пылающий дух в меч. Она сражается за справедливость, за воссоединение с Сереной и за защиту дорогих ей людей."
+    },
+    "es": {
+      "Name": "Selina Valen",
+      "Time": "Inglaterra - 1388 d. C. (periodo tardío de los Plantagenet)",
+      "Background": "Selina Valen luchó junto a su hermana durante las mismas campañas fronterizas. Apasionada e impulsiva, prefería los ataques rápidos a la disciplina de formación. Durante la retirada posterior a Otterburn, persiguió sin órdenes a una unidad enemiga que se retiraba. Resultó ser un señuelo. Murió en la emboscada antes de que llegara ayuda.",
+      "Reincarnation": "Tras perecer al proteger a su hermana de un golpe mortal, Selina despierta en un reino místico donde las llamas obedecen su voluntad. Renacida como una caballera nacida del fuego, canaliza su espíritu ardiente en su espada, luchando no solo por la justicia, sino también por reunirse con Serena y proteger a sus seres queridos."
     }
   },
   "Leilani Mahelona": {
@@ -152,6 +176,12 @@
       "Time": "Соломоновы Острова: 2016 год н. э.",
       "Background": "Лейлани Махелона была меланезийской полевой исследовательницей, документировавшей прибрежные памятники долапитской эпохи. В апреле 2016 года, во время обследования острова Малаита, приблизился циклон. Осознавая риск, она решила остаться и закончить запись вновь открывшихся артефактов, пока их не поглотил прилив. Штормовой нагон разрушил берег. Лейлани унесло водой, и её тело так и не нашли.",
       "Reincarnation": "Во время экспедиции на неизведанный остров внезапная буря унесла её жизнь, когда она пыталась защитить священную реликвию. Пробудившись, Лейлани оказывается в огромном мифическом мире, где изученные ею руины пульсируют жизнью. Переродившись хранительницей утраченных знаний, она использует ум и интуицию, чтобы раскрыть истину о забытых мирах и силе, связывающей их."
+    },
+    "es": {
+      "Name": "Leilani Mahelona",
+      "Time": "Islas Salomón - 2016 d. C.",
+      "Background": "Leilani Mahelona era una investigadora de campo melanesia que documentaba yacimientos costeros anteriores a la cultura lapita. En abril de 2016, mientras exploraba la isla de Malaita, se acercó un ciclón. Consciente del riesgo, decidió quedarse para terminar de registrar unos artefactos recién descubiertos antes de que la marea los arrastrara. La marejada provocó el derrumbe de la costa. Fue arrastrada por el agua y nunca se recuperó su cuerpo.",
+      "Reincarnation": "Durante una expedición a una isla inexplorada, una tormenta repentina le arrebató la vida mientras intentaba proteger una reliquia sagrada. Al despertar, Leilani se encuentra en un vasto reino mítico donde las ruinas que antes estudiaba ahora palpitan de vida. Renacida como guardiana del conocimiento perdido, utiliza tanto su intelecto como su intuición para descubrir la verdad tras los mundos olvidados y el poder que los une."
     }
   },
   "Robert Weston": {
@@ -183,6 +213,12 @@
       "Time": "Соединённые Штаты: 1892 год н. э.",
       "Background": "Роберт Уэстон был приключенцем-самоучкой времён американского горнодобывающего бума. Он чаще полагался на удачу, чем на планирование. Постоянно теряясь, но редко унывая, Роберт бродил от одного участка к другому по одному лишь чутью. В 1892 году возле Дедвуда в Южной Дакоте он случайно нашёл заброшенную золотую шахту, которую счёл безопасной. Пока он праздновал внутри, прогнившая опора обрушилась и мгновенно убила его. Так оборвалась жизнь, пережившая куда более серьёзные опасности.",
       "Reincarnation": "После роковой случайности во время смелой охоты за сокровищами Роберт пробуждается в мире RPG живым, растерянным и всё ещё улыбающимся. Инструменты и карты исчезли, но несгибаемый дух остался. Он вновь выходит на дорогу, полагаясь на чутьё, упорство и удачу, чтобы пережить невозможное. Его смех звучит даже в самых тёмных пещерах, напоминая: порой удача лучше любого оружия."
+    },
+    "es": {
+      "Name": "Robert Weston",
+      "Time": "Estados Unidos - 1892 d. C.",
+      "Background": "Robert Weston era un aventurero autodidacta de la época del auge minero estadounidense, conocido por confiar más en la suerte que en la planificación. Se perdía con frecuencia, pero rara vez se desanimaba, y recorría las concesiones mineras guiado únicamente por su instinto. En 1892, cerca de Deadwood, Dakota del Sur, encontró un pozo de oro abandonado que creyó seguro. Mientras celebraba en su interior, una viga de soporte deteriorada se derrumbó y lo mató al instante, poniendo fin a una vida que había sobrevivido a peligros mucho mayores.",
+      "Reincarnation": "Tras un accidente fatal durante una de sus arriesgadas búsquedas de tesoros, Robert despierta en el mundo del RPG vivo, desconcertado y todavía sonriente. Aunque ha perdido sus herramientas y mapas, su espíritu inquebrantable permanece intacto. Una vez más, emprende el camino, confiando en su instinto, tenacidad y buena fortuna para sobrevivir a lo imposible. Su risa resuena incluso en las cavernas más oscuras, recordando que, a veces, la suerte es la mejor arma de todas."
     }
   },
   "Patricia Vaughn": {
@@ -214,6 +250,12 @@
       "Time": "Священная Римская империя (Саксония): 1361 год н. э.",
       "Background": "Патриция Вон была наёмницей в Саксонии во время борьбы за наследование в Священной Римской империи. В 1361 году после нескольких дней защиты городских стен без отдыха бои прекратились. Во время ночной стражи она решила остаться на посту вопреки усталости и необработанным ранам. Она тихо упала.",
       "Reincarnation": "Пав в последнем бою, защищая товарищей, Патриция пробуждается в новом мире, где её боевой дух рождается заново. Больше не связанная контрактами и монетами, она снова берётся за оружие, теперь ради защиты действительно важного. Тихая решимость и закалённое тело делают её несдвигаемой стеной на поле боя."
+    },
+    "es": {
+      "Name": "Patricia Vaughn",
+      "Time": "Sacro Imperio Romano Germánico (Sajonia) - 1361 d. C.",
+      "Background": "Patricia Vaughn era una mercenaria en Sajonia durante un conflicto sucesorio del Sacro Imperio Romano Germánico. En 1361, tras defender las murallas de una ciudad durante días sin descanso, cesaron los combates. Durante la guardia nocturna, decidió permanecer en su puesto pese al agotamiento y las heridas sin tratar. Se desplomó en silencio.",
+      "Reincarnation": "Tras caer en su última batalla mientras protegía a sus compañeros, Patricia despierta en un nuevo mundo donde renace su espíritu de lucha. Libre de contratos y monedas, vuelve a empuñar las armas, esta vez para proteger lo que realmente importa. Su silenciosa determinación y su cuerpo curtido la convierten en un muro inamovible en el campo de batalla."
     }
   },
   "Jennifer Vale": {
@@ -245,6 +287,12 @@
       "Time": "Венецианская республика: 1514 год н. э.",
       "Background": "Дженнифер Вейл промышляла в портовых кварталах Венеции воровством и контрабандой. В 1514 году она участвовала в ограблении склада пряностей возле Арсенала. Доверяя плану сообщника, она не подозревала предательства. Но тот тайно выдал её личность стражникам в обмен на неприкосновенность. Когда выходы перекрыли, Дженнифер схватили и казнили без суда.",
       "Reincarnation": "После рокового провала ограбления Дженнифер пробуждается в огромном новом мире руин и реликвий. Ловкость и остроумие снова становятся её главными достоинствами. Она принимает странную землю как новую площадку для игр, считая каждое подземелье загадкой, ждущей разгадки, а каждый риск приключением, которое стоит пережить."
+    },
+    "es": {
+      "Name": "Jennifer Vale",
+      "Time": "República de Venecia - 1514 d. C.",
+      "Background": "Jennifer Vale trabajaba como ladrona y contrabandista en los barrios portuarios de Venecia. En 1514, participó en el robo de un almacén de especias cerca del Arsenal. Confiaba en el plan de su cómplice y no tenía motivos para sospechar una traición. Su cómplice reveló en secreto su identidad a los guardias a cambio de inmunidad. Cuando cerraron las salidas, Jennifer fue capturada y ejecutada sin juicio.",
+      "Reincarnation": "Tras un robo fatal que salió mal, Jennifer despierta en un vasto mundo nuevo de ruinas y reliquias, donde su agilidad e ingenio vuelven a ser sus mayores ventajas. Acoge esta tierra extraña como su nuevo terreno de juego, considerando cada mazmorra un enigma por resolver y cada riesgo una aventura que merece la pena vivir."
     }
   },
   "Linda Maren": {
@@ -276,6 +324,12 @@
       "Time": "Дания и Норвегия: 1582 год н. э.",
       "Background": "Линда Марен командовала вооружённым датским торговым судном, перевозившим ценный груз через Северное море. Она была известна тем, что лично вела команду против налётчиков. Когда у побережья Ютландии напали пираты, Линда отказалась сдаваться и приказала немедленно контратаковать на фоне надвигающейся бури. Её команда победила, сохранив корабль и груз.",
       "Reincarnation": "Во время яростной морской бури Линду забрал любимый океан, но она пробудилась в новом мире бесконечной синевы. Волны всё ещё отвечают на её зов, а солёный ветер несёт дух вперёд. Здесь она вновь поднимает паруса и следует шёпоту глубин навстречу приключениям и судьбе."
+    },
+    "es": {
+      "Name": "Linda Maren",
+      "Time": "Dinamarca-Noruega - 1582 d. C.",
+      "Background": "Linda Maren capitaneaba un barco mercante danés armado que transportaba mercancías valiosas por el mar del Norte. Conocida por dirigir personalmente a su tripulación contra los asaltantes, se negó a rendirse cuando unos piratas atacaron cerca de la costa de Jutlandia. Linda ordenó un contraataque inmediato mientras se formaba una tormenta. Su tripulación salió victoriosa y puso a salvo tanto el barco como su cargamento.",
+      "Reincarnation": "Durante una feroz tormenta en el mar, el océano que tanto amaba se cobró la vida de Linda, quien despierta en un nuevo mundo rodeado de un azul infinito. Las olas siguen respondiendo a su llamada y la brisa salada impulsa su espíritu. En este reino, vuelve a navegar, siguiendo los susurros de las profundidades hacia la aventura y su destino."
     }
   },
   "Nolan Ardent": {
@@ -307,6 +361,12 @@
       "Time": "Франция: 1396 год н. э. (Столетняя война)",
       "Background": "Нолан Ардент был французским рыцарем, служившим возле Кале во время Столетней войны. В начале 1396 года после стычки он пощадил раненого английского солдата. Позже, во время отступления, тот же человек сразил Нолана ударом в спину. По словам очевидцев, он решил не сопротивляться.",
       "Reincarnation": "В решающей битве за товарищей Нолан получает смертельную рану, но пробуждается в новом мире, где доблесть и верность становятся реальной силой. Стойкость, воспитанная годами дисциплины, позволяет ему направлять союзников, отстаивать справедливость и превращать преданность в осязаемое могущество."
+    },
+    "es": {
+      "Name": "Nolan Ardent",
+      "Time": "Francia - 1396 d. C. (guerra de los Cien Años)",
+      "Background": "Nolan Ardent era un caballero francés destinado cerca de Calais durante la guerra de los Cien Años. A principios de 1396, perdonó la vida a un soldado inglés herido tras una escaramuza. Durante una retirada posterior, aquel mismo hombre abatió a Nolan por la espalda. Según los testigos, decidió no oponer resistencia.",
+      "Reincarnation": "Durante una batalla decisiva en defensa de sus compañeros, Nolan resulta herido de muerte, pero despierta en un nuevo reino donde el valor y la lealtad se manifiestan como fuerza real. Su carácter firme, forjado durante años de disciplina, le permite guiar a sus aliados, defender la justicia y convertir su entrega en un poder tangible en este mundo."
     }
   },
   "Cindy Becker": {
@@ -339,6 +399,12 @@
       "Time": "США - Ночь Хэллоуина, 1997 год",
       "Background": "Синди Беккер была жизнерадостной американской девушкой, обожавшей фильмы ужасов, но никогда не верившей, что подобные истории могут произойти в действительности. В ночь Хэллоуина 1997 года, возвращаясь домой одна, она получила загадочный телефонный звонок. Незнакомец спросил о её любимом фильме ужасов, а затем сообщил, что за ней кто-то следит. В ужасе Синди спряталась в старой телефонной будке и отчаянно пыталась вызвать помощь. Однако какой бы номер она ни набирала, ей отвечал один и тот же незнакомец. Прежде чем помощь успела прибыть, убийца нашёл будку и убил её. На следующий Хэллоуин давно отключённый телефон снова зазвонил, воспроизводя последние крики Синди о помощи.",
       "Reincarnation": "Последнее, что помнит Синди, — как она отчаянно пыталась дозвониться до помощи, но каждый раз слышала голос убийцы. Возродившись в незнакомом мире, она сохранила не только страх той ночи Хэллоуина, но и острое чутьё и быструю реакцию, которые помогали ей пытаться спастись. Хотя телефонный звонок до сих пор пробирает её до мурашек, Синди твёрдо решила больше никогда не становиться беспомощной жертвой."
+    },
+    "es": {
+      "Name": "Cindy Becker",
+      "Time": "Estados Unidos - Noche de Halloween, 1997 d. C.",
+      "Background": "Cindy Becker era una adolescente estadounidense alegre a la que le encantaban las películas de terror, aunque nunca creyó que sus historias pudieran hacerse realidad. La noche de Halloween de 1997, recibió una misteriosa llamada mientras volvía sola a casa. La persona que llamaba le preguntó cuál era su película de terror favorita antes de revelarle que alguien la seguía. Aterrorizada, Cindy se refugió en una vieja cabina telefónica y pidió ayuda desesperadamente. Sin embargo, todos los números que marcaba la comunicaban con el mismo desconocido. Antes de que alguien pudiera llegar hasta ella, el asesino encontró la cabina y la mató. El siguiente Halloween, el teléfono desconectado volvió a sonar, reproduciendo los últimos gritos de auxilio de Cindy.",
+      "Reincarnation": "El último recuerdo de Cindy es haber llamado para pedir ayuda y haber oído al asesino responder. En este mundo, a veces oye sonar un teléfono donde no hay ninguno. Los monstruos siguen encontrándola, como si algo aún los llamara hacia ella. Vigila todas las salidas y se mueve ante la primera señal de peligro, pero el miedo de aquella noche todavía la hace temblar. Cuando cae derribada, lucha por ponerse en pie. Esta vez, está decidida a salir con vida junto a sus compañeros."
     }
   },
   "Owen Mercer": {
@@ -371,6 +437,12 @@
       "Time": "Англия: 1931 год",
       "Background": "Оуэн Мерсер зарабатывал случайной работой в доках Ливерпуля. В молодости он грузил товары на каботажных судах, а затем осел в городе: по утрам ждал найма, по вечерам тренировался в боксёрском зале. Он записывал каждый заработанный пенни, но часто одалживал деньги на собственный ужин знакомым, оставшимся без работы, а через несколько дней приходил за долгом с суровым видом. Бокс привлекал его по простой причине: одна победа могла принести заработок за несколько дней погрузки. Оуэн не считал себя талантливым. Он лишь верил, что может провести ещё один раунд тренировки, пока остальные отдыхают. Больше всего он не терпел, когда ему велели сдаться. В 1931 году на платный бой срочно потребовалась замена. Оуэн согласился после целого дня работы в доках. К концу второго раунда он едва держал руки поднятыми, и тренер хотел остановить бой. Оуэн взглянул на ещё не выплаченный приз у ринга, поднялся и вернулся в центр. В следующем раунде его сбили с ног. Он так и не пришёл в сознание.",
       "Reincarnation": "Оуэн по-прежнему предпочитает крепкое тело, в котором можно применить силу. Он тщательно пересчитывает припасы и первым рвётся в бой, даже когда пострадал сильнее, чем готов признать. Он охотно берёт на себя ношу товарища, но просить других понести его собственную ему трудно. Принимать помощь и отступать, пока ещё способен стоять, ему только предстоит научиться."
+    },
+    "es": {
+      "Name": "Owen Mercer",
+      "Time": "Inglaterra - 1931 d. C.",
+      "Background": "Owen Mercer se ganaba la vida con trabajos ocasionales en los muelles de Liverpool. De joven cargaba mercancías en barcos de cabotaje antes de establecerse en la ciudad, donde esperaba conseguir trabajo cada mañana y entrenaba en un gimnasio de boxeo cada noche. Anotaba cada penique que ganaba, aunque a menudo prestaba el dinero de su cena a conocidos que no encontraban trabajo, para luego aparecer días después con gesto severo a cobrarlo. El boxeo le ofrecía una oportunidad práctica: una victoria podía equivaler a varios días de cargar mercancías. Owen no se consideraba talentoso. Simplemente creía que podía entrenar un asalto más mientras los demás descansaban. Lo que no soportaba era que le dijeran que se rindiera. En 1931, un combate remunerado necesitaba un sustituto de última hora. Aceptó tras una jornada completa en los muelles. Al final del segundo asalto apenas podía mantener los brazos en alto, y su entrenador quería detener el combate. Owen miró el premio junto al cuadrilátero y regresó al centro. Cayó noqueado en el siguiente asalto y nunca recuperó el conocimiento.",
+      "Reincarnation": "Owen sigue buscando un recipiente robusto que le permita aprovechar su fuerza. Cuenta los suministros con cuidado y no duda en dar un paso al frente cuando comienza una pelea, incluso cuando ha recibido más golpes de los que admite. Está dispuesto a cargar con el peso de otro compañero, pero aún le cuesta pedir que alguien cargue con el suyo. Aprender a aceptar ayuda y retirarse mientras todavía puede mantenerse en pie es una decisión que aún no domina."
     }
   }
 }
