@@ -1,0 +1,76 @@
+[
+  {
+    "ID": 85,
+    "ChestKey": "SealedArchiveCache",
+    "Rarity": "Rare",
+    "ExpGain": 200,
+    "CoinsGain": 3500,
+    "FixedRewards": [
+      {
+        "Type": "Equipment",
+        "Key": "Archivist's Brooch",
+        "Quantity": 1
+      }
+    ],
+    "RandomCount": {
+      "Min": 2,
+      "Max": 2
+    },
+    "LootPools": [
+      {
+        "Rarity": "Common",
+        "ChancePercent": 40,
+        "Rewards": [
+          {
+            "Type": "Item",
+            "Key": "Blank Scroll",
+            "Quantity": 2
+          },
+          {
+            "Type": "Item",
+            "Key": "Cloth",
+            "Quantity": 1
+          },
+          {
+            "Type": "Item",
+            "Key": "Wood",
+            "Quantity": 2
+          }
+        ]
+      },
+      {
+        "Rarity": "Rare",
+        "ChancePercent": 30,
+        "Rewards": [
+          {
+            "Type": "Item",
+            "Key": "Intelligence Shard",
+            "Quantity": 1
+          },
+          {
+            "Type": "Item",
+            "Key": "Minor Mana Potion",
+            "Quantity": 1
+          }
+        ]
+      },
+      {
+        "Rarity": "Epic",
+        "ChancePercent": 20,
+        "Rewards": [
+          {
+            "Type": "Item",
+            "Key": "Dawn Stone",
+            "Quantity": 2
+          }
+        ]
+      },
+      {
+        "Rarity": "Legendary",
+        "ChancePercent": 10,
+        "Rewards": []
+      }
+    ],
+    "ChestSprite": "Blue"
+  }
+]

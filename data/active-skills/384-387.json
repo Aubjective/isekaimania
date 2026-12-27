@@ -1,0 +1,110 @@
+[
+  {
+    "ID": 384,
+    "ActiveSkillKey": "Protective Ward",
+    "Tier": "Medium",
+    "Element": "None",
+    "Cooldown": 6,
+    "Units": [
+      {
+        "Action": "Shield",
+        "Value": "MagicalAttack",
+        "Multiplier": 90,
+        "Duration": null,
+        "Target": "Ally",
+        "AreaOfEffect": "C"
+      },
+      {
+        "Action": "Increase",
+        "Value": "StatusResist",
+        "Multiplier": 15,
+        "Duration": 3,
+        "Target": "Ally",
+        "AreaOfEffect": "C"
+      }
+    ],
+    "Sprite": "Shield",
+    "NegativeSkill": false
+  },
+  {
+    "ID": 385,
+    "ActiveSkillKey": "Rallying Guard",
+    "Tier": "High",
+    "Element": "None",
+    "Cooldown": 8,
+    "Units": [
+      {
+        "Action": "Buff",
+        "Value": "PhysicalDefense",
+        "Multiplier": 15,
+        "Duration": 4,
+        "Target": "Ally",
+        "AreaOfEffect": "All"
+      },
+      {
+        "Action": "StatusBuff",
+        "Value": "Guard",
+        "Multiplier": 1,
+        "Duration": 3,
+        "Target": "Ally",
+        "AreaOfEffect": "All"
+      }
+    ],
+    "Sprite": "Guard",
+    "NegativeSkill": false
+  },
+  {
+    "ID": 386,
+    "ActiveSkillKey": "Warding Script",
+    "Tier": "Medium",
+    "Element": "None",
+    "Cooldown": 6,
+    "Units": [
+      {
+        "Action": "Shield",
+        "Value": "MagicalDefense",
+        "Multiplier": 140,
+        "Duration": null,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      },
+      {
+        "Action": "Buff",
+        "Value": "MagicalDefense",
+        "Multiplier": 15,
+        "Duration": 4,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      }
+    ],
+    "Sprite": "Shell",
+    "NegativeSkill": false
+  },
+  {
+    "ID": 387,
+    "ActiveSkillKey": "Disruption Script",
+    "Tier": "High",
+    "Element": "None",
+    "Cooldown": 7,
+    "Units": [
+      {
+        "Action": "Damage",
+        "Value": "MagicalAttack",
+        "Multiplier": 165,
+        "Duration": null,
+        "Target": "Enemy",
+        "AreaOfEffect": "O"
+      },
+      {
+        "Action": "Decrease",
+        "Value": "MagicalDefense",
+        "Multiplier": 15,
+        "Duration": 4,
+        "Target": "Enemy",
+        "AreaOfEffect": "O"
+      }
+    ],
+    "Sprite": "MagicSwirl",
+    "NegativeSkill": false
+  }
+]

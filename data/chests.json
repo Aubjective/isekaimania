@@ -3,13 +3,15 @@
     "data/chests/001-020.json",
     "data/chests/021-040.json",
     "data/chests/041-060.json",
-    "data/chests/061-084.json"
+    "data/chests/061-084.json",
+    "data/chests/085-085.json"
   ],
   "localisationParts": [
     "data/chests/localisation/001-020.json",
     "data/chests/localisation/021-040.json",
     "data/chests/localisation/041-060.json",
-    "data/chests/localisation/061-084.json"
+    "data/chests/localisation/061-084.json",
+    "data/chests/localisation/085-085.json"
   ],
   "lootPoolChances": {
     "Common": 40,

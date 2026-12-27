@@ -189,13 +189,19 @@
       "kind": "incremental-observation-only",
       "coverage": "Source count review: 12 numbered characters versus 11 in Wiki; ID 12 Owen Mercer is under construction and explicitly withheld by project owner. No new completed Ver Log entries; source remains 1.3.2. Other numbered category counts unchanged against December 7 baseline; no field-level parity asserted. No gameplay data synchronized.",
       "fullVersionParity": false
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "incremental-source-sync",
+      "coverage": "Numbered IDs: Character 13, Active Skills 384–387, Passive Skills 143–145, Equipment 129, Chest 85; Tile Data 146 Portal; official six-language strings. Owner requested numbered additions; release readiness and sprite checks remain pending.",
+      "fullVersionParity": false
     }
   ],
   "sourceCheckpoint": {
-    "latestSourceVersionObserved": "1.3.2",
-    "lastScopedReviewDate": "2026-12-10",
+    "latestSourceVersionObserved": "1.3.3",
+    "lastScopedReviewDate": "2026-12-27",
     "lastCategoryAuditBaselineDate": "2026-10-20",
-    "lastSourceReviewBeforeToday": "2026-12-07",
+    "lastSourceReviewBeforeToday": "2026-12-13",
     "lastFullyAuditedGameVersion": null,
     "lastFullySyncedGameVersion": null,
     "doNotPromoteOnPolicyEdits": true
@@ -237,14 +243,15 @@
       "description": "Skills, mechanics, delivery and optional descriptions remain separate workstreams; not release data parity claims."
     },
     "characters": {
-      "lastVerified": "2026-12-06",
-      "sourceCount": 12,
-      "wikiCount": 11,
+      "lastVerified": "2026-12-27",
+      "sourceCount": 13,
+      "wikiCount": 13,
       "scope": "ID, key, gender, faction, role, traits, travel levels; Name/Time/Background five languages",
-      "pending": "10 zh-TW reincarnation source descriptions missing (not displayed); ID12 Owen Mercer under construction, explicitly withheld until confirmed ready.",
+      "pending": "New ID13 data and localization imported on owner instruction; sprite availability and release status unverified. ID12 previously published; historical non-displayed reincarnation omissions unchanged.",
       "lastCountReview": "2026-12-10",
-      "withheldSourceIds": [
-        12
+      "withheldSourceIds": [],
+      "latestIncrementalSync": [
+        13
       ]
     },
     "jobs": {
@@ -262,11 +269,14 @@
       "pending": "Military Access Pass and Custody Access Pass sprites missing; Custody Access Pass ID147 conflicts with Old Freight Tunnel; external reference checks pending."
     },
     "equipments": {
-      "lastVerified": "2026-12-06",
-      "sourceCount": 127,
-      "wikiCount": 127,
+      "lastVerified": "2026-12-27",
+      "sourceCount": 128,
+      "wikiCount": 128,
       "scope": "IDs 1–128 excluding 120; gameplay fields, recipe keys and five-language names/descriptions",
-      "pending": "Smuggler's Sash sprite missing at December 7 inspection; drafts excluded."
+      "pending": "Smuggler's Sash sprite missing at December 7 inspection; drafts excluded.",
+      "latestIncrementalSync": [
+        129
+      ]
     },
     "monsters": {
       "lastVerified": "2026-12-06",
@@ -276,18 +286,24 @@
       "pending": "Octopus malformed loot token -3; external renamed references pending; all three renamed Skeleton sprite filenames present December 7; EXP/coins outside schema."
     },
     "chests": {
-      "lastVerified": "2026-12-06",
-      "sourceCount": 84,
-      "wikiCount": 84,
+      "lastVerified": "2026-12-27",
+      "sourceCount": 85,
+      "wikiCount": 85,
       "scope": "IDs 1–84, all existing gameplay fields, reward keys and available official names",
-      "pending": "HeartwoodCache approved Japanese and Russian names unavailable; external Tile Data and quest links pending"
+      "pending": "HeartwoodCache approved Japanese and Russian names unavailable; external Tile Data and quest links pending",
+      "latestIncrementalSync": [
+        85
+      ]
     },
     "tileData": {
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-27",
       "sourceCount": 147,
       "wikiCount": 147,
       "scope": "All existing gameplay fields; reward, merchant, item-lock references and available localization",
-      "pending": "EarthGolemDungeon missing source localization; Custody Access Pass ID147 points to unlocked OldFreightTunnel, not unnumbered WitchHunterHold; enemy team definitions and tile-area/quest links pending"
+      "pending": "EarthGolemDungeon missing source localization; Custody Access Pass ID147 points to unlocked OldFreightTunnel, not unnumbered WitchHunterHold; enemy team definitions and tile-area/quest links pending",
+      "latestIncrementalSync": [
+        146
+      ]
     },
     "tileAreas": {
       "lastVerified": "2026-12-06",
@@ -297,18 +313,29 @@
       "pending": "Force Include outside existing schema; Area78 source value21; no separate official area localization tab"
     },
     "activeSkills": {
-      "lastVerified": "2026-12-06",
-      "sourceCount": 383,
-      "wikiCount": 383,
+      "lastVerified": "2026-12-27",
+      "sourceCount": 387,
+      "wikiCount": 387,
       "scope": "Stored gameplay fields and five-language names",
-      "pending": "In-game statement comparison and source Verdant Wrath irregularity"
+      "pending": "In-game statement comparison and source Verdant Wrath irregularity",
+      "latestIncrementalSync": [
+        384,
+        385,
+        386,
+        387
+      ]
     },
     "passiveSkills": {
-      "lastVerified": "2026-12-06",
-      "sourceCount": 142,
-      "wikiCount": 142,
+      "lastVerified": "2026-12-27",
+      "sourceCount": 145,
+      "wikiCount": 145,
       "scope": "Stored gameplay fields and five-language names; 30 automatic skill references valid",
-      "pending": "In-game statement comparison"
+      "pending": "In-game statement comparison",
+      "latestIncrementalSync": [
+        143,
+        144,
+        145
+      ]
     }
   },
   "explicitExceptions": {
@@ -342,22 +369,13 @@
       "Unfinished/untested content"
     ]
   },
-  "newlyObservedNotSynced": [
-    {
-      "date": "2026-12-10",
-      "category": "Characters",
-      "sourceId": 12,
-      "key": "Owen Mercer",
-      "status": "under-construction",
-      "decision": "withhold until confirmed ready; not a publication gap"
-    }
-  ],
+  "newlyObservedNotSynced": [],
   "nextAuditProcedure": [
-    "Read this checkpoint, the scope policy, the full version log and Sheets Check before querying source.",
-    "Determine newest completed game Ver Log rows since prior observed version; do not reclassify old excluded rows.",
-    "Inspect changed IDs/fields and content release readiness only in affected categories; classify source-retained/public-hidden separately.",
-    "Update corresponding Wiki data only when source fields and references are verified; record precise changes and reviewed scope.",
-    "Update checkpoint and public version log without claiming full parity until the required scoped field checks pass."
+    "Read the most recent checkpoint and source Ver Log. Identify new and removed IDs per category.",
+    "Check completed Ver Log entries for changed existing IDs; compare only affected source records and linked localization.",
+    "Exclude blank-ID drafts, hidden and universal content; preserve explicit exceptions and unrelated data.",
+    "Report only actionable differences; full comparison only for suspected corruption, major restructuring, or explicit request.",
+    "After syncing, record affected IDs and update the private checkpoint and public Version Log; do not assert full version parity without verification."
   ],
   "caution": "2026-11-10 observation is not an accomplished game-data sync; avoid conflating last observed source version with last synced source version."
 }

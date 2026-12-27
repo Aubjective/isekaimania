@@ -1,0 +1,32 @@
+{
+  "Defensive Leadership": {
+    "Name": {
+      "en": "Defensive Leadership",
+      "zh-CN": "防御统率",
+      "zh-TW": "防禦統率",
+      "ja": "防御指揮",
+      "ru": "Защитное командование",
+      "es": "Liderazgo defensivo"
+    }
+  },
+  "Focused Spellcraft": {
+    "Name": {
+      "en": "Focused Spellcraft",
+      "zh-CN": "专精施法",
+      "zh-TW": "專精施法",
+      "ja": "専心の術式",
+      "ru": "Сосредоточенное чародейство",
+      "es": "Hechicería concentrada"
+    }
+  },
+  "Xmas Spirit": {
+    "Name": {
+      "en": "Xmas Spirit",
+      "zh-CN": "圣诞之心",
+      "zh-TW": "聖誕之心",
+      "ja": "クリスマスの心",
+      "ru": "Дух Рождества",
+      "es": "Espíritu navideño"
+    }
+  }
+}

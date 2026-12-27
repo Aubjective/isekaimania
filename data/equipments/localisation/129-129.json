@@ -1,0 +1,20 @@
+{
+  "Archivist's Brooch": {
+    "Name": {
+      "en": "Archivist's Brooch",
+      "zh-CN": "典藏员胸针",
+      "zh-TW": "典藏員胸針",
+      "ja": "司書のブローチ",
+      "ru": "Брошь архивариуса",
+      "es": "Broche de archivero"
+    },
+    "Description": {
+      "en": "A keeper's brooch that wards against ordinary spells and ailments. It cannot protect the mind from forbidden knowledge.",
+      "zh-CN": "旧馆典藏员佩戴的胸针，可抵御普通魔法与异常状态，无法保护心智免受禁忌知识影响。",
+      "zh-TW": "舊館典藏員佩戴的胸針，可抵禦一般魔法與異常狀態，無法保護心智免受禁忌知識影響。",
+      "ja": "一般的な魔法や状態異常から身を守る司書のブローチ。禁忌の知識から精神を守る力はない。",
+      "ru": "Брошь защищает от обычной магии и недугов, но не спасает разум от запретного знания.",
+      "es": "Un broche que protege de hechizos y estados alterados comunes. No protege la mente del conocimiento prohibido."
+    }
+  }
+}

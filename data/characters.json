@@ -226,5 +226,24 @@
       "Cold": 0
     },
     "SpriteKey": "Owen Mercer"
+  },
+  {
+    "ID": 13,
+    "CharacterKey": "Emilia Aalto",
+    "Gender": "Female",
+    "Faction": "Hero",
+    "Role": "Preserver",
+    "TraitKey1": "Xmas Spirit",
+    "TraitKey2": "Compassion",
+    "TraitKey3": "Patience",
+    "TravelLevel": {
+      "Land": 1,
+      "Forest": 0,
+      "Mountain": 0,
+      "Sea": 0,
+      "Hot": 0,
+      "Cold": 2
+    },
+    "SpriteKey": "Emilia Aalto"
   }
 ]

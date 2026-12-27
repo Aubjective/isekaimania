@@ -1,0 +1,75 @@
+[
+  {
+    "ID": 143,
+    "PassiveSkillKey": "Defensive Leadership",
+    "Type": "Passive",
+    "Element": "None",
+    "Units": [
+      {
+        "Action": "Buff",
+        "Value": "PhysicalDefense",
+        "Multiplier": 10,
+        "Target": "Ally",
+        "AreaOfEffect": "All"
+      },
+      {
+        "Action": "Increase",
+        "Value": "StatusResist",
+        "Multiplier": 15,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      }
+    ]
+  },
+  {
+    "ID": 144,
+    "PassiveSkillKey": "Focused Spellcraft",
+    "Type": "Passive",
+    "Element": "None",
+    "Units": [
+      {
+        "Action": "Increase",
+        "Value": "MagicalPenetration",
+        "Multiplier": 10,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      },
+      {
+        "Action": "Increase",
+        "Value": "StatusResist",
+        "Multiplier": 20,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      }
+    ]
+  },
+  {
+    "ID": 145,
+    "PassiveSkillKey": "Xmas Spirit",
+    "Type": "Trait",
+    "Element": "None",
+    "Units": [
+      {
+        "Action": "Shield",
+        "Value": "MaxHP",
+        "Multiplier": 10,
+        "Target": "Ally",
+        "AreaOfEffect": "All"
+      },
+      {
+        "Action": "Immune",
+        "Value": "Chill",
+        "Multiplier": null,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      },
+      {
+        "Action": "Buff",
+        "Value": "Coin",
+        "Multiplier": 5,
+        "Target": "Ally",
+        "AreaOfEffect": "O"
+      }
+    ]
+  }
+]

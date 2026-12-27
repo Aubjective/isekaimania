@@ -306,7 +306,8 @@
     "OneTimeRewards": false,
     "StandardEvents": [
       "GeneralMerchant",
-      "SpecialEvent"
+      "SpecialEvent",
+      "Portal"
     ],
     "Locked": false,
     "LockHintDescr": "",

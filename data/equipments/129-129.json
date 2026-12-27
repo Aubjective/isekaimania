@@ -1,0 +1,24 @@
+[
+  {
+    "ID": 129,
+    "EquipmentKey": "Archivist's Brooch",
+    "Rarity": "Uncommon",
+    "Type": "Accessory",
+    "MerchantCraftType": null,
+    "Element": "None",
+    "Price": 2400,
+    "Units": [
+      {
+        "Action": "Increase",
+        "Value": "MagicalDefense",
+        "Amount": 20
+      },
+      {
+        "Action": "Increase",
+        "Value": "StatusResist",
+        "Amount": 5
+      }
+    ],
+    "CraftMaterials": []
+  }
+]

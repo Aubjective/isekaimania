@@ -1,0 +1,42 @@
+{
+  "Protective Ward": {
+    "Name": {
+      "en": "Protective Ward",
+      "zh-CN": "防护术",
+      "zh-TW": "防護術",
+      "ja": "防護術",
+      "ru": "Защитный оберег",
+      "es": "Resguardo protector"
+    }
+  },
+  "Rallying Guard": {
+    "Name": {
+      "en": "Rallying Guard",
+      "zh-CN": "整队防御",
+      "zh-TW": "整隊防禦",
+      "ja": "防御号令",
+      "ru": "Общий заслон",
+      "es": "Defensa coordinada"
+    }
+  },
+  "Warding Script": {
+    "Name": {
+      "en": "Warding Script",
+      "zh-CN": "防护符文",
+      "zh-TW": "防護符文",
+      "ja": "防護の符文",
+      "ru": "Защитная руна",
+      "es": "Runa protectora"
+    }
+  },
+  "Disruption Script": {
+    "Name": {
+      "en": "Disruption Script",
+      "zh-CN": "干扰符文",
+      "zh-TW": "干擾符文",
+      "ja": "妨害の符文",
+      "ru": "Руна помех",
+      "es": "Runa disruptiva"
+    }
+  }
+}
